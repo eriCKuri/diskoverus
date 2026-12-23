@@ -690,10 +690,16 @@ html[data-theme="light"] .home-hero:not(.photo-gone){--lg-bg:rgba(24,21,17,.56);
   .du-bar .du-lens{position:absolute; min-height:0; z-index:0; top:5px; bottom:5px; left:5px; width:calc((100% - 10px)/4); border-radius:28px; background:var(--lg-lens); box-shadow:inset 0 1px 0 rgba(255,255,255,.16), inset 0 0 0 1px rgba(255,255,255,.05); transform:translateX(calc(var(--tab, 0)*100%)); transition:transform .42s cubic-bezier(.3,1.3,.5,1), opacity .2s; pointer-events:none;}
   .du-bar.none .du-lens{opacity:0;}
   .du-bar i{top:5px; left:calc(50% + 5px);}
-  .du-bar.mini{width:min(264px, calc(100% - 32px)); border-radius:28px;}
-  .du-bar.mini > a, .du-bar.mini > button{min-height:44px; gap:0;}
-  .du-bar.mini span{height:0; opacity:0;}
-  .du-bar.mini i{top:2px;}
+  .du-bar{left:max(16px, calc(50% - 200px)); right:auto; margin:0; transition:width .42s cubic-bezier(.3,1.1,.4,1), left .42s cubic-bezier(.3,1.1,.4,1);}
+  .du-bar > a, .du-bar > button{flex:1 1 0; transition:flex-grow .42s cubic-bezier(.3,1.1,.4,1), opacity .22s .1s, transform .2s, visibility 0s;}
+  .du-bar .du-count{display:none;}
+  .du-bar.mini{width:58px; left:16px;}
+  .du-bar.mini > a, .du-bar.mini > button{min-height:46px; gap:0;}
+  .du-bar.mini > :not(.keep):not(.du-count){flex-grow:0; opacity:0; visibility:hidden; transition:flex-grow .42s cubic-bezier(.3,1.1,.4,1), opacity .12s, visibility 0s .12s;}
+  .du-bar.mini span{height:0; opacity:0;} .du-bar.mini svg{width:25px; height:25px;}
+  .du-bar.mini > .keep{color:var(--lg-on) !important;}
+  .du-bar.mini .du-count:not([hidden]){display:block; flex:none; min-height:0; font-style:normal; position:absolute; z-index:2; top:-5px; right:-5px; min-width:20px; height:20px; box-sizing:border-box; padding:0 5px; border-radius:10px; background:#c9a876; color:#141414; font:700 11.5px/20px Inter,sans-serif; text-align:center;}
+  html.du-mini body::after{opacity:0;} body.has-bar::after{transition:opacity .3s;}
   html.du-trip .du-bar{z-index:23;}
   html.du-finding .du-bar{visibility:hidden;}
   body.has-bar{padding-bottom:var(--bar-space);}

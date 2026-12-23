@@ -374,20 +374,24 @@
     nav.innerHTML = '<a href="'+PRE+'index.html"'+(home ? ' aria-current="page"' : /\/places\//.test(location.pathname) ? ' aria-current="true"' : '')+'>'+I('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>')+'<span>Explore</span></a>'+
       '<button type="button" data-b="find">'+I('<circle cx="11" cy="11" r="7"/><path d="m21 21-4.7-4.7"/>')+'<span>Search</span></button>'+
       '<button type="button" data-b="ask">'+I(TALK)+'<span>Ask</span></button>'+
-      '<button type="button" data-b="trip">'+I('<path d="M4 7h16v13H4ZM9 7V4h6v3M4 12h16"/>')+'<i hidden></i><span>My Trip</span></button><b class="du-lens" aria-hidden="true"></b>';
+      '<button type="button" data-b="trip">'+I('<path d="M4 7h16v13H4ZM9 7V4h6v3M4 12h16"/>')+'<i hidden></i><span>My Trip</span></button><b class="du-lens" aria-hidden="true"></b><em class="du-count" aria-hidden="true" hidden></em>';
     document.body.appendChild(nav); document.body.classList.add('has-bar');
-    nav.addEventListener('click', function(e){ var b = e.target.closest('[data-b]'), a = e.target.closest('a'), on = document.documentElement.classList.contains('du-trip'); if(on && window.__closeTrip){ window.__closeTrip(); if(b && b.dataset.b === 'trip') return; } if(b) ({find:function(){ open(); }, ask:function(){ openAsk(); }, trip:openTrip})[b.dataset.b](); else if(a && home){ e.preventDefault(); if(window.__goHome) window.__goHome(); window.scrollTo({top:0, behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}); } });
-    var count = function(){ var n = tripGet().length, i = nav.querySelector('i'); i.hidden = !n; i.textContent = n > 99 ? '99+' : n; nav.querySelector('[data-b=trip]').setAttribute('aria-label', 'My Trip, '+n+(n === 1 ? ' stop' : ' stops')); };
+    nav.addEventListener('click', function(e){ if(nav.classList.contains('mini')){ e.preventDefault(); fold(false); return; } var b = e.target.closest('[data-b]'), a = e.target.closest('a'), on = document.documentElement.classList.contains('du-trip'); if(on && window.__closeTrip){ window.__closeTrip(); if(b && b.dataset.b === 'trip') return; } if(b) ({find:function(){ open(); }, ask:function(){ openAsk(); }, trip:openTrip})[b.dataset.b](); else if(a && home){ e.preventDefault(); if(window.__goHome) window.__goHome(); window.scrollTo({top:0, behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}); } });
+    var count = function(){ var n = tripGet().length, i = nav.querySelector('i'); var c = nav.querySelector('.du-count'); i.hidden = c.hidden = !n; i.textContent = c.textContent = n > 99 ? '99+' : n; nav.querySelector('[data-b=trip]').setAttribute('aria-label', 'My Trip, '+n+(n === 1 ? ' stop' : ' stops')); };
     count(); document.addEventListener('du:trip', count); window.addEventListener('storage', count);
     // the glass highlight slides to the open section; the bar shrinks while reading down and grows back on the way up
     var tabs = nav.querySelectorAll('a,button'), page = tabs[0].getAttribute('aria-current'), last = window.scrollY, tick = false;
+    // like X: one round button while scrolling down, the whole menu on the way up or after a tap
+    var fold = function(on){ if(on === nav.classList.contains('mini')) return; nav.classList.toggle('mini', on); document.documentElement.classList.toggle('du-mini', on);
+      if(on){ tabs[0].setAttribute('aria-label', 'Show menu'); tabs[0].setAttribute('aria-expanded', 'false'); } else { tabs[0].removeAttribute('aria-label'); tabs[0].removeAttribute('aria-expanded'); last = window.scrollY; } };
     var mark = function(){ var trip = document.documentElement.classList.contains('du-trip');
       if(trip || !page) tabs[0].removeAttribute('aria-current'); else tabs[0].setAttribute('aria-current', page);
       if(trip) tabs[3].setAttribute('aria-current', 'true'); else tabs[3].removeAttribute('aria-current');
-      nav.classList.toggle('none', !trip && !page); nav.style.setProperty('--tab', trip ? 3 : 0); if(trip) nav.classList.remove('mini'); };
+      nav.classList.toggle('none', !trip && !page); nav.style.setProperty('--tab', trip ? 3 : 0); tabs.forEach(function(t, k){ t.classList.toggle('keep', k === (trip ? 3 : 0)); }); if(trip) fold(false); };
     mark(); document.addEventListener('du:view', mark);
-    window.addEventListener('scroll', function(){ if(tick) return; tick = true; requestAnimationFrame(function(){ tick = false; var y = Math.max(0, window.scrollY), end = y + innerHeight > document.documentElement.scrollHeight - 40;
-      if(y < 60 || y < last - 6) nav.classList.remove('mini'); else if(y > last + 6 && !end) nav.classList.add('mini'); if(Math.abs(y - last) > 6) last = y; }); }, {passive:true});
+    window.addEventListener('scroll', function(){ if(tick) return; tick = true; requestAnimationFrame(function(){ tick = false;
+      var y = Math.max(0, Math.min(window.scrollY, document.documentElement.scrollHeight - innerHeight));     // the bounce at the ends is not scrolling
+      if(y < 60 || y < last - 8) fold(false); else if(y > last + 8) fold(true); if(Math.abs(y - last) > 8 || y < 60) last = y; }); }, {passive:true});
   }
   /* Coming from search: show the activity itself, not the top of a long page */
   function jumpToActivity(){
