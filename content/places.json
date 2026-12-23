@@ -4258,7 +4258,10 @@
           "category": "nature",
           "duration": "full",
           "when": "Jul–Sep",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Mara_River_Massai_Mara.jpg/330px-Mara_River_Massai_Mara.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Mara_River_Massai_Mara.jpg",
+          "imageCredit": "Morris Pügner",
+          "imageLicence": "Public domain"
         },
         {
           "title": "Go on a dawn game drive in the Maasai Mara",
@@ -4267,7 +4270,10 @@
           "category": "nature",
           "duration": "morning",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Solitary_elephant_in_Maasai_Mara_landscape_from_balloon%2C_Kenya.jpg/330px-Solitary_elephant_in_Maasai_Mara_landscape_from_balloon%2C_Kenya.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Solitary_elephant_in_Maasai_Mara_landscape_from_balloon%2C_Kenya.jpg",
+          "imageCredit": "Daniel Case",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Take a hot air balloon safari",
@@ -4276,7 +4282,10 @@
           "category": "adventure",
           "duration": "morning",
           "when": "Year-round, clearest skies Jun–Oct",
-          "image": "https://images.unsplash.com/photo-1519659528534-7fd733a832a0?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Balloon_over_Maasai_Mara_landscape%2C_Kenya.jpg/330px-Balloon_over_Maasai_Mara_landscape%2C_Kenya.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Balloon_over_Maasai_Mara_landscape%2C_Kenya.jpg",
+          "imageCredit": "Daniel Case",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Track rhino in Lake Nakuru or Ol Pejeta",
@@ -4285,7 +4294,10 @@
           "category": "nature",
           "duration": "full",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Lake-Nakuru-Baboon-Hill-View.JPG/330px-Lake-Nakuru-Baboon-Hill-View.JPG",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Lake-Nakuru-Baboon-Hill-View.JPG",
+          "imageCredit": "Bjørn Christian Tørrissen",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Meet the last northern white rhinos",
@@ -4294,7 +4306,10 @@
           "category": "nature",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Northern_White_Rhinoceros_Angalifu.jpg/330px-Northern_White_Rhinoceros_Angalifu.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Northern_White_Rhinoceros_Angalifu.jpg",
+          "imageCredit": "Sheep81",
+          "imageLicence": "Public domain"
         },
         {
           "title": "Visit a Maasai village",
@@ -4302,8 +4317,7 @@
           "theme": "Culture & history",
           "category": "culture",
           "duration": "half",
-          "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1747889268735-31192c2a6df4?auto=format&fit=crop&w=800&q=65"
+          "when": "Year-round"
         },
         {
           "title": "Spend a day at Lamu Old Town",
@@ -4312,7 +4326,10 @@
           "category": "culture",
           "duration": "multi",
           "when": "Jul–Oct, Dec–Mar driest",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Lamu_Old_Town.jpg/330px-Lamu_Old_Town.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Lamu_Old_Town.jpg",
+          "imageCredit": "Almaddy2022",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Snorkel or dive Watamu Marine Park",
@@ -4321,7 +4338,10 @@
           "category": "nature",
           "duration": "full",
           "when": "Oct–Mar clearest water",
-          "image": "https://images.unsplash.com/photo-1708649290066-5f617003b93f?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Turtle06.jpg/330px-Turtle06.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Turtle06.jpg",
+          "imageCredit": "Nize",
+          "imageLicence": "CC BY 2.5"
         },
         {
           "title": "Climb Mount Kenya",
@@ -4330,7 +4350,10 @@
           "category": "adventure",
           "duration": "multi",
           "when": "Jan–Feb, Jul–Sep driest",
-          "image": "https://images.unsplash.com/photo-1489392191049-fc10c97e64b6?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/MtKenya.jpg/330px-MtKenya.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:MtKenya.jpg",
+          "imageCredit": "Don Elvis Muraya",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "See flamingos on the Rift Valley lakes",
@@ -4339,7 +4362,10 @@
           "category": "nature",
           "duration": "half",
           "when": "Variable, check current numbers",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Flamingos_at_Lake_Bogoria.jpg/330px-Flamingos_at_Lake_Bogoria.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Flamingos_at_Lake_Bogoria.jpg",
+          "imageCredit": "Miken0520",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Walk with a Samburu guide in the north",
@@ -4348,7 +4374,10 @@
           "category": "nature",
           "duration": "full",
           "when": "Jun–Oct, Jan–Feb",
-          "image": "https://images.unsplash.com/photo-1658823201653-75f1ff511d02?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Maralal_International_Camel_Derby_Yare_Samburu_Cultural_festival_By_Antony_Trivet_Travel_Documentary_Photography_In_Kenya-260.jpg/330px-Maralal_International_Camel_Derby_Yare_Samburu_Cultural_festival_By_Antony_Trivet_Travel_Documentary_Photography_In_Kenya-260.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Maralal_International_Camel_Derby_Yare_Samburu_Cultural_festival_By_Antony_Trivet_Travel_Documentary_Photography_In_Kenya-260.jpg",
+          "imageCredit": "Antony Trivet",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Track chimpanzees at Ol Pejeta's sanctuary",
@@ -4357,7 +4386,10 @@
           "category": "nature",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1557446125-1407c9264ff0?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Chimpanzee%2C_Ol_Pejeta_Conservancy%2C_Kenya_%2832450419367%29.jpg/330px-Chimpanzee%2C_Ol_Pejeta_Conservancy%2C_Kenya_%2832450419367%29.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Chimpanzee%2C_Ol_Pejeta_Conservancy%2C_Kenya_%2832450419367%29.jpg",
+          "imageCredit": "Ray in Manila",
+          "imageLicence": "CC BY 2.0"
         },
         {
           "title": "Eat nyama choma",
@@ -4366,7 +4398,10 @@
           "category": "food",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1578387498780-9c736695a275?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Goat_meat_being_roasted.jpg/330px-Goat_meat_being_roasted.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Goat_meat_being_roasted.jpg",
+          "imageCredit": "Samuel Kiongo",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Spend a morning in a Nairobi market",
@@ -4375,7 +4410,10 @@
           "category": "culture",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1747774999070-ef45a60c9d00?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Flower_stall_at_the_City_Market_-_Nairobi.jpg/330px-Flower_stall_at_the_City_Market_-_Nairobi.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Flower_stall_at_the_City_Market_-_Nairobi.jpg",
+          "imageCredit": "SPARTAN PHOTOGRAPHY KENYA",
+          "imageLicence": "CC BY 4.0"
         },
         {
           "title": "Visit the Giraffe Centre in Nairobi",
@@ -4384,7 +4422,10 @@
           "category": "nature",
           "duration": "morning",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1721171260453-00a76bbda91a?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Giraffe_Centre_August_2025_04.jpg/330px-Giraffe_Centre_August_2025_04.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Giraffe_Centre_August_2025_04.jpg",
+          "imageCredit": "Samwalton9",
+          "imageLicence": "CC BY 4.0"
         },
         {
           "title": "Feed an orphaned elephant",
@@ -4393,7 +4434,10 @@
           "category": "nature",
           "duration": "morning",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1543055131-ac87bf2f6ac1?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/A_Group_of_Baby_Elephants_Race_for_Food_from_Caretakers_at_the_Sheldrick_Elephant_Orphanage_%2816737778013%29.jpg/330px-A_Group_of_Baby_Elephants_Race_for_Food_from_Caretakers_at_the_Sheldrick_Elephant_Orphanage_%2816737778013%29.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:A_Group_of_Baby_Elephants_Race_for_Food_from_Caretakers_at_the_Sheldrick_Elephant_Orphanage_%2816737778013%29.jpg",
+          "imageCredit": "U.S. Department of State",
+          "imageLicence": "Public domain"
         },
         {
           "title": "Go on safari in Amboseli, under Kilimanjaro",
@@ -4402,7 +4446,10 @@
           "category": "nature",
           "duration": "full",
           "when": "Jun–Oct, Jan–Feb",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Elephants_at_Amboseli_national_park_against_Mount_Kilimanjaro.jpg/330px-Elephants_at_Amboseli_national_park_against_Mount_Kilimanjaro.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Elephants_at_Amboseli_national_park_against_Mount_Kilimanjaro.jpg",
+          "imageCredit": "Amoghavarsha JS",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Kitesurf or relax on Diani Beach",
@@ -4411,7 +4458,10 @@
           "category": "adventure",
           "duration": "multi",
           "when": "Dec–Mar strongest wind",
-          "image": "https://images.unsplash.com/photo-1544298903-35eee5a95b4d?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Diani_beach%2Ckwale_county_kenya.jpg/330px-Diani_beach%2Ckwale_county_kenya.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Diani_beach%2Ckwale_county_kenya.jpg",
+          "imageCredit": "Nicholas maina",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Take a walking safari",
@@ -4420,7 +4470,10 @@
           "category": "adventure",
           "duration": "half",
           "when": "Jun–Oct, Jan–Mar",
-          "image": "https://images.unsplash.com/photo-1658823201653-75f1ff511d02?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Hell%27s_Gate%2C_Kenya.jpg/330px-Hell%27s_Gate%2C_Kenya.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Hell%27s_Gate%2C_Kenya.jpg",
+          "imageCredit": "Ninara",
+          "imageLicence": "CC BY 2.0"
         },
         {
           "title": "Watch the sunset over the Mara plains",
@@ -5057,7 +5110,10 @@
           "category": "nature",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1557446125-1407c9264ff0?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Golden_monkey_%28Cercopithecus_kandti%29.jpg/330px-Golden_monkey_%28Cercopithecus_kandti%29.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Golden_monkey_%28Cercopithecus_kandti%29.jpg",
+          "imageCredit": "Charles J. Sharp",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Hike a Volcanoes National Park peak",
@@ -5066,7 +5122,10 @@
           "category": "adventure",
           "duration": "multi",
           "when": "Jun–Sep, Dec–Feb driest",
-          "image": "https://images.unsplash.com/photo-1759252973843-957dc1b5e0e5?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Visoke.jpg/330px-Visoke.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Visoke.jpg",
+          "imageCredit": "Nickolayvladim",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Track chimpanzees in Nyungwe Forest",
@@ -5074,8 +5133,7 @@
           "theme": "Wildlife & nature",
           "category": "nature",
           "duration": "full",
-          "when": "Jun–Sep, Dec–Feb",
-          "image": "https://images.unsplash.com/photo-1557446125-1407c9264ff0?auto=format&fit=crop&w=800&q=65"
+          "when": "Jun–Sep, Dec–Feb"
         },
         {
           "title": "Walk the Nyungwe canopy walkway",
@@ -5084,7 +5142,10 @@
           "category": "adventure",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1489392191049-fc10c97e64b6?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Nyungwe_canopy_walk.jpg/330px-Nyungwe_canopy_walk.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Nyungwe_canopy_walk.jpg",
+          "imageCredit": "Laeliza23",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Visit the Kigali Genocide Memorial",
@@ -5093,7 +5154,10 @@
           "category": "culture",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/%D7%90%D7%AA%D7%A8_%D7%94%D7%94%D7%A0%D7%A6%D7%97%D7%94_%D7%9C%D7%A8%D7%A6%D7%97_%D7%94%D7%A2%D7%9D_%D7%91%D7%A8%D7%95%D7%90%D7%A0%D7%93%D7%94_%D7%91%D7%A7%D7%99%D7%92%D7%90%D7%9C%D7%99_12.jpg/330px-%D7%90%D7%AA%D7%A8_%D7%94%D7%94%D7%A0%D7%A6%D7%97%D7%94_%D7%9C%D7%A8%D7%A6%D7%97_%D7%94%D7%A2%D7%9D_%D7%91%D7%A8%D7%95%D7%90%D7%A0%D7%93%D7%94_%D7%91%D7%A7%D7%99%D7%92%D7%90%D7%9C%D7%99_12.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:%D7%90%D7%AA%D7%A8_%D7%94%D7%94%D7%A0%D7%A6%D7%97%D7%94_%D7%9C%D7%A8%D7%A6%D7%97_%D7%94%D7%A2%D7%9D_%D7%91%D7%A8%D7%95%D7%90%D7%A0%D7%93%D7%94_%D7%91%D7%A7%D7%99%D7%92%D7%90%D7%9C%D7%99_12.jpg",
+          "imageCredit": "Hanay",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Spend a morning at Kigali's markets",
@@ -5101,8 +5165,7 @@
           "theme": "Food & markets",
           "category": "culture",
           "duration": "half",
-          "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1747774999070-ef45a60c9d00?auto=format&fit=crop&w=800&q=65"
+          "when": "Year-round"
         },
         {
           "title": "Safari in Akagera National Park",
@@ -5111,7 +5174,10 @@
           "category": "nature",
           "duration": "full",
           "when": "Jun–Sep, Dec–Feb driest",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Parc_National_d%27Akagera.jpg/330px-Parc_National_d%27Akagera.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Parc_National_d%27Akagera.jpg",
+          "imageCredit": "Louis Dewame",
+          "imageLicence": "CC BY 3.0"
         },
         {
           "title": "Boat safari on Lake Ihema",
@@ -5120,7 +5186,10 @@
           "category": "nature",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1759252973843-957dc1b5e0e5?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Lake_Ihema.jpg/330px-Lake_Ihema.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Lake_Ihema.jpg",
+          "imageCredit": "John Cooke",
+          "imageLicence": "CC BY 2.0"
         },
         {
           "title": "Relax at Lake Kivu",
@@ -5129,7 +5198,10 @@
           "category": "nature",
           "duration": "multi",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1759252973843-957dc1b5e0e5?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/GisenyiBeach.jpg/330px-GisenyiBeach.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:GisenyiBeach.jpg",
+          "imageCredit": "Amakuru",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Visit a Rwandan tea plantation",
@@ -5138,7 +5210,10 @@
           "category": "food",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1455157823797-3019317cbcf0?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Kivu_lake_view_from_Rutsiro_tea_plantations.jpg/330px-Kivu_lake_view_from_Rutsiro_tea_plantations.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Kivu_lake_view_from_Rutsiro_tea_plantations.jpg",
+          "imageCredit": "RebeccaRwanda",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Learn traditional dance and drumming",
@@ -5147,7 +5222,10 @@
           "category": "culture",
           "duration": "evening",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1660675133223-c293889b9fb8?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Rwanda_IntoreDancers.jpg/330px-Rwanda_IntoreDancers.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Rwanda_IntoreDancers.jpg",
+          "imageCredit": "configmanager",
+          "imageLicence": "CC BY 2.0"
         },
         {
           "title": "Visit the King's Palace Museum in Nyanza",
@@ -5156,7 +5234,10 @@
           "category": "culture",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/King%27s_palace_in_Nyanza.jpg/330px-King%27s_palace_in_Nyanza.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:King%27s_palace_in_Nyanza.jpg",
+          "imageCredit": "Guswen",
+          "imageLicence": "CC BY 3.0"
         },
         {
           "title": "Walk through a Kigali cooperative craft workshop",
@@ -5164,8 +5245,7 @@
           "theme": "Culture & history",
           "category": "culture",
           "duration": "half",
-          "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1747774999070-ef45a60c9d00?auto=format&fit=crop&w=800&q=65"
+          "when": "Year-round"
         },
         {
           "title": "Bird-watch in Nyungwe Forest",
@@ -5173,8 +5253,7 @@
           "theme": "Wildlife & nature",
           "category": "nature",
           "duration": "full",
-          "when": "Nov–Apr for migrants",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "when": "Nov–Apr for migrants"
         },
         {
           "title": "Eat at a Kigali brochette spot",
@@ -5183,7 +5262,10 @@
           "category": "food",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1578387498780-9c736695a275?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Rwanda_Brochettes.jpg/330px-Rwanda_Brochettes.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Rwanda_Brochettes.jpg",
+          "imageCredit": "Schlawgclart",
+          "imageLicence": "CC0"
         },
         {
           "title": "Cycle the Congo Nile Trail",
@@ -5192,7 +5274,10 @@
           "category": "adventure",
           "duration": "multi",
           "when": "Jun–Sep, Dec–Feb driest",
-          "image": "https://images.unsplash.com/photo-1489392191049-fc10c97e64b6?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/View_over_Lake_Kivu_-_Outside_Kibuye_%28Karongi%29_-_Rwanda_%288970076941%29.jpg/330px-View_over_Lake_Kivu_-_Outside_Kibuye_%28Karongi%29_-_Rwanda_%288970076941%29.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:View_over_Lake_Kivu_-_Outside_Kibuye_%28Karongi%29_-_Rwanda_%288970076941%29.jpg",
+          "imageCredit": "Adam Jones",
+          "imageLicence": "CC BY-SA 2.0"
         },
         {
           "title": "Take a coffee tour near Lake Kivu",
@@ -5201,7 +5286,10 @@
           "category": "food",
           "duration": "half",
           "when": "Harvest Mar–Jun, tours year-round",
-          "image": "https://images.unsplash.com/photo-1586095516671-d085ff58cdd4?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Rwandan_Coffee.jpg/330px-Rwandan_Coffee.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Rwandan_Coffee.jpg",
+          "imageCredit": "Chaste Fabrice",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Visit the Ellen DeGeneres Campus of the Dian Fossey Gorilla Fund",
@@ -5210,7 +5298,10 @@
           "category": "culture",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1557446125-1407c9264ff0?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/The_Ellen_DeGeneres_Campus_of_the_Dian_Fossey_Gorilla_Fund.jpg/330px-The_Ellen_DeGeneres_Campus_of_the_Dian_Fossey_Gorilla_Fund.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:The_Ellen_DeGeneres_Campus_of_the_Dian_Fossey_Gorilla_Fund.jpg",
+          "imageCredit": "Erikafossey",
+          "imageLicence": "CC BY 4.0"
         },
         {
           "title": "Watch the sunrise over the Virunga volcano chain",
@@ -5219,7 +5310,10 @@
           "category": "nature",
           "duration": "morning",
           "when": "Jun–Sep clearest",
-          "image": "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Virunga_National_Park_Landscape.jpg/330px-Virunga_National_Park_Landscape.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Virunga_National_Park_Landscape.jpg",
+          "imageCredit": "Cai (Wikivoyage)",
+          "imageLicence": "Public domain"
         }
       ],
       "snapshot": {
@@ -5363,7 +5457,10 @@
           "category": "nature",
           "duration": "full",
           "when": "Jul–Sep",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Herd_Wildebeest_Grazing_Balloon_Serengeti_Nov26_A7R_07280.jpg/330px-Herd_Wildebeest_Grazing_Balloon_Serengeti_Nov26_A7R_07280.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Herd_Wildebeest_Grazing_Balloon_Serengeti_Nov26_A7R_07280.jpg",
+          "imageCredit": "Timothy A. Gonsalves",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Go on safari in the Serengeti",
@@ -5372,7 +5469,10 @@
           "category": "nature",
           "duration": "full",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Serengeti-Landscape-2012.JPG/330px-Serengeti-Landscape-2012.JPG",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Serengeti-Landscape-2012.JPG",
+          "imageCredit": "Bjørn Christian Tørrissen",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Descend into the Ngorongoro Crater",
@@ -5381,7 +5481,10 @@
           "category": "nature",
           "duration": "full",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Ngorongoro-1001-2.jpg/330px-Ngorongoro-1001-2.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Ngorongoro-1001-2.jpg",
+          "imageCredit": "Grahampurse",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Watch flamingos on Lake Manyara",
@@ -5390,7 +5493,10 @@
           "category": "nature",
           "duration": "half",
           "when": "Year-round, variable flamingo numbers",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Lake_Manyara_Wildlife.jpg/330px-Lake_Manyara_Wildlife.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Lake_Manyara_Wildlife.jpg",
+          "imageCredit": "Gaurav Pandit",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Climb Mount Kilimanjaro",
@@ -5399,7 +5505,10 @@
           "category": "adventure",
           "duration": "multi",
           "when": "Jun–Oct, Dec–Feb driest",
-          "image": "https://images.unsplash.com/photo-1489392191049-fc10c97e64b6?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Kilimanjaro_from_Amboseli.jpg/330px-Kilimanjaro_from_Amboseli.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg",
+          "imageCredit": "Sergey Pesterev",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Relax on Zanzibar's beaches",
@@ -5408,7 +5517,10 @@
           "category": "nature",
           "duration": "multi",
           "when": "Jun–Oct, Dec–Feb",
-          "image": "https://images.unsplash.com/photo-1544298903-35eee5a95b4d?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Original_4b713299-08fb-4d32-9299-6844e8a97a78_IMG_20211201_154556.jpg/330px-Original_4b713299-08fb-4d32-9299-6844e8a97a78_IMG_20211201_154556.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Original_4b713299-08fb-4d32-9299-6844e8a97a78_IMG_20211201_154556.jpg",
+          "imageCredit": "Sansibar-freundeskreis.de",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Wander Stone Town",
@@ -5417,7 +5529,10 @@
           "category": "culture",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Zanzibar_sultan_palace.jpg/330px-Zanzibar_sultan_palace.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Zanzibar_sultan_palace.jpg",
+          "imageCredit": "Mbz1",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Take a Zanzibar spice tour",
@@ -5425,8 +5540,7 @@
           "theme": "Food & markets",
           "category": "food",
           "duration": "half",
-          "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1578387498780-9c736695a275?auto=format&fit=crop&w=800&q=65"
+          "when": "Year-round"
         },
         {
           "title": "Snorkel or dive off Mnemba Atoll",
@@ -5435,7 +5549,10 @@
           "category": "nature",
           "duration": "full",
           "when": "Jun–Oct, Dec–Mar clearest water",
-          "image": "https://images.unsplash.com/photo-1708649290066-5f617003b93f?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Mnemba_island_water.jpg/330px-Mnemba_island_water.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Mnemba_island_water.jpg",
+          "imageCredit": "Frequenttravellerrands",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Track chimpanzees in Mahale Mountains",
@@ -5443,8 +5560,7 @@
           "theme": "Wildlife & nature",
           "category": "nature",
           "duration": "multi",
-          "when": "Jun–Oct driest",
-          "image": "https://images.unsplash.com/photo-1557446125-1407c9264ff0?auto=format&fit=crop&w=800&q=65"
+          "when": "Jun–Oct driest"
         },
         {
           "title": "Walk with a Maasai guide",
@@ -5453,7 +5569,10 @@
           "category": "culture",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1658823201653-75f1ff511d02?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Ngorongoro%2C_Tanzania_-_Maasai_people.jpg/330px-Ngorongoro%2C_Tanzania_-_Maasai_people.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Ngorongoro%2C_Tanzania_-_Maasai_people.jpg",
+          "imageCredit": "David Berkowitz",
+          "imageLicence": "CC BY 2.0"
         },
         {
           "title": "Safari the southern circuit",
@@ -5462,7 +5581,10 @@
           "category": "nature",
           "duration": "multi",
           "when": "Jun–Oct",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Purple_On_The_River.jpg/330px-Purple_On_The_River.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Purple_On_The_River.jpg",
+          "imageCredit": "Brian Harries",
+          "imageLicence": "CC BY 2.0"
         },
         {
           "title": "Go on a walking safari",
@@ -5470,8 +5592,7 @@
           "theme": "Adventure & outdoors",
           "category": "adventure",
           "duration": "half",
-          "when": "Jun–Oct",
-          "image": "https://images.unsplash.com/photo-1658823201653-75f1ff511d02?auto=format&fit=crop&w=800&q=65"
+          "when": "Jun–Oct"
         },
         {
           "title": "Watch the sunset over the Serengeti plains",
@@ -5480,7 +5601,10 @@
           "category": "nature",
           "duration": "evening",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Serengeti_Sunset.jpg/330px-Serengeti_Sunset.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Serengeti_Sunset.jpg",
+          "imageCredit": "Anita Ritenour",
+          "imageLicence": "CC BY 2.0"
         },
         {
           "title": "Visit Olduvai Gorge",
@@ -5489,7 +5613,10 @@
           "category": "culture",
           "duration": "morning",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Oldupai-3.jpg/330px-Oldupai-3.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Oldupai-3.jpg",
+          "imageCredit": "Vinny Burgoo",
+          "imageLicence": "CC BY 3.0"
         },
         {
           "title": "Sail a traditional dhow at sunset",
@@ -5497,8 +5624,7 @@
           "theme": "Slow days",
           "category": "nature",
           "duration": "evening",
-          "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1759252973843-957dc1b5e0e5?auto=format&fit=crop&w=800&q=65"
+          "when": "Year-round"
         },
         {
           "title": "Eat street food on Forodhani Gardens",
@@ -5507,7 +5633,10 @@
           "category": "food",
           "duration": "evening",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1578387498780-9c736695a275?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Forodhani_jubilee_gardens_Zanzibar.jpg/330px-Forodhani_jubilee_gardens_Zanzibar.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Forodhani_jubilee_gardens_Zanzibar.jpg",
+          "imageCredit": "Moongateclimber",
+          "imageLicence": "Public domain"
         },
         {
           "title": "Hike in the Usambara Mountains",
@@ -5516,7 +5645,10 @@
           "category": "adventure",
           "duration": "full",
           "when": "Jun–Oct, Dec–Feb",
-          "image": "https://images.unsplash.com/photo-1489392191049-fc10c97e64b6?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Western_Usambara.jpg/330px-Western_Usambara.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Western_Usambara.jpg",
+          "imageCredit": "David Ashby",
+          "imageLicence": "CC BY 2.0"
         },
         {
           "title": "Visit a coffee farm near Kilimanjaro",
@@ -5534,7 +5666,10 @@
           "category": "adventure",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1759252973843-957dc1b5e0e5?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/%28128%29_-_Jozani_Chwaka_National_Park.jpg/330px-%28128%29_-_Jozani_Chwaka_National_Park.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:%28128%29_-_Jozani_Chwaka_National_Park.jpg",
+          "imageCredit": "lecucurbitacee",
+          "imageLicence": "CC BY 2.0"
         },
         {
           "title": "Balloon over the Serengeti at dawn",
@@ -5543,7 +5678,10 @@
           "category": "adventure",
           "duration": "morning",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1519659528534-7fd733a832a0?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Serengeti_Balloon.jpg/330px-Serengeti_Balloon.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Serengeti_Balloon.jpg",
+          "imageCredit": "Eric Kilby",
+          "imageLicence": "CC BY-SA 2.0"
         }
       ],
       "heroImage": "https://images.unsplash.com/photo-1757006910253-54c768b0b8cb?auto=format&fit=crop&w=1400&q=65",
@@ -5648,7 +5786,10 @@
           "category": "nature",
           "duration": "multi",
           "when": "May–Sep driest",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Kruger_Zebra.JPG/330px-Kruger_Zebra.JPG",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Kruger_Zebra.JPG",
+          "imageCredit": "Nithin bolar k",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Track the Big Five in a private reserve",
@@ -5657,7 +5798,10 @@
           "category": "nature",
           "duration": "multi",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/African_Leopard_Sabi_Sands_Fir0002_Oct18.jpg/330px-African_Leopard_Sabi_Sands_Fir0002_Oct18.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:African_Leopard_Sabi_Sands_Fir0002_Oct18.jpg",
+          "imageCredit": "Fir0002",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Ride the cable car up Table Mountain",
@@ -5666,7 +5810,10 @@
           "category": "adventure",
           "duration": "half",
           "when": "Year-round, closes in high wind",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/TableMountainAerialCableway2018.jpg/330px-TableMountainAerialCableway2018.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:TableMountainAerialCableway2018.jpg",
+          "imageCredit": "Fazielah Williams",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Drive the Cape Peninsula to Cape Point",
@@ -5675,7 +5822,10 @@
           "category": "nature",
           "duration": "full",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Goodhope2.jpg/330px-Goodhope2.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Goodhope2.jpg",
+          "imageCredit": "Ernmuhl",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Taste wine in Stellenbosch and Franschhoek",
@@ -5684,7 +5834,10 @@
           "category": "food",
           "duration": "full",
           "when": "Year-round, harvest Feb–Apr",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Stellenbosch_aerial_photo_from_north-west_2024-01.jpg/330px-Stellenbosch_aerial_photo_from_north-west_2024-01.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Stellenbosch_aerial_photo_from_north-west_2024-01.jpg",
+          "imageCredit": "CJJ2501",
+          "imageLicence": "CC0"
         },
         {
           "title": "Watch southern right whales from Hermanus",
@@ -5693,7 +5846,10 @@
           "category": "nature",
           "duration": "half",
           "when": "Jun–Nov",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Southern_right_whale6.jpg/330px-Southern_right_whale6.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Southern_right_whale6.jpg",
+          "imageCredit": "Michaël CATANZARITI",
+          "imageLicence": "Public domain"
         },
         {
           "title": "Surf or swim at Muizenberg",
@@ -5702,7 +5858,10 @@
           "category": "adventure",
           "duration": "half",
           "when": "Year-round, warmer False Bay water",
-          "image": "https://images.unsplash.com/photo-1544298903-35eee5a95b4d?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Beach_huts%2C_Muizenberg.jpg/330px-Beach_huts%2C_Muizenberg.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Beach_huts%2C_Muizenberg.jpg",
+          "imageCredit": "Mpianga Paul Katompo",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Walk through District Six and the Bo-Kaap",
@@ -5711,7 +5870,10 @@
           "category": "culture",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Boe-Kaap.jpg/330px-Boe-Kaap.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Boe-Kaap.jpg",
+          "imageCredit": "SkyPixels",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Visit Robben Island",
@@ -5720,7 +5882,10 @@
           "category": "culture",
           "duration": "half",
           "when": "Year-round, book ahead",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Robben_Island_-_Cape_Town%2C_South_Africa_%283883849594%29.jpg/330px-Robben_Island_-_Cape_Town%2C_South_Africa_%283883849594%29.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Robben_Island_-_Cape_Town%2C_South_Africa_%283883849594%29.jpg",
+          "imageCredit": "South African Tourism",
+          "imageLicence": "CC BY 2.0"
         },
         {
           "title": "Hike the Drakensberg escarpment",
@@ -5729,7 +5894,10 @@
           "category": "adventure",
           "duration": "multi",
           "when": "Apr–Sep driest",
-          "image": "https://images.unsplash.com/photo-1489392191049-fc10c97e64b6?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/South_Africa_-_Drakensberg_%2816261357780%29.jpg/330px-South_Africa_-_Drakensberg_%2816261357780%29.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:South_Africa_-_Drakensberg_%2816261357780%29.jpg",
+          "imageCredit": "Diriye Amey",
+          "imageLicence": "CC BY 2.0"
         },
         {
           "title": "Shark cage dive in Gansbaai",
@@ -5738,7 +5906,10 @@
           "category": "adventure",
           "duration": "half",
           "when": "Apr–Sep traditionally strongest",
-          "image": "https://images.unsplash.com/photo-1708649290066-5f617003b93f?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Sharks_outside_cage.jpg/330px-Sharks_outside_cage.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Sharks_outside_cage.jpg",
+          "imageCredit": "kalanz",
+          "imageLicence": "CC BY-SA 2.0"
         },
         {
           "title": "Drive the Garden Route",
@@ -5747,7 +5918,10 @@
           "category": "adventure",
           "duration": "multi",
           "when": "Year-round, Oct–Mar warmest",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Boat_going_out_to_Knysna_Heads%2C_Western_Cape_%286252670935%29.jpg/330px-Boat_going_out_to_Knysna_Heads%2C_Western_Cape_%286252670935%29.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Boat_going_out_to_Knysna_Heads%2C_Western_Cape_%286252670935%29.jpg",
+          "imageCredit": "South African Tourism",
+          "imageLicence": "CC BY 2.0"
         },
         {
           "title": "Bungee jump at Bloukrans Bridge",
@@ -5756,7 +5930,10 @@
           "category": "adventure",
           "duration": "morning",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1759164558357-78d4e2d4d017?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Bloukrans_Bridge-001.jpg/330px-Bloukrans_Bridge-001.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Bloukrans_Bridge-001.jpg",
+          "imageCredit": "NJR ZA",
+          "imageLicence": "Public domain"
         },
         {
           "title": "Eat a proper braai",
@@ -5765,7 +5942,10 @@
           "category": "food",
           "duration": "evening",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1578387498780-9c736695a275?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Meat_on_a_braai_01.jpg/330px-Meat_on_a_braai_01.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Meat_on_a_braai_01.jpg",
+          "imageCredit": "Ossewa",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Visit the Apartheid Museum in Johannesburg",
@@ -5774,7 +5954,10 @@
           "category": "culture",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/South_Africa-Johannesburg-Apartheid_Museum001.jpg/330px-South_Africa-Johannesburg-Apartheid_Museum001.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:South_Africa-Johannesburg-Apartheid_Museum001.jpg",
+          "imageCredit": "NJR ZA",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Track rhino in Hluhluwe-iMfolozi",
@@ -5783,7 +5966,10 @@
           "category": "nature",
           "duration": "full",
           "when": "May–Sep driest",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Hluhluwe_green_hills_..._%2847294082242%29.jpg/330px-Hluhluwe_green_hills_..._%2847294082242%29.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Hluhluwe_green_hills_..._%2847294082242%29.jpg",
+          "imageCredit": "Bernard DUPONT",
+          "imageLicence": "CC BY-SA 2.0"
         },
         {
           "title": "Relax on the beaches of Durban",
@@ -5792,7 +5978,10 @@
           "category": "nature",
           "duration": "multi",
           "when": "Year-round, Oct–Apr warmest",
-          "image": "https://images.unsplash.com/photo-1544298903-35eee5a95b4d?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/The_sun_set_of_GOLDEN_MILE.jpg/330px-The_sun_set_of_GOLDEN_MILE.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:The_sun_set_of_GOLDEN_MILE.jpg",
+          "imageCredit": "Yr41193",
+          "imageLicence": "Public domain"
         },
         {
           "title": "Explore the Cango Caves",
@@ -5801,7 +5990,10 @@
           "category": "nature",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Cango_Caves-001.JPG/330px-Cango_Caves-001.JPG",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Cango_Caves-001.JPG",
+          "imageCredit": "Rute Martins, Leoa's Photography",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Visit an ostrich farm in the Karoo",
@@ -5810,7 +6002,10 @@
           "category": "culture",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1718057483555-c9336f50dc8f?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Struthio_camelus_-_Etosha_2014_%283%29.jpg/330px-Struthio_camelus_-_Etosha_2014_%283%29.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Struthio_camelus_-_Etosha_2014_%283%29.jpg",
+          "imageCredit": "Yathin S Krishnappa",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Watch the sunset from Signal Hill",
@@ -5819,7 +6014,10 @@
           "category": "nature",
           "duration": "evening",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Lions_Head_%26_Signal_Hill_wza.jpg/330px-Lions_Head_%26_Signal_Hill_wza.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Lions_Head_%26_Signal_Hill_wza.jpg",
+          "imageCredit": "Winstonza",
+          "imageLicence": "CC BY-SA 3.0"
         }
       ],
       "heroImage": "https://images.unsplash.com/photo-1744604030401-b24c5975a574?auto=format&fit=crop&w=1400&q=65",
@@ -8227,7 +8425,10 @@
           "category": "adventure",
           "duration": "half",
           "when": "May–Oct highest water",
-          "image": "https://images.unsplash.com/photo-1759252973843-957dc1b5e0e5?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Makoros2.jpg/330px-Makoros2.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Makoros2.jpg",
+          "imageCredit": "JackyR",
+          "imageLicence": "CC BY-SA 2.5"
         },
         {
           "title": "Safari in Moremi Game Reserve",
@@ -8236,7 +8437,10 @@
           "category": "nature",
           "duration": "multi",
           "when": "Jul–Oct",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Moremi_elephant.jpg/330px-Moremi_elephant.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Moremi_elephant.jpg",
+          "imageCredit": "Ian Sewell",
+          "imageLicence": "CC BY-SA 2.5"
         },
         {
           "title": "Track wildlife in Chobe National Park",
@@ -8245,7 +8449,10 @@
           "category": "nature",
           "duration": "multi",
           "when": "Jul–Oct",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Gnus_zebras_chobe_national_park.jpg/330px-Gnus_zebras_chobe_national_park.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Gnus_zebras_chobe_national_park.jpg",
+          "imageCredit": "Gorgo",
+          "imageLicence": "Public domain"
         },
         {
           "title": "Watch elephant herds along the Chobe riverfront",
@@ -8254,7 +8461,10 @@
           "category": "nature",
           "duration": "half",
           "when": "Jul–Oct",
-          "image": "https://images.unsplash.com/photo-1543055131-ac87bf2f6ac1?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Chobe_River_at_Kasane.jpg/330px-Chobe_River_at_Kasane.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Chobe_River_at_Kasane.jpg",
+          "imageCredit": "Dicklyon",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Walk with San Bushmen guides in the Kalahari",
@@ -8262,8 +8472,7 @@
           "theme": "Culture & history",
           "category": "culture",
           "duration": "half",
-          "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1658823201653-75f1ff511d02?auto=format&fit=crop&w=800&q=65"
+          "when": "Year-round"
         },
         {
           "title": "Explore the Makgadikgadi salt pans",
@@ -8272,7 +8481,10 @@
           "category": "nature",
           "duration": "multi",
           "when": "Dec–Apr wettest, most dramatic",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Salar_del_parque_nacional_Makgadikgadi_Pans%2C_Botsuana%2C_2018-07-30%2C_DD_37.jpg/330px-Salar_del_parque_nacional_Makgadikgadi_Pans%2C_Botsuana%2C_2018-07-30%2C_DD_37.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Salar_del_parque_nacional_Makgadikgadi_Pans%2C_Botsuana%2C_2018-07-30%2C_DD_37.jpg",
+          "imageCredit": "Diego Delso",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Quad bike across the Makgadikgadi Pans",
@@ -8281,7 +8493,10 @@
           "category": "adventure",
           "duration": "half",
           "when": "May–Oct dry surface",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Baobabs_on_Kubu_island%2C_Botswana.jpg/330px-Baobabs_on_Kubu_island%2C_Botswana.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Baobabs_on_Kubu_island%2C_Botswana.jpg",
+          "imageCredit": "abi.bhattachan",
+          "imageLicence": "CC BY 2.0"
         },
         {
           "title": "Take a scenic flight over the Okavango Delta",
@@ -8290,7 +8505,10 @@
           "category": "adventure",
           "duration": "half",
           "when": "Year-round, best at flood peak",
-          "image": "https://images.unsplash.com/photo-1519659528534-7fd733a832a0?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Okavango_Delta%2C_Botswana1.jpg/330px-Okavango_Delta%2C_Botswana1.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Okavango_Delta%2C_Botswana1.jpg",
+          "imageCredit": "Joachim Huber",
+          "imageLicence": "CC BY-SA 2.0"
         },
         {
           "title": "Go on a night game drive",
@@ -8299,7 +8517,10 @@
           "category": "adventure",
           "duration": "evening",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Spotted_hyena_%28Crocuta_crocuta%29.jpg/330px-Spotted_hyena_%28Crocuta_crocuta%29.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Spotted_hyena_%28Crocuta_crocuta%29.jpg",
+          "imageCredit": "Charles J. Sharp",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Spot African wild dogs",
@@ -8308,7 +8529,10 @@
           "category": "nature",
           "duration": "half",
           "when": "Jul–Oct",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/African_Wild_Dog_at_Working_with_Wildlife.jpg/330px-African_Wild_Dog_at_Working_with_Wildlife.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:African_Wild_Dog_at_Working_with_Wildlife.jpg",
+          "imageCredit": "AfricanConservation",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Photograph the zebra migration",
@@ -8316,8 +8540,7 @@
           "theme": "Wildlife & nature",
           "category": "nature",
           "duration": "multi",
-          "when": "Nov–Mar southbound, Apr–May northbound",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "when": "Nov–Mar southbound, Apr–May northbound"
         },
         {
           "title": "Take a sunset boat safari on the Chobe River",
@@ -8325,8 +8548,7 @@
           "theme": "Wildlife & nature",
           "category": "nature",
           "duration": "evening",
-          "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1759252973843-957dc1b5e0e5?auto=format&fit=crop&w=800&q=65"
+          "when": "Year-round"
         },
         {
           "title": "Stay in a stilted Okavango Delta camp",
@@ -8334,8 +8556,7 @@
           "theme": "Coast & water",
           "category": "nature",
           "duration": "multi",
-          "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1759252973843-957dc1b5e0e5?auto=format&fit=crop&w=800&q=65"
+          "when": "Year-round"
         },
         {
           "title": "Visit a meerkat colony near the salt pans",
@@ -8344,7 +8565,10 @@
           "category": "nature",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1600158362217-37e9db30b17a?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Meerkat_%28Suricata_suricatta%29_Tswalu.jpg/330px-Meerkat_%28Suricata_suricatta%29_Tswalu.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Meerkat_%28Suricata_suricatta%29_Tswalu.jpg",
+          "imageCredit": "Charles J. Sharp",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Fish for tigerfish on the Okavango panhandle",
@@ -8352,8 +8576,7 @@
           "theme": "Adventure & outdoors",
           "category": "adventure",
           "duration": "half",
-          "when": "Aug–Jan",
-          "image": "https://images.unsplash.com/photo-1759252973843-957dc1b5e0e5?auto=format&fit=crop&w=800&q=65"
+          "when": "Aug–Jan"
         },
         {
           "title": "Track lion and leopard in Linyanti",
@@ -8361,8 +8584,7 @@
           "theme": "Wildlife & nature",
           "category": "nature",
           "duration": "multi",
-          "when": "Jul–Oct",
-          "image": "https://images.unsplash.com/photo-1600158362217-37e9db30b17a?auto=format&fit=crop&w=800&q=65"
+          "when": "Jul–Oct"
         },
         {
           "title": "See rock art at Tsodilo Hills",
@@ -8371,7 +8593,10 @@
           "category": "culture",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Tsodilo_rock_paintings_1.jpg/330px-Tsodilo_rock_paintings_1.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Tsodilo_rock_paintings_1.jpg",
+          "imageCredit": "cj Huo",
+          "imageLicence": "CC BY-SA 1.0"
         },
         {
           "title": "Sleep out under Kalahari stars",
@@ -8379,8 +8604,7 @@
           "theme": "Slow days",
           "category": "nature",
           "duration": "evening",
-          "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1696104613970-fc7f58d1ff39?auto=format&fit=crop&w=800&q=65"
+          "when": "Year-round"
         },
         {
           "title": "Birdwatch the delta's wetlands",
@@ -8389,7 +8613,10 @@
           "category": "nature",
           "duration": "half",
           "when": "Nov–Mar migratory species present",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/African_fish_eagle%2C_Haliaeetus_vocifer%2C_at_Chobe_National_Park%2C_Botswana_%2833516612831%29.jpg/330px-African_fish_eagle%2C_Haliaeetus_vocifer%2C_at_Chobe_National_Park%2C_Botswana_%2833516612831%29.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:African_fish_eagle%2C_Haliaeetus_vocifer%2C_at_Chobe_National_Park%2C_Botswana_%2833516612831%29.jpg",
+          "imageCredit": "Derek Keats",
+          "imageLicence": "CC BY 2.0"
         },
         {
           "title": "Visit a local village near Maun",
@@ -8397,8 +8624,7 @@
           "theme": "Culture & history",
           "category": "culture",
           "duration": "half",
-          "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1747889268735-31192c2a6df4?auto=format&fit=crop&w=800&q=65"
+          "when": "Year-round"
         }
       ],
       "faq": [
@@ -18988,7 +19214,10 @@
           "category": "adventure",
           "duration": "morning",
           "when": "May–October, coolest",
-          "image": "https://images.unsplash.com/photo-1489392191049-fc10c97e64b6?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Dune_45%2C_Sossusvlei_%282017%29.jpg/330px-Dune_45%2C_Sossusvlei_%282017%29.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Dune_45%2C_Sossusvlei_%282017%29.jpg",
+          "imageCredit": "Olga Ernst & Hp.Baumeler",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Photograph the ancient camelthorn trees of Deadvlei",
@@ -19006,7 +19235,10 @@
           "category": "nature",
           "duration": "multi",
           "when": "May–October",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Dust_Cloud_in_Etosha_National_Park.jpg/330px-Dust_Cloud_in_Etosha_National_Park.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Dust_Cloud_in_Etosha_National_Park.jpg",
+          "imageCredit": "Yathin S Krishnappa",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Stargaze in the NamibRand Nature Reserve",
@@ -19015,7 +19247,10 @@
           "category": "nature",
           "duration": "evening",
           "when": "Year-round, driest skies May–Oct",
-          "image": "https://images.unsplash.com/photo-1696104613970-fc7f58d1ff39?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/NamibDesert01.jpg/330px-NamibDesert01.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:NamibDesert01.jpg",
+          "imageCredit": "Marco w",
+          "imageLicence": "Public domain"
         },
         {
           "title": "Explore the Skeleton Coast's shipwrecks and seal colonies",
@@ -19024,7 +19259,10 @@
           "category": "nature",
           "duration": "full",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1544298903-35eee5a95b4d?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Skeleton_Coast%2C_Namibia_%2817104105848%29.jpg/330px-Skeleton_Coast%2C_Namibia_%2817104105848%29.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Skeleton_Coast%2C_Namibia_%2817104105848%29.jpg",
+          "imageCredit": "Domenico Convertini",
+          "imageLicence": "CC BY-SA 2.0"
         },
         {
           "title": "Visit a Himba community in Kaokoland",
@@ -19033,7 +19271,10 @@
           "category": "culture",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1747889268735-31192c2a6df4?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Namibie_Himba_0717a.jpg/330px-Namibie_Himba_0717a.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Namibie_Himba_0717a.jpg",
+          "imageCredit": "Yves Picq",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Sandboard the dunes near Swakopmund",
@@ -19042,7 +19283,10 @@
           "category": "adventure",
           "duration": "full",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1696104613970-fc7f58d1ff39?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/NA_Swakopmund_Sandboarding.JPG/330px-NA_Swakopmund_Sandboarding.JPG",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:NA_Swakopmund_Sandboarding.JPG",
+          "imageCredit": "Digr",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Explore the ancient rock art at Twyfelfontein",
@@ -19051,7 +19295,10 @@
           "category": "culture",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Twyfelfontein_16.jpg/330px-Twyfelfontein_16.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Twyfelfontein_16.jpg",
+          "imageCredit": "Mike from Vancouver",
+          "imageLicence": "CC BY 2.0"
         },
         {
           "title": "Track desert-adapted elephants in Damaraland",
@@ -19060,7 +19307,10 @@
           "category": "nature",
           "duration": "full",
           "when": "May–October",
-          "image": "https://images.unsplash.com/photo-1543055131-ac87bf2f6ac1?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/016a_Desert-adapted_elephant_dust_bathing_in_Damaraland_Photo_by_Giles_Laurent.jpg/330px-016a_Desert-adapted_elephant_dust_bathing_in_Damaraland_Photo_by_Giles_Laurent.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:016a_Desert-adapted_elephant_dust_bathing_in_Damaraland_Photo_by_Giles_Laurent.jpg",
+          "imageCredit": "Giles Laurent",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Wander Swakopmund's German colonial architecture",
@@ -19069,7 +19319,10 @@
           "category": "culture",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Swakopmund_Woermannhaus_1.jpg/330px-Swakopmund_Woermannhaus_1.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Swakopmund_Woermannhaus_1.jpg",
+          "imageCredit": "Zairon",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Hike Fish River Canyon",
@@ -19078,7 +19331,10 @@
           "category": "adventure",
           "duration": "multi",
           "when": "May–September, cooler",
-          "image": "https://images.unsplash.com/photo-1489392191049-fc10c97e64b6?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Fish_River_Canyon_from_Main_View_Point.jpg/330px-Fish_River_Canyon_from_Main_View_Point.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Fish_River_Canyon_from_Main_View_Point.jpg",
+          "imageCredit": "RudiBosbouer",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Visit the seal colony at Cape Cross",
@@ -19087,7 +19343,10 @@
           "category": "nature",
           "duration": "half",
           "when": "Year-round, pupping Nov–Dec",
-          "image": "https://images.unsplash.com/photo-1544298903-35eee5a95b4d?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Cape_Cross_Seal_Colony.jpg/330px-Cape_Cross_Seal_Colony.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Cape_Cross_Seal_Colony.jpg",
+          "imageCredit": "betty x1138",
+          "imageLicence": "CC BY 2.0"
         },
         {
           "title": "Eat game meat and biltong at a Namibian restaurant",
@@ -19096,7 +19355,10 @@
           "category": "food",
           "duration": "evening",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1578387498780-9c736695a275?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Sliced_Biltong.jpg/330px-Sliced_Biltong.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Sliced_Biltong.jpg",
+          "imageCredit": "Delia du Plessis",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Explore the ghost town of Kolmanskop",
@@ -19105,7 +19367,10 @@
           "category": "culture",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Kolmanskop_Ghost_Town.jpg/330px-Kolmanskop_Ghost_Town.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Kolmanskop_Ghost_Town.jpg",
+          "imageCredit": "SkyPixels",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Canoe the Orange River along the South African border",
@@ -19114,7 +19379,10 @@
           "category": "adventure",
           "duration": "multi",
           "when": "April–September",
-          "image": "https://images.unsplash.com/photo-1759252973843-957dc1b5e0e5?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/OrangeRiverUpington.jpg/330px-OrangeRiverUpington.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:OrangeRiverUpington.jpg",
+          "imageCredit": "paffy",
+          "imageLicence": "CC BY-SA 2.0"
         },
         {
           "title": "Visit the Waterberg Plateau Park",
@@ -19123,7 +19391,10 @@
           "category": "nature",
           "duration": "full",
           "when": "May–October",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Plateau_Waterberg.jpg/330px-Plateau_Waterberg.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Plateau_Waterberg.jpg",
+          "imageCredit": "Harald Süpfle",
+          "imageLicence": "CC BY-SA 2.5"
         },
         {
           "title": "Drive through the Namib-Naukluft Park's varied terrain",
@@ -19132,7 +19403,10 @@
           "category": "nature",
           "duration": "full",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1696104613970-fc7f58d1ff39?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Namib-Naukluft_Sand_Dunes_%282011%29.jpg/330px-Namib-Naukluft_Sand_Dunes_%282011%29.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Namib-Naukluft_Sand_Dunes_%282011%29.jpg",
+          "imageCredit": "Yathin S Krishnappa",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Fly over Sossusvlei in a small scenic aircraft",
@@ -19141,7 +19415,10 @@
           "category": "adventure",
           "duration": "morning",
           "when": "Year-round, clearest May–Oct",
-          "image": "https://images.unsplash.com/photo-1519659528534-7fd733a832a0?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Dunes_in_Sossusvlei_aerial_view_%282015%29.jpg/330px-Dunes_in_Sossusvlei_aerial_view_%282015%29.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Dunes_in_Sossusvlei_aerial_view_%282015%29.jpg",
+          "imageCredit": "Hp.Baumeler",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Visit a cheetah conservation project in central Namibia",
@@ -19150,7 +19427,10 @@
           "category": "nature",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1600158362217-37e9db30b17a?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/CCF_Field_and_Research_Centre.jpg/330px-CCF_Field_and_Research_Centre.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:CCF_Field_and_Research_Centre.jpg",
+          "imageCredit": "Crocsetal",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Explore Windhoek's Christuskirche and craft markets",
@@ -19159,7 +19439,10 @@
           "category": "culture",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Iglesia_de_Cristo%2C_Windhoek%2C_Namibia%2C_2018-08-04%2C_DD_05.jpg/330px-Iglesia_de_Cristo%2C_Windhoek%2C_Namibia%2C_2018-08-04%2C_DD_05.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Cristo%2C_Windhoek%2C_Namibia%2C_2018-08-04%2C_DD_05.jpg",
+          "imageCredit": "Diego Delso",
+          "imageLicence": "CC BY-SA 4.0"
         }
       ],
       "heroImage": "https://images.unsplash.com/photo-1696104613970-fc7f58d1ff39?auto=format&fit=crop&w=1400&q=65"
@@ -19264,7 +19547,10 @@
           "category": "nature",
           "duration": "half",
           "when": "Year-round, driest views Aug–Dec",
-          "image": "https://images.unsplash.com/photo-1658823201653-75f1ff511d02?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Cataratas_Victoria%2C_Zambia-Zimbabue%2C_2018-07-27%2C_DD_04.jpg/330px-Cataratas_Victoria%2C_Zambia-Zimbabue%2C_2018-07-27%2C_DD_04.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Cataratas_Victoria%2C_Zambia-Zimbabue%2C_2018-07-27%2C_DD_04.jpg",
+          "imageCredit": "Diego Delso",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Swim in Devil's Pool at the edge of Victoria Falls",
@@ -19273,7 +19559,10 @@
           "category": "adventure",
           "duration": "half",
           "when": "August–December, water-level dependent",
-          "image": "https://images.unsplash.com/photo-1759164558357-78d4e2d4d017?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Visitors_at_the_Devil%27s_Pool%2C_Victoria_Falls.jpg/330px-Visitors_at_the_Devil%27s_Pool%2C_Victoria_Falls.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Visitors_at_the_Devil%27s_Pool%2C_Victoria_Falls.jpg",
+          "imageCredit": "Royal Mayhem",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Take a walking safari in South Luangwa National Park",
@@ -19282,7 +19571,10 @@
           "category": "nature",
           "duration": "full",
           "when": "May–October",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Luangwa_River_crossing.jpg/330px-Luangwa_River_crossing.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Luangwa_River_crossing.jpg",
+          "imageCredit": "Geoff Gallice",
+          "imageLicence": "CC BY 2.0"
         },
         {
           "title": "Bungee jump the Victoria Falls Bridge",
@@ -19291,7 +19583,10 @@
           "category": "adventure",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1759164558357-78d4e2d4d017?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/H15bungee.jpg/330px-H15bungee.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:H15bungee.jpg",
+          "imageCredit": "John Walker",
+          "imageLicence": "Public domain"
         },
         {
           "title": "Go on a canoe safari on the Lower Zambezi",
@@ -19299,8 +19594,7 @@
           "theme": "Wildlife",
           "category": "nature",
           "duration": "full",
-          "when": "May–October",
-          "image": "https://images.unsplash.com/photo-1759252973843-957dc1b5e0e5?auto=format&fit=crop&w=800&q=65"
+          "when": "May–October"
         },
         {
           "title": "White-water raft the Zambezi Gorge below Victoria Falls",
@@ -19309,7 +19603,10 @@
           "category": "adventure",
           "duration": "full",
           "when": "August–January, water-level dependent",
-          "image": "https://images.unsplash.com/photo-1759164558357-78d4e2d4d017?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Rafting_Zambezi.jpg/330px-Rafting_Zambezi.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Rafting_Zambezi.jpg",
+          "imageCredit": "Sascha Grabow",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Track leopards on a night drive in South Luangwa",
@@ -19317,8 +19614,7 @@
           "theme": "Wildlife",
           "category": "nature",
           "duration": "evening",
-          "when": "May–October",
-          "image": "https://images.unsplash.com/photo-1600158362217-37e9db30b17a?auto=format&fit=crop&w=800&q=65"
+          "when": "May–October"
         },
         {
           "title": "Visit a local village near Livingstone",
@@ -19327,7 +19623,10 @@
           "category": "culture",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1747889268735-31192c2a6df4?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Mukuni_Village%2C_Zambia_%2814522247501%29.jpg/330px-Mukuni_Village%2C_Zambia_%2814522247501%29.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Mukuni_Village%2C_Zambia_%2814522247501%29.jpg",
+          "imageCredit": "Ninara",
+          "imageLicence": "CC BY 2.0"
         },
         {
           "title": "Fly over Victoria Falls by helicopter or microlight",
@@ -19336,7 +19635,10 @@
           "category": "nature",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1519659528534-7fd733a832a0?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Victoria_Falls_from_the_helicopter.jpg/330px-Victoria_Falls_from_the_helicopter.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Victoria_Falls_from_the_helicopter.jpg",
+          "imageCredit": "John Walker",
+          "imageLicence": "Public domain"
         },
         {
           "title": "Explore the Lower Zambezi National Park by boat and vehicle",
@@ -19345,7 +19647,10 @@
           "category": "nature",
           "duration": "multi",
           "when": "May–October",
-          "image": "https://images.unsplash.com/photo-1759252973843-957dc1b5e0e5?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Lower_Zambezi%2C_Zambia_%282518067857%29.jpg/330px-Lower_Zambezi%2C_Zambia_%282518067857%29.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Lower_Zambezi%2C_Zambia_%282518067857%29.jpg",
+          "imageCredit": "Joachim Huber",
+          "imageLicence": "CC BY-SA 2.0"
         },
         {
           "title": "Fish for tiger fish on the Zambezi River",
@@ -19353,8 +19658,7 @@
           "theme": "Adventure & outdoors",
           "category": "adventure",
           "duration": "full",
-          "when": "September–December",
-          "image": "https://images.unsplash.com/photo-1759252973843-957dc1b5e0e5?auto=format&fit=crop&w=800&q=65"
+          "when": "September–December"
         },
         {
           "title": "Eat nshima, Zambia's staple maize dish",
@@ -19363,7 +19667,10 @@
           "category": "food",
           "duration": "evening",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1578387498780-9c736695a275?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Nshima_and_Fish_traditionally_prepared.jpg/330px-Nshima_and_Fish_traditionally_prepared.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Nshima_and_Fish_traditionally_prepared.jpg",
+          "imageCredit": "Mwiya5",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Visit the Livingstone Museum",
@@ -19372,7 +19679,10 @@
           "category": "culture",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Livingstone_Museum%2C_Livingstone_%28Maramba%29_Krzysztof_B%C5%82a%C5%BCyca_2011.jpg/330px-Livingstone_Museum%2C_Livingstone_%28Maramba%29_Krzysztof_B%C5%82a%C5%BCyca_2011.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Livingstone_Museum%2C_Livingstone_%28Maramba%29_Krzysztof_B%C5%82a%C5%BCyca_2011.jpg",
+          "imageCredit": "Krzysztof Błażyca",
+          "imageLicence": "CC BY 3.0"
         },
         {
           "title": "Track wild dogs in Kafue National Park",
@@ -19381,7 +19691,10 @@
           "category": "nature",
           "duration": "multi",
           "when": "May–October",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Kafue_National_Park.jpg/330px-Kafue_National_Park.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Kafue_National_Park.jpg",
+          "imageCredit": "LittleT889",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Zip-line across the Batoka Gorge near Victoria Falls",
@@ -19389,8 +19702,7 @@
           "theme": "Adventure & outdoors",
           "category": "adventure",
           "duration": "half",
-          "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1759164558357-78d4e2d4d017?auto=format&fit=crop&w=800&q=65"
+          "when": "Year-round"
         },
         {
           "title": "Watch a traditional Zambian cultural dance performance",
@@ -19398,8 +19710,7 @@
           "theme": "Culture & history",
           "category": "culture",
           "duration": "evening",
-          "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1660675133223-c293889b9fb8?auto=format&fit=crop&w=800&q=65"
+          "when": "Year-round"
         },
         {
           "title": "Sunset cruise on the Upper Zambezi River",
@@ -19408,7 +19719,10 @@
           "category": "nature",
           "duration": "evening",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1759252973843-957dc1b5e0e5?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Zambezi_River_at_junction_of_Namibia%2C_Zambia%2C_Zimbabwe_%26_Botswana.jpg/330px-Zambezi_River_at_junction_of_Namibia%2C_Zambia%2C_Zimbabwe_%26_Botswana.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Zambezi_River_at_junction_of_Namibia%2C_Zambia%2C_Zimbabwe_%26_Botswana.jpg",
+          "imageCredit": "Brian McMorrow",
+          "imageLicence": "CC BY-SA 2.5"
         },
         {
           "title": "Visit the Moto Moto Museum in Mbala",
@@ -19416,8 +19730,7 @@
           "theme": "Culture & history",
           "category": "culture",
           "duration": "half",
-          "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "when": "Year-round"
         },
         {
           "title": "Explore Kasanka National Park's bat migration",
@@ -19425,8 +19738,7 @@
           "theme": "Wildlife",
           "category": "nature",
           "duration": "multi",
-          "when": "Late October–December",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "when": "Late October–December"
         },
         {
           "title": "Shop for Zambian copper crafts and curios in Lusaka",
@@ -19434,8 +19746,7 @@
           "theme": "Culture & history",
           "category": "culture",
           "duration": "morning",
-          "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1747774999070-ef45a60c9d00?auto=format&fit=crop&w=800&q=65"
+          "when": "Year-round"
         }
       ],
       "heroImage": "https://images.unsplash.com/photo-1666732566977-8805c13a6ce2?auto=format&fit=crop&w=1400&q=65"
@@ -19536,7 +19847,10 @@
           "category": "nature",
           "duration": "full",
           "when": "June–August, December–February",
-          "image": "https://images.unsplash.com/photo-1557446125-1407c9264ff0?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/064_Mountain_gorilla_climbing_a_tree_at_Bwindi_Impenetrable_Forest_National_Park_%28crop%29_Photo_by_Giles_Laurent.jpg/330px-064_Mountain_gorilla_climbing_a_tree_at_Bwindi_Impenetrable_Forest_National_Park_%28crop%29_Photo_by_Giles_Laurent.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:064_Mountain_gorilla_climbing_a_tree_at_Bwindi_Impenetrable_Forest_National_Park_%28crop%29_Photo_by_Giles_Laurent.jpg",
+          "imageCredit": "Giles Laurent",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Track chimpanzees in Kibale National Park",
@@ -19545,7 +19859,10 @@
           "category": "nature",
           "duration": "full",
           "when": "Year-round, driest June–Aug",
-          "image": "https://images.unsplash.com/photo-1557446125-1407c9264ff0?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Staring_Chimpanzee_-_Uganda_Wildlife_Conservation_Centre_Entebbe.jpg/330px-Staring_Chimpanzee_-_Uganda_Wildlife_Conservation_Centre_Entebbe.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Staring_Chimpanzee_-_Uganda_Wildlife_Conservation_Centre_Entebbe.jpg",
+          "imageCredit": "Elisha Muwanguzi",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Go on a boat safari at Murchison Falls",
@@ -19554,7 +19871,10 @@
           "category": "nature",
           "duration": "full",
           "when": "Year-round, driest June–Aug",
-          "image": "https://images.unsplash.com/photo-1759252973843-957dc1b5e0e5?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Murchison_Twin_Falls%2C_Uganda_%2816093084916%29.jpg/330px-Murchison_Twin_Falls%2C_Uganda_%2816093084916%29.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Murchison_Twin_Falls%2C_Uganda_%2816093084916%29.jpg",
+          "imageCredit": "Rod Waddington",
+          "imageLicence": "CC BY-SA 2.0"
         },
         {
           "title": "Spot tree-climbing lions in Queen Elizabeth National Park",
@@ -19563,7 +19883,10 @@
           "category": "nature",
           "duration": "multi",
           "when": "June–August, December–February",
-          "image": "https://images.unsplash.com/photo-1600158362217-37e9db30b17a?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Crater_lake_in_Queen_Elizabeth_National_Park.jpg/330px-Crater_lake_in_Queen_Elizabeth_National_Park.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Crater_lake_in_Queen_Elizabeth_National_Park.jpg",
+          "imageCredit": "Robert Weinkove",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Hike the Rwenzori Mountains",
@@ -19572,7 +19895,10 @@
           "category": "adventure",
           "duration": "multi",
           "when": "December–February, June–August",
-          "image": "https://images.unsplash.com/photo-1489392191049-fc10c97e64b6?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/1172_ruwenzori.jpg/330px-1172_ruwenzori.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:1172_ruwenzori.jpg",
+          "imageCredit": "Nick06",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "White-water raft the Nile River near Jinja",
@@ -19581,7 +19907,10 @@
           "category": "adventure",
           "duration": "full",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1759164558357-78d4e2d4d017?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/River_Nile_rafting_in_Jinja%2C_Uganda_26.jpg/330px-River_Nile_rafting_in_Jinja%2C_Uganda_26.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:River_Nile_rafting_in_Jinja%2C_Uganda_26.jpg",
+          "imageCredit": "Owobusingye",
+          "imageLicence": "CC BY 4.0"
         },
         {
           "title": "Visit the Source of the Nile in Jinja",
@@ -19590,7 +19919,10 @@
           "category": "culture",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Source_of_the_Nile%2C_Jinja_Uganda.jpg/330px-Source_of_the_Nile%2C_Jinja_Uganda.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Source_of_the_Nile%2C_Jinja_Uganda.jpg",
+          "imageCredit": "Christopher Liberty",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Eat matoke, Uganda's steamed plantain dish",
@@ -19599,7 +19931,10 @@
           "category": "food",
           "duration": "evening",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1578387498780-9c736695a275?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Matooke_to_the_market.jpg/330px-Matooke_to_the_market.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Matooke_to_the_market.jpg",
+          "imageCredit": "Sagiomhza",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Go on a game drive in Kidepo Valley National Park",
@@ -19608,7 +19943,10 @@
           "category": "nature",
           "duration": "multi",
           "when": "June–August, driest",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Nataba_Track%2C_Kidepo_Valley_National_Park.jpg/330px-Nataba_Track%2C_Kidepo_Valley_National_Park.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Nataba_Track%2C_Kidepo_Valley_National_Park.jpg",
+          "imageCredit": "Keitsist",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Visit the Uganda Wildlife Education Centre in Entebbe",
@@ -19617,7 +19955,10 @@
           "category": "nature",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Uganda_Wildlife_Conservation_Education_Centre_%28Zoo%29_in_Entebbe.jpg/330px-Uganda_Wildlife_Conservation_Education_Centre_%28Zoo%29_in_Entebbe.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Uganda_Wildlife_Conservation_Education_Centre_%28Zoo%29_in_Entebbe.jpg",
+          "imageCredit": "Ssemmanda will",
+          "imageLicence": "CC0"
         },
         {
           "title": "Explore the Kasubi Tombs in Kampala",
@@ -19626,7 +19967,10 @@
           "category": "culture",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Kampala_Kasubi_Tombs.jpg/330px-Kampala_Kasubi_Tombs.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Kampala_Kasubi_Tombs.jpg",
+          "imageCredit": "not not phil",
+          "imageLicence": "CC BY-SA 2.0"
         },
         {
           "title": "Birdwatch in Bwindi and Mabamba Swamp",
@@ -19635,7 +19979,10 @@
           "category": "nature",
           "duration": "full",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Uganda%27s_Iconic_Shoebill_Stork_in_Mabamba_Wetland.jpg/330px-Uganda%27s_Iconic_Shoebill_Stork_in_Mabamba_Wetland.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Uganda%27s_Iconic_Shoebill_Stork_in_Mabamba_Wetland.jpg",
+          "imageCredit": "Sjoerdug",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Take a launch cruise on the Kazinga Channel",
@@ -19644,7 +19991,10 @@
           "category": "nature",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1759252973843-957dc1b5e0e5?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Kazinga_Channel_in_Queen_Elizabeth_National_Park.jpg/330px-Kazinga_Channel_in_Queen_Elizabeth_National_Park.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Kazinga_Channel_in_Queen_Elizabeth_National_Park.jpg",
+          "imageCredit": "Ssemmanda will",
+          "imageLicence": "CC0"
         },
         {
           "title": "Visit a Batwa community for a cultural experience",
@@ -19653,7 +20003,10 @@
           "category": "culture",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1747889268735-31192c2a6df4?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Batwa_women_performing_a_traditional_dance_at_a_community_development_center%2C_Uganda.jpg/330px-Batwa_women_performing_a_traditional_dance_at_a_community_development_center%2C_Uganda.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Batwa_women_performing_a_traditional_dance_at_a_community_development_center%2C_Uganda.jpg",
+          "imageCredit": "Happyartst",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Explore Lake Bunyonyi's terraced hills",
@@ -19662,7 +20015,10 @@
           "category": "nature",
           "duration": "full",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1759252973843-957dc1b5e0e5?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Lake_Bunyonyi_%288146148093%29.jpg/330px-Lake_Bunyonyi_%288146148093%29.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Lake_Bunyonyi_%288146148093%29.jpg",
+          "imageCredit": "Carine06",
+          "imageLicence": "CC BY-SA 2.0"
         },
         {
           "title": "Bungee jump over the Nile near Jinja",
@@ -19670,8 +20026,7 @@
           "theme": "Adventure & outdoors",
           "category": "adventure",
           "duration": "half",
-          "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1759164558357-78d4e2d4d017?auto=format&fit=crop&w=800&q=65"
+          "when": "Year-round"
         },
         {
           "title": "Track golden monkeys in Mgahinga Gorilla National Park",
@@ -19680,7 +20035,10 @@
           "category": "nature",
           "duration": "full",
           "when": "June–August, December–February",
-          "image": "https://images.unsplash.com/photo-1557446125-1407c9264ff0?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Golden_monkey_%28Cercopithecus_kandti%29.jpg/330px-Golden_monkey_%28Cercopithecus_kandti%29.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Golden_monkey_%28Cercopithecus_kandti%29.jpg",
+          "imageCredit": "Charles J. Sharp",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Visit the Ndere Cultural Centre in Kampala",
@@ -19689,7 +20047,10 @@
           "category": "culture",
           "duration": "evening",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1660675133223-c293889b9fb8?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Uganda_Traditional_Dance_Performances_at_Ndere_Centre_26.jpg/330px-Uganda_Traditional_Dance_Performances_at_Ndere_Centre_26.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Uganda_Traditional_Dance_Performances_at_Ndere_Centre_26.jpg",
+          "imageCredit": "Kateregga1",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Climb the crater walls of Queen Elizabeth's Kyambura Gorge",
@@ -19698,7 +20059,10 @@
           "category": "nature",
           "duration": "full",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1489392191049-fc10c97e64b6?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Kyambura_Gorge.jpg/330px-Kyambura_Gorge.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Kyambura_Gorge.jpg",
+          "imageCredit": "Sandra Aceng",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Sample Ugandan coffee at a highland farm",
@@ -29756,8 +30120,7 @@
           "theme": "Nature & scenery",
           "category": "nature",
           "duration": "full",
-          "when": "February–May, peak flow",
-          "image": "https://images.unsplash.com/photo-1759164558357-78d4e2d4d017?auto=format&fit=crop&w=800&q=65"
+          "when": "February–May, peak flow"
         },
         {
           "title": "Safari in Hwange National Park",
@@ -29766,7 +30129,10 @@
           "category": "nature",
           "duration": "multi",
           "when": "May–October, dry season",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Down_the_water_hole.jpg/330px-Down_the_water_hole.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Down_the_water_hole.jpg",
+          "imageCredit": "JackyR",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Explore the Great Zimbabwe ruins",
@@ -29775,7 +30141,10 @@
           "category": "culture",
           "duration": "full",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Conical_Tower_-_Great_Enclosure_III_%2833736918448%29.jpg/330px-Conical_Tower_-_Great_Enclosure_III_%2833736918448%29.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Conical_Tower_-_Great_Enclosure_III_%2833736918448%29.jpg",
+          "imageCredit": "Andrew Moore",
+          "imageLicence": "CC BY-SA 2.0"
         },
         {
           "title": "Bungee jump the Victoria Falls Bridge from the Zimbabwean side",
@@ -29784,7 +30153,10 @@
           "category": "adventure",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1759164558357-78d4e2d4d017?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Puente_de_las_cataratas_Victoria%2C_Zambia-Zimbabue%2C_2018-07-27%2C_DD_10.jpg/330px-Puente_de_las_cataratas_Victoria%2C_Zambia-Zimbabue%2C_2018-07-27%2C_DD_10.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Puente_de_las_cataratas_Victoria%2C_Zambia-Zimbabue%2C_2018-07-27%2C_DD_10.jpg",
+          "imageCredit": "Diego Delso",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "White-water raft the Zambezi River gorge",
@@ -29792,8 +30164,7 @@
           "theme": "Adventure & outdoors",
           "category": "adventure",
           "duration": "full",
-          "when": "August–December, lower water",
-          "image": "https://images.unsplash.com/photo-1759164558357-78d4e2d4d017?auto=format&fit=crop&w=800&q=65"
+          "when": "August–December, lower water"
         },
         {
           "title": "Canoe safari on the Upper Zambezi River",
@@ -29801,8 +30172,7 @@
           "theme": "Wildlife",
           "category": "nature",
           "duration": "full",
-          "when": "May–October",
-          "image": "https://images.unsplash.com/photo-1759252973843-957dc1b5e0e5?auto=format&fit=crop&w=800&q=65"
+          "when": "May–October"
         },
         {
           "title": "Walk with elephants or take a walking safari in Mana Pools",
@@ -29810,8 +30180,7 @@
           "theme": "Wildlife",
           "category": "nature",
           "duration": "multi",
-          "when": "May–October, dry season",
-          "image": "https://images.unsplash.com/photo-1543055131-ac87bf2f6ac1?auto=format&fit=crop&w=800&q=65"
+          "when": "May–October, dry season"
         },
         {
           "title": "Eat sadza with relish, Zimbabwe's staple dish",
@@ -29820,7 +30189,10 @@
           "category": "food",
           "duration": "evening",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1578387498780-9c736695a275?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Sadza_and_Beans.jpg/330px-Sadza_and_Beans.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Sadza_and_Beans.jpg",
+          "imageCredit": "Gody Mago",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Sunset cruise on the Zambezi River above the falls",
@@ -29829,7 +30201,10 @@
           "category": "nature",
           "duration": "evening",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1759252973843-957dc1b5e0e5?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Sunset_cruise%2C_Victoria_Falls_%2820260518-P1075600%29.jpg/330px-Sunset_cruise%2C_Victoria_Falls_%2820260518-P1075600%29.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Sunset_cruise%2C_Victoria_Falls_%2820260518-P1075600%29.jpg",
+          "imageCredit": "Matti Blume",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Visit the Victoria Falls rainforest walking trails",
@@ -29837,8 +30212,7 @@
           "theme": "Nature & scenery",
           "category": "nature",
           "duration": "half",
-          "when": "February–May, most dramatic spray",
-          "image": "https://images.unsplash.com/photo-1759164558357-78d4e2d4d017?auto=format&fit=crop&w=800&q=65"
+          "when": "February–May, most dramatic spray"
         },
         {
           "title": "Explore Matobo National Park's balancing rock formations",
@@ -29847,7 +30221,10 @@
           "category": "nature",
           "duration": "full",
           "when": "May–October",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Sunrise_Matobo_Zimbabwe.jpg/330px-Sunrise_Matobo_Zimbabwe.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Sunrise_Matobo_Zimbabwe.jpg",
+          "imageCredit": "Macvivo",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Fly over Victoria Falls on a microlight or helicopter tour",
@@ -29855,8 +30232,7 @@
           "theme": "Adventure & outdoors",
           "category": "adventure",
           "duration": "half",
-          "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1519659528534-7fd733a832a0?auto=format&fit=crop&w=800&q=65"
+          "when": "Year-round"
         },
         {
           "title": "Try Zimbabwean mopane worms and traditional relishes",
@@ -29865,7 +30241,10 @@
           "category": "food",
           "duration": "evening",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1578387498780-9c736695a275?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Mopane_worms_amacimbi.jpg/330px-Mopane_worms_amacimbi.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Mopane_worms_amacimbi.jpg",
+          "imageCredit": "CharlesPoterai",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Visit Cecil Rhodes' grave site in Matobo Hills",
@@ -29874,7 +30253,10 @@
           "category": "culture",
           "duration": "half",
           "when": "May–October",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/ZW_Matobo_Rodds_Tomb.JPG/330px-ZW_Matobo_Rodds_Tomb.JPG",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:ZW_Matobo_Rodds_Tomb.JPG",
+          "imageCredit": "Digr",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Explore Chinhoyi Caves and their sapphire-blue pool",
@@ -29883,7 +30265,10 @@
           "category": "nature",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Chinhoyi_caves%2C_Zimbabwe.JPG/330px-Chinhoyi_caves%2C_Zimbabwe.JPG",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Chinhoyi_caves%2C_Zimbabwe.JPG",
+          "imageCredit": "Suesen",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Shop for Shona stone sculpture in Harare or Victoria Falls",
@@ -29891,8 +30276,7 @@
           "theme": "Culture & history",
           "category": "culture",
           "duration": "half",
-          "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1759164558357-78d4e2d4d017?auto=format&fit=crop&w=800&q=65"
+          "when": "Year-round"
         },
         {
           "title": "Visit Lake Kariba for a houseboat safari",
@@ -29900,8 +30284,7 @@
           "theme": "Wildlife",
           "category": "nature",
           "duration": "multi",
-          "when": "May–October",
-          "image": "https://images.unsplash.com/photo-1759252973843-957dc1b5e0e5?auto=format&fit=crop&w=800&q=65"
+          "when": "May–October"
         },
         {
           "title": "Explore Nyanga National Park's highland scenery",
@@ -29910,7 +30293,10 @@
           "category": "nature",
           "duration": "full",
           "when": "May–October",
-          "image": "https://images.unsplash.com/photo-1489392191049-fc10c97e64b6?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Central_nyanga_np.jpg/330px-Central_nyanga_np.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Central_nyanga_np.jpg",
+          "imageCredit": "Babakathy",
+          "imageLicence": "Public domain"
         },
         {
           "title": "Try Zimbabwean chibuku and traditional beer culture",
@@ -29918,8 +30304,7 @@
           "theme": "Food & drink",
           "category": "food",
           "duration": "evening",
-          "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1578387498780-9c736695a275?auto=format&fit=crop&w=800&q=65"
+          "when": "Year-round"
         },
         {
           "title": "Visit the Nyaminyami statue and Kariba Dam wall",
@@ -29928,7 +30313,10 @@
           "category": "culture",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Kariba_dam.jpg/330px-Kariba_dam.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Kariba_dam.jpg",
+          "imageCredit": "Ben Bird",
+          "imageLicence": "Public domain"
         }
       ],
       "heroImage": "https://images.unsplash.com/photo-1759164558357-78d4e2d4d017?auto=format&fit=crop&w=1400&q=65"
@@ -35643,7 +36031,10 @@
           "category": "adventure",
           "duration": "full",
           "when": "May–September, best visibility",
-          "image": "https://images.unsplash.com/photo-1708649290066-5f617003b93f?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Similan_Dive_Center_-_great_whale_shark.jpg/330px-Similan_Dive_Center_-_great_whale_shark.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Similan_Dive_Center_-_great_whale_shark.jpg",
+          "imageCredit": "Abe Khao Lak",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Explore Ilha de Moçambique's Stone Town",
@@ -35652,7 +36043,10 @@
           "category": "culture",
           "duration": "full",
           "when": "May–September",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Ilha_de_Mocambique.jpg/330px-Ilha_de_Mocambique.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Ilha_de_Mocambique.jpg",
+          "imageCredit": "Stig Nygaard",
+          "imageLicence": "CC BY 2.0"
         },
         {
           "title": "Dive the remote reefs of the Quirimbas Archipelago",
@@ -35661,7 +36055,10 @@
           "category": "adventure",
           "duration": "full",
           "when": "May–September",
-          "image": "https://images.unsplash.com/photo-1708649290066-5f617003b93f?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Medjumbe_Lighthouse.jpg/330px-Medjumbe_Lighthouse.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Medjumbe_Lighthouse.jpg",
+          "imageCredit": "Chris Chilton",
+          "imageLicence": "CC BY 2.0"
         },
         {
           "title": "Relax on the beaches of Tofo",
@@ -35670,7 +36067,10 @@
           "category": "nature",
           "duration": "full",
           "when": "May–September",
-          "image": "https://images.unsplash.com/photo-1544298903-35eee5a95b4d?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Praia_do_Tofo_Moz_view_2008.jpg/330px-Praia_do_Tofo_Moz_view_2008.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Praia_do_Tofo_Moz_view_2008.jpg",
+          "imageCredit": "Erik Cleves Kristensen",
+          "imageLicence": "CC BY 2.0"
         },
         {
           "title": "Explore Maputo's Art Deco and colonial architecture",
@@ -35679,7 +36079,10 @@
           "category": "culture",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Maputo_Central_Railway_Station_%28CFM%29_04.jpg/330px-Maputo_Central_Railway_Station_%28CFM%29_04.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Maputo_Central_Railway_Station_%28CFM%29_04.jpg",
+          "imageCredit": "Kateregga1",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Eat Mozambican peri-peri prawns",
@@ -35687,8 +36090,7 @@
           "theme": "Food & drink",
           "category": "food",
           "duration": "evening",
-          "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1578387498780-9c736695a275?auto=format&fit=crop&w=800&q=65"
+          "when": "Year-round"
         },
         {
           "title": "Snorkel with dugongs in the Bazaruto Archipelago",
@@ -35697,7 +36099,10 @@
           "category": "nature",
           "duration": "full",
           "when": "May–September",
-          "image": "https://images.unsplash.com/photo-1708649290066-5f617003b93f?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Dugong.JPG/330px-Dugong.JPG",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Dugong.JPG",
+          "imageCredit": "Gejuni",
+          "imageLicence": "CC BY-SA 3.0 DE"
         },
         {
           "title": "Visit the Fortress of São Sebastião on Ilha de Moçambique",
@@ -35705,8 +36110,7 @@
           "theme": "Culture & history",
           "category": "culture",
           "duration": "half",
-          "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "when": "Year-round"
         },
         {
           "title": "Explore Gorongosa National Park's post-war wildlife recovery",
@@ -35715,7 +36119,10 @@
           "category": "nature",
           "duration": "multi",
           "when": "May–September, driest",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Gorongosa_Park_Gate.JPG/330px-Gorongosa_Park_Gate.JPG",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Gorongosa_Park_Gate.JPG",
+          "imageCredit": "Brian Dell",
+          "imageLicence": "Public domain"
         },
         {
           "title": "Try Mozambican matapa, a cassava leaf and peanut stew",
@@ -35724,7 +36131,10 @@
           "category": "food",
           "duration": "evening",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1578387498780-9c736695a275?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Matapa.jpg/330px-Matapa.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Matapa.jpg",
+          "imageCredit": "PrestigiousSwazi",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Relax on Benguerra Island in the Bazaruto Archipelago",
@@ -35732,8 +36142,7 @@
           "theme": "Beaches",
           "category": "nature",
           "duration": "full",
-          "when": "May–September",
-          "image": "https://images.unsplash.com/photo-1544298903-35eee5a95b4d?auto=format&fit=crop&w=800&q=65"
+          "when": "May–September"
         },
         {
           "title": "Explore Maputo's Central Market",
@@ -35742,7 +36151,10 @@
           "category": "culture",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1747774999070-ef45a60c9d00?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Mercado_Municipal_de_Maputo_%284106429151%29.jpg/330px-Mercado_Municipal_de_Maputo_%284106429151%29.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Mercado_Municipal_de_Maputo_%284106429151%29.jpg",
+          "imageCredit": "lucianf",
+          "imageLicence": "CC BY 2.0"
         },
         {
           "title": "Fish for marlin and sailfish off the Mozambique coast",
@@ -35751,7 +36163,10 @@
           "category": "adventure",
           "duration": "full",
           "when": "September–March",
-          "image": "https://images.unsplash.com/photo-1759252973843-957dc1b5e0e5?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Atlantic_blue_marlin.jpg/330px-Atlantic_blue_marlin.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Atlantic_blue_marlin.jpg",
+          "imageCredit": "NOAA",
+          "imageLicence": "Public domain"
         },
         {
           "title": "Try Mozambican piri-piri chicken (frango)",
@@ -35759,8 +36174,7 @@
           "theme": "Food & drink",
           "category": "food",
           "duration": "evening",
-          "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1578387498780-9c736695a275?auto=format&fit=crop&w=800&q=65"
+          "when": "Year-round"
         },
         {
           "title": "Explore Niassa Reserve's remote wilderness",
@@ -35769,7 +36183,10 @@
           "category": "nature",
           "duration": "multi",
           "when": "May–September",
-          "image": "https://images.unsplash.com/photo-1681829496174-e9b03398a0a9?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Sun_over_the_Lake_Niassa_Reserve_%285888437856%29.jpg/330px-Sun_over_the_Lake_Niassa_Reserve_%285888437856%29.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Sun_over_the_Lake_Niassa_Reserve_%285888437856%29.jpg",
+          "imageCredit": "USAID Africa Bureau",
+          "imageLicence": "Public domain"
         },
         {
           "title": "Kitesurf or windsurf near Vilanculos",
@@ -35778,7 +36195,10 @@
           "category": "adventure",
           "duration": "full",
           "when": "May–September, strongest wind",
-          "image": "https://images.unsplash.com/photo-1544298903-35eee5a95b4d?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Vilanculos_from_the_air3.jpg/330px-Vilanculos_from_the_air3.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Vilanculos_from_the_air3.jpg",
+          "imageCredit": "Tom Corser",
+          "imageLicence": "CC BY-SA 3.0"
         },
         {
           "title": "Visit the Maputo Special Reserve for elephant and wildlife viewing",
@@ -35787,7 +36207,10 @@
           "category": "nature",
           "duration": "full",
           "when": "May–September",
-          "image": "https://images.unsplash.com/photo-1543055131-ac87bf2f6ac1?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Girafes_et_Z%C3%A8bres.jpg/330px-Girafes_et_Z%C3%A8bres.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Girafes_et_Z%C3%A8bres.jpg",
+          "imageCredit": "Bilenekitecenter",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Explore the historic town of Inhambane",
@@ -35796,7 +36219,10 @@
           "category": "culture",
           "duration": "half",
           "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1579109491659-2dd0df36f602?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Esta%C3%A7%C3%A3o_do_Caminho_de_Ferro_Inhambane_back_side.jpg/330px-Esta%C3%A7%C3%A3o_do_Caminho_de_Ferro_Inhambane_back_side.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_do_Caminho_de_Ferro_Inhambane_back_side.jpg",
+          "imageCredit": "Oscar Wagenmans",
+          "imageLicence": "CC BY-SA 4.0"
         },
         {
           "title": "Try Mozambican prawns piri-piri at a beach shack",
@@ -35804,8 +36230,7 @@
           "theme": "Food & drink",
           "category": "food",
           "duration": "evening",
-          "when": "Year-round",
-          "image": "https://images.unsplash.com/photo-1578387498780-9c736695a275?auto=format&fit=crop&w=800&q=65"
+          "when": "Year-round"
         },
         {
           "title": "Sail a traditional dhow around the Quirimbas Islands",
@@ -35814,7 +36239,10 @@
           "category": "adventure",
           "duration": "full",
           "when": "May–September",
-          "image": "https://images.unsplash.com/photo-1759252973843-957dc1b5e0e5?auto=format&fit=crop&w=800&q=65"
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Ilha_do_Ibo-sunset-02.jpg/330px-Ilha_do_Ibo-sunset-02.jpg",
+          "imageSource": "https://commons.wikimedia.org/wiki/File:Ilha_do_Ibo-sunset-02.jpg",
+          "imageCredit": "Rosino",
+          "imageLicence": "CC BY-SA 2.0"
         }
       ],
       "heroImage": "https://images.unsplash.com/photo-1544298903-35eee5a95b4d?auto=format&fit=crop&w=1400&q=65"

@@ -1,4 +1,22 @@
 {
   "heroImage": "",
-  "heroVideo": ""
+  "heroVideo": "",
+  "heroSlides": [
+    {
+      "image": "/assets/uploads/mwyd2rlu-7e7yq-img-20261126-104401-914-01-17.jpg",
+      "place": "Lake Ruhondo, Rwanda"
+    },
+    {
+      "image": "/assets/uploads/mseraa5k-yispd-kuri-4.jpg",
+      "place": "Bigogwe, Rwanda"
+    },
+    {
+      "image": "/assets/uploads/mwyd2n72-nzqap-liv-20261126-105159-940-01-17.jpg",
+      "place": "Lake Ruhondo, Rwanda"
+    },
+    {
+      "image": "/assets/uploads/mwyd2wty-ni1wd-liv-20261126-105320-946-01-17.jpg",
+      "place": "Lake Ruhondo, Rwanda"
+    }
+  ]
 }

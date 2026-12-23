@@ -171,6 +171,93 @@
       "added": "2026-12-23",
       "checked": "2026-12-23",
       "history": []
+    },
+    {
+      "id": "thailand-450-baht-entry-fee",
+      "title": "Thailand approves a 450-baht tourist fee, but you don't pay it yet",
+      "topic": "Fees",
+      "area": "Thailand",
+      "countries": [
+        "Thailand"
+      ],
+      "body": [
+        "Thailand's Cabinet approved draft rules on 15 December 2026 for a 450-baht entry fee (about $14) for foreign visitors. An earlier plan talked about 300 baht for people flying in.",
+        "Nothing is being collected right now, and there's no official start date. The rules still have to be published, and flights would come first, with land and sea arrivals a year later. Reports suggest summer 2027 at the earliest."
+      ],
+      "tip": "Don't pay any website that asks for this fee today. Check again before a trip in mid-2027 or later.",
+      "sources": [
+        {
+          "name": "VisasNews",
+          "author": "VisasNews editorial team",
+          "published": "2026-12-15",
+          "url": "https://visasnews.com/en/thailands-government-approves-450-baht-tourist-entry-fee/"
+        },
+        {
+          "name": "The Nation Thailand",
+          "author": "",
+          "published": "2026-12-15",
+          "url": "https://www.nationthailand.com/business/economy/40074674"
+        }
+      ],
+      "added": "2026-12-23",
+      "checked": "2026-12-23",
+      "history": []
+    },
+    {
+      "id": "south-korea-k-eta-2027",
+      "title": "South Korea: no K-ETA needed through 2027 for 22 countries and territories",
+      "topic": "Visas",
+      "area": "South Korea",
+      "countries": [
+        "South Korea"
+      ],
+      "body": [
+        "South Korea has extended its K-ETA break by another year, to 31 December 2027. The K-ETA is the online permission visa-free visitors normally get before flying.",
+        "It covers travelers from 22 countries and territories, including the US, UK, Canada and Australia. It was due to end on 31 December 2026."
+      ],
+      "tip": "Check that your passport is on the list on the official K-ETA website before you book.",
+      "sources": [
+        {
+          "name": "VisitKorea, Korea's official tourism site",
+          "author": "",
+          "published": "2026-11-24",
+          "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1596082"
+        },
+        {
+          "name": "The Nation Thailand",
+          "author": "",
+          "published": "2026-11-29",
+          "url": "https://www.nationthailand.com/news/tourism/40074064"
+        }
+      ],
+      "added": "2026-12-23",
+      "checked": "2026-12-23",
+      "history": []
+    },
+    {
+      "id": "mongolia-visa-free-ends-2026",
+      "title": "Mongolia's visa-free entry for 34 countries is due to end with 2026",
+      "topic": "Visas",
+      "area": "Mongolia",
+      "countries": [
+        "Mongolia"
+      ],
+      "body": [
+        "Citizens of 34 countries, most of them in Europe plus Australia and New Zealand, can visit Mongolia for up to 30 days without a visa. The current rule runs only until 1 January 2027.",
+        "It was extended at the last minute a year ago, on 31 December 2025. I found no new extension when I checked on 23 December 2026."
+      ],
+      "tip": "Going in 2027? Ask a Mongolian embassy before you book, or plan for an e-visa.",
+      "sources": [
+        {
+          "name": "VisasNews",
+          "author": "VisasNews",
+          "published": "2025-12-31",
+          "url": "https://visasnews.com/en/mongolia-extends-visa-exemption-policy-for-34-countries-by-one-year/"
+        }
+      ],
+      "added": "2026-12-23",
+      "checked": "2026-12-23",
+      "history": []
     }
   ]
 }

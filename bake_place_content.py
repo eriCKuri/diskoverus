@@ -139,6 +139,8 @@ def activities_html(acts):
                 meta.append('<span class="pc-when-tag">%s</span>' % esc(a['when']))
             meta_html = '<div class="pc-meta">%s</div>' % ''.join(meta) if meta else ''
             img = (a.get('image') or '').strip()
+            credit = ('<a class="pc-credit" href="%s" target="_blank" rel="noopener">Photo: %s, %s</a>' % (
+                esc(a['imageSource']), esc(a['imageCredit']), esc(a.get('imageLicence') or ''))) if img and a.get('imageCredit') else ''
             lead = ('<img class="pc-thumb" src="%s" alt="%s" loading="lazy">' % (esc(img), esc(a['title']))) if img \
                 else '<span class="pc-dot" style="background:%s"></span>' % col
             items_html += (
@@ -146,7 +148,7 @@ def activities_html(acts):
                 '<div class="pc-body"><h4>%s</h4><p>%s</p>%s</div>'
                 '<button class="pc-add" type="button" aria-label="Add to itinerary">+</button></article>'
             ) % (' has-thumb' if img else '', esc(a['title']), esc(a.get('duration') or ''), lead,
-                 esc(a['title']), esc(a.get('description') or ''), meta_html)
+                 esc(a['title']), esc(a.get('description') or ''), meta_html + credit)
         groups_html += (
             '<section class="pc-group%s" data-theme="%s">'
             '<div class="pc-group-head"><span class="pc-caret">▾</span><h3>%s</h3><em>%d</em></div>'

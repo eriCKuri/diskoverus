@@ -455,3 +455,27 @@ html:not([data-theme="light"]) input, html:not([data-theme="light"]) select{colo
   .chat-suggest button, .chat-suggest .chat-link-btn{min-height:40px; display:inline-flex !important; align-items:center;}
   .chat-suggest{margin-top:10px;}
 }
+
+/* ── Updates, photo credits and the moving cover ── */
+.pc-credit{display:inline-block; margin-top:8px; font-size:11.5px; color:var(--text-dim); text-decoration:none;}
+.pc-credit:hover{text-decoration:underline;}
+.pc-checked{margin:2px 0 0; font-size:13px; line-height:1.6; color:var(--text-dim);}
+.pc-news .pc-checked a{color:var(--brass); text-decoration:underline; margin-left:4px;}
+.panel-news{width:auto; max-width:none; margin:18px 0; padding:14px 16px;}
+.home-news{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:14px;}
+.home-news a{display:flex; flex-direction:column; gap:8px; padding:18px 20px; border:1px solid var(--line); border-radius:16px; color:var(--paper); text-decoration:none; transition:border-color .2s;}
+.home-news a:hover{border-color:var(--brass);}
+.home-news span{font:500 12px 'IBM Plex Mono',monospace; color:var(--brass);}
+.home-news b{font:500 17px/1.35 Fraunces,serif;}
+.home-news em{margin-top:auto; font-style:normal; font-size:12.5px; color:var(--text-dim);}
+.hero-slides{position:absolute; inset:0; z-index:0; overflow:hidden; transition:opacity 1.3s ease;}
+.hero-slides img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0; transform:scale(1); transition:opacity 1.8s ease, transform 9s ease-out;}
+.hero-slides img.on{opacity:1; transform:scale(1.06);}
+.home-hero.photo-gone .hero-slides{opacity:0;}
+.hero-cap{position:absolute; z-index:4; left:clamp(16px,4vw,40px); top:50%; display:flex; align-items:center; gap:10px; opacity:0; pointer-events:none; transition:opacity .8s ease;}
+.hero-cap.show{opacity:1; pointer-events:auto;}
+.home-hero.photo-gone .hero-cap{display:none;}
+.hero-cap a{color:#fff; font-size:13.5px; text-decoration:none; text-shadow:0 1px 8px rgba(0,0,0,.8);}
+.hero-cap a:hover{text-decoration:underline;}
+.hero-cap button{width:40px; height:40px; border-radius:50%; border:1px solid rgba(255,255,255,.5); background:rgba(0,0,0,.35); color:#fff; font-size:11px; cursor:pointer;}
+.panel .panel-news > a{color:var(--ink);}

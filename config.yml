@@ -27,6 +27,22 @@ collections:
       widget: string
       required: false
       hint: Direct link to an .mp4 file (from Cloudinary or similar). NOT a YouTube link — must end in .mp4. Plays muted on loop.
+    - label: Moving cover photos
+      name: heroSlides
+      label_singular: Cover photo
+      widget: list
+      required: false
+      max: 6
+      hint: The cover fades through these after the main photo, then goes back to it. Landscape photos work best.
+      summary: '{{fields.place}}'
+      fields:
+      - label: Photo
+        name: image
+        widget: image
+      - label: Place
+        name: place
+        widget: string
+        hint: e.g. Lake Ruhondo, Rwanda
     - label: Trending now — order
       name: trending
       widget: list
@@ -438,6 +454,18 @@ collections:
         - label: Photo
           name: image
           widget: image
+          required: false
+        - label: Photo credit (photographer)
+          name: imageCredit
+          widget: string
+          required: false
+        - label: Photo licence
+          name: imageLicence
+          widget: string
+          required: false
+        - label: Photo source link
+          name: imageSource
+          widget: string
           required: false
         - label: When
           name: when

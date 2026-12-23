@@ -1788,6 +1788,7 @@
 
   <div class="home-hero" id="homeHero">
   <img class="home-hero-bg" id="heroBg" src="assets/hero.jpg" alt="">
+  <div class="hero-slides" id="heroSlides" aria-hidden="true"></div>
   <div class="home-hero-overlay" id="heroOverlay"></div>
 
   <header class="nav">
@@ -1905,6 +1906,17 @@
       <a class="see-all" href="gallery.html">Open gallery →</a>
     </div>
     <div class="home-gal-row" id="homeGalRow"></div>
+  </section>
+
+  <section class="trending" id="newsSec" style="display:none">
+    <div class="trending-head">
+      <div>
+        <h2>Latest travel updates</h2>
+        <p>Rule changes and prices I checked against the source.</p>
+      </div>
+      <a class="see-all" href="news.html">All updates →</a>
+    </div>
+    <div class="home-news" id="homeNews"></div>
   </section>
 
   <section class="trending" id="journalSec" style="display:none">
@@ -2218,6 +2230,12 @@ window.__galleryItemsP = fetch('content/gallery.json',{cache:'no-cache'}).then(r
   });
   return {items:flat};
 });
+/* Travel updates and "last checked" dates, kept fresh by the daily scan */
+window.__newsP = fetch('content/news.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]}))
+  .then(d=>(d.items||[]).sort((a,b)=>newsDate(b).localeCompare(newsDate(a))));
+window.__checksP = fetch('content/checks.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({})).then(d=>d.countries||{});
+function newsDate(n){ return [n.added||''].concat((n.history||[]).map(h=>h.date||'')).sort().pop(); }
+function niceDay(d){ const p=(d||'').split('-'); return p.length===3 ? new Date(+p[0],p[1]-1,+p[2]).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'}) : (d||''); }
 function ytIdOf(u){ const m=(u||'').match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([A-Za-z0-9_-]{6,})/); return m?m[1]:''; }
 
 const CATS = {
@@ -2566,9 +2584,9 @@ async function loadAdminPlaces(){
       if(!cur.activities) cur.activities=[];
       (c.activities||[]).forEach(a=>{
         const t=(a.title||'').trim(); if(!t) return;
-        const obj={t:t, d:a.description||'', cat:(a.category||'').toLowerCase(), dur:(a.duration||'').toLowerCase(), img:(a.image||'').trim(), link:'', theme:(a.theme||'').trim(), when:(a.when||'').trim()};
+        const obj={t:t, d:a.description||'', cat:(a.category||'').toLowerCase(), dur:(a.duration||'').toLowerCase(), img:(a.image||'').trim(), credit:a.imageCredit?{by:a.imageCredit, lic:a.imageLicence||'', url:a.imageSource||''}:null, link:'', theme:(a.theme||'').trim(), when:(a.when||'').trim()};
         const ex=cur.activities.find(it=>norm(it.t)===norm(t));
-        if(ex){ if(obj.d) ex.d=obj.d; if(obj.cat) ex.cat=obj.cat; if(obj.dur) ex.dur=obj.dur; if(obj.img) ex.img=obj.img; if(obj.theme) ex.theme=obj.theme; if(obj.when) ex.when=obj.when; }
+        if(ex){ if(obj.d) ex.d=obj.d; if(obj.cat) ex.cat=obj.cat; if(obj.dur) ex.dur=obj.dur; ex.img=obj.img; ex.credit=obj.credit; if(obj.theme) ex.theme=obj.theme; if(obj.when) ex.when=obj.when; }
         else cur.activities.push(obj);
       });
     });
@@ -2860,6 +2878,7 @@ function renderItemRow(c, a, opts){
       <div class="activity-desc">${a.d}</div>
       ${metaBits.length ? `<div class="activity-meta">${metaBits.join(' · ')}</div>` : ''}
       ${linkHtml}
+      ${a.credit && a.img ? `<a class="pc-credit" href="${escH(a.credit.url)}" target="_blank" rel="noopener">Photo: ${escH(a.credit.by)}, ${escH(a.credit.lic)}</a>` : ''}
     </div>
     ${isActivity ? `<button class="add-btn ${already?'added':''}" aria-label="Add to itinerary">${already?'✓':'+'}</button>` : ''}
   `;
@@ -2891,6 +2910,16 @@ function renderCuratedPanel(c){
   document.getElementById('panelBlurb').textContent = c.blurb;
   const wrap = document.getElementById('panelActivities');
   wrap.innerHTML = '';
+  const upd = document.createElement('div'); wrap.appendChild(upd);
+  Promise.all([window.__newsP, window.__checksP]).then(([news, checks])=>{
+    if(!upd.isConnected) return;
+    const mine = news.filter(n=>(n.countries||[]).includes(c.name)).slice(0,3), ck = checks[c.name];
+    if(!mine.length && !ck) return;
+    upd.className = 'pc-news panel-news';
+    upd.innerHTML = `<b>${mine.length?'Latest updates':'Page status'}</b>`+
+      mine.map(n=>`<a href="news.html#${escH(n.id)}">${escH(n.title)} <span>Checked ${niceDay(n.checked)} →</span></a>`).join('')+
+      (ck ? `<p class="pc-checked">I last checked the ${escH(ck.what)} on ${niceDay(ck.checked)}.${(ck.links||[]).map(l=>` <a href="${escH(l.url)}" target="_blank" rel="noopener">${escH(l.name)}</a>`).join('')}</p>` : '');
+  });
   if(c.snapshot){
     const snap=c.snapshot;
     const pr0=snap.practical||{};
@@ -5305,6 +5334,50 @@ fetch('content/settings.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then
     hb.replaceWith(vid);
   } else if(im){ hb.src=im; }
 }).catch(()=>{});
+
+window.__newsP.then(items=>{
+  const top = items.slice(0,4), box = document.getElementById('homeNews');
+  if(!top.length || !box) return;
+  box.innerHTML = top.map(n=>`<a href="news.html#${escH(n.id)}"><span>${escH(n.area)} · ${escH(n.topic)}</span><b>${escH(n.title)}</b><em>Checked ${niceDay(n.checked)}</em></a>`).join('');
+  document.getElementById('newsSec').style.display = '';
+});
+
+/* ---- Moving cover: the main photo, then a few gallery highlights, then back.
+   The photos come from content/settings.json (heroSlides). It waits until the
+   page has loaded, and stays still for people who ask for less motion or are
+   saving data. ---- */
+Promise.all([window.__setgP, new Promise(r=>document.readyState==='complete'?r():window.addEventListener('load',r))]).then(([s])=>{
+  const slides = (s.heroSlides||[]).filter(x=>x && x.image), box = document.getElementById('heroSlides'), hero = document.getElementById('homeHero');
+  const saver = navigator.connection && navigator.connection.saveData;
+  if(!slides.length || !box || (s.heroVideo||'').trim() || saver || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const cap = document.createElement('div'); cap.className = 'hero-cap';
+  cap.innerHTML = '<button type="button" id="heroPause" aria-label="Pause the moving cover">❚❚</button><a href="gallery.html"></a>';
+  hero.appendChild(cap);
+  const link = cap.querySelector('a'), btn = cap.querySelector('button');
+  let i = -1, paused = false, timer = null;
+  const imgs = slides.map(()=>null);
+  const load = k => imgs[k] || (imgs[k] = new Promise((ok,no)=>{ const im = new Image(); im.alt=''; im.onload=()=>{ box.appendChild(im); ok(im); }; im.onerror=no; im.src = slides[k].image; }));
+  const next = ms => { clearTimeout(timer); if(!paused) timer = setTimeout(step, ms); };
+  async function step(){
+    if(document.hidden || hero.classList.contains('photo-gone') || window.scrollY > innerHeight){ next(2000); return; }
+    const to = i+1 < slides.length ? i+1 : -1;
+    let im = null;
+    if(to >= 0){ try{ im = await load(to); await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))); }catch(e){ i = to; next(200); return; } }
+    box.querySelectorAll('.on').forEach(x=>x.classList.remove('on'));
+    if(im) im.classList.add('on');
+    i = to;
+    cap.classList.toggle('show', to>=0);
+    if(to>=0) link.textContent = slides[to].place+' · my gallery →';
+    if(to+1 < slides.length) load(to+1).catch(()=>{});
+    next(to>=0 ? 6000 : 9000);
+  }
+  btn.addEventListener('click', ()=>{
+    paused = !paused; btn.textContent = paused ? '►' : '❚❚';
+    btn.setAttribute('aria-label', paused ? 'Play the moving cover' : 'Pause the moving cover');
+    if(paused) clearTimeout(timer); else next(1200);
+  });
+  next(7000);
+});
 
 /* ---- Cookie / storage notice ---- */
 if(!localStorage.getItem('du_cookie_ok')){

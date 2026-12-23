@@ -1,0 +1,119 @@
+{
+  "note": "When each country was last checked, what was checked, and official links. Written by the country scan.",
+  "countries": {
+    "Namibia": {
+      "checked": "2026-12-23",
+      "what": "visa rules",
+      "links": [
+        {
+          "name": "UK government: Namibia entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/namibia/entry-requirements"
+        }
+      ]
+    },
+    "Turkey": {
+      "checked": "2026-12-23",
+      "what": "visa rules",
+      "links": [
+        {
+          "name": "Turkish Ministry of Foreign Affairs: visas",
+          "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+        }
+      ]
+    },
+    "Zambia": {
+      "checked": "2026-12-23",
+      "what": "visa rules",
+      "links": [
+        {
+          "name": "UK government: Zambia entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/zambia/entry-requirements"
+        }
+      ]
+    },
+    "Bolivia": {
+      "checked": "2026-12-23",
+      "what": "visa rules",
+      "links": [
+        {
+          "name": "US State Department: Bolivia",
+          "url": "https://travel.state.gov/content/passports/en/country/bolivia.html"
+        }
+      ]
+    },
+    "Paraguay": {
+      "checked": "2026-12-23",
+      "what": "visa rules",
+      "links": [
+        {
+          "name": "UK government: Paraguay entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/paraguay/entry-requirements"
+        },
+        {
+          "name": "US State Department: Paraguay",
+          "url": "https://travel.state.gov/content/passports/en/country/paraguay.html"
+        }
+      ]
+    },
+    "Angola": {
+      "checked": "2026-12-23",
+      "what": "visa rules",
+      "links": [
+        {
+          "name": "UK government: Angola entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/angola/entry-requirements"
+        }
+      ]
+    },
+    "Mozambique": {
+      "checked": "2026-12-23",
+      "what": "visa rules",
+      "links": [
+        {
+          "name": "UK government: Mozambique entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/mozambique/entry-requirements"
+        }
+      ]
+    },
+    "Kyrgyzstan": {
+      "checked": "2026-12-23",
+      "what": "visa rules",
+      "links": [
+        {
+          "name": "UK government: Kyrgyzstan entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/kyrgyzstan/entry-requirements"
+        }
+      ]
+    },
+    "Belarus": {
+      "checked": "2026-12-23",
+      "what": "visa rules",
+      "links": [
+        {
+          "name": "Belarus Ministry of Foreign Affairs: visa-free entry",
+          "url": "https://mfa.gov.by/en/visa/freemove/europe/"
+        }
+      ]
+    },
+    "South Korea": {
+      "checked": "2026-12-23",
+      "what": "visa rules",
+      "links": [
+        {
+          "name": "VisitKorea: K-ETA news",
+          "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1596082"
+        }
+      ]
+    },
+    "Mongolia": {
+      "checked": "2026-12-23",
+      "what": "visa rules",
+      "links": []
+    },
+    "Thailand": {
+      "checked": "2026-12-23",
+      "what": "visa rules",
+      "links": []
+    }
+  }
+}

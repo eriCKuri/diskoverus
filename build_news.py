@@ -1,5 +1,6 @@
 """Builds news.html, the update boxes on country pages, and the sitemap entry from content/news.json.
-Run from the repo root after every change to content/news.json:  python3 build_news.py
+Also shows when each country was last checked, from content/checks.json.
+Run from the repo root after every change to either file:  python3 build_news.py
 Item fields: id, title, topic, area, countries (exact names from content/places.json), body (paragraphs),
 tip, sources [{name, author, published, url}], added, checked, history [{date, note}] and optional
 image {src, alt, credit, licence, url}. Only use an image whose licence allows it."""
@@ -45,13 +46,21 @@ def main():
     new = '<!--news-->\n<div class="nw-chips">%s</div>\n%s\n<!--/news-->' % (chips, '\n'.join(map(card, items)))
     shell = re.sub(r'<!--news-->.*?<!--/news-->', lambda m: new, shell, flags=re.S)
     open('news.html', 'w', encoding='utf-8').write(shell)
+    checks = json.load(open('content/checks.json', encoding='utf-8'))['countries']
+    assert not [c for c in checks if c not in names], 'unknown country in checks.json'
     for f in glob.glob('places/*.html'):
         s = o = open(f, encoding='utf-8').read()
         place = html.unescape(re.search(r'data-place="([^"]*)"', s)[1])
         s = re.sub(r'<!--pnews-->.*?<!--/pnews-->\s*', '', s, flags=re.S)
         mine = [n for n in items if place in n['countries']][:3]
-        if mine:
-            box = '<!--pnews--><div class="pc-news"><b>Travel update</b>%s</div><!--/pnews-->\n  ' % ''.join('<a href="../news.html#%s">%s <span>Checked %s →</span></a>' % (e(n['id']), e(n['title']), e(day(n['checked']))) for n in mine)
+        ck = checks.get(place)
+        if mine or ck:
+            box = '<!--pnews--><div class="pc-news"><b>%s</b>' % ('Latest updates' if mine else 'Page status')
+            box += ''.join('<a href="../news.html#%s">%s <span>Checked %s →</span></a>' % (e(n['id']), e(n['title']), e(day(n['checked']))) for n in mine)
+            if ck:
+                box += '<p class="pc-checked">I last checked the %s on %s.%s</p>' % (e(ck['what']), e(day(ck['checked'])),
+                    ''.join(' <a href="%s" target="_blank" rel="noopener">%s</a>' % (e(l['url']), e(l['name'])) for l in ck.get('links', [])))
+            box += '</div><!--/pnews-->\n  '
             s = s.replace('<div class="pc-snap">', box + '<div class="pc-snap">', 1)
         if s != o: open(f, 'w', encoding='utf-8').write(s)
     sm = open('sitemap.xml', encoding='utf-8').read()
