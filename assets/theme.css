@@ -791,24 +791,29 @@ html[data-theme="dark"] .country.active{fill:var(--brass); stroke:var(--gold-lig
 .hb-main{filter:brightness(.55);}
 .hb-grey{filter:grayscale(1) brightness(.62);}
 .hb-main span, .hero-dot, .hero-line{display:none;}
-html .mini-globe{--g:170px; width:var(--g); height:var(--g); border-radius:50%; background:radial-gradient(circle at 38% 30%, #3a2f1f, #14100a 62%, #060504); box-shadow:0 0 0 1px rgba(255,236,200,.35), 0 0 26px 4px rgba(236,205,150,.55), 0 0 80px 18px rgba(201,168,118,.42);}
-html[data-theme] .explore-btn{width:124px; height:124px; border:2px solid transparent; font:600 13.5px/1.45 "IBM Plex Mono",monospace; letter-spacing:.05em; color:#fff8ea; text-shadow:0 1px 3px #000, 0 0 10px #000;
-  background:radial-gradient(circle, rgba(10,7,4,.94) 38%, rgba(10,7,4,.6) 100%);}
-/* gold light that travels around the edge, never behind the words */
-html .explore-btn::after{content:""; position:absolute; inset:-3px; border-radius:50%; background:conic-gradient(rgba(224,189,132,.35) 0%, #fff3da 14%, #e0bd84 28%, rgba(224,189,132,.35) 50%); -webkit-mask:radial-gradient(farthest-side, transparent calc(100% - 4px), #000 calc(100% - 3px)); mask:radial-gradient(farthest-side, transparent calc(100% - 4px), #000 calc(100% - 3px)); pointer-events:none;}
-html .explore-btn.show::after{animation:globe-turn 5s linear infinite;}
+/* one ball: a faint map across the whole globe, dark where the words are, one gold edge */
+.map-stage{--g:172px;}
+html .mini-globe{width:var(--g); height:var(--g); border-radius:50%; background:radial-gradient(circle at 36% 26%, #4a3b26 0%, #1d160d 48%, #080604 100%); box-shadow:0 0 28px 3px rgba(236,205,150,.5), 0 0 84px 18px rgba(201,168,118,.36);}
+html[data-theme] .explore-btn{width:var(--g); height:var(--g); border:0; font:600 15px/1.4 Inter,sans-serif; letter-spacing:.09em; color:#fffaf0; text-shadow:0 1px 8px rgba(0,0,0,.9);
+  background:radial-gradient(circle, rgba(8,6,3,.72) 0%, rgba(8,6,3,.58) 40%, rgba(8,6,3,0) 72%);}
+html .explore-btn::after{content:""; position:absolute; inset:0; border-radius:50%; background:conic-gradient(rgba(224,189,132,.5) 0%, #fff6e2 16%, #e0bd84 30%, rgba(224,189,132,.5) 52%, rgba(224,189,132,.5) 100%); -webkit-mask:radial-gradient(farthest-side, transparent calc(100% - 2.5px), #000 calc(100% - 1.5px)); mask:radial-gradient(farthest-side, transparent calc(100% - 2.5px), #000 calc(100% - 1.5px)); pointer-events:none;}
+html .explore-btn.show::after{animation:globe-turn 6s linear infinite;}
 @keyframes globe-turn{to{transform:rotate(360deg);}}
-html .explore-btn:hover{background:radial-gradient(circle, rgba(40,30,14,.94) 38%, rgba(40,30,14,.6) 100%) !important;}
-/* a ring of light that leaves the globe every few seconds */
-html .explore-btn::before{inset:-25px; border:2px solid rgba(255,232,190,.8); opacity:0;}
+html .explore-btn:hover{background:radial-gradient(circle, rgba(8,6,3,.5) 0%, rgba(8,6,3,.36) 40%, rgba(8,6,3,0) 72%) !important; transform:translate(-50%,-50%) scale(1.03);}
+/* a soft ring of light that leaves the edge every few seconds */
+html .explore-btn::before{inset:0; border:1.5px solid rgba(255,232,190,.7); opacity:0;}
 html .explore-btn.show{animation:globe-in .7s cubic-bezier(.3,1.5,.5,1);}
-html .explore-btn.show::before{animation:globe-ring 3.2s ease-out infinite;}
-@keyframes globe-ring{0%{transform:scale(1); opacity:.8;} 70%,100%{transform:scale(1.55); opacity:0;}}
+html .explore-btn.show::before{animation:globe-ring 3.8s ease-out infinite;}
+@keyframes globe-ring{0%{transform:scale(1); opacity:.7;} 65%,100%{transform:scale(1.38); opacity:0;}}
 @keyframes globe-in{from{transform:translate(-50%,-50%) scale(.7);}}
 html .explore-btn:active{transform:translate(-50%,-50%) scale(.95);}
-@media (max-width:760px){ html .mini-globe{--g:150px;} html[data-theme] .explore-btn{width:110px; height:110px; font-size:12.5px;} html .explore-btn::before{inset:-22px;} }
-@media (max-width:374px){ html .mini-globe{--g:136px;} html[data-theme] .explore-btn{width:100px; height:100px; font-size:11.5px;} html .explore-btn::before{inset:-20px;} }
+@media (max-width:760px){ .map-stage{--g:154px;} html[data-theme] .explore-btn{font-size:14px;} }
+@media (max-width:374px){ .map-stage{--g:138px;} html[data-theme] .explore-btn{font-size:13px;} }
 @media (prefers-reduced-motion:reduce){ html .explore-btn.show, html .explore-btn.show::before, html .explore-btn.show::after{animation:none;} }
+.home-hero .hero-desc, .home-hero .hero-coords{display:none;}
+.home-hero:not(.photo-gone) .hero h1 em{background:none; -webkit-text-fill-color:#ede1cc; color:#ede1cc;}
+/* travel updates sit right under the cover: one swipe row on phones, so the trips stay close */
+@media (max-width:760px){ .home-news{display:flex; overflow-x:auto; gap:12px; margin:0 -20px; padding:2px 20px 8px; scroll-snap-type:x mandatory; scroll-padding-left:20px; scrollbar-width:none;} .home-news::-webkit-scrollbar{display:none;} .home-news a{flex:0 0 min(78%, 300px); box-sizing:border-box; scroll-snap-align:start;} }
 /* phones and tablets: a clean cover without the pause and gallery buttons (they stay on computers) */
 @media (max-width:760px), (pointer:coarse){ .hero-cap{display:none !important;} }
 /* the hidden country search leaves no empty space on the cover, so the globe sits higher and is seen without scrolling */

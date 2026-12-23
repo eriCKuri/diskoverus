@@ -1940,6 +1940,17 @@
 })();
   </script>
 
+  <section class="trending" id="newsSec" style="display:none">
+    <div class="trending-head">
+      <div>
+        <h2>Latest travel updates</h2>
+        <p>Rule changes and prices I checked against the source.</p>
+      </div>
+      <a class="see-all" href="news.html">All updates →</a>
+    </div>
+    <div class="home-news" id="homeNews"></div>
+  </section>
+
   <section class="trending" id="sampleItinSec" style="display:none">
     <div class="trending-head">
       <div>
@@ -2011,17 +2022,6 @@
       <a class="see-all" href="gallery.html">Open gallery →</a>
     </div>
     <div class="home-gal-row" id="homeGalRow"></div>
-  </section>
-
-  <section class="trending" id="newsSec" style="display:none">
-    <div class="trending-head">
-      <div>
-        <h2>Latest travel updates</h2>
-        <p>Rule changes and prices I checked against the source.</p>
-      </div>
-      <a class="see-all" href="news.html">All updates →</a>
-    </div>
-    <div class="home-news" id="homeNews"></div>
   </section>
 
   <section class="trending" id="journalSec" style="display:none">
@@ -5558,7 +5558,7 @@ function drawMiniGlobe(){
   const x = cv.getContext('2d'), k = cv.width/136, R = 66, rad = Math.PI/180;
   const sl = Math.sin(idleLambda*rad), cl = Math.cos(idleLambda*rad), sp = Math.sin(IDLE_PHI*rad), cp = Math.cos(IDLE_PHI*rad);
   x.setTransform(k,0,0,k,cv.width/2,cv.height/2); x.clearRect(-68,-68,136,136);
-  x.beginPath(); x.arc(0,0,R,0,7); x.strokeStyle = 'rgba(237,215,175,.85)'; x.lineWidth = 1; x.stroke();
+  x.beginPath(); x.arc(0,0,R,0,7); x.strokeStyle = 'rgba(237,215,175,.3)'; x.lineWidth = 1; x.stroke();
   x.beginPath();
   for(const a of globePts){
     let seen = false; const n = a.length/3, q = [];
@@ -5570,7 +5570,7 @@ function drawMiniGlobe(){
     if(!seen) continue;
     x.moveTo(q[0],q[1]); for(let i=2;i<q.length;i+=2) x.lineTo(q[i],q[i+1]);
   }
-  x.fillStyle = 'rgba(201,168,118,.5)'; x.fill(); x.strokeStyle = 'rgba(255,238,205,.6)'; x.lineWidth = .6; x.stroke();
+  x.fillStyle = 'rgba(214,180,126,.26)'; x.fill(); x.strokeStyle = 'rgba(255,238,205,.24)'; x.lineWidth = .6; x.stroke();
 }
 function miniGlobe(on){
   document.getElementById('miniGlobe').classList.toggle('off', !on);
