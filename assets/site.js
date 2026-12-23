@@ -75,7 +75,12 @@
     'kigali':'Rwanda','musanze':'Rwanda','lake kivu':'Rwanda','nyungwe':'Rwanda','akagera':'Rwanda','nairobi':'Kenya','maasai mara':'Kenya','masai mara':'Kenya','mombasa':'Kenya','zanzibar':'Tanzania','serengeti':'Tanzania','kilimanjaro':'Tanzania','ngorongoro':'Tanzania','cape town':'South Africa','kruger':'South Africa','johannesburg':'South Africa','cairo':'Egypt','luxor':'Egypt','marrakech':'Morocco','marrakesh':'Morocco','sahara':'Morocco','bwindi':'Uganda','kampala':'Uganda','victoria falls':'Zimbabwe','okavango':'Botswana','addis ababa':'Ethiopia','lagos':'Nigeria',
     'bali':'Indonesia','tokyo':'Japan','kyoto':'Japan','osaka':'Japan','bangkok':'Thailand','phuket':'Thailand','chiang mai':'Thailand','hanoi':'Vietnam','ha long bay':'Vietnam','seoul':'South Korea','beijing':'China','shanghai':'China','great wall':'China','delhi':'India','mumbai':'India','taj mahal':'India','goa':'India','kathmandu':'Nepal','everest':'Nepal','angkor wat':'Cambodia','petra':'Jordan',
     'paris':'France','eiffel tower':'France','nice':'','rome':'Italy','venice':'Italy','florence':'Italy','tuscany':'Italy','amalfi':'Italy','barcelona':'Spain','madrid':'Spain','seville':'Spain','lisbon':'Portugal','porto':'Portugal','athens':'Greece','santorini':'Greece','crete':'Greece','istanbul':'Turkey','cappadocia':'Turkey','berlin':'Germany','munich':'Germany','vienna':'Austria','budapest':'Hungary','dublin':'Ireland','reykjavik':'Iceland','copenhagen':'Denmark','stockholm':'Sweden','oslo':'Norway',
-    'machu picchu':'Peru','cusco':'Peru','lima':'Peru','patagonia':'Argentina','buenos aires':'Argentina','galapagos':'Ecuador','rio de janeiro':'Brazil','cancun':'Mexico','mexico city':'Mexico','tulum':'Mexico','havana':'Cuba','sydney':'Australia','melbourne':'Australia','queenstown':'New Zealand','toronto':'Canada','vancouver':'Canada','banff':'Canada'};
+    'nyc':'United States of America','san francisco':'United States of America','los angeles':'United States of America','miami':'United States of America','swiss alps':'Switzerland','morroco':'Morocco','maroc':'Morocco','marocco':'Morocco','giza':'Egypt','al ula':'Saudi Arabia','alula':'Saudi Arabia','mecca':'Saudi Arabia','makkah':'Saudi Arabia','riyadh':'Saudi Arabia','columbia':'Colombia','equador':'Ecuador','phi phi':'Thailand','krabi':'Thailand','siem reap':'Cambodia','gisenyi':'Rwanda','rubavu':'Rwanda','huye':'Rwanda','diani':'Kenya','machu picchu':'Peru','cusco':'Peru','lima':'Peru','patagonia':'Argentina','buenos aires':'Argentina','galapagos':'Ecuador','rio de janeiro':'Brazil','cancun':'Mexico','mexico city':'Mexico','tulum':'Mexico','havana':'Cuba','sydney':'Australia','melbourne':'Australia','queenstown':'New Zealand','toronto':'Canada','vancouver':'Canada','banff':'Canada'};
+  /* Cities: "I want to go to Dubai" gets choices. A sight like Machu Picchu is added straight away. */
+  var CITY = {}; ('new york|nyc|hawaii|california|las vegas|san francisco|los angeles|miami|london|edinburgh|dubai|abu dhabi|amsterdam|prague|kigali|musanze|gisenyi|rubavu|huye|nairobi|mombasa|diani|zanzibar|cape town|johannesburg|cairo|luxor|marrakech|marrakesh|kampala|addis ababa|lagos|bali|tokyo|kyoto|osaka|bangkok|phuket|chiang mai|krabi|siem reap|hanoi|seoul|beijing|shanghai|delhi|mumbai|goa|kathmandu|paris|rome|venice|florence|tuscany|amalfi|barcelona|madrid|seville|lisbon|porto|athens|santorini|crete|istanbul|cappadocia|berlin|munich|vienna|budapest|dublin|reykjavik|copenhagen|stockholm|oslo|cusco|lima|patagonia|buenos aires|galapagos|rio de janeiro|cancun|mexico city|tulum|havana|sydney|melbourne|queenstown|toronto|vancouver|banff|riyadh').split('|').forEach(function(x){ CITY[x] = 1; });
+  /* Places people ask for that have no guide yet: say so instead of showing something else */
+  var GAPS = {'taiwan':'Taiwan','taipei':'Taiwan','kosovo':'Kosovo','greenland':'Greenland','puerto rico':'Puerto Rico','antarctica':'Antarctica','bermuda':'Bermuda','aruba':'Aruba','curacao':'Curaçao','guadeloupe':'Guadeloupe','martinique':'Martinique','reunion island':'Réunion','la reunion':'Réunion','tahiti':'French Polynesia','bora bora':'French Polynesia','french polynesia':'French Polynesia','new caledonia':'New Caledonia','faroe islands':'Faroe Islands','cayman islands':'Cayman Islands','cook islands':'Cook Islands','guam':'Guam','gibraltar':'Gibraltar','western sahara':'Western Sahara','somaliland':'Somaliland','falkland islands':'Falkland Islands','turks and caicos':'Turks and Caicos','virgin islands':'Virgin Islands'};
+  function noGuide(q){ var t = ' '+plain(q)+' '; for(var k in GAPS) if(t.indexOf(' '+k+' ') > -1 && !(DB && DB.byName[GAPS[k]])) return GAPS[k]; return ''; }
   var REGIONS = [[/\beast africa\b/,/^East Africa/],[/\bwest africa\b/,/^West Africa/],[/\bnorth africa\b/,/^North Africa/],[/\bsouthern africa\b/,/^Southern Africa/],[/\bafrica\b/,/Africa$/],[/\bsouth ?east asia\b/,/^Southeast Asia/],[/\bmiddle east\b/,/^Middle East/],[/\bcentral asia\b/,/^Central Asia/],[/\basia\b/,/Asia$/],
     [/\b(scandinavia|nordic)\b/,/^(Scandinavia|Northern Europe)/],[/\beurope\b/,/Europe$|^Scandinavia$|^Baltic/],[/\bcaribbean\b/,/^Caribbean/],[/\bsouth america\b/,/^South America/],[/\bcentral america\b/,/^Central America/],[/\b(latin america)\b/,/^(South|Central) America/],[/\b(oceania|pacific)\b/,/^(Oceania|Pacific)/]];
   var DB = null, loading = null;
@@ -83,7 +88,7 @@
     return loading || (loading = fetch(PRE+'content/search.json').then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(d){
       var df = {}, vocab = {};
       DB = {c:d.c.map(function(c, i){ return {i:i, name:c[0], slug:c[1], region:c[2], capital:c[3], skip:!!c[4], low:c[5], high:c[6], stars:c[7], p:plain(c[0])}; }), j:d.j, p:d.p, byName:{}, names:[], df:df, vocab:vocab};
-      DB.c.forEach(function(c){ DB.byName[c.name] = c; DB.names.push([c.p, c]); var cap = plain(c.capital); if(cap && cap.length > 3 && !STOP[cap]) DB.names.push([cap, c, 1]); });
+      DB.c.forEach(function(c){ DB.byName[c.name] = c; DB.names.push([c.p, c]); var cap = plain(c.capital); if(cap && cap.length > 3 && !STOP[cap]){ DB.names.push([cap, c, 1]); CITY[cap] = 1; } });
       Object.keys(ALIAS).forEach(function(a){ var c = DB.byName[ALIAS[a]]; if(c) DB.names.push([a, c, 1]); });
       DB.names.sort(function(a, b){ return b[0].length - a[0].length; });
       DB.a = d.a.map(function(a, i){
@@ -147,6 +152,7 @@
         if(a.T[w]) g = 10; else if(a.D[w]) g = 3.4; else if(a.H[w]) g = 1.6;
         if(w === 'mountain' && a.T.gorilla) g = 2;            // mountain gorillas are not a mountain trip
         if(!g && typing && !MOOD[w] && x === words.length-1 && w.length > 2){ for(var k in a.T) if(k.indexOf(w) === 0){ g = 8; break; } }
+        if(w === 'pyramid' && a.c.name === 'Egypt' && (a.T.pyramid || a.T.giza)) g = 16;
         if(w === 'safari' && a.pt.indexOf('game drive') > -1) g = 13;
         if(g < 4 && SYN[w]) SYN[w].some(function(y){ if(a.T[y]){ g = Math.max(g, 5); return true; } if(a.D[y]) g = Math.max(g, 1.8); });
         if(g){ s += g*v; hit += v; if(g > 3) strong++; }
@@ -196,6 +202,7 @@
       if(!w.u.words.length && !w.u.spots.length){ return; }
       if(!w.u.words.length){                                   // only a place was named: take what is really there
         var there = scoreActs(w.u, false, w.u.countries).filter(function(x){ return !used[x.a.i] && x.s > 10; });
+        if(there[1] && w.u.spots.every(function(p){ return CITY[p]; })){ out.push({text:w.text, day:w.day, a:null, more:[], pick:there.slice(0, 3).map(function(x){ return x.a; })}); return; }
         if(there[0]){ used[there[0].a.i] = 1; out.push({text:w.text, day:w.day, a:there[0].a, more:there.slice(1, 5).map(function(x){ return x.a; })}); } else out.push({text:w.text, day:w.day, a:null, more:[], where:w.u.countries[0] || null});
         return;
       }
@@ -354,6 +361,7 @@
       var no = rows.filter(function(x){ return !x.a; }); if(no.length) html += '<p class="ss-note">No match for '+no.map(function(x){ return '“'+esc(x.text)+'”'; }).join(', ')+'.</p>';
       results.innerHTML = html; paint(); return;
     }
+    var gap = noGuide(q); if(gap){ results.innerHTML = '<p class="ss-note">I don’t have a guide for '+esc(gap)+' yet. You can still add your own stops there in My Trip.</p><div class="ss-group">Ideas</div>'+chips(IDEAS); results.scrollTop = 0; paint(); return; }
     var r = search(q);
     var pl = r.places.length ? '<div class="ss-group">'+(r.named ? 'Places' : 'Good countries for this')+'</div>'+r.places.map(function(c){ return item(cUrl(c), PIN, c.name, c.region+(c.low ? ' · $'+c.low+'–$'+c.high+' a day' : '')); }).join('') : '';
     var ac = r.acts.length ? '<div class="ss-group">Things to do'+(r.u.countries.length === 1 ? ' in '+esc(r.u.countries[0].name) : '')+'</div>'+r.acts.slice(0, shown).map(actRow).join('')+(r.acts.length > shown ? '<div class="ss-cta quiet"><button type="button" data-more="1">Show more</button></div>' : '') : '';
@@ -405,7 +413,7 @@
     document.querySelectorAll('[data-find]').forEach(function(b){ b.addEventListener('click', function(){ open(b.dataset.find || undefined); }); });
     document.querySelectorAll('[data-askfor]').forEach(function(b){ b.addEventListener('click', function(){ openAsk(b.dataset.askfor); }); });
   }
-  window.DU = {load:loadSearch, search:search, wishes:wishes, understand:function(q){ return understand(q); }, tidy:tidy, best:function(q, max){ var u = understand(q), one = {}, h = scoreActs(u, false).filter(function(x){ return x.cover >= .6 && (!max || (x.a.c.low+x.a.c.high)/2 <= max) && (!x.a.c.skip || u.countries.length); }); return {u:u, acts:h.filter(function(x){ var k = x.a.c.i; if(u.countries.length) return true; if(one[k]) return false; return one[k] = 1; }).map(function(x){ return x.a; })}; }, find:open, trip:{get:tripGet, set:tripSet, add:tripAdd, del:tripDel, has:inTrip, key:tkey, waiting:applyWaiting}, voice:voice, toast:toast, db:function(){ return DB; }};
+  window.DU = {noGuide:noGuide, load:loadSearch, search:search, wishes:wishes, understand:function(q){ return understand(q); }, tidy:tidy, best:function(q, max){ var u = understand(q), one = {}, h = scoreActs(u, false).filter(function(x){ return x.cover >= .6 && (!max || (x.a.c.low+x.a.c.high)/2 <= max) && (!x.a.c.skip || u.countries.length); }); return {u:u, acts:h.filter(function(x){ var k = x.a.c.i; if(u.countries.length) return true; if(one[k]) return false; return one[k] = 1; }).map(function(x){ return x.a; })}; }, find:open, trip:{get:tripGet, set:tripSet, add:tripAdd, del:tripDel, has:inTrip, key:tkey, waiting:applyWaiting}, voice:voice, toast:toast, db:function(){ return DB; }};
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup); else setup();
 
   /* ─────────── one menu button on phones, instead of a second row of links ─────────── */

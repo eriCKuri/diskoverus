@@ -2378,7 +2378,7 @@ function escH(s){ return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;'
 /* Countries many governments warn against visiting. People can still look them
    up, but Trip Match, Ask Diskover and the homepage never suggest them.
    Review this list often. Last review: 23 December 2026. */
-const NO_SUGGEST = new Set(['Afghanistan','Belarus','Burkina Faso','Central African Republic','Democratic Republic of the Congo','Haiti','Iran','Iraq','Lebanon','Libya','Mali','Myanmar','Niger','North Korea','Palestine','Russia','Somalia','South Sudan','Sudan','Syria','Ukraine','Venezuela','Yemen']);
+const NO_SUGGEST = new Set(['Afghanistan','Belarus','Burkina Faso','Central African Republic','Chad','Democratic Republic of the Congo','Haiti','Iran','Iraq','Lebanon','Libya','Mali','Myanmar','Niger','North Korea','Pakistan','Palestine','Russia','Somalia','South Sudan','Sudan','Syria','Ukraine','Venezuela','Yemen']);
 function noSuggest(c){ return NO_SUGGEST.has(c && c.name); }
 function norm(s){ return (s||'').toLowerCase().replace(/[^a-z ]/g,'').trim(); }
 function slugify(s){ return (s||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,''); }
@@ -3156,9 +3156,11 @@ function renderCuratedPanel(c){
 function renderEmptyPanel(feature){
   const heroImg = document.getElementById('panelHeroImg');
   heroImg.innerHTML = ''; heroImg.classList.remove('show');
-  document.getElementById('panelRegion').textContent = feature.continent || 'Somewhere out there';
-  document.getElementById('panelName').textContent = feature.properties.name;
-  document.getElementById('panelBlurb').textContent = "We haven't charted activities here yet. Have a look at what's ready below, or check back soon.";
+  const full = {'W. Sahara':'Western Sahara', 'Falkland Is.':'Falkland Islands'}[feature.properties.name] || feature.properties.name;
+  const area = {Taiwan:'East Asia', Greenland:'North Atlantic', Antarctica:'Far south'}[full];
+  document.getElementById('panelRegion').textContent = area || feature.continent || '';
+  document.getElementById('panelName').textContent = full;
+  document.getElementById('panelBlurb').textContent = `I don't have a guide for ${/Islands$/.test(full)?'the ':''}${full} yet. These ones are ready:`;
   const wrap = document.getElementById('panelActivities');
   wrap.innerHTML = `<div class="panel-empty"><div class="avail-label">Available now</div><div class="avail-chips">${AVAILABLE_NAMES.map(n=>`<button class="avail-chip" data-name="${n}">${n}</button>`).join('')}</div></div>`;
   wrap.querySelectorAll('.avail-chip').forEach(btn=>{
@@ -3172,6 +3174,7 @@ function announce(msg){
 }
 function openPanelFor(feature){
   const c = CURATED[norm(feature.properties.name)];
+  document.getElementById('panel').classList.toggle('no-guide', !c);
   if(c) renderCuratedPanel(c); else renderEmptyPanel(feature);
   lastFocused = document.activeElement;
   panel.classList.add('show'); scrim.classList.add('show');
@@ -4074,7 +4077,7 @@ document.getElementById('matchLength').addEventListener('change', renderMatch);
      N days, using duration hints (multi/full/half) to pace them, and fills
      any leftover days with an honest "free day" rather than inventing
      activities that aren't in our data. ---- */
-  function chatBuildItinerary(c, days){
+  function chatBuildItinerary(c, days, spots){
     /* Each theme's best activity comes first in our data, so take one from
        every theme in turn: a short trip gets the highlights and a mix, not
        five days of the same thing. */
@@ -4082,6 +4085,8 @@ document.getElementById('matchLength').addEventListener('change', renderMatch);
     (c.activities||[]).filter(a=>a.t).forEach(a=>{ const k=a.theme||a.cat||''; (groups[k]=groups[k]||[]).push(a); });
     const lists = Object.values(groups), queue = [];
     for(let i=0; lists.some(l=>l[i]); i++) lists.forEach(l=>{ if(l[i]) queue.push(l[i]); });
+    /* "5 days in Paris": what is really in Paris comes first */
+    if(spots && spots.length){ const at = a=>spots.some(p=>new RegExp('\\b'+p+'\\b').test(plainWords(a.t+' '+(a.d||'')))) ? 0 : 1; queue.sort((x,y)=>at(x)-at(y)); const db = window.DU && window.DU.db && window.DU.db(); if(db){ const top = window.DU.best(spots.join(' ')).acts.slice(0,4).map(a=>a.t); const o = a=>{ const i = top.indexOf(a.t); return i<0 ? 9 : i; }; queue.sort((x,y)=>o(x)-o(y)); } }
     const short = a=>a.dur==='half'||a.dur==='morning'||a.dur==='evening';
     const plan = [];
     let half = null;
@@ -4095,7 +4100,10 @@ document.getElementById('matchLength').addEventListener('change', renderMatch);
       } else if(short(a)){
         if(half){ plan.push(half.dur==='evening' ? [a, half] : [half, a]); half = null; }
         else half = a;
-      } else plan.push([a]);
+      } else {
+        if(half && spots && spots.length && !plan.length){ plan.push([half]); half = null; if(plan.length>=days) break; }   // the named city first
+        plan.push([a]);
+      }
     }
     if(half && plan.length<days) plan.push([half]);
     while(plan.length < days) plan.push([]);
@@ -4179,8 +4187,8 @@ ${dayHtml}
     win.document.close();
     win.focus();
   }
-  function renderChatItinerary(c, days){
-    const plan = chatBuildItinerary(c, days);
+  function renderChatItinerary(c, days, spots){
+    const plan = chatBuildItinerary(c, days, spots);
     let html = `<div class="chat-profile">${chatItineraryHtml(c, days, plan)}</div>`;
     html += `<div class="chat-suggest chat-cta">
       <button type="button" data-keep-itinerary="1">Add to My Trip</button>
@@ -4238,14 +4246,31 @@ ${dayHtml}
     addMsg(`<p>${text}</p><div class="wishes">${acts.slice(0, 4).map(a=>pickRow(a)).join('')}</div><div class="chat-suggest"><button type="button" data-bound="1" data-more>See more</button></div>`, 'bot');
     const msg = chatMessages.lastElementChild; wirePicks(msg); msg.querySelector('[data-more]').addEventListener('click', ()=>window.DU.find(q));
   }
+  function sayNoGuide(name, raw){
+    addMsg(`<p>I don't have a guide for ${/Islands$/.test(name)?'the ':''}<b>${escH(name)}</b> yet, so I can't plan it for you.</p><p>You can still add your own stops there in My Trip.</p><div class="chat-suggest"><button type="button" data-bound="1" data-own>Open My Trip</button><button type="button" data-bound="1" data-missed>Ask for this guide</button></div>`, 'bot');
+    const msg = chatMessages.lastElementChild; msg.querySelector('[data-own]').addEventListener('click', ()=>window.__openTrip()); wireMissed(msg, 'Guide wanted: '+name);
+  }
+  function monthPicks(mi){
+    const M = ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'], out = [];
+    Object.values(CURATED).forEach(c=>{ if(!c || !c.seasons || noSuggest(c) || out.some(o=>o.c===c)) return;
+      const s = c.seasons.find(s=>{ const m = (s.months||'').toLowerCase().match(/jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec/g); if(!m || m.length!==2) return false;
+        const a = M.indexOf(m[0]), b = M.indexOf(m[1]); return a<=b ? mi>=a && mi<=b : mi>=a || mi<=b; });
+      if(!s) return; const t = (s.label+' '+s.note).toLowerCase();
+      if(/\b(?:wet|rains?|rainy|monsoon|cyclones?|hurricanes?|typhoons?|humid|closed?|closes|hottest|brutal|extreme|muddy|avoid|harsh)\b/.test(t) || !/\b(?:best|ideal|prime|dry season|driest|perfect|sweet spot|most comfortable|peak)\b/.test(t)) return;
+      out.push({c, s, n:((c.snapshot||{}).ratings||[]).reduce((x, y)=>x+y.stars, 0) + (/\b(?:best|ideal|prime|perfect|sweet spot)\b/.test(t) ? 8 : 0)}); });
+    const seen = {}; return out.sort((a, b)=>b.n-a.n).filter(o=>{ const k = o.c.region||''; if(seen[k]) return false; return seen[k] = 1; }).slice(0, 4);
+  }
   /* Nothing understood: say so, give easy choices, and let the visitor send the sentence so the guides can improve. */
   const MOODS = ['Beaches','See wild animals','Hiking','Street food','History','Somewhere quiet'];
   function sayLost(raw){
     addMsg(`<p>I didn't understand that one. What is it closest to?</p><div class="chat-suggest">${MOODS.map(m=>`<button type="button">${m}</button>`).join('')}</div><p class="chat-tip">Short works best: what you want to do, then where. Like "coffee and gorillas in Rwanda".</p><div class="chat-suggest"><button type="button" data-bound="1" data-missed>Tell Diskover this is missing</button></div>`, 'bot');
     const msg = chatMessages.lastElementChild; bindSuggest(msg);
+    wireMissed(msg, raw);
+  }
+  function wireMissed(msg, text){
     msg.querySelector('[data-missed]').addEventListener('click', function(){
       this.disabled = true;
-      fetch('/', {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:new URLSearchParams({'form-name':'missed-question', 'bot-field':'', question:raw.slice(0, 200)}).toString()})
+      fetch('/', {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:new URLSearchParams({'form-name':'missed-question', 'bot-field':'', question:text.slice(0, 200)}).toString()})
         .then(r=>{ if(!r.ok) throw 0; this.textContent = 'Sent. Thank you!'; }).catch(()=>{ this.disabled = false; this.textContent = 'Not sent. Try again'; });
     });
   }
@@ -4339,15 +4364,44 @@ ${dayHtml}
       sayIdeas("Tell me what you want to do and I'll add it to your trip. I also answer from the Diskover Us guides: visas, seasons, budgets and day-by-day plans for 195 countries. I can't book anything or check live prices.", ROOT_IDEAS); return;
     }
     if(/\b(?:start over|reset|never mind)\b/.test(q)){ renderNode('root'); return; }
+    if(/\bwho (?:made|makes|built|created|owns|runs|is behind|are you)\b|\b(?:are you|is this) (?:a |an )?(?:real |human|robot|bot|ai|person)/.test(q)){
+      sayIdeas("Diskover Us is made by Kuri, a filmmaker in Kigali, Rwanda. I'm the site's helper: I match your words to our guides, so I'm not a person and I can miss things. Questions for Kuri? Write to contact@diskoverus.com.", ROOT_IDEAS); return;
+    }
+    const link = (u, t)=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
+    if(/\b(?:vaccines?|vaccinations?|vaccinated|yellow fever|malaria|jabs?|shots)\b/.test(q)){
+      const where = detectCountries(q)[0];
+      addMsg(`<p>I don't give health advice, because it depends on you, your route and what's going around right now.</p><p>Check ${where?`<b>${escH(where.name)}</b>`:'your destination'} on the ${link('https://wwwnc.cdc.gov/travel/destinations/list','CDC travel health pages')}, and see a doctor or travel clinic a good few weeks before you go. Some countries also ask for a yellow fever certificate at the border, so ask the embassy too.</p>`, 'bot'); return;
+    }
+    if(/\b(?:solo|alone|single)\b.*\b(?:female|woman|women|girl|lady)\b|\b(?:female|woman|women|girl|lady)\b.*\b(?:solo|alone)\b/.test(q)){
+      const where = detectCountries(q)[0];
+      addMsg(`<p>I don't rank countries for women traveling alone, because I can't check that properly and I won't guess.</p><p>Two good places to start: ${link('https://www.gov.uk/guidance/advice-for-women-travelling-abroad','the UK government\'s advice for women traveling abroad')}, and recent stories from women who've just been there.</p>${where?`<div class="chat-suggest"><button type="button">Is ${escH(where.name)} safe?</button><button type="button">Best time to visit ${escH(where.name)}</button></div>`:`<p>Got a country in mind? Ask me about it, like:</p><div class="chat-suggest"><button type="button">Is Rwanda safe?</button><button type="button">Is Japan safe?</button></div>`}`, 'bot'); bindSuggest(chatMessages.lastElementChild); return;
+    }
+    const gap = window.DU && window.DU.noGuide(q);
+    if(gap){ sayNoGuide(gap, raw); return; }
+    /* "Where can I go in January": countries whose own season notes call that month good */
+    const MN = ['january','february','march','april','may','june','july','august','september','october','november','december'], mi = MN.findIndex(m=>new RegExp('\\b(?:in|for|during|this|next|mid|early|late) '+m+'\\b').test(q));
+    if(mi > -1 && !detectCountries(q).length && /\b(?:where|go|travel|visit|trip|holiday|vacation|country|countries|best|places?)\b/.test(q)){
+      const good = monthPicks(mi);
+      if(good.length){ const name = MN[mi][0].toUpperCase()+MN[mi].slice(1);
+        addMsg(`<p>Good places for <b>${name}</b>, going by the season notes in my guides:</p>${good.map(g=>`<p><b>${g.c.name}</b><br>${g.s.note}</p>`).join('')}<div class="chat-suggest">${good.map(g=>`<button type="button">Plan 5 days in ${g.c.name}</button>`).join('')}</div>`, 'bot'); bindSuggest(chatMessages.lastElementChild); return; }
+    }
     if(tripTalk(raw, q)) return;
     const found = detectCountries(q);
     if(found.length>1 && !detectItineraryIntent(q)){ sayCompare(found[0], found[1]); return; }
     const mentioned = found[0];
+    /* "How much is a week in Japan" wants a price, not a plan */
+    const priceAsk = /\b(?:how much|costs?|price|prices|expensive|afford)\b/.test(q);
+    if(mentioned && priceAsk && detectDayCount(q)){
+      const b = window.DU && window.DU.db() && window.DU.db().byName[mentioned.name], d = detectDayCount(q);
+      if(window.DU && !window.DU.db()){ window.DU.load().then(()=>ask(raw, true), ()=>sayCountry(mentioned, topicAnswer(mentioned, q))); return; }
+      sayCountry(mentioned, (b ? `<p>${d} days in ${mentioned.name} comes to about <b>$${(b.low*d).toLocaleString('en-US')}–$${(b.high*d).toLocaleString('en-US')}</b> per person, flights not included.</p>` : '')+topicAnswer(mentioned, q)); return;
+    }
     if(mentioned && detectItineraryIntent(q)){
       if(noSuggest(mentioned)){ sayCountry(mentioned, TOPICS[1].make(mentioned)+`<p>I'd rather not plan a trip there right now.</p>`); return; }
       const asked = q.match(/(\d+)\s*-?\s*days?/);
       if(asked && +asked[1]>21) addMsg(`I can plan up to 21 days at a time, so here's a 21-day version.`, 'bot');
-      renderChatItinerary(mentioned, detectDayCount(q) || 7);
+      const go = ()=>renderChatItinerary(mentioned, detectDayCount(q) || 7, window.DU && window.DU.db() ? window.DU.understand(raw).spots : []);
+      if(window.DU && !window.DU.db()) window.DU.load().then(go, go); else go();
       return;
     }
     /* A city or a park: what there is to do right there */
@@ -5793,8 +5847,11 @@ if(!localStorage.getItem('du_cookie_ok')){
   const cb=document.createElement('div');
   cb.className='du-cookie-note'; cb.style.cssText='position:fixed;left:16px;right:16px;bottom:16px;z-index:80;background:rgba(20,20,20,0.94);border:1px solid rgba(237,225,204,0.18);border-radius:14px;padding:14px 16px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:12.5px;color:rgba(237,225,204,0.75);max-width:560px;margin:0 auto;box-shadow:0 12px 30px rgba(0,0,0,.5);';
   cb.innerHTML='<span style="flex:1;min-width:200px;line-height:1.5">We use essential cookies &amp; local storage to keep you signed in and save your itinerary. <a href="privacy.html" style="color:#c9a876">Privacy Policy</a></span><button id="duCookieOk" style="background:#c9a876;color:#141414;border:none;border-radius:999px;padding:8px 18px;font-weight:600;font-size:12px;cursor:pointer">OK</button>';
-  document.body.appendChild(cb); document.documentElement.classList.add('du-cookie');
-  document.getElementById('duCookieOk').addEventListener('click',()=>{ localStorage.setItem('du_cookie_ok','1'); cb.remove(); document.documentElement.classList.remove('du-cookie'); });
+  /* On the cover it would hide "Tap to Diskover", so it waits until the visitor scrolls on or opens the map */
+  const showNote = ()=>{ if(cb.isConnected || localStorage.getItem('du_cookie_ok')) return; document.body.appendChild(cb); document.documentElement.classList.add('du-cookie'); window.removeEventListener('scroll', far); };
+  const far = ()=>{ if(window.scrollY > innerHeight*.6) showNote(); };
+  window.addEventListener('scroll', far, {passive:true}); document.getElementById('exploreBtn').addEventListener('click', ()=>setTimeout(showNote, 4000), {once:true}); far();
+  cb.querySelector('#duCookieOk').addEventListener('click',()=>{ localStorage.setItem('du_cookie_ok','1'); cb.remove(); document.documentElement.classList.remove('du-cookie'); });
 }
 
 /* ---- Shareable itinerary poster: a light, numbered timeline (real

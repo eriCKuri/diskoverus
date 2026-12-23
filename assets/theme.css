@@ -826,3 +826,15 @@ html .explore-btn:active{transform:translate(-50%,-50%) scale(.95);}
 .home-hero:not(.photo-gone) .map-controls{display:none;}
 @media (min-width:761px){ .home-hero:not(.photo-gone) > .map-wrap{margin-top:0;} }
 @media (min-width:761px) and (max-height:840px){ .home-hero:not(.photo-gone) > .map-wrap{margin-top:-54px; pointer-events:none;} .home-hero:not(.photo-gone) .explore-btn{pointer-events:auto;} }
+
+/* places on the map without a guide: no legend, no compare */
+.panel.no-guide .legend, .panel.no-guide #panelCmpBtn{display:none !important;}
+/* an empty trip has nothing to download, on any screen */
+.drawer.is-empty .drawer-sub, .drawer.is-empty .drawer-dl{display:none;}
+/* phone held sideways: windows use the full height, the cover keeps only what matters */
+@media (min-width:641px) and (max-height:520px){
+  .chat-panel, .drawer{top:10px; bottom:10px; max-height:none; height:auto;}
+  .cmp-modal{max-height:calc(100vh - 20px);} .ss-panel{top:10px; max-height:calc(100vh - 20px);}
+  .home-hero .hero .sparkle, .home-hero:not(.photo-gone) .hero .hero-sub{display:none;}
+  .home-hero > .hero{padding-top:0;} .home-hero .hero h1{font-size:34px; margin-bottom:10px;}
+}
