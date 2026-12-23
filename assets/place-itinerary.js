@@ -22,6 +22,8 @@ async function save(){
   try{ localStorage.setItem(KEY, JSON.stringify(itin)); }catch(e){}
   if(user){ try{ await setDoc(doc(db,'itineraries',user.uid), {itinerary:itin, updated:Date.now()}, {merge:true}); }catch(e){} }
 }
+/* The add buttons, search and the phone menu hand their changes over here, so a signed-in trip is saved online too */
+window.__placeItinSync = list => { itin = list; save(); ensureChrome(); };
 const has = title => itin.some(it => it.countryId===countryId && it.title===title);
 
 function style(){
@@ -73,7 +75,7 @@ function ensureChrome(){
   const n=itin.length;
   fab.style.display = n ? 'inline-flex' : 'none';
   fab.innerHTML = 'My trip <span>'+n+'</span>';
-  fab.href = '../account.html';
+  fab.href = '../index.html#trip';
 }
 function say(msg){
   ensureChrome();
@@ -117,7 +119,7 @@ function build(){
 }
 
 onAuthStateChanged(auth, async u=>{
-  user = u || null;
+  user = u || null; window.__placeItinReady = !!user;
   if(user){
     try{
       const snap = await getDoc(doc(db,'itineraries',user.uid));
@@ -130,11 +132,12 @@ onAuthStateChanged(auth, async u=>{
           const extra = local.filter(x=>x && !seen.has(key(x)));
           if(extra.length){ itin = itin.concat(extra); await save(); }
         }
+        if(window.DU){ const w = window.DU.trip.waiting(itin); itin = w.list; if(w.changed) await save(); }
         try{ localStorage.setItem(KEY, JSON.stringify(itin)); localStorage.setItem('du_itin_owner', user.uid); }catch(e){}
       }
     }catch(e){}
   }
-  paint();
+  paint(); document.dispatchEvent(new CustomEvent('du:trip'));
 });
 
 if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', build);

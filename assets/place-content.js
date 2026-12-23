@@ -28,6 +28,10 @@
   function has(t){ return itin().some(function(i){ return i.countryId===cid && i.title===t; }); }
   function toggle(t,dur){
     var list=itin();
+    if(window.DU){                                    // same trip as search, chat and the map
+      var k=cid+'|'+t; if(has(t)){ window.DU.trip.del([k]); return false; }
+      var now=window.DU.trip.get(), it={countryId:cid, countryName:PLACE, title:t, dur:dur||'half'}; window.DU.trip.set(now.concat(it), [{add:it}]); return true;
+    }
     var i=list.findIndex(function(x){ return x.countryId===cid && x.title===t; });
     if(i>-1) list.splice(i,1); else list.push({countryId:cid, countryName:PLACE, title:t, dur:dur||''});
     try{ localStorage.setItem(KEY, JSON.stringify(list)); }catch(e){}
@@ -78,7 +82,7 @@
       });
     });
     paintAdds();
-    window.__pcPaint = paintAdds;
+    window.__pcPaint = paintAdds; document.addEventListener('du:trip', paintAdds);
   }
 
   var alreadyBaked = !!document.querySelector('.pc-filter, .pc-faq, .pc-snap, .pc-unique, .pc-when');

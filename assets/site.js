@@ -20,154 +20,338 @@
     });
   }
 
-  /* ─────────── search index ─────────── */
-  var INDEX = null, loading = null;
-  var THEME_SYN = {
-    'Wildlife & nature': 'safari animals birds national park rainforest jungle volcanoes mountains reserve',
-    'Culture & history': 'museum temple ruins heritage architecture art history local life',
-    'Food & markets': 'coffee restaurants street food cooking wine market cuisine',
-    'Adventure & outdoors': 'hiking trekking climbing rafting adventure sports extreme outdoors mountains',
-    'Coast & water': 'beach beaches diving snorkeling swimming island sea coastline surf',
-    'Cities & design': 'city urban architecture design nightlife shopping',
-    'Slow days': 'relax relaxing chill spa slow honeymoon romantic luxury'
-  };
-  var PLACE_SLUGS = ["afghanistan","albania","algeria","andorra","angola","antigua-and-barbuda","argentina","armenia","australia","austria","azerbaijan","bahamas","bahrain","bangladesh","barbados","belarus","belgium","belize","benin","bhutan","bolivia","bosnia-and-herzegovina","botswana","brazil","brunei","bulgaria","burkina-faso","burundi","cabo-verde","cambodia","cameroon","canada","central-african-republic","chad","chile","china","colombia","comoros","congo","costa-rica","croatia","cuba","cyprus","czechia","democratic-republic-of-the-congo","denmark","djibouti","dominica","dominican-republic","ecuador","egypt","el-salvador","equatorial-guinea","eritrea","estonia","eswatini","ethiopia","fiji","finland","france","gabon","gambia","georgia","germany","ghana","greece","grenada","guatemala","guinea","guinea-bissau","guyana","haiti","holy-see-vatican-city","honduras","hungary","iceland","india","indonesia","iran","iraq","ireland","israel","italy","ivory-coast","jamaica","japan","jordan","kazakhstan","kenya","kiribati","kuwait","kyrgyzstan","laos","latvia","lebanon","lesotho","liberia","libya","liechtenstein","lithuania","luxembourg","madagascar","malawi","malaysia","maldives","mali","malta","marshall-islands","mauritania","mauritius","mexico","micronesia","moldova","monaco","mongolia","montenegro","morocco","mozambique","myanmar","namibia","nauru","nepal","netherlands","new-zealand","nicaragua","niger","nigeria","north-korea","north-macedonia","norway","oman","pakistan","palau","palestine","panama","papua-new-guinea","paraguay","peru","philippines","poland","portugal","qatar","romania","russia","rwanda","saint-kitts-and-nevis","saint-lucia","saint-vincent-and-the-grenadines","samoa","san-marino","sao-tome-and-principe","saudi-arabia","senegal","serbia","seychelles","sierra-leone","singapore","slovakia","slovenia","solomon-islands","somalia","south-africa","south-korea","south-sudan","spain","sri-lanka","sudan","suriname","sweden","switzerland","syria","tajikistan","tanzania","thailand","timor-leste","togo","tonga","trinidad-and-tobago","tunisia","turkey","turkmenistan","tuvalu","uganda","ukraine","united-arab-emirates","united-kingdom","united-states-of-america","uruguay","uzbekistan","vanuatu","venezuela","vietnam","yemen","zambia","zimbabwe"];
+  /* ─────────── search: one small file, ranked ───────────
+     content/search.json is made by build_light.py. Everything is ranked in the visitor's own browser,
+     so nothing they type is sent anywhere. The chat (index.html) uses the same functions through window.DU. */
   function slugify(s){ return (s||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,''); }
   function esc(s){ return (s||'').replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
-  function j(url){ return fetch(PRE+url, {cache:'no-cache'}).then(function(r){ return r.ok ? r.json() : null; }).catch(function(){ return null; }); }
-
-  function countryHref(name){
-    var s = slugify(name);
-    return PLACE_SLUGS.indexOf(s) > -1 ? PRE+'places/'+s+'.html' : PRE+'index.html';
+  function plain(s){ return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']s\b/g,'').replace(/[^a-z0-9]+/g,' ').trim(); }
+  function cid(name){ return (name||'').toLowerCase().replace(/[^a-z ]/g,'').trim(); }   // same id the map page uses
+  /* "hiking", "hikes" and "hike" become one word */
+  function stem(w){
+    if(w.length < 4) return w;
+    w = w.replace(/ies$/,'y').replace(/(ss|sh|ch|x)es$/,'$1').replace(/([^su])s$/,'$1');
+    if(w.length > 5 && /ing$/.test(w)){ w = w.slice(0,-3); if(/([^ls])\1$/.test(w)) w = w.slice(0,-1); }
+    return w.length > 3 ? w.replace(/e$/,'') : w;
   }
-
-  function buildIndex(){
-    if(loading) return loading;
-    loading = Promise.all([j('content/blog.json'), j('content/gallery.json'), j('content/videos.json'), j('content/places.json')])
-      .then(function(res){
-        var blog=res[0]||{}, gal=res[1]||{}, vid=res[2]||{}, pl=res[3]||{};
-        var items=[], seen={};
-
-        (blog.posts||[]).forEach(function(p){
-          if(!(p.title||'').trim() || !p.slug) return;
-          items.push({ g:'Journal', t:p.title, s:(p.excerpt||p.date||'Blog post'),
-            u:PRE+'journal/'+p.slug+'.html', img:(p.image||'').trim(),
-            k:[p.title, p.excerpt, p.body, (p.countries||[]).join(' ')].join(' ') });
-        });
-
-        (gal.items||[]).forEach(function(g){
-          var imgs = (Array.isArray(g.images) && g.images.length ? g.images : (g.image?[g.image]:[]));
-          var label = g.place || g.country || 'Photo';
-          imgs.forEach(function(src){
-            src = (src||'').trim(); if(!src) return;
-            items.push({ g:'Photos', t:label, s:[g.country, g.location].filter(Boolean).join(' · '),
-              u:PRE+'gallery.html', img:(src.charAt(0)==='/'? PRE.replace('../','/')+src.slice(1) : src),
-              k:[g.place, g.country, g.location, g.caption].join(' ') });
-          });
-        });
-
-        (vid.items||[]).forEach(function(v){
-          var m=(v.youtube||'').match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([A-Za-z0-9_-]{6,})/);
-          if(!m) return;
-          items.push({ g:'Videos', t:(v.title||v.country||'Video'), s:v.country||'',
-            u:PRE+'gallery.html', img:'https://i.ytimg.com/vi/'+m[1]+'/default.jpg',
-            k:[v.title, v.country].join(' ') });
-        });
-
-        (pl.countries||[]).forEach(function(c){
-          if(!(c.name||'').trim()) return;
-          seen[slugify(c.name)] = 1;
-          var snap = c.snapshot || {};
-          var pr = snap.practical || {};
-          var lodging = (snap.lodging && typeof snap.lodging.low==='number') ? 'lodging price budget nightly hotel airbnb' : '';
-          var practicalKw = [
-            pr.driving ? 'driving side road '+pr.driving : '',
-            pr.voltage ? 'voltage power outlet plug adapter '+pr.voltage : '',
-            pr.timezone ? 'time zone '+pr.timezone : '',
-            pr.emergency ? 'emergency number police '+pr.emergency : '',
-            lodging, snap.travelSmart||'', snap.visa||'', snap.currency||''
-          ].join(' ');
-          items.push({ g:'Destinations', t:c.name, s:c.region||c.blurb||'Destination',
-            u:countryHref(c.name), icon:'◈', k:[c.name, c.region, c.blurb, c.uniqueness, practicalKw].join(' ') });
-          (c.activities||[]).forEach(function(a){
-            if(!(a.title||'').trim()) return;
-            items.push({ g:'Things to do', t:a.title, s:c.name+(a.theme?' · '+a.theme:''), u:countryHref(c.name),
-              img:(a.image||'').trim(), icon:'✦',
-              k:[a.title, a.description, a.theme, a.category, THEME_SYN[a.theme]||'', c.name].join(' ') });
-          });
-        });
-
-        PLACE_SLUGS.forEach(function(s){
-          if(seen[s]) return;
-          var name = s.split('-').map(function(w){ return w.charAt(0).toUpperCase()+w.slice(1); }).join(' ');
-          items.push({ g:'Destinations', t:name, s:'Destination guide', u:PRE+'places/'+s+'.html', icon:'◈', k:name });
-        });
-
-        INDEX = items;
-        return items;
+  var STOP = {}; ('a an the to in on at of for from with and or but by is are be it its this that these those there here i im id ill we us our my me you your they he she '+
+    'want wants wanna would like love need hope wish plan planning going go goes get gets do does doing did see sees seeing visit visits visiting try trying have has having take taking make sure add adds adding put include please can could should let lets '+
+    'trip trips itinerary travel holiday vacation things thing stuff something somewhere some any few lot also then plus after before first next last day days time best good great nice top really very just maybe one two three show find search looking look where what which how when '+
+    'place places country countries experience activity activities enjoy spend day').split(' ').forEach(function(w){ STOP[w]=1; });
+  var SYN = {};
+  ['hike trek trail','beach coast seaside sand','snorkel dive scuba reef','safari wildlife animal game','eat food cuisine dish taste','wine vineyard winery','party nightlife club bar nightclub','museum gallery exhibition',
+   'temple shrine pagoda monastery','boat cruise sail ferry','kayak canoe mokoro paddle raft','ski snowboard snow','waterfall fall','aurora northern','desert dune sahara','volcano volcanic crater lava','ruin ancient archaeological',
+   'castle fort fortress palace','market bazaar souk shop','spa hammam onsen massage','spring onsen thermal','bike cycl bicycl','church cathedral','gorilla primate','chimp chimpanze primate','climb summit mountain','surf wave','photo photograph scenic view',
+   'whal dolphin','elephant','lion leopard cheetah','tea plantation','coffe','balloon','relax slow spa beach','romantic honeymoon','history historic heritage','island archipelago','lake lagoon','forest jungle rainforest','camp tent glamp','music concert festival','craft weav pottery'].forEach(function(g){
+    var ws = g.split(' ').map(stem); ws.forEach(function(w){ SYN[w] = (SYN[w]||[]).concat(ws.filter(function(x){ return x!==w; })); }); });
+  var ALIAS = {'usa':'United States of America','america':'United States of America','united states':'United States of America','the states':'United States of America','new york':'United States of America','hawaii':'United States of America','california':'United States of America','las vegas':'United States of America',
+    'uk':'United Kingdom','britain':'United Kingdom','england':'United Kingdom','scotland':'United Kingdom','wales':'United Kingdom','london':'United Kingdom','edinburgh':'United Kingdom','uae':'United Arab Emirates','emirates':'United Arab Emirates','dubai':'United Arab Emirates','abu dhabi':'United Arab Emirates',
+    'drc':'Democratic Republic of the Congo','cote d ivoire':'Ivory Coast','vatican':'Holy See (Vatican City)','turkiye':'Turkey','holland':'Netherlands','amsterdam':'Netherlands','czech republic':'Czechia','prague':'Czechia','burma':'Myanmar','swaziland':'Eswatini','cape verde':'Cabo Verde','bosnia':'Bosnia and Herzegovina','trinidad':'Trinidad and Tobago','east timor':'Timor-Leste',
+    'kigali':'Rwanda','musanze':'Rwanda','lake kivu':'Rwanda','nyungwe':'Rwanda','akagera':'Rwanda','nairobi':'Kenya','maasai mara':'Kenya','masai mara':'Kenya','mombasa':'Kenya','zanzibar':'Tanzania','serengeti':'Tanzania','kilimanjaro':'Tanzania','ngorongoro':'Tanzania','cape town':'South Africa','kruger':'South Africa','johannesburg':'South Africa','cairo':'Egypt','luxor':'Egypt','marrakech':'Morocco','marrakesh':'Morocco','sahara':'Morocco','bwindi':'Uganda','kampala':'Uganda','victoria falls':'Zimbabwe','okavango':'Botswana','addis ababa':'Ethiopia','lagos':'Nigeria',
+    'bali':'Indonesia','tokyo':'Japan','kyoto':'Japan','osaka':'Japan','bangkok':'Thailand','phuket':'Thailand','chiang mai':'Thailand','hanoi':'Vietnam','ha long bay':'Vietnam','seoul':'South Korea','beijing':'China','shanghai':'China','great wall':'China','delhi':'India','mumbai':'India','taj mahal':'India','goa':'India','kathmandu':'Nepal','everest':'Nepal','angkor wat':'Cambodia','petra':'Jordan',
+    'paris':'France','eiffel tower':'France','nice':'','rome':'Italy','venice':'Italy','florence':'Italy','tuscany':'Italy','amalfi':'Italy','barcelona':'Spain','madrid':'Spain','seville':'Spain','lisbon':'Portugal','porto':'Portugal','athens':'Greece','santorini':'Greece','crete':'Greece','istanbul':'Turkey','cappadocia':'Turkey','berlin':'Germany','munich':'Germany','vienna':'Austria','budapest':'Hungary','dublin':'Ireland','reykjavik':'Iceland','copenhagen':'Denmark','stockholm':'Sweden','oslo':'Norway',
+    'machu picchu':'Peru','cusco':'Peru','lima':'Peru','patagonia':'Argentina','buenos aires':'Argentina','galapagos':'Ecuador','rio de janeiro':'Brazil','cancun':'Mexico','mexico city':'Mexico','tulum':'Mexico','havana':'Cuba','sydney':'Australia','melbourne':'Australia','queenstown':'New Zealand','toronto':'Canada','vancouver':'Canada','banff':'Canada'};
+  var REGIONS = [[/\beast africa\b/,/^East Africa/],[/\bwest africa\b/,/^West Africa/],[/\bnorth africa\b/,/^North Africa/],[/\bsouthern africa\b/,/^Southern Africa/],[/\bafrica\b/,/Africa$/],[/\bsouth ?east asia\b/,/^Southeast Asia/],[/\bmiddle east\b/,/^Middle East/],[/\bcentral asia\b/,/^Central Asia/],[/\basia\b/,/Asia$/],
+    [/\b(scandinavia|nordic)\b/,/^(Scandinavia|Northern Europe)/],[/\beurope\b/,/Europe$|^Scandinavia$|^Baltic/],[/\bcaribbean\b/,/^Caribbean/],[/\bsouth america\b/,/^South America/],[/\bcentral america\b/,/^Central America/],[/\b(latin america)\b/,/^(South|Central) America/],[/\b(oceania|pacific)\b/,/^(Oceania|Pacific)/]];
+  var DB = null, loading = null;
+  function loadSearch(){
+    return loading || (loading = fetch(PRE+'content/search.json').then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(d){
+      var df = {}, vocab = {};
+      DB = {c:d.c.map(function(c, i){ return {i:i, name:c[0], slug:c[1], region:c[2], capital:c[3], skip:!!c[4], low:c[5], high:c[6], stars:c[7], p:plain(c[0])}; }), j:d.j, p:d.p, byName:{}, names:[], df:df, vocab:vocab};
+      DB.c.forEach(function(c){ DB.byName[c.name] = c; DB.names.push([c.p, c]); var cap = plain(c.capital); if(cap && cap.length > 3 && !STOP[cap]) DB.names.push([cap, c, 1]); });
+      Object.keys(ALIAS).forEach(function(a){ var c = DB.byName[ALIAS[a]]; if(c) DB.names.push([a, c, 1]); });
+      DB.names.sort(function(a, b){ return b[0].length - a[0].length; });
+      DB.a = d.a.map(function(a, i){
+        var o = {i:i, c:DB.c[a[0]], t:a[1], d:a[2], th:d.th[a[3]]||'', dur:a[4], cat:a[5], price:a[6]||''};
+        o.at = (d.at = d.at || {})[a[0]] = ((d.at[a[0]]) || 0) + 1; o.pt = plain(o.t); o.pd = plain(o.d);
+        o.T = {}; o.D = {}; o.H = {};
+        o.pt.split(' ').forEach(function(w){ o.T[stem(w)] = 1; }); o.pd.split(' ').forEach(function(w){ o.D[stem(w)] = 1; }); plain(o.th).split(' ').forEach(function(w){ o.H[stem(w)] = 1; });
+        var all = {}; [o.T, o.D, o.H].forEach(function(x){ for(var w in x) all[w] = 1; }); for(var w in all) df[w] = (df[w]||0) + 1;
+        return o;
       });
-    return loading;
+      return DB;
+    }).catch(function(e){ loading = null; throw e; }));
   }
-
-  /* ─────────── search UI ─────────── */
-  var scrim, panel, input, results, sel = -1, hits = [];
-
-  function buildUI(){
-    scrim = document.createElement('div'); scrim.className='ss-scrim';
-    panel = document.createElement('div'); panel.className='ss-panel'; panel.setAttribute('role','dialog');
-    panel.innerHTML =
-      '<input class="ss-input" id="ssInput" type="search" autocomplete="off" placeholder="Search destinations, things to do, photos, videos, journal…">' +
-      '<div class="ss-results" id="ssResults"></div>' +
-      '<div class="ss-hint"><span>↑↓ to navigate</span><span>↵ to open</span><span>esc to close</span></div>';
-    document.body.appendChild(scrim); document.body.appendChild(panel);
-    input = panel.querySelector('#ssInput'); results = panel.querySelector('#ssResults');
-    scrim.addEventListener('click', close);
-    input.addEventListener('input', function(){ run(input.value); });
-    input.addEventListener('keydown', function(e){
-      if(e.key==='ArrowDown'){ e.preventDefault(); move(1); }
-      else if(e.key==='ArrowUp'){ e.preventDefault(); move(-1); }
-      else if(e.key==='Enter'){ var a=results.querySelectorAll('.ss-item')[sel]; if(a) location.href=a.getAttribute('href'); }
-      else if(e.key==='Escape'){ close(); }
+  function near(a, b, max){                       // spelling distance, stops early
+    if(Math.abs(a.length-b.length) > max) return 9;
+    var p = [], i, j; for(j = 0; j <= b.length; j++) p[j] = j;
+    for(i = 1; i <= a.length; i++){ var q = [i], low = i;
+      for(j = 1; j <= b.length; j++){ q[j] = Math.min(p[j]+1, q[j-1]+1, p[j-1]+(a[i-1]===b[j-1]?0:1)); if(i>1 && j>1 && a[i-1]===b[j-2] && a[i-2]===b[j-1]) q[j] = Math.min(q[j], (near.pp||p)[j-2]+1); if(q[j] < low) low = q[j]; }
+      if(low > max) return 9; near.pp = p; p = q; }
+    return p[b.length];
+  }
+  function closest(w, list, first){ var max = w.length > 7 ? 2 : 1, best = null, bd = 9;
+    list.forEach(function(x){ if(first && x[0] !== w[0]) return; near.pp = null; var d = near(w, x, max); if(d < bd || (d === bd && best && (DB.df[x]||0) > (DB.df[best]||0))){ bd = d; best = x; } }); return bd <= max ? best : null; }
+  /* Splits a text into: countries named, words that matter, and what was corrected */
+  function understand(q, typing){
+    var text = ' '+plain(q)+' ', found = [], spots = [], fixed = '';
+    DB.names.forEach(function(n){ var k = ' '+n[0]+' ', at = text.indexOf(k); if(at < 0) return;
+      if(found.indexOf(n[1]) < 0) found.push(n[1]); if(n[2]) spots.push(n[0]);
+      text = text.split(k).join(' '); });
+    var region = null; REGIONS.some(function(r){ if(r[0].test(text)){ region = r[1]; text = text.replace(r[0], ' '); return true; } });
+    var raw = text.split(' ').filter(function(w){ return w && !STOP[w] && !/^\d+$/.test(w); }), words = [];
+    raw.forEach(function(w, n){
+      var s = stem(w), last = typing && n === raw.length-1;
+      if(DB.df[s] || SYN[s]){ words.push(s); return; }
+      if(last && w.length > 1){ var k; for(k in DB.df) if(k.indexOf(w) === 0){ words.push(w); return; } if(DB.c.some(function(c){ return c.p.indexOf(w) === 0; })){ words.push(w); return; } }
+      if(w.length > 3){
+        var one = DB.names.filter(function(x){ return x[0].indexOf(' ') < 0; }).map(function(x){ return x[0]; }), cn = w.length > 4 && closest(w, one, true);
+        if(cn){ var c = DB.names.filter(function(x){ return x[0] === cn; })[0]; if(found.indexOf(c[1]) < 0) found.push(c[1]); if(c[2]) spots.push(cn); fixed = c[1].name; return; }
+        var v = closest(s, Object.keys(DB.df), true); if(v){ words.push(v); fixed = fixed || v; return; }
+      }
+      words.push(s);
     });
+    return {countries:found, spots:spots, region:region, words:words, fixed:fixed};
   }
-  function move(d){
-    var els=results.querySelectorAll('.ss-item'); if(!els.length) return;
-    sel=(sel+d+els.length)%els.length;
-    els.forEach(function(e,i){ e.classList.toggle('sel', i===sel); });
-    els[sel].scrollIntoView({block:'nearest'});
+  function idf(w){ return Math.log(1 + DB.a.length/(1 + (DB.df[w]||0))); }
+  function scoreActs(u, typing, only){
+    var words = u.words.filter(function(w, i){ return u.words.indexOf(w) === i; }), pool = DB.a, out = [];
+    var inC = only || u.countries; if(inC.length) pool = pool.filter(function(a){ return inC.indexOf(a.c) > -1; });
+    else if(u.region) pool = pool.filter(function(a){ return u.region.test(a.c.region); });
+    var total = words.reduce(function(s, w){ return s + Math.min(idf(w), 7); }, 0), phrase = words.join(' ');
+    pool.forEach(function(a, n){
+      var s = 0, hit = 0, strong = 0;
+      words.forEach(function(w, x){
+        var v = Math.min(idf(w), 7), g = 0;
+        if(a.T[w]) g = 10; else if(a.D[w]) g = 3.4; else if(a.H[w]) g = 1.6;
+        if(!g && typing && x === words.length-1 && w.length > 2){ for(var k in a.T) if(k.indexOf(w) === 0){ g = 8; break; } }
+        if(w === 'safari' && a.pt.indexOf('game drive') > -1) g = 13;
+        if(g < 4 && SYN[w]) SYN[w].some(function(y){ if(a.T[y]){ g = Math.max(g, 5); return true; } if(a.D[y]) g = Math.max(g, 1.8); });
+        if(g){ s += g*v; hit += v; if(g > 3) strong++; }
+      });
+      if(words.length && hit < total*.6) return;
+      u.spots.forEach(function(p){ if((' '+a.pt+' ').indexOf(' '+p+' ') > -1) s += 30; else if((' '+a.pd+' ').indexOf(' '+p+' ') > -1) s += 18; });
+      if(words.length > 1){ var st = a.pt.split(' ').map(stem).join(' '); if(st.indexOf(phrase) > -1) s += 25; }
+      if(words.length){ if(a.price) s += 4; s += Math.min(a.c.stars, 40)/4 - a.pt.length/60; }
+      s -= a.at*(words.length ? .2 : .5);                       // each guide lists its best things first
+      if(a.c.skip && u.countries.indexOf(a.c) < 0) s *= .25;
+      out.push({a:a, s:s, cover:total ? hit/total : 1, strong:strong});
+    });
+    return out.sort(function(x, y){ return y.s - x.s; });
   }
-  function open(){
-    if(!panel) buildUI();
-    buildIndex().then(function(){ if(input.value) run(input.value); });
-    scrim.classList.add('show'); panel.classList.add('show');
-    setTimeout(function(){ input.focus(); }, 60);
-    run(input.value||'');
-  }
-  function close(){ if(!panel) return; scrim.classList.remove('show'); panel.classList.remove('show'); }
-
-  function run(q){
-    q=(q||'').trim().toLowerCase(); sel=-1;
-    if(!INDEX){ results.innerHTML='<div class="ss-empty">Loading…</div>'; return; }
-    if(!q){
-      results.innerHTML='<div class="ss-empty">Type to search across destinations, things to do, photos, videos and journal entries.</div>';
-      return;
+  /* Everything for the search panel, best kind of answer first */
+  function search(q){
+    var u = understand(q, true), acts = scoreActs(u, true), p = plain(q), last = p.split(' ').pop();
+    var places = u.countries.slice(), starts = p.length > 1 && !u.countries.length ? DB.c.filter(function(c){ return c.p.indexOf(p) === 0 || (c.p.indexOf(' '+p) > -1 && p.length > 3) || (last.length > 2 && c.p.indexOf(last) === 0); }) : [];
+    starts.forEach(function(c){ if(places.indexOf(c) < 0) places.push(c); });
+    var named = places.length > 0, forIt = [];
+    if(!named && (u.words.length || u.region)){                 // "surf" also answers: which countries are good for it
+      acts.some(function(x){ if(!x.a.c.skip && forIt.indexOf(x.a.c) < 0) forIt.push(x.a.c); return forIt.length > 3; });
     }
-    hits = INDEX.filter(function(it){ return (it.k||'').toLowerCase().indexOf(q) > -1; }).slice(0, 60);
-    if(!hits.length){ results.innerHTML='<div class="ss-empty">Nothing found for “'+esc(q)+'”.</div>'; return; }
-    var order=['Destinations','Things to do','Journal','Photos','Videos'], html='';
-    order.forEach(function(g){
-      var group=hits.filter(function(h){ return h.g===g; });
-      if(!group.length) return;
-      html += '<div class="ss-group">'+g+'</div>';
-      group.slice(0,12).forEach(function(h){
-        var thumb = h.img ? '<img src="'+esc(h.img)+'" alt="" loading="lazy">'
-                          : '<span class="ss-ico">'+(h.icon||'●')+'</span>';
-        html += '<a class="ss-item" href="'+esc(h.u)+'">'+thumb+
-                '<span class="ss-txt"><b>'+esc(h.t)+'</b><span>'+esc(h.s||'')+'</span></span></a>';
-      });
-    });
-    results.innerHTML=html;
+    /* mix countries, so one of them doesn't fill the whole list */
+    var seen = {}, top = [], rest = []; acts.forEach(function(x){ var k = x.a.c.i; seen[k] = (seen[k]||0) + 1; (named || seen[k] < 3 ? top : rest).push(x.a); });
+    var has = function(s){ s = plain(s).split(' ').map(stem); return u.words.length ? u.words.every(function(w){ return s.some(function(x){ return x === w || (w.length > 2 && x.indexOf(w) === 0); }); }) : places.length > 0; };
+    var inPlace = function(s){ return !u.countries.length || u.countries.some(function(c){ return (s||'').indexOf(c.name) > -1; }); };
+    return {u:u, named:named, places:named ? places.slice(0, 6) : forIt, acts:top.concat(rest),
+      journal:DB.j.filter(function(j){ return has(j[0]+' '+j[1]+' '+j[3]) && inPlace(j[3]+j[0]); }).slice(0, 4),
+      photos:DB.p.filter(function(g){ return p && (plain(g[0]+' '+g[1]+' '+g[2]).indexOf(p) > -1); }).slice(0, 2)};
   }
+  /* "I want to see gorillas, visit a tea plantation in Rwanda and surf in Cape Town" → one activity for each wish.
+     A wish without a country looks at the countries named around it first. */
+  function wishes(text){
+    var parts = text.split(/\s*(?:[,;\n!?]|\.(?!\d)|\band then\b|\bthen\b|\balso\b|\bplus\b|\bas well as\b|\bafter that\b|\band\b|&)\s*/i).filter(function(x){ return x && plain(x); });
+    var list = parts.map(function(x){ var u = understand(x), d = /\bday\s*(\d{1,2})\b/i.exec(x); return {text:x.trim(), u:u, day:d ? Math.min(30, +d[1]) : 0}; });
+    var fits = function(h){ return h && h.cover >= .6 && h.strong > 0; };
+    for(var i = 0; i < list.length-1; i++){                     // "black and white rhinos" is one wish, not two
+      var a = list[i], b = list[i+1]; if(!a.u.words.length || !b.u.words.length) continue;
+      if(a.u.words.length === 1 && /^(black|white|red|green|blue|big|small|old|new|local|wild|hot|cold)$/.test(a.u.words[0])){ list.splice(i, 2, {text:a.text+' and '+b.text, u:b.u, day:a.day||b.day}); continue; }
+      var both = understand(a.text+' '+b.text), h = scoreActs(both, false)[0];
+      if(h && h.cover > .97 && h.strong >= both.words.length && !fits(scoreActs(a.u, false)[0])){ list.splice(i, 2, {text:a.text+' and '+b.text, u:both, day:a.day||b.day}); }
+    }
+    var out = [], used = {}, all = []; list.forEach(function(w){ w.u.countries.forEach(function(c){ if(all.indexOf(c) < 0) all.push(c); }); });
+    list.forEach(function(w, i){
+      if(!w.u.words.length && !w.u.spots.length){ return; }
+      if(!w.u.words.length){                                   // only a place was named: take what is really there
+        var there = scoreActs(w.u, false, w.u.countries).filter(function(x){ return !used[x.a.i] && x.s > 10; });
+        if(there[0]){ used[there[0].a.i] = 1; out.push({text:w.text, day:w.day, a:there[0].a, more:there.slice(1, 5).map(function(x){ return x.a; })}); } else out.push({text:w.text, day:w.day, a:null, more:[], where:w.u.countries[0] || null});
+        return;
+      }
+      var near = [], k; if(w.u.countries.length) near = [w.u.countries];
+      else { for(k = i-1; k >= 0; k--) if(list[k].u.countries.length){ near.push(list[k].u.countries); break; } for(k = i+1; k < list.length; k++) if(list[k].u.countries.length){ near.push(list[k].u.countries); break; } if(all.length) near.push(all); }
+      var hits = null, best = -1;
+      near.forEach(function(cs){ var h = scoreActs(w.u, false, cs).filter(function(x){ return !used[x.a.i]; }); if(fits(h[0]) && h[0].s > best){ hits = h; best = h[0].s; } });
+      if(!hits && !w.u.countries.length){ var h = scoreActs(w.u, false).filter(function(x){ return !used[x.a.i]; }); if(fits(h[0])) hits = h; }
+      if(hits){ used[hits[0].a.i] = 1; out.push({text:w.text, day:w.day, a:hits[0].a, more:hits.slice(1, 5).filter(function(x){ return x.cover >= .6; }).map(function(x){ return x.a; })}); }
+      else out.push({text:w.text, day:w.day, a:null, more:[], where:w.u.countries[0] || null});
+    });
+    return {list:out, countries:all};
+  }
+
+  /* ─────────── the trip: one list for the map, the country pages, search and chat ─────────── */
+  var KEY = 'diskoverus_itinerary_v1', OPS = 'du_itin_ops', WEIGHT = {morning:.25, evening:.25, half:.5, full:1, multi:1};
+  function tripGet(){ try{ var t = JSON.parse(localStorage.getItem(KEY)||'[]'); return Array.isArray(t) ? t : []; }catch(e){ return []; } }
+  function tkey(x){ return x.countryId+'|'+x.title; }
+  /* Signed-in visitors have a saved copy online. Changes made on a page that can't reach it wait here. */
+  function tripSet(list, ops){
+    try{ localStorage.setItem(KEY, JSON.stringify(list)); }catch(e){}
+    if(window.__duTripSet) window.__duTripSet(list);
+    if(window.__syncItinerary || window.__placeItinReady){ if(window.__placeItinSync) window.__placeItinSync(list); }
+    else { try{ if(localStorage.getItem('du_itin_owner')) localStorage.setItem(OPS, JSON.stringify((JSON.parse(localStorage.getItem(OPS)||'[]')).concat(ops).slice(-200))); }catch(e){} }
+    document.dispatchEvent(new CustomEvent('du:trip'));
+  }
+  /* Used when the saved copy arrives: puts the waiting changes on top of it */
+  function applyWaiting(list){
+    var ops = []; try{ ops = JSON.parse(localStorage.getItem(OPS)||'[]'); localStorage.removeItem(OPS); }catch(e){}
+    ops.forEach(function(o){ var i = list.findIndex(function(x){ return tkey(x) === (o.del || tkey(o.add)); }); if(o.del){ if(i > -1) list.splice(i, 1); } else if(i < 0) list.push(o.add); });
+    return {list:list, changed:ops.length > 0};
+  }
+  function inTrip(a){ var k = cid(a.c.name)+'|'+a.t; return tripGet().some(function(x){ return tkey(x) === k; }); }
+  function toItem(a, day){ return {countryId:cid(a.c.name), countryName:a.c.name, title:a.t, dur:a.dur, cat:a.cat, desc:a.d, day:day, time:'', timeEnd:'', place:'', img:''}; }
+  /* Fills the last day while it has room; another country starts a new day */
+  function tripAdd(acts){
+    var list = tripGet(), ops = [], n = 0, order = [];
+    acts.forEach(function(x){ var a = x.a || x; if(order.indexOf(a.c.i) < 0) order.push(a.c.i); });
+    acts.slice().map(function(x, i){ return {a:x.a || x, day:x.day||0, i:i}; }).sort(function(x, y){ return order.indexOf(x.a.c.i) - order.indexOf(y.a.c.i) || ((x.a.dur === 'evening') - (y.a.dur === 'evening')) || x.i - y.i; }).forEach(function(x){
+      var id = cid(x.a.c.name); if(list.some(function(y){ return tkey(y) === id+'|'+x.a.t; })) return;
+      var day = x.day; if(!day){
+        day = list.reduce(function(m, y){ return Math.max(m, y.day||1); }, 0) || 1;
+        var on = list.filter(function(y){ return (y.day||1) === day; }), used = on.reduce(function(s, y){ return s + (WEIGHT[y.dur]||.5); }, 0);
+        if(on.length && (used + (WEIGHT[x.a.dur]||.5) > 1.01 || on[0].countryId !== id)) day++;
+      }
+      var it = toItem(x.a, day); list.push(it); ops.push({add:it}); n++;
+    });
+    if(n) tripSet(list, ops); return n;
+  }
+  function tripDel(keys){ var list = tripGet(), left = list.filter(function(x){ return keys.indexOf(tkey(x)) < 0; }); if(left.length < list.length) tripSet(left, keys.map(function(k){ return {del:k}; })); return list.length - left.length; }
+
+  /* ─────────── voice: the phone's own speech recognition, free ─────────── */
+  var SR = window.SpeechRecognition || window.webkitSpeechRecognition, MIC = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3"/></svg>', talking = null;
+  function voice(btn, onText, onDone){
+    if(!SR){ btn.hidden = true; return; }
+    btn.innerHTML = MIC; btn.setAttribute('aria-label', 'Speak'); btn.title = 'Speak';
+    btn.addEventListener('click', function(){
+      if(talking){ talking.stop(); return; }
+      var r = new SR(), said = ''; talking = r;
+      r.lang = /^en/i.test(navigator.language||'') ? navigator.language : 'en-US'; r.interimResults = true; r.continuous = false; r.maxAlternatives = 1;
+      btn.classList.add('on'); btn.setAttribute('aria-label', 'Stop listening'); toast('Listening. Speak in English.');
+      r.onresult = function(e){ said = ''; for(var i = 0; i < e.results.length; i++) said += e.results[i][0].transcript; onText(said.trim()); };
+      r.onerror = function(e){ if(e.error === 'aborted') return; toast(e.error === 'no-speech' ? "I didn't hear anything. Try again." : 'Voice is off in this browser. Allow the microphone, or use the mic on your keyboard.', 5000); };
+      r.onend = function(){ talking = null; if(/^Listening/.test(toastEl.textContent)) toastEl.classList.remove('show'); btn.classList.remove('on'); btn.setAttribute('aria-label', 'Speak'); if(said.trim()) onDone(said.trim()); };
+      try{ r.start(); }catch(e){ talking = null; btn.classList.remove('on'); }
+    });
+  }
+  var toastEl, toastT;
+  function toast(msg, ms, action){
+    if(!toastEl){ toastEl = document.createElement('div'); toastEl.className = 'du-toast'; toastEl.setAttribute('role', 'status'); document.body.appendChild(toastEl); }
+    toastEl.textContent = msg; if(action){ var b = document.createElement('button'); b.type = 'button'; b.textContent = action[0]; b.addEventListener('click', function(){ toastEl.classList.remove('show'); action[1](); }); toastEl.appendChild(b); }
+    toastEl.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(function(){ toastEl.classList.remove('show'); }, ms||2600);
+  }
+  function openTrip(){ if(toastEl) toastEl.classList.remove('show'); close(); if(window.__openTrip) window.__openTrip(); else location.href = PRE+'index.html#trip'; }
+  function openAsk(text){ close(); if(window.__openAsk) window.__openAsk(text||''); else location.href = PRE+'index.html#ask'+(text ? '='+encodeURIComponent(text) : ''); }
+
+  /* ─────────── search panel ─────────── */
+  var scrim, panel, input, results, tripBar, sel = -1, shown = 8, back = null, rows = [];
+  var IDEAS = ['Gorillas','Beaches','Safari','Street food','Surf','Temples','Hot springs','Rwanda'];
+  function buildUI(){
+    scrim = document.createElement('div'); scrim.className = 'ss-scrim';
+    panel = document.createElement('div'); panel.className = 'ss-panel'; panel.setAttribute('role','dialog'); panel.setAttribute('aria-modal','true'); panel.setAttribute('aria-label','Search');
+    panel.innerHTML = '<div class="ss-top"><input class="ss-input" id="ssInput" type="search" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search" placeholder="Where to, or what to do?" aria-label="Search places and things to do"><button type="button" class="du-mic" id="ssMic"></button><button type="button" class="ss-cancel">Close</button></div>'+
+      '<div class="ss-results" id="ssResults" aria-live="polite"></div><div class="ss-trip" hidden><span></span><button type="button">Open My Trip</button></div>';
+    document.body.appendChild(scrim); document.body.appendChild(panel);
+    input = panel.querySelector('#ssInput'); results = panel.querySelector('#ssResults'); tripBar = panel.querySelector('.ss-trip');
+    scrim.addEventListener('click', close); panel.querySelector('.ss-cancel').addEventListener('click', close);
+    tripBar.querySelector('button').addEventListener('click', openTrip);
+    voice(panel.querySelector('#ssMic'), function(t){ input.value = t; shown = 8; run(t); }, function(t){ input.value = t; run(t); });
+    input.addEventListener('input', function(){ shown = 8; run(input.value); });
+    panel.addEventListener('keydown', function(e){
+      if(e.key === 'Escape'){ e.stopPropagation(); close(); }
+      else if(e.key === 'Tab'){ var f = [].filter.call(panel.querySelectorAll('input,button,a[href]'), function(x){ return x.offsetParent; }); if(e.shiftKey && document.activeElement === f[0]){ e.preventDefault(); f[f.length-1].focus(); } else if(!e.shiftKey && document.activeElement === f[f.length-1]){ e.preventDefault(); f[0].focus(); } }
+      else if(e.target === input && (e.key === 'ArrowDown' || e.key === 'ArrowUp')){ e.preventDefault(); move(e.key === 'ArrowDown' ? 1 : -1); }
+      else if(e.target === input && e.key === 'Enter'){ e.preventDefault(); var a = results.querySelectorAll('.ss-item')[sel]; if(a) a.click(); else { input.blur(); if(input.value.trim()) remember(input.value.trim()); } }
+    });
+    results.addEventListener('scroll', function(){ if(document.activeElement === input && matchMedia('(pointer:coarse)').matches) input.blur(); }, {passive:true});   // the keyboard leaves when you scroll
+    results.addEventListener('click', function(e){
+      var b = e.target.closest('button,a'); if(!b) return;
+      if(b.dataset.add){ var a = DB.a[+b.dataset.add]; if(inTrip(a)){ tripDel([cid(a.c.name)+'|'+a.t]); } else { tripAdd([a]); remember(input.value.trim()); } paint(); return; }
+      if(b.dataset.q){ input.value = b.dataset.q; shown = 8; run(b.dataset.q); return; }
+      if(b.dataset.more){ shown += 12; run(input.value); return; }
+      if(b.dataset.all){ var n = tripAdd(rows.filter(function(w){ return w.a; })); toast(n ? n+' added to My Trip' : 'Already in My Trip'); paint(); return; }
+      if(b.dataset.ask !== undefined){ openAsk(b.dataset.ask); return; }
+      if(b.dataset.tool){ close(); if(window.__openTool) window.__openTool(b.dataset.tool); else location.href = PRE+'index.html#tool='+b.dataset.tool; return; }
+      if(b.href){ remember(input.value.trim()); if(b.href.split('#')[0] === location.href.split('#')[0]) close(); }
+    });
+  }
+  function remember(q){ if(q.length < 3) return; try{ var r = JSON.parse(localStorage.getItem('du_recent')||'[]').filter(function(x){ return x.toLowerCase() !== q.toLowerCase(); }); r.unshift(q.slice(0, 60)); localStorage.setItem('du_recent', JSON.stringify(r.slice(0, 4))); }catch(e){} }
+  function move(d){
+    var els = results.querySelectorAll('.ss-item'); if(!els.length) return;
+    sel = (sel+d+els.length)%els.length; els.forEach(function(e, i){ e.classList.toggle('sel', i === sel); }); els[sel].scrollIntoView({block:'nearest'});
+  }
+  function open(q){
+    if(!panel) buildUI();
+    back = document.activeElement; if(typeof q === 'string') input.value = q;
+    scrim.classList.add('show'); panel.classList.add('show'); document.documentElement.classList.add('du-finding');
+    input.focus();                                   // straight away, or an iPhone won't open its keyboard
+    run(input.value);
+    loadSearch().then(function(){ run(input.value); }, function(){ results.innerHTML = '<div class="ss-empty">Search could not load. Check your connection and try again.</div>'; });
+  }
+  function close(){ if(!panel || !panel.classList.contains('show')) return; if(talking) talking.abort(); scrim.classList.remove('show'); panel.classList.remove('show'); document.documentElement.classList.remove('du-finding'); input.blur(); if(back && back.focus && back.offsetParent) back.focus({preventScroll:true}); }
+  function icon(p){ return '<span class="ss-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'+p+'</svg></span>'; }
+  var PIN = '<path d="M12 21s-7-7.2-7-12a7 7 0 0 1 14 0c0 4.8-7 12-7 12Z"/><circle cx="12" cy="9" r="2.4"/>', PAGE = '<path d="M6 3h9l4 4v14H6ZM9 11h7M9 15h7"/>', CAM = '<path d="M4 8h3l1.5-2h7L17 8h3v11H4Z"/><circle cx="12" cy="13" r="3.4"/>', TALK = '<path d="M4 5h16v11H9l-5 4Z"/>';
+  function item(u, ic, t, s){ return '<a class="ss-item" href="'+esc(u)+'">'+icon(ic)+'<span class="ss-txt"><b>'+esc(t)+'</b><span>'+esc(s||'')+'</span></span></a>'; }
+  function cUrl(c){ return c.slug ? PRE+'places/'+c.slug+'.html' : PRE+'index.html'; }
+  function actRow(a){ return '<div class="ss-act"><a class="ss-item" href="'+cUrl(a.c)+'#do-'+slugify(a.t)+'"><span class="ss-txt"><b>'+esc(a.t)+'</b><span>'+esc(a.c.name)+(a.price ? ' · '+a.price : '')+'</span></span></a><button type="button" class="ss-add" data-add="'+a.i+'"></button></div>'; }
+  function paint(){
+    results.querySelectorAll('.ss-add').forEach(function(b){ var a = DB.a[+b.dataset.add], on = inTrip(a); b.classList.toggle('on', on); b.textContent = on ? 'Added' : 'Add'; b.setAttribute('aria-pressed', on); b.setAttribute('aria-label', (on ? 'Remove ' : 'Add ')+a.t+(on ? ' from' : ' to')+' My Trip'); });
+    var n = tripGet().length; tripBar.hidden = !n; tripBar.querySelector('span').textContent = n+(n === 1 ? ' stop' : ' stops')+' in My Trip';
+  }
+  function chips(list){ return '<div class="ss-chips">'+list.map(function(x){ return '<button type="button" data-q="'+esc(x)+'">'+esc(x)+'</button>'; }).join('')+'</div>'; }
+  function run(q){
+    q = (q||'').trim(); sel = -1; rows = [];
+    if(!DB){ results.innerHTML = '<div class="ss-empty">'+(q ? 'Loading…' : 'Try gorillas, beaches or a country.')+'</div>'; tripBar.hidden = true; return; }
+    var html = '';
+    if(!q){
+      var rec = []; try{ rec = JSON.parse(localStorage.getItem('du_recent')||'[]'); }catch(e){}
+      html = (rec.length ? '<div class="ss-group">Recent</div>'+chips(rec) : '')+'<div class="ss-group">Ideas</div>'+chips(IDEAS)+
+        '<div class="ss-group">Not sure yet?</div><div class="ss-tools"><button type="button" data-tool="match">Find my match</button><button type="button" data-tool="compare">Compare two countries</button><button type="button" data-tool="budget">Budget calculator</button><button type="button" data-ask="">Ask Diskover</button></div>';
+      results.innerHTML = html; results.scrollTop = 0; paint(); return;
+    }
+    var w = /,|\band\b|&|\bthen\b/i.test(q) && q.length > 14 ? wishes(q) : null;
+    if(w && w.list.filter(function(x){ return x.a; }).length > 1){                 // several wishes at once
+      rows = w.list; var ok = rows.filter(function(x){ return x.a; });
+      html = '<div class="ss-group">Your list</div>'+ok.map(function(x){ return actRow(x.a); }).join('')+'<div class="ss-cta"><button type="button" data-all="1">Add all '+ok.length+' to My Trip</button></div>';
+      var no = rows.filter(function(x){ return !x.a; }); if(no.length) html += '<p class="ss-note">No match for '+no.map(function(x){ return '“'+esc(x.text)+'”'; }).join(', ')+'.</p>';
+      results.innerHTML = html; paint(); return;
+    }
+    var r = search(q);
+    var pl = r.places.length ? '<div class="ss-group">'+(r.named ? 'Places' : 'Good countries for this')+'</div>'+r.places.map(function(c){ return item(cUrl(c), PIN, c.name, c.region+(c.low ? ' · $'+c.low+'–$'+c.high+' a day' : '')); }).join('') : '';
+    var ac = r.acts.length ? '<div class="ss-group">Things to do'+(r.u.countries.length === 1 ? ' in '+esc(r.u.countries[0].name) : '')+'</div>'+r.acts.slice(0, shown).map(actRow).join('')+(r.acts.length > shown ? '<div class="ss-cta quiet"><button type="button" data-more="1">Show more</button></div>' : '') : '';
+    if(r.u.fixed && !new RegExp('\\b'+r.u.fixed, 'i').test(q)) html += '<p class="ss-note">Showing results for “'+esc(r.u.fixed)+'”.</p>';
+    html += r.named ? pl+ac : ac+pl;
+    if(r.journal.length) html += '<div class="ss-group">Journal</div>'+r.journal.map(function(j){ return item(PRE+'journal/'+j[2]+'.html', PAGE, j[0], j[1]); }).join('');
+    if(r.photos.length) html += '<div class="ss-group">Photos</div>'+r.photos.map(function(g){ return item(PRE+'gallery.html', CAM, g[0], g[1]); }).join('');
+    if(!html) html = '<p class="ss-note">Nothing found for “'+esc(q)+'”. Try a shorter word, like gorillas or beach.</p>';
+    html += '<div class="ss-group">Have a question?</div><button type="button" class="ss-item ss-askrow" data-ask="'+esc(q)+'">'+icon(TALK)+'<span class="ss-txt"><b>Ask Diskover</b><span>“'+esc(q)+'”</span></span></button>';
+    results.innerHTML = html; if(shown === 8) results.scrollTop = 0; paint();
+  }
+
+  /* ─────────── phone menu at the bottom, on every page ─────────── */
+  function buildBar(){
+    if(document.querySelector('.du-bar') || /\/links(\.html)?$/.test(location.pathname)) return;
+    var home = /\/(index\.html)?$/.test(location.pathname) && !PRE, nav = document.createElement('nav'); nav.className = 'du-bar'; nav.setAttribute('aria-label', 'Main');
+    var I = function(p){ return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+p+'</svg>'; };
+    nav.innerHTML = '<a href="'+PRE+'index.html"'+(home ? ' aria-current="page"' : '')+'>'+I('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>')+'Explore</a>'+
+      '<button type="button" data-b="find">'+I('<circle cx="11" cy="11" r="7"/><path d="m21 21-4.7-4.7"/>')+'Search</button>'+
+      '<button type="button" data-b="ask">'+I(TALK)+'Ask</button>'+
+      '<button type="button" data-b="trip">'+I('<path d="M4 7h16v13H4ZM9 7V4h6v3M4 12h16"/>')+'<i hidden></i>My Trip</button>';
+    document.body.appendChild(nav); document.body.classList.add('has-bar');
+    nav.addEventListener('click', function(e){ var b = e.target.closest('[data-b]'), a = e.target.closest('a'); if(b) ({find:function(){ open(); }, ask:function(){ openAsk(); }, trip:openTrip})[b.dataset.b](); else if(a && home){ e.preventDefault(); if(window.__goHome) window.__goHome(); window.scrollTo({top:0, behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}); } });
+    var count = function(){ var n = tripGet().length, i = nav.querySelector('i'); i.hidden = !n; i.textContent = n > 99 ? '99+' : n; nav.querySelector('[data-b=trip]').setAttribute('aria-label', 'My Trip, '+n+(n === 1 ? ' stop' : ' stops')); };
+    count(); document.addEventListener('du:trip', count); window.addEventListener('storage', count);
+  }
+  /* Coming from search: show the activity itself, not the top of a long page */
+  function jumpToActivity(){
+    var m = /^#do-(.+)$/.exec(location.hash); if(!m) return;
+    [].some.call(document.querySelectorAll('[data-title]'), function(el){ if(slugify(el.dataset.title) !== m[1]) return false;
+      var g = el.closest('.pc-group'); if(g) g.classList.remove('closed');
+      setTimeout(function(){ el.scrollIntoView({block:'center'}); el.classList.add('du-found'); }, 150); return true; });
+  }
+  function setup(){
+    buildBar(); jumpToActivity(); window.addEventListener('hashchange', jumpToActivity);
+    document.querySelectorAll('[data-find]').forEach(function(b){ b.addEventListener('click', function(){ open(b.dataset.find || undefined); }); });
+    document.querySelectorAll('[data-askfor]').forEach(function(b){ b.addEventListener('click', function(){ openAsk(b.dataset.askfor); }); });
+  }
+  window.DU = {load:loadSearch, search:search, wishes:wishes, understand:function(q){ return understand(q); }, find:open, trip:{get:tripGet, set:tripSet, add:tripAdd, del:tripDel, has:inTrip, key:tkey, waiting:applyWaiting}, voice:voice, toast:toast, db:function(){ return DB; }};
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup); else setup();
 
   /* ─────────── inject buttons ─────────── */
   function inject(){
@@ -177,7 +361,7 @@
       var sb=document.createElement('button');
       sb.className='search-btn'; sb.type='button'; sb.title='Search'; sb.setAttribute('aria-label','Search');
       sb.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>';
-      sb.addEventListener('click', open);
+      sb.addEventListener('click', function(){ open(); });
       var tb=document.createElement('button');
       tb.className='theme-btn'; tb.type='button';
       tb.addEventListener('click', function(){ applyTheme(currentTheme()==='light'?'dark':'light'); });

@@ -1786,6 +1786,7 @@
     </svg>
     <h1>Pick a place on the map.<br><em>We'll open the door.</em></h1>
     <p class="hero-sub">Explore an interactive map, see what's actually worth doing, and build your own itinerary.</p>
+    <div class="hero-find"><button type="button" data-find><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.7-4.7"/></svg>Where to next?</button><button type="button" class="hero-ask" data-askfor="">Plan it for me</button></div>
   </section>
 
   <section class="map-wrap">
@@ -1929,6 +1930,16 @@
 })();
   </script>
 
+  <section class="trending" id="sampleItinSec" style="display:none">
+    <div class="trending-head">
+      <div>
+        <h2>Try a ready-made itinerary</h2>
+        <p>A real day-by-day starting point. Preview it, add it to your trip, and rework it however you like.</p>
+      </div>
+    </div>
+    <div class="itin-fan" id="sampleItinGrid"></div>
+  </section>
+
   <section class="trending" id="wildlifeSec" style="display:none">
     <div class="trending-head">
       <div>
@@ -2014,15 +2025,6 @@
     <div class="trending-grid" id="journalGrid"></div>
   </section>
 
-  <section class="trending" id="sampleItinSec" style="display:none">
-    <div class="trending-head">
-      <div>
-        <h2>Try a ready-made itinerary</h2>
-        <p>A real day-by-day starting point. Preview it, add it to your trip, and rework it however you like.</p>
-      </div>
-    </div>
-    <div class="itin-fan" id="sampleItinGrid"></div>
-  </section>
 
   <div class="cmp-modal itin-modal" id="itinModal" role="dialog" aria-modal="true" aria-labelledby="itinModalTitle">
     <div class="itin-page-header">
@@ -2230,10 +2232,11 @@
     <h3 id="chatTitle">Ask Diskover</h3>
     <button class="chat-close" id="chatClose" aria-label="Close chat">✕</button>
   </div>
-  <div class="chat-sub">Pick an option below to get matched to a destination, or type your own question anytime.</div>
+  <div class="chat-sub">Tell me what you want to do and I'll add it to your trip.</div>
   <div class="chat-messages" id="chatMessages"></div>
   <form class="chat-input-row" id="chatForm">
-    <input type="text" id="chatInput" placeholder="e.g. best beaches under $80/day" autocomplete="off">
+    <input type="text" id="chatInput" placeholder="Tell me what you want to do" autocomplete="off" enterkeyhint="send">
+    <button type="button" class="du-mic" id="chatMic"></button>
     <button type="submit" aria-label="Send">→</button>
   </form>
 </div>
@@ -2708,6 +2711,7 @@ async function loadAdminPlaces(file){
       window.__homeDrawn = true;
     }
     if(full) renderSampleItineraries();
+    if(full && itinerary.some(it=>!it.desc)) renderItinerary();
     return data;
   }catch(e){}
 }
@@ -2930,6 +2934,20 @@ function loadItinerary(){
 function saveItinerary(){
   try{ localStorage.setItem(STORAGE_KEY, JSON.stringify(itinerary)); }catch(e){ /* ignore */ }
   if(window.__syncItinerary && !window.__applyingRemote){ window.__syncItinerary(itinerary); }
+  document.dispatchEvent(new CustomEvent('du:trip'));
+}
+/* Search, chat and the phone menu (assets/site.js) change the trip through these */
+window.__duTripSet = function(list){ itinerary = list; renderItinerary(); };
+window.__openTrip = function(){ if(window.__closeAsk) window.__closeAsk(); closePanel(); openDrawer(); };
+window.__openTool = function(t){ const f = {match:window.openMatch||(typeof openMatch==='function'&&openMatch), compare:typeof openCompare==='function'&&openCompare, budget:typeof openBudget==='function'&&openBudget}[t]; if(f) f(); };
+/* Stops added on a country page come without a day or description */
+function completeStops(){
+  itinerary.forEach((it, i)=>{
+    if(!it.day) it.day = i ? (()=>{ const prev = itinerary[i-1], used = itinerary.slice(0, i).filter(x=>x.day===prev.day).reduce((s,x)=>s+(DURVAL[x.dur]||.5), 0); return used + (DURVAL[it.dur]||.5) > 1.05 || prev.countryId !== it.countryId ? prev.day + 1 : prev.day; })() : 1;
+    if(it.desc) return;
+    const c = CURATED[norm(it.countryName||'')], a = c && (c.activities||[]).find(x=>x.t===it.title);
+    if(a){ it.desc = a.d||''; it.cat = it.cat||a.cat||''; it.dur = it.dur||a.dur||'half'; }
+  });
 }
 /* Which day a newly-added stop should land on: pile onto the last day while
    it still has room (using the same half/full/multi weighting the itinerary
@@ -3645,7 +3663,7 @@ document.getElementById('matchLength').addEventListener('change', renderMatch);
     [/\b(?:canadian|canadians|canada)\b/i, 'Canadian', /\bCanad(?:a|ian)/],
     [/\b(?:australian|australians|aussie|australia)\b/i, 'Australian', /\bAustralia/]
   ];
-  const ROOT_IDEAS = ['Best countries for wildlife','Beaches under $80/day','Plan 5 days in Rwanda'];
+  const ROOT_IDEAS = ['I want to see gorillas and visit a tea plantation in Rwanda','Beaches under $80/day','Plan 5 days in Rwanda'];
   function regionOf(q){ return CHAT_REGIONS.find(r=>r[0].test(q)) || null; }
   function wordCategory(q){
     const words = q.replace(/[^a-z ]+/g,' ').split(/\s+/);
@@ -3852,7 +3870,7 @@ document.getElementById('matchLength').addEventListener('change', renderMatch);
   /* ---- Decision-tree flow: guided, button-only, always resolves ---- */
   const TREE = {
     root: {
-      prompt: "Hey traveler! Where are you thinking of heading, or what kind of vibe are you looking for?",
+      prompt: "What do you want to do? Name a few things, like gorillas in Rwanda, then beaches in Zanzibar, and I'll build your trip. Or start with a vibe:",
       options: [
         {label:'Beach & Relaxation', next:'beach'},
         {label:'Mountain Trek & Adventure', next:'mountain'},
@@ -4150,7 +4168,8 @@ ${dayHtml}
   function renderChatItinerary(c, days){
     const plan = chatBuildItinerary(c, days);
     let html = `<div class="chat-profile">${chatItineraryHtml(c, days, plan)}</div>`;
-    html += `<div class="chat-suggest">
+    html += `<div class="chat-suggest chat-cta">
+      <button type="button" data-keep-itinerary="1">Add to My Trip</button>
       <button type="button" data-download-itinerary="1">Download itinerary</button>
       <a class="chat-link-btn" href="places/${slugify(c.name)}.html">Open full guide →</a>
       <button type="button" data-show-map="1">Show on map</button>
@@ -4159,6 +4178,14 @@ ${dayHtml}
     addMsg(html, 'bot');
     const msg = chatMessages.lastElementChild;
     bindProfileActions(msg, c);
+    const keepBtn = msg.querySelector('[data-keep-itinerary]');
+    if(keepBtn) keepBtn.addEventListener('click', ()=>{
+      if(keepBtn.dataset.done){ window.__openTrip(); return; }
+      const from = itinerary.reduce((m, x)=>Math.max(m, x.day||1), 0), have = new Set(itinerary.map(x=>x.countryId+'|'+x.title));
+      plan.forEach((acts, i)=>acts.forEach(a=>{ if(have.has(norm(c.name)+'|'+a.t)) return;
+        itinerary.push({countryId:norm(c.name), countryName:c.name, title:a.t, dur:a.dur||'half', cat:a.cat||'', desc:a.d||'', day:from+i+1, time:'', timeEnd:'', place:'', img:'', multiPart:a.multiPart||0, multiTotal:a.multiTotal||0}); }));
+      renderItinerary(); keepBtn.dataset.done = '1'; keepBtn.textContent = 'Open My Trip';
+    });
     const dlBtn = msg.querySelector('[data-download-itinerary]');
     if(dlBtn) dlBtn.addEventListener('click', function(){
       if(typeof downloadItineraryFiles!=='function'){ downloadItinerary(c, days, plan); return; }
@@ -4172,12 +4199,89 @@ ${dayHtml}
     });
     chatMessages.scrollTop = chatMessages.scrollHeight;
   }
-  function ask(text){
+  /* ---- Talking about the trip itself: "I want to do this, this and this", "remove the surfing",
+     "what's in my trip", "download it". The matching lives in assets/site.js, shared with the search. ---- */
+  const WISH_RE = /\b(?:i|we)(?:'d| would|'m going to| am going to| will)? ?(?:want|wanna|like|love|need|hope|plan|wish)\b|\b(?:i'd|we'd) (?:like|love)\b|\badd\b|\bput\b.*\b(?:trip|itinerary|day)\b|\binclude\b|\bon day \d/;
+  function tripButtons(extra){ return `<div class="chat-suggest chat-cta">${extra||''}<button type="button" data-bound="1" data-tripgo="open">Open My Trip</button><button type="button" data-bound="1" data-tripgo="download">Download it</button></div>`; }
+  function wireTrip(msg, listNow){
+    msg.querySelectorAll('[data-tripgo]').forEach(b=>b.addEventListener('click', ()=>{
+      if(b.dataset.tripgo==='open') window.__openTrip();
+      else if(b.dataset.tripgo==='download'){ if(itinerary.length){ completeStops(); downloadItineraryFiles(itinerary, 'Your Trip', b); } else addMsg('Your trip is empty. Tell me something you want to do.', 'bot'); }
+    }));
+  }
+  function ownTitle(t){ t = t.replace(/^(?:please |and |then |also |i'?d |i'?m |i |we'?d |we |want to |wanna |would |like to |love to |need to |going to |add )+/i,'').trim() || t; return t[0].toUpperCase()+t.slice(1); }
+  function wishHtml(r, added){
+    const row = (w, i)=> w.a
+      ? `<div class="wish" data-w="${i}"><span class="wish-t"><b>${escH(w.a.t)}</b><small>${escH(w.a.c.name)}${w.a.price?' · '+escH(w.a.price):''}</small></span>${w.more.length?`<button type="button" data-bound="1" data-swap="${i}">Change</button>`:''}<button type="button" data-bound="1" data-drop="${i}" aria-label="Remove ${escH(w.a.t)}">✕</button></div>`
+      : `<div class="wish none" data-w="${i}"><span class="wish-t"><b>${escH(ownTitle(w.text))}</b><small>Not in my guides yet</small></span><button type="button" data-bound="1" data-own="${i}">Add anyway</button></div>`;
+    const n = r.list.filter(w=>w.a).length;
+    return `<p>${n ? (added ? `Done. I added ${added===1?'this':'these '+added} to your trip:` : 'These are already in your trip:') : "I couldn't match that to my guides."}</p><div class="wishes">${r.list.map(row).join('')}</div>`+(n?tripButtons():'');
+  }
+  function showWishes(r){
+    const T = window.DU.trip, added = T.add(r.list.filter(w=>w.a).map(w=>({a:w.a, day:w.day})));
+    addMsg(wishHtml(r, added), 'bot');
+    const msg = chatMessages.lastElementChild; wireTrip(msg);
+    const key = a=>norm(a.c.name)+'|'+a.t;
+    msg.querySelector('.wishes').addEventListener('click', e=>{
+      const b = e.target.closest('button'); if(!b) return;
+      const i = +(b.dataset.swap||b.dataset.drop||b.dataset.own), w = r.list[i], el = b.closest('.wish');
+      if(b.dataset.drop!==undefined){ T.del([key(w.a)]); el.classList.add('gone'); el.innerHTML = `<span class="wish-t"><small>Removed: ${escH(w.a.t)}</small></span>`; return; }
+      if(b.dataset.own!==undefined){
+        const title = ownTitle(w.text), day = w.day || Math.max(1, ...itinerary.map(x=>x.day||1));
+        itinerary.push({countryId:'custom-'+Date.now(), countryName:w.where?w.where.name:'Your own stop', title, place:'', dur:'half', day, time:'', timeEnd:''}); renderItinerary();
+        el.innerHTML = `<span class="wish-t"><b>${escH(title)}</b><small>Added as your own stop, day ${day}</small></span>`; return;
+      }
+      if(b.dataset.swap!==undefined){                                       // the next best match takes its place, on the same day
+        const list = T.get(), at = list.findIndex(x=>T.key(x)===key(w.a)), next = w.more.shift(); w.more.push(w.a);
+        const day = at>-1 ? list[at].day : 0; T.del([key(w.a)]); w.a = next; T.add([{a:next, day}]);
+        el.querySelector('b').textContent = next.t; el.querySelector('small').textContent = next.c.name+(next.price?' · '+next.price:'');
+        el.querySelector('[data-drop]').setAttribute('aria-label', 'Remove '+next.t);
+      }
+    });
+  }
+  function tripTalk(raw, q){
+    if(!window.DU) return false;
+    const mine = /\b(?:my|the|this) (?:trip|itinerary|plan|list)\b|\bit\b/.test(q);
+    if(/\b(?:download|save|export|pdf)\b/.test(q) && (mine || /^(?:download|save)/.test(q))){
+      if(!itinerary.length) sayIdeas('Your trip is empty. Tell me what you want to do first, like:', ['I want to see gorillas and visit a tea plantation in Rwanda']);
+      else { addMsg(`Your trip has ${itinerary.length} stop${itinerary.length===1?'':'s'}.${tripButtons()}`, 'bot'); wireTrip(chatMessages.lastElementChild); }
+      return true;
+    }
+    if(/\b(?:what(?:'s| is)|show|open|see|view)\b.*\bmy (?:trip|itinerary|plan|list)\b/.test(q) || /^my (?:trip|itinerary)\W*$/.test(q)){
+      if(!itinerary.length){ sayIdeas('Nothing yet. Tell me what you want to do, like:', ['I want to see gorillas and visit a tea plantation in Rwanda']); return true; }
+      const days = {}; itinerary.forEach(it=>(days[it.day||1] = days[it.day||1]||[]).push(it));
+      addMsg(`<p>Your trip so far:</p>${Object.keys(days).map(Number).sort((a,b)=>a-b).map(d=>`<p><b>Day ${d}</b><br>${days[d].map(it=>escH(it.title)).join('<br>')}</p>`).join('')}${tripButtons()}`, 'bot'); wireTrip(chatMessages.lastElementChild); return true;
+    }
+    if(/\b(?:remove|delete|take out|drop)\b/.test(q) && itinerary.length){
+      const words = window.DU.db() ? window.DU.understand(q.replace(/\b(?:remove|delete|take out|drop|trip|itinerary|from|my|the)\b/g,' ')) : null;
+      if(!words){ window.DU.load().then(()=>tripTalk(raw, q)); return true; }
+      const hit = itinerary.map(it=>{ const u = window.DU.understand(it.title+' '+it.countryName), t = u.words; return {it, n:words.words.filter(w=>t.includes(w)).length + (words.words.length ? 0 : words.countries.some(c=>c.name===it.countryName) ? 1 : 0)}; }).filter(x=>x.n && x.n>=Math.max(1, words.words.length*.6));
+      if(!hit.length){ addMsg(`I can't find that in your trip.${tripButtons()}`, 'bot'); wireTrip(chatMessages.lastElementChild); return true; }
+      if(hit.length>1 && words.words.length===0){ addMsg(`That would remove ${hit.length} stops, so please do it in My Trip.${tripButtons()}`, 'bot'); wireTrip(chatMessages.lastElementChild); return true; }
+      const best = hit.sort((a,b)=>b.n-a.n)[0].it; window.DU.trip.del([window.DU.trip.key(best)]);
+      addMsg(`Removed: <b>${escH(best.title)}</b>.${itinerary.length?tripButtons():''}`, 'bot'); wireTrip(chatMessages.lastElementChild); return true;
+    }
+    /* Questions stay questions: "do I need a visa", "which is better" */
+    const isQuestion = /\?|^(?:what|which|when|where|why|how|who|is|are|do|does|can|should|compare)\b|\b(?:visa|cost|price|budget|under \$|weather|safe|season|better|versus|vs|flights?|hotels?)\b/.test(q) && !/\badd\b/.test(q);
+    const plan = detectItineraryIntent(q) && !/\badd\b|\bon day \d/.test(q);
+    const many = /,|\band\b|\bthen\b|&/.test(q);
+    if(isQuestion || !(WISH_RE.test(q) || (many && !detectCountries(q).some(c=>norm(c.name).includes(' and '))))) return false;
+    if(!window.DU.db()){
+      const wait = document.createElement('div'); wait.className = 'chat-msg bot'; wait.textContent = 'One moment…'; chatMessages.appendChild(wait);
+      window.DU.load().then(()=>{ wait.remove(); if(!tripTalk(raw, q)) ask(raw, true); }, ()=>{ wait.textContent = 'That did not load. Check your connection and try again.'; }); return true;
+    }
+    const r = window.DU.wishes(raw), good = r.list.filter(w=>w.a);
+    if(plan && good.length < 2) return false;                                // "plan 5 days in Rwanda" keeps its own answer
+    if(!r.list.length || (!good.length && !/\badd\b/.test(q))) return false;   // "I want to go to Japan" stays a country answer
+    if(!WISH_RE.test(q) && (good.length < 2 || (!r.countries.length && good.length < 3))) return false;   // "beaches and food" is a taste, not a list
+    showWishes(r); return true;
+  }
+  function ask(text, again){
     if(!text || !text.trim()) return;
     const raw = text.trim();
-    addMsg(escH(raw), 'user');
+    if(!again) addMsg(escH(raw), 'user');
     chatInput.value = '';
-    const q = raw.toLowerCase();
+    const q = raw.toLowerCase().replace(/’/g,"'");
     if(/^(?:hi|hey|hello|hola|bonjour|muraho|good (?:morning|afternoon|evening))\b[\s!.,]*(?:there|diskover)?[\s!.]*$/.test(q)){
       sayIdeas("Hey! Tell me a country, a budget or a vibe, and I'll find you something. For example:", ROOT_IDEAS); return;
     }
@@ -4185,9 +4289,10 @@ ${dayHtml}
       sayIdeas("Anytime! Want to keep going?", ROOT_IDEAS); return;
     }
     if(/^(?:help|what can you do|how does this work)\b/.test(q)){
-      sayIdeas("I answer from the Diskover Us guides: visas, seasons, budgets, things to do and day-by-day plans for 195 countries. I can't book anything or check live prices.", ROOT_IDEAS); return;
+      sayIdeas("Tell me what you want to do and I'll add it to your trip. I also answer from the Diskover Us guides: visas, seasons, budgets and day-by-day plans for 195 countries. I can't book anything or check live prices.", ROOT_IDEAS); return;
     }
     if(/\b(?:start over|reset|never mind)\b/.test(q)){ renderNode('root'); return; }
+    if(tripTalk(raw, q)) return;
     const found = detectCountries(q);
     if(found.length>1 && !detectItineraryIntent(q)){ sayCompare(found[0], found[1]); return; }
     const mentioned = found[0];
@@ -4261,7 +4366,7 @@ ${dayHtml}
     });
   }
   function openChat(){
-    chatPanel.classList.add('show');
+    chatPanel.classList.add('show'); document.documentElement.classList.add('du-chatting');
     maybeRestoreHistory();
     if(!treeStarted){
       treeStarted = true;
@@ -4275,10 +4380,13 @@ ${dayHtml}
     }
     chatInput.focus();
   }
-  function closeChat(){ chatPanel.classList.remove('show'); }
+  function closeChat(){ chatPanel.classList.remove('show'); document.documentElement.classList.remove('du-chatting'); }
+  window.__closeAsk = closeChat;
+  window.__openAsk = text=>{ if(!chatPanel.classList.contains('show')) openChat(); if(text) ask(text); };
   chatFab.addEventListener('click', ()=> chatPanel.classList.contains('show') ? closeChat() : openChat());
   document.getElementById('chatClose').addEventListener('click', closeChat);
   chatForm.addEventListener('submit', e=>{ e.preventDefault(); ask(chatInput.value); });
+  document.addEventListener('DOMContentLoaded', ()=>{ if(window.DU) window.DU.voice(document.getElementById('chatMic'), t=>{ chatInput.value = t; }, t=>ask(t)); else document.getElementById('chatMic').hidden = true; });
 })();
 
 /* Move an item earlier/later within its own day group (dir: -1 or 1). */
@@ -4298,7 +4406,9 @@ function shiftItinDay(idx, delta){
   it.day = Math.max(1, (it.day||1)+delta);
   renderItinerary();
 }
+let editingStop = '';   // the one stop whose times and day are open for changes
 function renderItinerary(){
+  completeStops();
   saveItinerary();
   document.getElementById('itineraryCount').textContent = itinerary.length;
   const dlBtn=document.getElementById('drawerDl'); if(dlBtn) dlBtn.disabled = itinerary.length===0;
@@ -4308,12 +4418,13 @@ function renderItinerary(){
   const aaBtn = document.getElementById('drawerAutoArrange');
   if(aaBtn){
     const dayWeights = {};
-    itinerary.forEach(it=>{ const d=it.day||1; dayWeights[d]=(dayWeights[d]||0)+(DURVAL[it.dur]||.5); });
+    itinerary.forEach(it=>{ const d=it.day||1; dayWeights[d]=(dayWeights[d]||0)+Math.min(1, DURVAL[it.dur]||.5); });
     const overpacked = Object.values(dayWeights).some(w=>w>1.05);
     aaBtn.style.display = overpacked ? '' : 'none';
   }
   if(itinerary.length===0){
-    body.innerHTML = `<div class="drawer-empty">Nothing charted yet.<br>Search or tap a country on the map and add a few things you'd actually want to do.</div>`;
+    body.innerHTML = `<div class="drawer-empty">Your trip is empty.<br>Search for something you want to do, or just tell me and I'll add it.<div class="drawer-start"><button type="button" data-start="find">Search</button><button type="button" data-start="ask">Tell Diskover</button></div></div>`;
+    body.querySelectorAll('[data-start]').forEach(b=>b.addEventListener('click', ()=>{ closeDrawer(); b.dataset.start==='find' ? window.DU.find() : window.__openAsk(''); }));
     return;
   }
   const byDay = {};
@@ -4325,13 +4436,15 @@ function renderItinerary(){
       ${byDay[d].map(idx=>{
         const it = itinerary[idx];
         const safeTitle = escH(it.title);
-        return `<div class="drawer-item" data-idx="${idx}">
+        const open = editingStop === it.countryId+'|'+it.title;
+        return `<div class="drawer-item${open?' edit':''}" data-idx="${idx}">
           <div class="drawer-item-main">
             <div>
               <span class="drawer-item-title">${safeTitle}</span>
               ${(it.multiTotal>1)?`<span class="itin-tl-part">Day ${it.multiPart} of ${it.multiTotal}</span>`:''}
               <span class="drawer-item-country">${escH(it.countryName)}</span>
             </div>
+            <button class="drawer-edit" aria-expanded="${open}" aria-label="Edit ${safeTitle}">${open?'Done':'Edit'}</button>
             <button class="drawer-remove" aria-label="Remove ${safeTitle}">✕</button>
           </div>
           <input type="text" class="drawer-item-place" value="${escH(it.place)}" placeholder="Add a specific place or note (optional)" aria-label="Place or note for ${safeTitle}" maxlength="120">
@@ -4371,6 +4484,7 @@ function renderItinerary(){
     row.querySelectorAll('.drawer-day-btn').forEach(btn=>{
       btn.addEventListener('click', ()=> shiftItinDay(idx, +btn.dataset.day));
     });
+    row.querySelector('.drawer-edit').addEventListener('click', ()=>{ const k = itinerary[idx].countryId+'|'+itinerary[idx].title; editingStop = editingStop===k ? '' : k; renderItinerary(); const b = body.querySelector(`[data-idx="${idx}"] .drawer-edit`); if(b) b.focus({preventScroll:true}); });
     const rm = row.querySelector('.drawer-remove');
     if(rm) rm.addEventListener('click', ()=>{
       itinerary.splice(idx,1);
@@ -5588,10 +5702,20 @@ window.__newsP.then(items=>{
 /* The floating buttons step aside while the footer is on screen */
 if('IntersectionObserver' in window) new IntersectionObserver(es=>document.body.classList.toggle('at-footer', es[0].isIntersecting),{rootMargin:'0px 0px -140px 0px'}).observe(document.querySelector('.site-foot'));
 
+/* ---- Links from other pages: index.html#trip, #ask=…, #tool=… ---- */
+function openFromLink(){
+  const m = /^#(trip|ask|tool)(?:=(.*))?$/.exec(location.hash); if(!m) return;
+  try{ history.replaceState(null, '', location.pathname+location.search); }catch(e){}
+  let v = ''; try{ v = decodeURIComponent(m[2]||''); }catch(e){}
+  if(m[1]==='trip') window.__openTrip(); else if(m[1]==='ask') window.__openAsk(v.slice(0, 300)); else window.__openTool(v);
+}
+window.addEventListener('hashchange', openFromLink);
+document.addEventListener('DOMContentLoaded', ()=>{ if(!/^#ask/.test(location.hash)) openFromLink(); else if(window.__placesReady) window.__placesReady.then(openFromLink); else setTimeout(openFromLink, 600); });
+
 /* ---- Cookie / storage notice ---- */
 if(!localStorage.getItem('du_cookie_ok')){
   const cb=document.createElement('div');
-  cb.style.cssText='position:fixed;left:16px;right:16px;bottom:16px;z-index:80;background:rgba(20,20,20,0.94);border:1px solid rgba(237,225,204,0.18);border-radius:14px;padding:14px 16px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:12.5px;color:rgba(237,225,204,0.75);max-width:560px;margin:0 auto;box-shadow:0 12px 30px rgba(0,0,0,.5);';
+  cb.className='du-cookie-note'; cb.style.cssText='position:fixed;left:16px;right:16px;bottom:16px;z-index:80;background:rgba(20,20,20,0.94);border:1px solid rgba(237,225,204,0.18);border-radius:14px;padding:14px 16px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:12.5px;color:rgba(237,225,204,0.75);max-width:560px;margin:0 auto;box-shadow:0 12px 30px rgba(0,0,0,.5);';
   cb.innerHTML='<span style="flex:1;min-width:200px;line-height:1.5">We use essential cookies &amp; local storage to keep you signed in and save your itinerary. <a href="privacy.html" style="color:#c9a876">Privacy Policy</a></span><button id="duCookieOk" style="background:#c9a876;color:#141414;border:none;border-radius:999px;padding:8px 18px;font-weight:600;font-size:12px;cursor:pointer">OK</button>';
   document.body.appendChild(cb); document.documentElement.classList.add('du-cookie');
   document.getElementById('duCookieOk').addEventListener('click',()=>{ localStorage.setItem('du_cookie_ok','1'); cb.remove(); document.documentElement.classList.remove('du-cookie'); });
@@ -5981,7 +6105,7 @@ function downloadItineraryFiles(items, title, btn){
   }).catch(err=>{ console.error('Diskover Us: trip files failed', err); showPosterToast('Could not make the files. Please try again.'); })
     .finally(()=>{ if(btn){ btn.disabled = false; btn.innerHTML = label; } });
 }
-document.getElementById('drawerDl').addEventListener('click', function(){ downloadItineraryFiles(itinerary, 'Your Trip', this); });
+document.getElementById('drawerDl').addEventListener('click', function(){ completeStops(); downloadItineraryFiles(itinerary, 'Your Trip', this); });
 
 
 
@@ -6308,9 +6432,9 @@ onAuthStateChanged(auth, async user=>{
       if(cloud){
         const key = x=>x.countryId+'|'+x.title, have = new Set(cloud.map(key));
         const extra = mine ? [] : local.filter(x=>x && !have.has(key(x)));
-        const all = cloud.concat(extra);
+        const w = window.DU ? window.DU.trip.waiting(cloud.concat(extra)) : {list:cloud.concat(extra)}, all = w.list;
         window.__applyItinerary(all);
-        if(extra.length) await window.__syncItinerary(all);
+        if(extra.length || w.changed) await window.__syncItinerary(all);
       } else if(local.length){
         window.__syncItinerary(local);
       }

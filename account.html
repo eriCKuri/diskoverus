@@ -228,6 +228,7 @@ async function loadItin(user){
           localStorage.setItem('du_itin_owner',user.uid);
           localStorage.setItem('diskoverus_itinerary_v1',JSON.stringify(itin));
         }
+        if(window.DU){ const w=window.DU.trip.waiting(itin); itin=w.list; if(w.changed){ localStorage.setItem('diskoverus_itinerary_v1',JSON.stringify(itin)); await setDoc(doc(db,'itineraries',user.uid),{itinerary:itin},{merge:true}); } }
         return;
       }
     }
