@@ -1833,7 +1833,7 @@
         },
         {
           "q": "How much do Thailand's national parks cost to enter?",
-          "a": "Foreigners pay noticeably more than Thai citizens at national parks: typically 150-500 baht (about $4-14) for foreign adults, roughly 5-10 times what Thai nationals pay at the same gate. On top of that, a new 300-baht (about $9) tourist entry fee began rolling out for air arrivals from February 2026, covering basic travel insurance and tourism infrastructure. Land and sea arrivals are exempt for now."
+          "a": "Foreigners pay noticeably more than Thai citizens at national parks: typically 150-500 baht (about $4-14) for foreign adults, roughly 5-10 times what Thai nationals pay at the same gate. Separately, Thailand's Cabinet approved a 450-baht (about $13) tourist entry fee on 15 December 2026, but it isn't being collected yet and has no start date."
         },
         {
           "q": "How many days do you need in Thailand?",
@@ -1849,7 +1849,7 @@
         },
         {
           "q": "Is Thailand expensive?",
-          "a": "Thailand remains one of the better-value destinations in Asia: street food, local transport and budget guesthouses are cheap, and even mid-range resorts cost a fraction of comparable properties in Europe or the Caribbean. The new 300-baht entry fee and national park charges are small relative to the overall cost of a trip."
+          "a": "Thailand remains one of the better-value destinations in Asia: street food, local transport and budget guesthouses are cheap, and even mid-range resorts cost a fraction of comparable properties in Europe or the Caribbean. National park charges are small relative to the overall cost of a trip."
         }
       ]
     },
@@ -5268,7 +5268,7 @@
         },
         {
           "q": "How much does gorilla trekking cost?",
-          "a": "A gorilla trekking permit is $1,500 per person as of 2026, booked directly through the Rwanda Development Board or a tour operator. That fee funds the conservation work that's brought mountain gorilla numbers back from the edge, and it's non-negotiable, every visitor pays the same price."
+          "a": "A gorilla trekking permit is $1,500 per person for most international visitors as of 2026, booked through the Rwanda Development Board or a tour operator. Until 31 December 2026 there's a lower rate: $200 for Rwandans and East African citizens, and $500 for other Africans and eligible foreign residents. The fee helps fund the conservation work that's brought mountain gorilla numbers back from the edge."
         },
         {
           "q": "How many days do you need in Rwanda?",
@@ -7901,7 +7901,7 @@
       "uniqueness": "Istanbul is the only major city on Earth that sits on two continents, split by the Bosphorus strait between Europe and Asia. Cappadocia's landscape was shaped by volcanic ash eroding into cone-shaped 'fairy chimneys,' some carved into homes, churches, and entire underground cities more than a thousand years ago.",
       "snapshot": {
         "budget": "$",
-        "visa": "E-visa online, around $50 for most nationalities",
+        "visa": "Visa-free up to 90 days in any 180 for US, UK, Canadian and most EU passport holders; some other nationalities need an e-visa",
         "currency": "Turkish lira (TRY)",
         "languages": "Turkish",
         "tripLength": "10-14 days",
@@ -8129,7 +8129,7 @@
         },
         {
           "q": "Do I need a visa for Turkey?",
-          "a": "Most nationalities can apply for an e-visa online before arrival, typically around $50 and valid for 90 days. Some passport holders qualify for visa-free entry. Check the requirement for your specific nationality before booking."
+          "a": "US, UK, Canadian and most EU passport holders can visit visa-free for up to 90 days in any 180-day period. Some other nationalities need an e-visa, so check the Turkish Ministry of Foreign Affairs list for your passport before booking."
         },
         {
           "q": "How many days do you need in Turkey?",
@@ -9737,7 +9737,7 @@
       ],
       "snapshot": {
         "budget": "$$",
-        "visa": "A temporary exemption from South Korea's K-ETA travel authorization has been extended through December 31, 2026 for eligible nationals from 67 countries and territories, including most Western passport holders, who can currently enter without applying.",
+        "visa": "Visa-free travelers from 22 countries and territories, including the US, UK, Canada, and Australia, don't need a K-ETA travel authorization through 31 December 2027.",
         "currency": "South Korean won (KRW)",
         "languages": "Korean",
         "tripLength": "7-10 days",
@@ -9777,7 +9777,7 @@
       "faq": [
         {
           "q": "Do I need a K-ETA to visit South Korea?",
-          "a": "Nationals from 67 exempt countries and territories, including the US, UK, most of the EU, Canada, and Australia, currently benefit from a temporary K-ETA exemption extended through the end of 2026. Confirm your nationality's status before booking, since this is a temporary measure that could change."
+          "a": "Visitors from 22 countries and territories, including the US, UK, Canada, and Australia, don't need a K-ETA through 31 December 2027. It's a temporary measure, so confirm your nationality is on the list before booking."
         },
         {
           "q": "How many days should I split between Seoul and the rest of the country?",
@@ -15857,7 +15857,7 @@
       ],
       "snapshot": {
         "budget": "$",
-        "visa": "Visa-free entry for up to 30 days for citizens of 34 countries under an extended exemption through the end of 2026, including most of Europe; US and Canadian citizens remain visa-free under separate long-standing arrangements.",
+        "visa": "Visa-free for up to 30 days for citizens of 34 countries, including most of Europe and Australia, but only until the end of 2026: no extension found as of 23 December 2026. US and Canadian citizens are covered by separate visa-free arrangements.",
         "currency": "Mongolian tögrög (MNT)",
         "languages": "Mongolian (Khalkha)",
         "tripLength": "10-14 days",
@@ -15897,7 +15897,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Mongolia?",
-          "a": "Citizens of 34 countries, including most of Europe, currently enjoy a visa-free 30-day exemption extended through the end of 2026; US and Canadian citizens remain visa-free under separate arrangements. Check your specific nationality's current status before booking, since some nations are transitioning to e-visa requirements."
+          "a": "It's about to change. The 30-day visa-free entry for 34 countries, including most of Europe and Australia, runs out at the end of 2026, and I found no extension as of 23 December 2026. US and Canadian citizens are covered by separate visa-free arrangements. Check with a Mongolian embassy before booking a 2027 trip."
         },
         {
           "q": "Is a guide necessary to travel Mongolia's countryside?",
@@ -18917,7 +18917,7 @@
       ],
       "snapshot": {
         "budget": "$$",
-        "visa": "Visa-free entry for up to 90 days for US, UK, EU, Canadian, and Australian passport holders.",
+        "visa": "Visa needed since 1 April 2025 for US, UK, Canadian, Australian and most EU passport holders, online before you fly or on arrival. The fee is N$1,600, roughly $90-100.",
         "currency": "Namibian dollar (NAD), pegged to and interchangeable with the South African rand",
         "languages": "English (official); Afrikaans and Indigenous languages widely spoken",
         "tripLength": "10-14 days",
@@ -18957,7 +18957,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Namibia?",
-          "a": "Most Western passport holders, including US, UK, EU, Canadian, and Australian citizens, can enter visa-free for up to 90 days for tourism."
+          "a": "Yes, for most Western passports. Since 1 April 2025, US, UK, Canadian, Australian and most EU citizens need a visa, which you can get online before you fly or on arrival. The fee is N$1,600 (roughly $90-100) per adult. Check the current list and fee with a Namibian embassy before you book."
         },
         {
           "q": "Is self-driving Namibia realistic for visitors?",
@@ -19193,7 +19193,7 @@
       ],
       "snapshot": {
         "budget": "$$",
-        "visa": "E-visa or visa on arrival available for most nationalities including US, UK, EU, Canadian, and Australian passport holders, with a KAZA Univisa option covering both Zambia and Zimbabwe on one application.",
+        "visa": "Visa-free for tourists from the US, UK, EU, Canada, Australia and many other countries. The KAZA Univisa covers Zambia and Zimbabwe if your passport does need a visa.",
         "currency": "Zambian kwacha (ZMW)",
         "languages": "English (official); Bemba, Nyanja, and other local languages widely spoken",
         "tripLength": "7-10 days",
@@ -19233,7 +19233,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Zambia?",
-          "a": "Most nationalities, including US, UK, EU, Canadian, and Australian citizens, can get an e-visa or visa on arrival, and the KAZA Univisa lets you cover both Zambia and Zimbabwe with a single application if visiting both sides of Victoria Falls."
+          "a": "Tourists from the US, UK, EU, Canada, Australia and many other countries can enter visa-free. How long you're first stamped in for can vary, so check with the Zambian Department of Immigration. Zimbabwe has its own visa rules, which matters if you want to see both sides of Victoria Falls."
         },
         {
           "q": "Zambia or Zimbabwe side of Victoria Falls, which is better?",
@@ -24331,7 +24331,7 @@
       ],
       "snapshot": {
         "budget": "$",
-        "visa": "Visa-free entry for up to 90 days for UK, EU, and most Latin American passport holders; US citizens require a visa obtainable online or on arrival for a fee.",
+        "visa": "Visa-free entry for up to 90 days for US, UK, EU, and most Latin American passport holders. The US visa requirement ended on 1 December 2025.",
         "currency": "Bolivian boliviano (BOB)",
         "languages": "Spanish (official); Quechua, Aymara, and dozens of other Indigenous languages also official",
         "tripLength": "10-14 days",
@@ -24371,7 +24371,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Bolivia?",
-          "a": "UK, EU, and most Latin American passport holders can enter visa-free for up to 90 days. US citizens need a visa, obtainable online in advance or on arrival for a fee. Check current requirements for your specific nationality before booking."
+          "a": "US, UK, EU, and most Latin American passport holders can enter visa-free for up to 90 days. US citizens used to need a visa, but that ended on 1 December 2025. Check current requirements for your specific nationality before booking."
         },
         {
           "q": "Do I need to worry about altitude sickness in Bolivia?",
@@ -28411,7 +28411,7 @@
       ],
       "snapshot": {
         "budget": "$",
-        "visa": "Visa-free entry for up to 90 days for UK, EU, Canadian, and most Latin American passport holders; US citizens require a visa obtainable online in advance.",
+        "visa": "Visa-free entry for up to 90 days for US, UK, EU, Canadian, Australian, and most Latin American passport holders. The US, Canadian and Australian waiver runs until 13 August 2027.",
         "currency": "Paraguayan guaraní (PYG)",
         "languages": "Spanish and Guaraní (both official)",
         "tripLength": "7-9 days",
@@ -28451,7 +28451,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Paraguay?",
-          "a": "UK, EU, Canadian, and most Latin American passport holders can enter visa-free for up to 90 days. US citizens need a visa, obtainable online in advance. Check current requirements for your specific nationality before booking."
+          "a": "US, UK, EU, Canadian, Australian, and most Latin American passport holders can enter visa-free for up to 90 days as tourists. The waiver for US, Canadian and Australian citizens currently runs until 13 August 2027. Check current requirements for your specific nationality before booking."
         },
         {
           "q": "Is Guaraní really an official language alongside Spanish?",
@@ -30982,7 +30982,7 @@
       ],
       "snapshot": {
         "budget": "$",
-        "visa": "Visa-free entry for up to 60 days for US, UK, EU, Canadian, and Australian passport holders, one of the most open visa policies in Central Asia.",
+        "visa": "Visa-free entry for up to 30 days in any 60-day period for US, UK, EU, Canadian, and Australian passport holders. It used to be 60 days.",
         "currency": "Kyrgyzstani som (KGS)",
         "languages": "Kyrgyz and Russian (both official)",
         "tripLength": "9-11 days",
@@ -31022,7 +31022,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Kyrgyzstan?",
-          "a": "US, UK, EU, Canadian, and Australian passport holders can enter visa-free for up to 60 days, one of the most open visa policies in Central Asia."
+          "a": "US, UK, EU, Canadian, and Australian passport holders can enter visa-free for up to 30 days in any 60-day period. The limit was cut from 60 days at the start of 2026, so older guides may be wrong."
         },
         {
           "q": "Is staying in a yurt a genuine experience or staged for tourists?",
@@ -35086,7 +35086,7 @@
           "high": 70
         },
         "practical": {
-          "driving": "left",
+          "driving": "right",
           "voltage": "230V / 50Hz (Type D/G plug)",
           "timezone": "UTC+0",
           "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
@@ -35572,7 +35572,7 @@
       ],
       "snapshot": {
         "budget": "$$",
-        "visa": "Visa on arrival or e-visa available for US, UK, EU, Canadian, and Australian passport holders, typically allowing stays up to 30 days.",
+        "visa": "Visa-free for up to 30 days for 29 countries, including the US, UK, Canada, and many in the EU, but you need to register online (ETA) at least 48 hours before you leave and pay a 650-metical fee. Others, including Australians, need a visa.",
         "currency": "Mozambican metical (MZN)",
         "languages": "Portuguese (official); Indigenous languages including Makhuwa widely spoken",
         "tripLength": "9-11 days",
@@ -35612,7 +35612,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Mozambique?",
-          "a": "US, UK, EU, Canadian, and Australian passport holders can get a visa on arrival or e-visa, typically allowing stays up to 30 days."
+          "a": "Citizens of 29 countries, including the US, UK, Canada, and many in the EU, can visit for up to 30 days without a visa. You still need to register online for an ETA at least 48 hours before departure and pay a 650-metical fee (about $10). Others, including Australians, need a visa."
         },
         {
           "q": "Bazaruto or Quirimbas, which archipelago should I prioritize?",
@@ -36613,7 +36613,7 @@
       ],
       "snapshot": {
         "budget": "$$",
-        "visa": "Visa-free entry for up to 30 days per visit (90 days per year) for US and Canadian citizens; e-visa available online in advance for UK, EU, and Australian passport holders.",
+        "visa": "Visa-free entry for tourism for up to 30 days per visit (90 days per year) for 98 countries, including the US, UK, Canada, Australia, and all of the EU.",
         "currency": "Angolan kwanza (AOA)",
         "languages": "Portuguese (official); Indigenous languages including Umbundu widely spoken",
         "tripLength": "9-11 days",
@@ -36653,7 +36653,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Angola?",
-          "a": "US and Canadian citizens can enter visa-free for up to 30 days per visit (90 days per year); UK, EU, and Australian passport holders can apply for an e-visa online in advance."
+          "a": "Tourists from 98 countries, including the US, UK, Canada, Australia, and all of the EU, can enter visa-free for up to 30 days per visit and 90 days per year. Other trips, like work, need a visa."
         },
         {
           "q": "Is Angola safe to visit?",
@@ -43498,7 +43498,7 @@
       ],
       "snapshot": {
         "budget": "$",
-        "visa": "E-visa required for US, UK, Canadian, and Australian passport holders, typically allowing stays up to 20-30 days; nationals of 38 European countries currently enjoy visa-free entry through 2026.",
+        "visa": "Visa-free for up to 30 days for citizens of 38 European countries, including the UK, through 31 December 2027. US, Canadian, and Australian passport holders need an e-visa.",
         "currency": "Belarusian ruble (BYN)",
         "languages": "Belarusian and Russian (both official)",
         "tripLength": "6-8 days",
@@ -43538,7 +43538,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Belarus?",
-          "a": "US, UK, Canadian, and Australian passport holders need an e-visa, typically allowing stays up to 20-30 days; nationals of 38 European countries currently enjoy visa-free entry through 2026."
+          "a": "Citizens of 38 European countries, including the UK, can visit visa-free for up to 30 days, through 31 December 2027. US, Canadian, and Australian passport holders need an e-visa. Check your government's travel advice first."
         },
         {
           "q": "Is Belarus safe for tourists?",

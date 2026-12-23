@@ -122,8 +122,15 @@ onAuthStateChanged(auth, async u=>{
     try{
       const snap = await getDoc(doc(db,'itineraries',user.uid));
       if(snap.exists() && Array.isArray(snap.data().itinerary)){
+        /* add a trip built as a guest to the saved one, once */
+        const mine = localStorage.getItem('du_itin_owner')===user.uid, local = itin;
         itin = snap.data().itinerary;
-        try{ localStorage.setItem(KEY, JSON.stringify(itin)); }catch(e){}
+        if(!mine){
+          const key = x=>x.countryId+'|'+x.title, seen = new Set(itin.map(key));
+          const extra = local.filter(x=>x && !seen.has(key(x)));
+          if(extra.length){ itin = itin.concat(extra); await save(); }
+        }
+        try{ localStorage.setItem(KEY, JSON.stringify(itin)); localStorage.setItem('du_itin_owner', user.uid); }catch(e){}
       }
     }catch(e){}
   }
