@@ -5131,7 +5131,7 @@ function itinCardHtml(c, days, row, key, plan){
       <h3>${c.name} Highlights</h3>
       <p class="itin-card-desc">${shortHighlight}</p>
       <div class="itin-card-stats">
-        <div class="itin-card-stat">${ITIN_ICON_CALENDAR}<span class="itin-card-stat-label">Best time</span><span class="itin-card-stat-val">${bestTime||'Ask us'}</span></div>
+        <div class="itin-card-stat">${ITIN_ICON_CALENDAR}<span class="itin-card-stat-label">Best time</span><span class="itin-card-stat-val">${bestTime.split(/,| for /)[0]||'Ask us'}</span></div>
         <div class="itin-card-stat">${ITIN_ICON_CLOCK}<span class="itin-card-stat-label">Length</span><span class="itin-card-stat-val">${days} days</span></div>
         <div class="itin-card-stat">${ITIN_ICON_TAG}<span class="itin-card-stat-label">Est. cost</span><span class="itin-card-stat-val">${price||'Ask us'}</span></div>
       </div>

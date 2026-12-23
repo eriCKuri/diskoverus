@@ -428,6 +428,10 @@
           if(a.closest('.user-chip, .avatar-menu') || a.matches('.nav-avatar, [data-authnav]')) return;
           var c = document.createElement('a'); c.href = a.getAttribute('href'); c.textContent = a.textContent.trim(); if(a.getAttribute('aria-current')) c.setAttribute('aria-current', a.getAttribute('aria-current'));
           c.addEventListener('click', function(e){ shut(); if(a.getAttribute('href')[0] === '#'){ e.preventDefault(); e.stopPropagation(); a.click(); } }); box.appendChild(c); });
+        var h = document.createElement('p'); h.className = 'du-menu-head'; h.textContent = 'Trip tools'; box.appendChild(h);
+        [['match','Find my trip match'],['compare','Compare countries'],['budget','Budget calculator']].forEach(function(x){
+          var b = document.createElement('button'); b.type = 'button'; b.textContent = x[1];
+          b.addEventListener('click', function(){ shut(); if(window.__openTool) window.__openTool(x[0]); else location.href = PRE+'index.html#tool='+x[0]; }); box.appendChild(b); });
         var t = document.createElement('button'); t.type = 'button'; t.className = 'du-menu-theme';
         t.addEventListener('click', function(){ applyTheme(currentTheme() === 'light' ? 'dark' : 'light'); shut(true); }); box.appendChild(t);
         document.body.appendChild(box);

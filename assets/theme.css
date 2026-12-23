@@ -668,7 +668,7 @@ html[data-theme="light"] .itin-card-pin svg{color:#ede1cc;}
 /* ── Glass controls on phones ─────────────────────────────────────────────
    Glass is only for controls that float over content (menu, buttons, search).
    Things to read stay on solid surfaces; the main action stays solid gold. */
-:root{--lg-bg:rgba(24,21,17,.56); --lg-filter:blur(22px) saturate(180%) brightness(.72); --lg-line:rgba(255,246,228,.2); --lg-top:rgba(255,250,238,.38); --lg-ink:#f6f1e7; --lg-on:#e3c593; --lg-lens:rgba(255,244,222,.15); --lg-shadow:0 10px 30px rgba(0,0,0,.38), 0 2px 6px rgba(0,0,0,.22); --bar-space:calc(94px + env(safe-area-inset-bottom, 0px));}
+:root{--lg-bg:rgba(24,21,17,.56); --lg-filter:blur(22px) saturate(180%) brightness(.72); --lg-line:rgba(255,246,228,.2); --lg-top:rgba(255,250,238,.38); --lg-ink:#f6f1e7; --lg-on:#e3c593; --lg-lens:rgba(255,244,222,.15); --lg-shadow:0 10px 30px rgba(0,0,0,.38), 0 2px 6px rgba(0,0,0,.22); --bar-space:calc(78px + env(safe-area-inset-bottom, 0px));}
 html[data-theme="light"]{--lg-bg:rgba(255,255,255,.8); --lg-filter:blur(22px) saturate(180%) brightness(1.12); --lg-line:rgba(60,45,20,.16); --lg-top:rgba(255,255,255,.95); --lg-ink:#17181a; --lg-on:#74521b; --lg-lens:rgba(138,101,41,.15); --lg-shadow:0 10px 30px rgba(60,45,20,.18), 0 2px 6px rgba(60,45,20,.1);}
 html[data-theme="light"] .home-hero:not(.photo-gone){--lg-bg:rgba(24,21,17,.56); --lg-filter:blur(22px) saturate(180%) brightness(.72); --lg-line:rgba(255,246,228,.2); --lg-top:rgba(255,250,238,.38); --lg-ink:#f6f1e7; --lg-on:#e3c593; --lg-shadow:0 10px 30px rgba(0,0,0,.38);}
 @supports not ((backdrop-filter:blur(2px)) or (-webkit-backdrop-filter:blur(2px))){ :root{--lg-bg:rgba(22,20,17,.96);} html[data-theme="light"]{--lg-bg:rgba(255,255,255,.97);} }
@@ -699,13 +699,10 @@ html[data-theme="light"] .home-hero:not(.photo-gone){--lg-bg:rgba(24,21,17,.56);
   .du-bar.mini span{height:0; opacity:0;} .du-bar.mini svg{width:25px; height:25px;}
   .du-bar.mini > .keep{color:var(--lg-on) !important;}
   .du-bar.mini .du-count:not([hidden]){display:block; flex:none; min-height:0; font-style:normal; position:absolute; z-index:2; top:-5px; right:-5px; min-width:20px; height:20px; box-sizing:border-box; padding:0 5px; border-radius:10px; background:#c9a876; color:#141414; font:700 11.5px/20px Inter,sans-serif; text-align:center;}
-  html.du-mini body::after{opacity:0;} body.has-bar::after{transition:opacity .3s;}
   html.du-trip .du-bar{z-index:23;}
   html.du-finding .du-bar{visibility:hidden;}
   body.has-bar{padding-bottom:var(--bar-space);}
   /* what scrolls under the menu melts away softly instead of poking out around it */
-  html.du-chatting body::after, html.du-finding body::after, html.du-trip body::after{display:none !important;}
-  body.has-bar::after{content:""; position:fixed; left:0; right:0; bottom:0; height:var(--bar-space); z-index:17; pointer-events:none; -webkit-backdrop-filter:blur(7px); backdrop-filter:blur(7px); -webkit-mask-image:linear-gradient(transparent, #000 55%); mask-image:linear-gradient(transparent, #000 55%);}
   .du-toast{bottom:var(--bar-space);} .du-cookie-note{bottom:var(--bar-space) !important;}
 
   /* header: logo, account, menu, all on one line */
@@ -838,3 +835,37 @@ html .explore-btn:active{transform:translate(-50%,-50%) scale(.95);}
   .home-hero .hero .sparkle, .home-hero:not(.photo-gone) .hero .hero-sub{display:none;}
   .home-hero > .hero{padding-top:0;} .home-hero .hero h1{font-size:34px; margin-bottom:10px;}
 }
+
+/* ── Phone sizes, set from real iPhone screenshots (390 px wide) ──────────
+   Order of attention: title, search, globe, menu. The menu is the quietest. */
+@media (max-width:760px){
+  html .du-bar{width:min(312px, calc(100% - 40px)); left:max(20px, calc(50% - 156px)); bottom:calc(8px + env(safe-area-inset-bottom, 0px)); padding:4px; border-radius:29px;}
+  html .du-bar > a, html .du-bar > button{min-height:48px; gap:3px; font-size:10.5px;}
+  html .du-bar svg{width:20px; height:20px;} html .du-bar span{height:11px;}
+  html .du-bar .du-lens{top:4px; bottom:4px; left:4px; width:calc((100% - 8px)/4); min-height:0; border-radius:24px;}
+  html .du-bar i{top:3px; left:calc(50% + 4px); min-width:16px; height:16px; padding:0 4px; font-size:10px; line-height:16px;}
+  html .du-bar.mini{width:50px; left:16px; border-radius:25px;}
+  html .du-bar.mini > a, html .du-bar.mini > button{min-height:40px; gap:0;} html .du-bar.mini span{height:0;} html .du-bar.mini svg{width:22px; height:22px;}
+
+  .map-stage{--g:118px;}
+  html[data-theme] .explore-btn{font-size:11.5px; letter-spacing:.08em;}
+  html .mini-globe{box-shadow:0 0 22px 2px rgba(236,205,150,.5), 0 0 60px 12px rgba(201,168,118,.32);}
+
+  /* the cover runs on behind the browser's own bar instead of stopping above it */
+  .home-hero:not(.photo-gone){min-height:100vh; min-height:100lvh;}
+  .home-hero:not(.photo-gone) > .map-wrap{padding-bottom:calc(var(--bar-space) + 100lvh - 100svh);}
+  .home-hero:not(.photo-gone) .map-stage{margin-bottom:-12px;}
+  .home-hero .hero .hero-sub{font-size:14.5px; max-width:330px;}
+
+  /* rows of cards start in line with their heading, nothing faded at the left */
+  .trending{margin-top:52px;} .trending .trending-head{margin-bottom:16px;} .trending .trending-head p{font-size:14px; line-height:1.45;}
+  html .itin-fan{-webkit-mask-image:none; mask-image:none; margin:0 -20px; padding:4px 20px 12px; scroll-padding-left:20px; gap:14px; align-items:stretch;} html .itin-card{margin-right:0; scroll-snap-align:start;}
+  html .itin-card-stats{grid-template-columns:1.25fr .75fr 1.2fr; gap:10px;}
+  html .itin-card-stat-val{white-space:normal; font-size:12px;}
+
+  .du-menu .du-menu-head{margin:6px 0 0; padding:12px 16px 4px; box-shadow:0 -1px 0 var(--lg-line); font:600 12.5px Inter,sans-serif; color:var(--lg-on);}
+  .du-menu a, .du-menu button{min-height:44px; font-size:15.5px;}
+  .du-menu{max-height:calc(100svh - 90px); overflow-y:auto; overscroll-behavior:contain;}
+}
+@media (max-width:374px){ .map-stage{--g:108px;} html[data-theme] .explore-btn{font-size:10.5px;} }
+@media (max-width:760px){ html .itin-card{display:flex; flex-direction:column;} html .itin-card-body{flex:1; display:flex; flex-direction:column;} html .itin-card-body > :last-child{margin-top:auto;} }
