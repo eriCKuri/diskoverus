@@ -1849,7 +1849,7 @@
   const LAY = {
     phone:{c:[50,55,37], p:[[82,45,46,5],[17,46,44,-6],[80,67,47,-4],[18,66,45,5],[79,15,50,4],[20,13,48,-5],[80,88,48,3],[19,87,46,-4]], t:[5,1,-1,0,4,0,2,6,2,-1,3,7]},
     tablet:{c:[50,54,33], p:[[83,42,32,5],[17,43,31,-5],[82,64,33,-4],[17,65,32,4],[80,13,34,-3],[20,14,33,5],[80,87,33,4],[18,88,32,-5]], t:[5,1,-1,0,4,0,2,6,2,-1,3,7]},
-    wide:{c:[50,57,25], p:[[76,47,18,4],[25,49,18,-5],[91,24,17,-4],[9,22,17,5],[90,66,17,5],[9,70,16,-4],[75,17,14,3],[25,17,14,-3],[74,83,16,-4],[26,85,16,4]], t:[3,7,1,-1,0,6,2,4,8,0,-1,1,9,5]}
+    wide:{c:[50,57,25], p:[[76,47,18,4],[25,49,18,-5],[91,24,17,-4],[9,22,17,5],[90,66,17,5],[9,70,16,-4],[80,17,13,3],[20,17,13,-3],[74,83,16,-4],[26,85,16,4]], t:[3,7,1,-1,0,6,2,4,8,0,-1,1,9,5]}
   };
   const ease = x => { x = Math.max(0, Math.min(1, x)); return x*x*x*(x*(6*x - 15) + 10); };
   let anims = [], on = false, paused = false, timer = null, first = 0, W = 0;
@@ -1868,11 +1868,12 @@
     const cam = el('hb-cam'), k = 100/L.c[2], cw = W/k, ch = H/k, cx = L.c[0]/100*W - cw/2, cy = L.c[1]/100*H - ch/2;
     const edge = Math.max(5, W*0.007), pins = [];
     anims = [];
+    const side = el('hb-side'); cam.append(side);
     pick.forEach((x, i)=>{
       const [ax, ay, aw, turn] = L.p[i], w = aw/100*W*(x.r < 1.2 ? 0.8 : 1), h = w/x.r, top = ay/100*H - h/2;
       const card = el('hb-print', {left:px(ax/100*W - w/2), top:px(top), width:px(w), padding:px(edge), paddingBottom:0, transform:`rotate(${turn}deg)`});
       ims[i].style.height = px(h); card.append(ims[i]);
-      const name = document.createElement('span'); name.textContent = x.place; card.append(name); cam.append(card);
+      const name = document.createElement('span'); name.textContent = x.place; card.append(name); side.append(card);
       const a = turn*Math.PI/180, up = h/2 + edge*1.6 - 4;            // the pin sits in the top edge of the turned print
       pins.push([ax/100*W + Math.sin(a)*up*0.9, ay/100*H - Math.cos(a)*up*0.9 + 2]);
       anims.push(card.animate([
@@ -1884,7 +1885,11 @@
     const frame = el('hb-print hb-main', {left:px(cx - edge), top:px(cy - edge), width:px(cw + edge*2), height:px(ch + edge*2 + Math.max(16, edge*2.4))});
     const label = document.createElement('span'); label.textContent = 'Where next?'; frame.append(label); cam.append(frame);
     const big = ims[ims.length - 1]; big.className = 'hb-big';
-    Object.assign(big.style, {left:px(cx), top:px(cy), width:W+'px', height:H+'px', transform:`scale(${1/k})`}); cam.append(big);
+    Object.assign(big.style, {left:px(cx), top:px(cy), width:W+'px', height:H+'px', transform:`scale(${1/k})`});
+    // a grey copy lies on top of the colour photo: it appears as the camera pulls back and melts away on the way in
+    const grey = big.cloneNode(); grey.classList.add('hb-grey'); cam.append(big, grey);
+    anims.push(grey.animate([{opacity:0}, {opacity:0, offset:.03}, {opacity:1, offset:.15}, {opacity:1, offset:.845}, {opacity:0, offset:.965}, {opacity:0}], {duration:ALL, fill:'both'}));
+    anims.push(side.animate([{opacity:1}, {opacity:1, offset:.85}, {opacity:0, offset:.94}, {opacity:0}], {duration:ALL, fill:'both'}));
     const mainPin = [cx + cw/2, cy - edge*0.4], at = i => i < 0 ? mainPin : pins[i];
     const lines = L.t.slice(1).map((b, i)=>{ const p = at(L.t[i]), q = at(b), sag = Math.hypot(q[0]-p[0], q[1]-p[1])*0.07;
       return `<path pathLength="1" d="M${p[0].toFixed(1)} ${p[1].toFixed(1)}Q${((p[0]+q[0])/2).toFixed(1)} ${((p[1]+q[1])/2 + sag).toFixed(1)} ${q[0].toFixed(1)} ${q[1].toFixed(1)}"/>`; }).join('');
@@ -5458,11 +5463,11 @@ function naturalEarth1Raw(lambda, phi){
     phi*(1.007226 + phi2*(0.015085 + phi4*(-0.044475 + 0.028874*phi2 - 0.005916*phi4)))
   ];
 }
-const RING_PX_RADIUS = 66; // must match .explore-btn ring radius (48px button + 18px ::before inset)
+const ringRadius = () => (document.getElementById('miniGlobe').offsetWidth || 170)/2 - 2; // the map opens from the resting globe's own size
 let SMALL_SCALE = 62;
 function recomputeSmallScale(){
   const rect = svg.node().getBoundingClientRect();
-  if(rect.width > 0){ SMALL_SCALE = RING_PX_RADIUS / (rect.width / width); }
+  if(rect.width > 0){ SMALL_SCALE = ringRadius() / (rect.width / width); }
 }
 const graticuleObj = d3.geoGraticule()();
 const sphereObj = {type:'Sphere'};
@@ -5548,12 +5553,12 @@ function drawMiniGlobe(){
       ring.forEach(([lo,la],i)=>{ const c = Math.cos(la*rad); a[i*3] = c*Math.sin(lo*rad); a[i*3+1] = Math.sin(la*rad); a[i*3+2] = c*Math.cos(lo*rad); });
       globePts.push(a);
     }));
-    const d = Math.min(2, window.devicePixelRatio||1); cv.width = cv.height = 136*d;
+    const d = Math.min(2, window.devicePixelRatio||1); cv.width = cv.height = 170*d;
   }
   const x = cv.getContext('2d'), k = cv.width/136, R = 66, rad = Math.PI/180;
   const sl = Math.sin(idleLambda*rad), cl = Math.cos(idleLambda*rad), sp = Math.sin(IDLE_PHI*rad), cp = Math.cos(IDLE_PHI*rad);
   x.setTransform(k,0,0,k,cv.width/2,cv.height/2); x.clearRect(-68,-68,136,136);
-  x.beginPath(); x.arc(0,0,R,0,7); x.fillStyle = 'rgba(10,10,10,.22)'; x.fill(); x.strokeStyle = 'rgba(201,168,118,.14)'; x.lineWidth = 1; x.stroke();
+  x.beginPath(); x.arc(0,0,R,0,7); x.strokeStyle = 'rgba(237,215,175,.85)'; x.lineWidth = 1; x.stroke();
   x.beginPath();
   for(const a of globePts){
     let seen = false; const n = a.length/3, q = [];
@@ -5565,7 +5570,7 @@ function drawMiniGlobe(){
     if(!seen) continue;
     x.moveTo(q[0],q[1]); for(let i=2;i<q.length;i+=2) x.lineTo(q[i],q[i+1]);
   }
-  x.fillStyle = 'rgba(20,20,20,.4)'; x.fill(); x.strokeStyle = 'rgba(237,225,204,.16)'; x.lineWidth = .6; x.stroke();
+  x.fillStyle = 'rgba(201,168,118,.5)'; x.fill(); x.strokeStyle = 'rgba(255,238,205,.6)'; x.lineWidth = .6; x.stroke();
 }
 function miniGlobe(on){
   document.getElementById('miniGlobe').classList.toggle('off', !on);
