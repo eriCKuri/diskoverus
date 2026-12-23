@@ -1,3 +1,3 @@
 """Rebuilds everything that is made from the content files. Run from the repo root:  python3 build_site.py"""
-import build_light, build_news, build_posts, build_images
-build_light.main(); build_news.main(); build_posts.main(); build_images.main()
+import build_light, build_news, build_posts, build_images, build_security
+build_light.main(); build_news.main(); build_posts.main(); build_images.main(); build_security.main()

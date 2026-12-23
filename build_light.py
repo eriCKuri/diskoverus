@@ -46,8 +46,12 @@ def main():
             im.thumbnail((w, w * 2), Image.LANCZOS)
             im.save(out, 'WEBP', quality={400: 56, 640: 58, 960: 64, 1600: 72}[w], method=6)
             new += 1
-    light = {'cover': cover_order(g), 'countries': [{k: c[k] for k in keep if c.get(k)} for c in d['countries']]}
+    light = {'countries': [{k: c[k] for k in keep if c.get(k)} for c in d['countries']]}
     json.dump(light, open('content/home.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    page = open('index.html', encoding='utf-8').read()
+    photos = json.dumps(cover_order(g), ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
+    new_page = re.sub(r'(id="coverPhotos">).*?(</script>)', lambda m: m[1] + photos + m[2], page, count=1, flags=re.S)
+    if new_page != page: open('index.html', 'w', encoding='utf-8').write(new_page)
     print('home.json %d KB, %d new small photos' % (os.path.getsize('content/home.json') // 1024, new))
 
 

@@ -1,0 +1,12 @@
+# Working files that visitors have no reason to open
+/bake_place_content.py /404.html 404!
+/build_footer.py /404.html 404!
+/build_images.py /404.html 404!
+/build_light.py /404.html 404!
+/build_news.py /404.html 404!
+/build_posts.py /404.html 404!
+/build_security.py /404.html 404!
+/build_site.py /404.html 404!
+/README.md /404.html 404!
+/READ-ME-FIRST.txt /404.html 404!
+/config.yml /404.html 404!

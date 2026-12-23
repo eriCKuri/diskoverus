@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; media-src 'self' https:; connect-src 'self' data: blob: https://*.googleapis.com https://www.gstatic.com https://apis.google.com https://api.cloudinary.com https://opensheet.elk.sh; frame-src 'self' https://diskover-us.firebaseapp.com https://apis.google.com https://www.youtube.com https://www.youtube-nocookie.com https://www.google.com; form-action 'self'; base-uri 'self'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Diskover Us | Interactive Travel Map, Country Guides &amp; Trip Planner</title>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://diskoverus.com/#org", "name": "Diskover Us", "url": "https://diskoverus.com/", "logo": "https://diskoverus.com/assets/logo.png", "email": "contact@diskoverus.com", "sameAs": ["https://www.instagram.com/diskover_us/", "https://x.com/diskover_us", "https://www.youtube.com/@Diskover-Us", "https://www.facebook.com/profile.php?id=61579535657840"]}, {"@type": "WebSite", "name": "Diskover Us", "url": "https://diskoverus.com/", "publisher": {"@id": "https://diskoverus.com/#org"}}]}</script>
@@ -23,7 +24,6 @@
      html2canvas/jsPDF libraries and the poster's country-map image, so
      clicking "Download" doesn't pay a fresh DNS/TLS handshake cost. -->
 <link rel="preconnect" href="https://images.unsplash.com">
-<link rel="dns-prefetch" href="https://borderly.dev">
 <link href="assets/fonts.css" rel="stylesheet">
 <script src="assets/config.js"></script>
 <link rel="preload" as="image" href="assets/hero-phone.webp" media="(max-width:500px)" fetchpriority="high">
@@ -1412,7 +1412,7 @@
     --paper:#000000 !important;
     --paper-dim:#1d1d1d !important;
     --line:rgba(242,234,217,0.14) !important;
-    --text-dim:rgba(242,234,217,0.86) !important; --text-meta:rgba(242,234,217,0.6) !important;
+    --text-dim:rgba(242,234,217,0.86) !important; --text-meta:rgba(242,234,217,0.54) !important;
     --surface-ink-rgb:242,234,217 !important;
     --surface-paper-rgb:0,0,0 !important;
     background:#000000 !important;
@@ -1448,7 +1448,7 @@
     --paper:#f6f1e7 !important;
     --paper-dim:#eae3d3 !important;
     --line:rgba(20,20,20,0.14) !important;
-    --text-dim:rgba(20,20,20,0.84) !important; --text-meta:rgba(20,20,20,0.64) !important;
+    --text-dim:rgba(20,20,20,0.84) !important; --text-meta:rgba(20,20,20,0.58) !important;
     --surface-ink-rgb:16,27,36 !important;
     --surface-paper-rgb:246,241,231 !important;
     background:#f6f1e7 !important;
@@ -1826,6 +1826,108 @@
 
   </div>
 
+<script type="application/json" id="coverPhotos">[{"src":"/assets/uploads/mwyd2ij8-ibr9p-img-20261126-104448-917-01-17.jpg","place":"Lake Ruhondo","r":1.778},{"src":"/assets/uploads/msepsjmk-jg9ch-img-2210.jpg","place":"Hiking Gahinga","r":1.0},{"src":"/assets/uploads/mserasld-o8s7x-kuri-6.jpg","place":"Bigogwe","r":1.0},{"src":"/assets/uploads/mwyd2z8q-077yf-img-20261125-112724-533-01-17.jpg","place":"Lake Ruhondo","r":1.778},{"src":"/assets/uploads/msepsfef-n0oas-img-2207.jpg","place":"Hiking Gahinga","r":1.0},{"src":"/assets/uploads/mseraekn-5je9n-kuri-1.jpg","place":"Bigogwe","r":1.0},{"src":"/assets/uploads/mwyd2rlu-7e7yq-img-20261126-104401-914-01-17.jpg","place":"Lake Ruhondo","r":1.778},{"src":"/assets/uploads/msepsa57-8zzre-img-1954.jpg","place":"Hiking Gahinga","r":1.0},{"src":"/assets/uploads/mseraoka-rx1pw-kuri-22.jpg","place":"Bigogwe","r":1.0},{"src":"/assets/uploads/mwyd2txj-opzw9-img-20261125-113525-545-01-17.jpg","place":"Lake Ruhondo","r":1.778},{"src":"/assets/uploads/mseprkgr-w4aby-img-2212.jpg","place":"Hiking Gahinga","r":1.0},{"src":"/assets/uploads/mseralcp-v30y2-kuri-10.jpg","place":"Bigogwe","r":1.0},{"src":"/assets/uploads/mwyd2wty-ni1wd-liv-20261126-105320-946-01-17.jpg","place":"Lake Ruhondo","r":1.778},{"src":"/assets/uploads/mseprhis-2khf7-img-2224.jpg","place":"Hiking Gahinga","r":1.0},{"src":"/assets/uploads/mseraa5k-yispd-kuri-4.jpg","place":"Bigogwe","r":1.333},{"src":"/assets/uploads/mwyd2n72-nzqap-liv-20261126-105159-940-01-17.jpg","place":"Lake Ruhondo","r":1.778},{"src":"/assets/uploads/mseprqm8-f5o0j-img-2220.jpg","place":"Hiking Gahinga","r":1.0},{"src":"/assets/uploads/mserahnf-ybn08-kuri-16.jpg","place":"Bigogwe","r":1.0},{"src":"/assets/uploads/mwyd2pk2-bem96-img-20261126-103519-900-01-17.jpg","place":"Lake Ruhondo","r":1.778},{"src":"/assets/uploads/msepsmb3-cour8-img-2225.jpg","place":"Hiking Gahinga","r":1.0},{"src":"/assets/uploads/mwyd2kx3-jq2jk-img-20261126-104431-916-01-17.jpg","place":"Lake Ruhondo","r":1.778},{"src":"/assets/uploads/mseprxas-afzgr-img-2211.jpg","place":"Hiking Gahinga","r":1.0},{"src":"/assets/uploads/mseprn7t-pzn1d-img-2217.jpg","place":"Hiking Gahinga","r":1.0}]</script>
+  <script>
+/* ---- Moving cover: the camera pulls back from the main photo and shows it is one print
+   on a table of my gallery photos, tied together with string. It drifts, then moves back
+   into the main photo. It starts one second after someone lands, or as soon as its photos are in on a
+   slow connection, and stays still for people who ask for less motion or are saving data.
+   The photo list below is written by build_light.py. ---- */
+(()=>{
+  const box = document.getElementById('heroSlides'), hero = document.getElementById('homeHero');
+  const saver = navigator.connection && navigator.connection.saveData, photos = JSON.parse(document.getElementById('coverPhotos').textContent);
+  if(!box || !box.animate || photos.length < 12 || saver || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const cap = document.createElement('div'); cap.className = 'hero-cap';
+  cap.innerHTML = '<button type="button" id="heroPause" aria-label="Pause the moving cover">❚❚</button><a href="gallery.html">From my gallery →</a>';
+  hero.appendChild(cap);
+  const btn = cap.querySelector('button');
+  const OUT = 3600, IN = 3400, ALL = 19000, HOLD = 7000;
+  /* c = where the main photo lies [x, y, width]; p = the other prints [x, y, width, turn], in % of the cover;
+     t = the order the string follows (-1 is the main photo) */
+  const LAY = {
+    phone:{c:[50,55,37], p:[[82,45,46,5],[17,46,44,-6],[80,67,47,-4],[18,66,45,5],[79,15,50,4],[20,13,48,-5],[80,88,48,3],[19,87,46,-4]], t:[5,1,-1,0,4,0,2,6,2,-1,3,7]},
+    tablet:{c:[50,54,33], p:[[83,42,32,5],[17,43,31,-5],[82,64,33,-4],[17,65,32,4],[80,13,34,-3],[20,14,33,5],[80,87,33,4],[18,88,32,-5]], t:[5,1,-1,0,4,0,2,6,2,-1,3,7]},
+    wide:{c:[50,57,25], p:[[76,47,18,4],[25,49,18,-5],[91,24,17,-4],[9,22,17,5],[90,66,17,5],[9,70,16,-4],[75,17,14,3],[25,17,14,-3],[74,83,16,-4],[26,85,16,4]], t:[3,7,1,-1,0,6,2,4,8,0,-1,1,9,5]}
+  };
+  const ease = x => { x = Math.max(0, Math.min(1, x)); return x*x*x*(x*(6*x - 15) + 10); };
+  let anims = [], on = false, paused = false, timer = null, first = 0, W = 0;
+  const next = ms => { clearTimeout(timer); if(!paused) timer = setTimeout(show, ms); };
+  const load = src => new Promise(ok=>{ const im = new Image(); im.alt = ''; im.onload = ()=>ok(im); im.onerror = ()=>ok(null); im.src = src; });
+  const el = (cls, style) => { const d = document.createElement('div'); d.className = cls; Object.assign(d.style, style); return d; };
+  const px = n => n.toFixed(1) + 'px';
+  async function show(){
+    if(document.hidden || hero.classList.contains('photo-gone') || window.scrollY > innerHeight*0.7){ next(2500); return; }
+    W = hero.clientWidth; const H = hero.clientHeight, L = LAY[W < 600 ? 'phone' : W/H < 1.1 ? 'tablet' : 'wide'];
+    const pick = L.p.map((_, i)=>photos[(first + i) % photos.length]);
+    const main = document.getElementById('heroBg');
+    const ims = await Promise.all(pick.map((x, i)=>load(duImg(x.src, W*L.p[i][2]/100))).concat(load(main.currentSrc || main.src)));
+    if(ims.some(x=>!x) || paused || hero.clientWidth !== W){ next(4000); return; }
+    first = (first + L.p.length) % photos.length;
+    const cam = el('hb-cam'), k = 100/L.c[2], cw = W/k, ch = H/k, cx = L.c[0]/100*W - cw/2, cy = L.c[1]/100*H - ch/2;
+    const edge = Math.max(5, W*0.007), pins = [];
+    anims = [];
+    pick.forEach((x, i)=>{
+      const [ax, ay, aw, turn] = L.p[i], w = aw/100*W*(x.r < 1.2 ? 0.8 : 1), h = w/x.r, top = ay/100*H - h/2;
+      const card = el('hb-print', {left:px(ax/100*W - w/2), top:px(top), width:px(w), padding:px(edge), paddingBottom:0, transform:`rotate(${turn}deg)`});
+      ims[i].style.height = px(h); card.append(ims[i]);
+      const name = document.createElement('span'); name.textContent = x.place; card.append(name); cam.append(card);
+      const a = turn*Math.PI/180, up = h/2 + edge*1.6 - 4;            // the pin sits in the top edge of the turned print
+      pins.push([ax/100*W + Math.sin(a)*up*0.9, ay/100*H - Math.cos(a)*up*0.9 + 2]);
+      anims.push(card.animate([
+        {opacity:0, transform:`translateY(${px(-H*0.05)}) rotate(${turn*2.6}deg) scale(1.3)`},
+        {opacity:1, offset:0.55}, {opacity:1, transform:`rotate(${turn}deg)`}
+      ], {duration:1100, delay:700 + i*210, easing:'cubic-bezier(.2,.8,.25,1)', fill:'both'}));
+    });
+    // the main photo: laid out full size and scaled down, so it is sharp when it fills the screen
+    const frame = el('hb-print hb-main', {left:px(cx - edge), top:px(cy - edge), width:px(cw + edge*2), height:px(ch + edge*2 + Math.max(16, edge*2.4))});
+    const label = document.createElement('span'); label.textContent = 'Where next?'; frame.append(label); cam.append(frame);
+    const big = ims[ims.length - 1]; big.className = 'hb-big';
+    Object.assign(big.style, {left:px(cx), top:px(cy), width:W+'px', height:H+'px', transform:`scale(${1/k})`}); cam.append(big);
+    const mainPin = [cx + cw/2, cy - edge*0.4], at = i => i < 0 ? mainPin : pins[i];
+    const lines = L.t.slice(1).map((b, i)=>{ const p = at(L.t[i]), q = at(b), sag = Math.hypot(q[0]-p[0], q[1]-p[1])*0.07;
+      return `<path pathLength="1" d="M${p[0].toFixed(1)} ${p[1].toFixed(1)}Q${((p[0]+q[0])/2).toFixed(1)} ${((p[1]+q[1])/2 + sag).toFixed(1)} ${q[0].toFixed(1)} ${q[1].toFixed(1)}"/>`; }).join('');
+    const dots = pins.concat([mainPin]).map(p=>`<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="${Math.max(3.4, W*0.0035).toFixed(1)}"/>`).join('');
+    cam.insertAdjacentHTML('beforeend', `<svg class="hb-string" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">${lines}${dots}</svg>`);
+    const svg = cam.lastChild;
+    svg.querySelectorAll('path').forEach((p, i)=>anims.push(p.animate([{strokeDashoffset:1}, {strokeDashoffset:0}], {duration:650, delay:2300 + i*230, easing:'ease-in-out', fill:'both'})));
+    svg.querySelectorAll('circle').forEach((c, i)=>anims.push(c.animate([{opacity:0}, {opacity:1}], {duration:200, delay:(i < pins.length ? 1500 + i*210 : 1200), fill:'both'})));
+    anims.push(svg.animate([{opacity:1}, {opacity:0}], {duration:700, delay:ALL - IN + 700, fill:'forwards'}));
+    // zooming around this one point takes the camera exactly from the whole table to the main photo
+    cam.style.transformOrigin = px(k*cx/(k - 1)) + ' ' + px(k*cy/(k - 1));
+    const lnK = Math.log(k), N = 110, frames = [];
+    for(let i = 0; i <= N; i++){
+      const t = i/N*ALL, inn = ease((t - (ALL - IN))/(IN - 450)), z = lnK*Math.max(1 - ease((t - 120)/OUT), inn) + 0.09*(t/ALL)*(1 - inn);
+      frames.push({transform:`scale(${Math.exp(Math.min(z, lnK)).toFixed(5)})`});
+    }
+    const move = cam.animate(frames, {duration:ALL, fill:'both'}); anims.push(move);
+    const board = el('hero-board'), light = el('hb-light');
+    board.append(cam, light);
+    anims.push(light.animate([{opacity:0}, {opacity:0, offset:0.05}, {opacity:.75, offset:0.085}, {opacity:.45, offset:0.095}, {opacity:1, offset:0.13}, {opacity:1, offset:0.86}, {opacity:0, offset:0.985}, {opacity:0}], {duration:ALL, fill:'both'}));
+    anims.push(board.animate([{opacity:0}, {opacity:1, offset:0.018}, {opacity:1, offset:0.982}, {opacity:0}], {duration:ALL, fill:'both'}));
+    anims.push(document.getElementById('heroOverlay').animate([{opacity:1}, {opacity:1, offset:.04}, {opacity:.45, offset:.17}, {opacity:.45, offset:.84}, {opacity:1, offset:.96}, {opacity:1}], {duration:ALL}));
+    box.replaceChildren(board); on = true;
+    setTimeout(()=>{ if(on) cap.classList.add('show'); }, 1500);
+    move.onfinish = ()=>{ clear(); next(HOLD); };
+  }
+  function clear(){ on = false; anims.forEach(a=>a.cancel()); anims = []; cap.classList.remove('show'); box.replaceChildren(); }
+  window.__heroShow = ()=>anims;                       // used by the tests
+  btn.addEventListener('click', ()=>{
+    paused = !paused; btn.textContent = paused ? '►' : '❚❚';
+    btn.setAttribute('aria-label', paused ? 'Play the moving cover' : 'Pause the moving cover');
+    anims.forEach(a=>{ if(a.playState !== 'finished') paused ? a.pause() : a.play(); });
+    if(paused) clearTimeout(timer); else if(!on) next(2000);
+  });
+  window.addEventListener('resize', ()=>{ if(on && hero.clientWidth !== W){ clear(); next(3000); } });
+  // start fetching the first prints right away, but let the main picture go first
+  const top = document.getElementById('heroBg');
+  const ready = ()=>{ const L = LAY[hero.clientWidth < 600 ? 'phone' : hero.clientWidth/hero.clientHeight < 1.1 ? 'tablet' : 'wide'];
+    L.p.forEach((q, i)=>{ const im = new Image(); im.fetchPriority = 'low'; im.src = duImg(photos[i % photos.length].src, hero.clientWidth*q[2]/100); });
+    next(Math.max(0, 600 - performance.now())); };
+  if(top.complete && top.naturalWidth) ready(); else { top.addEventListener('load', ready, {once:true}); }
+  window.__heroStop = ()=>{ clearTimeout(timer); clear(); cap.remove(); paused = true; };   // a cover video from the admin replaces this
+})();
+  </script>
+
   <section class="trending" id="wildlifeSec" style="display:none">
     <div class="trending-head">
       <div>
@@ -1962,6 +2064,15 @@
       </div>
     </div>
   </div>
+
+  <dialog class="dl-ask" id="tripSave" aria-labelledby="tripSaveT">
+    <button type="button" class="dl-close" id="tripClose" aria-label="Close">✕</button>
+    <h2 id="tripSaveT" tabindex="-1" autofocus>Your trip is ready</h2>
+    <img class="trip-shot" id="tripShot" alt="First page of your trip" src="data:,">
+    <button type="button" class="dl-main" id="tripPdf">Save PDF</button>
+    <button type="button" class="dl-second" id="tripJpg">Save as image</button>
+    <p class="dl-note" id="tripHint"></p>
+  </dialog>
 
   <dialog class="dl-ask" id="dlAsk" aria-labelledby="dlTitle">
     <button type="button" class="dl-close" id="dlClose" aria-label="Close">✕</button>
@@ -2599,7 +2710,7 @@ async function loadAdminPlaces(file){
 /* The small file draws the homepage. The full one (every activity in 195 countries)
    follows once the page is up, or as soon as someone touches anything. */
 const loadFullPlaces = (()=>{ let p; return ()=> p || (p = loadAdminPlaces('places')); })();
-window.__homeP = loadAdminPlaces('home');
+loadAdminPlaces('home');
 ['pointerdown','keydown'].forEach(ev=>window.addEventListener(ev, loadFullPlaces, {once:true, passive:true, capture:true}));
 window.addEventListener('load', ()=>setTimeout(loadFullPlaces, 2500));
 loadSheetContent();
@@ -5029,8 +5140,8 @@ function downloadReadyTrip(entry, btn){
   plan.forEach((dayActs, i)=>dayActs.forEach(a=>{
     items.push({title:a.t, countryName:c.name, place:'', cat:a.cat||'', desc:a.d||'', dur:a.dur||'half', day:i+1, time:'', timeEnd:'', img:a.img||'', multiPart:a.multiPart||0, multiTotal:a.multiTotal||0});
   }));
-  if(cost){ items.costText = cost.text; items.costNote = 'Per person, no flights. ' + (cost.checked ? 'Checked '+niceDay(cost.checked)+'. ' : '') + 'Prices might change.'; }
-  downloadItineraryFiles(items, days+'-Day '+c.name+' Highlights', btn);
+  items.cost = cost; items.bestTime = (row.bestTime||'').trim(); items.intro = (row.highlight||'').trim();
+  downloadItineraryFiles(items, c.name+' '+days+' days', btn);
 }
 const dlAsk = document.getElementById('dlAsk');
 let dlEntry = null, dlBtnEl = null;
@@ -5423,6 +5534,7 @@ fetch('content/settings.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then
     vid.className='home-hero-bg'; vid.id='heroBg';
     vid.autoplay=true; vid.muted=true; vid.loop=true; vid.playsInline=true; vid.setAttribute('playsinline','');
     vid.src=v; if(im) vid.poster=im;
+    if(window.__heroStop) window.__heroStop();
     hb.replaceWith(vid);
   } else if(im){ hb.parentNode.querySelectorAll('source').forEach(x=>x.remove()); hb.src=im; }
 }).catch(()=>{});
@@ -5432,98 +5544,6 @@ window.__newsP.then(items=>{
   if(!top.length || !box) return;
   box.innerHTML = top.map(n=>`<a href="news.html#${escH(n.id)}"><span>${escH(n.area)} · ${escH(n.topic)}</span><b>${escH(n.title)}</b><em>Checked ${niceDay(n.checked)}</em></a>`).join('');
   document.getElementById('newsSec').style.display = '';
-});
-
-/* ---- Moving cover: the camera pulls back from the main photo and shows it is one print
-   on a table of my gallery photos, tied together with string. It drifts, then moves back
-   into the main photo. It waits until the page has loaded, and stays still for people who
-   ask for less motion or are saving data. Photos and order: content/home.json ("cover"). ---- */
-Promise.all([window.__setgP, window.__homeP, new Promise(r=>document.readyState==='complete'?r():window.addEventListener('load',r))]).then(([s, home])=>{
-  const box = document.getElementById('heroSlides'), hero = document.getElementById('homeHero');
-  const saver = navigator.connection && navigator.connection.saveData, photos = (home && home.cover) || [];
-  if(!box || !box.animate || photos.length < 12 || (s.heroVideo||'').trim() || saver || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  const cap = document.createElement('div'); cap.className = 'hero-cap';
-  cap.innerHTML = '<button type="button" id="heroPause" aria-label="Pause the moving cover">❚❚</button><a href="gallery.html">From my gallery →</a>';
-  hero.appendChild(cap);
-  const btn = cap.querySelector('button');
-  const OUT = 3600, IN = 3400, ALL = 19000, HOLD = 7000;
-  /* c = where the main photo lies [x, y, width]; p = the other prints [x, y, width, turn], in % of the cover;
-     t = the order the string follows (-1 is the main photo) */
-  const LAY = {
-    phone:{c:[50,55,37], p:[[82,45,46,5],[17,46,44,-6],[80,67,47,-4],[18,66,45,5],[79,15,50,4],[20,13,48,-5],[80,88,48,3],[19,87,46,-4]], t:[5,1,-1,0,4,0,2,6,2,-1,3,7]},
-    tablet:{c:[50,54,33], p:[[83,42,32,5],[17,43,31,-5],[82,64,33,-4],[17,65,32,4],[80,13,34,-3],[20,14,33,5],[80,87,33,4],[18,88,32,-5]], t:[5,1,-1,0,4,0,2,6,2,-1,3,7]},
-    wide:{c:[50,57,25], p:[[76,47,18,4],[25,49,18,-5],[91,24,17,-4],[9,22,17,5],[90,66,17,5],[9,70,16,-4],[75,17,14,3],[25,17,14,-3],[74,83,16,-4],[26,85,16,4]], t:[3,7,1,-1,0,6,2,4,8,0,-1,1,9,5]}
-  };
-  const ease = x => { x = Math.max(0, Math.min(1, x)); return x*x*x*(x*(6*x - 15) + 10); };
-  let anims = [], on = false, paused = false, timer = null, first = 0, W = 0;
-  const next = ms => { clearTimeout(timer); if(!paused) timer = setTimeout(show, ms); };
-  const load = src => new Promise(ok=>{ const im = new Image(); im.alt = ''; im.onload = ()=>ok(im); im.onerror = ()=>ok(null); im.src = src; });
-  const el = (cls, style) => { const d = document.createElement('div'); d.className = cls; Object.assign(d.style, style); return d; };
-  const px = n => n.toFixed(1) + 'px';
-  async function show(){
-    if(document.hidden || hero.classList.contains('photo-gone') || window.scrollY > innerHeight*0.7){ next(2500); return; }
-    W = hero.clientWidth; const H = hero.clientHeight, L = LAY[W < 600 ? 'phone' : W/H < 1.1 ? 'tablet' : 'wide'];
-    const pick = L.p.map((_, i)=>photos[(first + i) % photos.length]);
-    const main = document.getElementById('heroBg');
-    const ims = await Promise.all(pick.map((x, i)=>load(duImg(x.src, W*L.p[i][2]/100))).concat(load(main.currentSrc || main.src)));
-    if(ims.some(x=>!x) || paused || hero.clientWidth !== W){ next(4000); return; }
-    first = (first + L.p.length) % photos.length;
-    const cam = el('hb-cam'), k = 100/L.c[2], cw = W/k, ch = H/k, cx = L.c[0]/100*W - cw/2, cy = L.c[1]/100*H - ch/2;
-    const edge = Math.max(5, W*0.007), pins = [];
-    anims = [];
-    pick.forEach((x, i)=>{
-      const [ax, ay, aw, turn] = L.p[i], w = aw/100*W*(x.r < 1.2 ? 0.8 : 1), h = w/x.r, top = ay/100*H - h/2;
-      const card = el('hb-print', {left:px(ax/100*W - w/2), top:px(top), width:px(w), padding:px(edge), paddingBottom:0, transform:`rotate(${turn}deg)`});
-      ims[i].style.height = px(h); card.append(ims[i]);
-      const name = document.createElement('span'); name.textContent = x.place; card.append(name); cam.append(card);
-      const a = turn*Math.PI/180, up = h/2 + edge*1.6 - 4;            // the pin sits in the top edge of the turned print
-      pins.push([ax/100*W + Math.sin(a)*up*0.9, ay/100*H - Math.cos(a)*up*0.9 + 2]);
-      anims.push(card.animate([
-        {opacity:0, transform:`translateY(${px(-H*0.05)}) rotate(${turn*2.6}deg) scale(1.3)`},
-        {opacity:1, offset:0.55}, {opacity:1, transform:`rotate(${turn}deg)`}
-      ], {duration:1100, delay:700 + i*210, easing:'cubic-bezier(.2,.8,.25,1)', fill:'both'}));
-    });
-    // the main photo: laid out full size and scaled down, so it is sharp when it fills the screen
-    const frame = el('hb-print hb-main', {left:px(cx - edge), top:px(cy - edge), width:px(cw + edge*2), height:px(ch + edge*2 + Math.max(16, edge*2.4))});
-    const label = document.createElement('span'); label.textContent = 'Where next?'; frame.append(label); cam.append(frame);
-    const big = ims[ims.length - 1]; big.className = 'hb-big';
-    Object.assign(big.style, {left:px(cx), top:px(cy), width:W+'px', height:H+'px', transform:`scale(${1/k})`}); cam.append(big);
-    const mainPin = [cx + cw/2, cy - edge*0.4], at = i => i < 0 ? mainPin : pins[i];
-    const lines = L.t.slice(1).map((b, i)=>{ const p = at(L.t[i]), q = at(b), sag = Math.hypot(q[0]-p[0], q[1]-p[1])*0.07;
-      return `<path pathLength="1" d="M${p[0].toFixed(1)} ${p[1].toFixed(1)}Q${((p[0]+q[0])/2).toFixed(1)} ${((p[1]+q[1])/2 + sag).toFixed(1)} ${q[0].toFixed(1)} ${q[1].toFixed(1)}"/>`; }).join('');
-    const dots = pins.concat([mainPin]).map(p=>`<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="${Math.max(3.4, W*0.0035).toFixed(1)}"/>`).join('');
-    cam.insertAdjacentHTML('beforeend', `<svg class="hb-string" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">${lines}${dots}</svg>`);
-    const svg = cam.lastChild;
-    svg.querySelectorAll('path').forEach((p, i)=>anims.push(p.animate([{strokeDashoffset:1}, {strokeDashoffset:0}], {duration:650, delay:2300 + i*230, easing:'ease-in-out', fill:'both'})));
-    svg.querySelectorAll('circle').forEach((c, i)=>anims.push(c.animate([{opacity:0}, {opacity:1}], {duration:200, delay:(i < pins.length ? 1500 + i*210 : 1200), fill:'both'})));
-    anims.push(svg.animate([{opacity:1}, {opacity:0}], {duration:700, delay:ALL - IN + 700, fill:'forwards'}));
-    // zooming around this one point takes the camera exactly from the whole table to the main photo
-    cam.style.transformOrigin = px(k*cx/(k - 1)) + ' ' + px(k*cy/(k - 1));
-    const lnK = Math.log(k), N = 110, frames = [];
-    for(let i = 0; i <= N; i++){
-      const t = i/N*ALL, inn = ease((t - (ALL - IN))/(IN - 450)), z = lnK*Math.max(1 - ease((t - 300)/OUT), inn) + 0.09*(t/ALL)*(1 - inn);
-      frames.push({transform:`scale(${Math.exp(Math.min(z, lnK)).toFixed(5)})`});
-    }
-    const move = cam.animate(frames, {duration:ALL, fill:'both'}); anims.push(move);
-    const board = el('hero-board'), light = el('hb-light');
-    board.append(cam, light);
-    anims.push(light.animate([{opacity:0}, {opacity:0, offset:0.05}, {opacity:.75, offset:0.085}, {opacity:.45, offset:0.095}, {opacity:1, offset:0.13}, {opacity:1, offset:0.86}, {opacity:0, offset:0.985}, {opacity:0}], {duration:ALL, fill:'both'}));
-    anims.push(board.animate([{opacity:0}, {opacity:1, offset:0.018}, {opacity:1, offset:0.982}, {opacity:0}], {duration:ALL, fill:'both'}));
-    anims.push(document.getElementById('heroOverlay').animate([{opacity:1}, {opacity:1, offset:.04}, {opacity:.45, offset:.17}, {opacity:.45, offset:.84}, {opacity:1, offset:.96}, {opacity:1}], {duration:ALL}));
-    box.replaceChildren(board); on = true;
-    setTimeout(()=>{ if(on) cap.classList.add('show'); }, 1500);
-    move.onfinish = ()=>{ clear(); next(HOLD); };
-  }
-  function clear(){ on = false; anims.forEach(a=>a.cancel()); anims = []; cap.classList.remove('show'); box.replaceChildren(); }
-  window.__heroShow = ()=>anims;                       // used by the tests
-  btn.addEventListener('click', ()=>{
-    paused = !paused; btn.textContent = paused ? '►' : '❚❚';
-    btn.setAttribute('aria-label', paused ? 'Play the moving cover' : 'Pause the moving cover');
-    anims.forEach(a=>{ if(a.playState !== 'finished') paused ? a.pause() : a.play(); });
-    if(paused) clearTimeout(timer); else if(!on) next(2000);
-  });
-  window.addEventListener('resize', ()=>{ if(on && hero.clientWidth !== W){ clear(); next(3000); } });
-  next(HOLD - 1500);
 });
 
 /* The floating buttons step aside while the footer is on screen */
@@ -5611,297 +5631,6 @@ const POSTER_LOGO_PATH = 'M445.99,204.38c-9.39,95.53-91.35,167.5-187.33,167.5H70
 function posterLogoSvg(size, fill){
   return `<svg viewBox="62 -8 402 388" width="${size}" height="${size}" aria-hidden="true"><path fill="${fill||'#1c1a16'}" d="${POSTER_LOGO_PATH}"/></svg>`;
 }
-/* Real country outline for single-country trips, via Borderly's free
-   key-less SVG shape API (https://borderly.dev — no signup, no rate limit
-   for basic single-shape requests). It's layered on top of the decorative
-   squiggle below rather than replacing it, and fails silently (onerror
-   just hides the <img>) so a slow or unreachable third party can never
-   leave the box empty or block the poster capture — the squiggle is
-   always there underneath as a guaranteed fallback. Multi-country trips
-   keep the squiggle only, since a real composite shape needs an API key. */
-function posterCountryMapHtml(countryName){
-  if(!countryName) return '';
-  const slug = slugify(countryName);
-  if(!slug) return '';
-  const src = `https://borderly.dev/country/${slug}.svg?fill=efe4c8&stroke=8a6529&strokeWidth=2&padding=6`;
-  /* No loading="lazy" here on purpose — this only ever renders inside the
-     off-screen poster capture (never on a real, scrollable page), and a
-     lazy image whose element sits at left:-10000px never intersects any
-     viewport, so the browser simply never starts fetching it. Same root
-     cause as the activity-stop icons that were rendering blank. */
-  return `<img class="poster-country-map" src="${src}" alt="" crossorigin="anonymous" onerror="this.style.display='none'">`;
-}
-/* Decorative only (not a real map or a real stamp registry) — a dotted
-   route sketch and a rotating-text badge, the same spirit as the
-   traveler's reference image, built from a couple of inline SVGs instead
-   of a photo so it never depends on finding the "right" picture. Always
-   rendered as the base layer behind posterCountryMapHtml() above. */
-function posterRouteDecoHtml(){
-  return `<svg class="poster-route-svg" width="200" height="130" viewBox="0 0 220 130" aria-hidden="true">
-    <path d="M14,112 C 60,96 62,54 108,64 S 168,96 206,20" fill="none" stroke="#c9a876" stroke-width="1.4" stroke-dasharray="1,7" stroke-linecap="round"/>
-    <circle cx="14" cy="112" r="3.5" fill="#c9a876"/>
-    <circle cx="108" cy="64" r="3.5" fill="#c9a876"/>
-    <circle cx="206" cy="20" r="4.5" fill="none" stroke="#c9a876" stroke-width="1.6"/>
-    <circle cx="206" cy="20" r="1.6" fill="#c9a876"/>
-  </svg>
-  <div class="poster-stamp-svg"><svg width="78" height="78" viewBox="0 0 120 120" aria-hidden="true">
-    <defs><path id="stampCircle" d="M 60,60 m -45,0 a 45,45 0 1,1 90,0 a 45,45 0 1,1 -90,0"/></defs>
-    <circle cx="60" cy="60" r="57" fill="none" stroke="#c9a876" stroke-width="1"/>
-    <circle cx="60" cy="60" r="33" fill="none" stroke="#c9a876" stroke-width="1"/>
-    <text font-family="Helvetica,Arial,sans-serif" font-size="7.4" letter-spacing="2.9" fill="#8a6529">
-      <textPath href="#stampCircle" startOffset="1%">ADVENTURE AWAITS &#8226; DISKOVER US &#8226;</textPath>
-    </text>
-    <svg x="46" y="46" width="28" height="28" viewBox="62 -8 402 388"><path fill="#8a6529" d="${POSTER_LOGO_PATH}"/></svg>
-  </svg></div>`;
-}
-function posterHighlightsHtml(items){
-  const withPhoto = items.filter(it=>(it.img||'').trim());
-  if(!withPhoto.length) return '';
-  const cards = withPhoto.slice(0,6).map(it=>{
-    const n = items.indexOf(it)+1;
-    return `<div class="poster-hl-card">
-      <span class="poster-hl-num">${n}</span>
-      <img src="${it.img}" alt="">
-      <span class="poster-hl-cap">${it.title}</span>
-    </div>`;
-  }).join('');
-  return `<div class="poster-highlights">
-    <div class="poster-section-label">Journey highlights</div>
-    <div class="poster-hl-row">${cards}</div>
-  </div>`;
-}
-function posterTimelineHtml(days, byDay, timesByDay, singleCountry){
-  let num = 0;
-  return days.map(d=>{
-    const dayItems = byDay[d];
-    const label = `<div class="poster-daylabel">Day ${d}</div>`;
-    if(!dayItems.length){
-      return label+`<div class="poster-day"><div class="poster-stop is-last"><div class="poster-stop-num">·</div><div class="poster-stop-main"><p class="poster-free">Free day. Rest, wander, or revisit a favorite spot.</p></div></div></div>`;
-    }
-    const times = timesByDay[d];
-    const rows = dayItems.map((it,i)=>{
-      num++;
-      const t = times[i];
-      /* The country name is dropped from each stop's place line when the
-         whole trip is a single country — the heading already says it once,
-         so repeating it under all 20 stops was just noise. Multi-country
-         trips still need it per stop to tell days apart. */
-      const placeParts = singleCountry ? [it.place] : [it.place, it.countryName];
-      const placeLine = placeParts.filter(Boolean).map(escH).filter((v,idx,a)=>a.indexOf(v)===idx).join(' · ');
-      const descLine = (it.desc||'').trim();
-      const last = i===dayItems.length-1;
-      /* A multi-day activity (e.g. a two-day trek) used to get its title
-         literally suffixed with the text "(continued)" on its second day,
-         which read as a duplicated, half-broken entry. It's now a small
-         "DAY X OF Y" badge next to the clean, unrepeated title instead. */
-      const partBadge = (it.multiTotal>1) ? `<span class="poster-stop-part">Day ${it.multiPart} of ${it.multiTotal}</span>` : '';
-      const feeHint = (typeof activityFeeHint==='function') ? activityFeeHint(it.countryName, it.title) : null;
-      const priceBadge = feeHint ? `<span class="poster-stop-price">${feeHint}</span>` : '';
-      return `<div class="poster-stop${last?' is-last':''}">
-        <div class="poster-stop-num">${num}</div>
-        <div class="poster-stop-main">
-          <h3>${escH(it.title)}${partBadge}${priceBadge}</h3>
-          <div class="poster-stop-time">${t.start} – ${t.end}<span class="poster-stop-hours">${t.hours}${t.estimated?' (est.)':''}</span></div>
-          ${placeLine?`<span class="poster-stop-place">${ITIN_ICON_PIN}${placeLine}</span>`:''}
-          ${descLine?`<p class="poster-stop-desc">${descLine}</p>`:''}
-        </div>
-        <div class="poster-stop-icon">${activityIcon(it.cat, it.title, it.desc, true)}</div>
-      </div>`;
-    }).join('');
-    return label+`<div class="poster-day">${rows}</div>`;
-  }).join('');
-}
-function buildItineraryPosterDoc(items, title){
-  const byDay = {}; items.forEach(it=>{ const d=it.day||1; (byDay[d]=byDay[d]||[]).push(it); });
-  const days = Object.keys(byDay).map(Number).sort((a,b)=>a-b);
-  const timesByDay = {}; days.forEach(d=>{ timesByDay[d] = posterComputeStopTimes(byDay[d]); });
-  const countryNames = [...new Set(items.map(it=>it.countryName).filter(n=>n && CURATED[norm(n)]))];
-  const singleCountry = countryNames.length===1;
-  const heading = singleCountry ? countryNames[0] : escH(title);
-  const today = new Date().toLocaleDateString(undefined, {year:'numeric', month:'long', day:'numeric'});
-  const cost = items.costText || posterCostRange(days, byDay);
-  const categories = [...new Set(items.map(it=>(it.cat||'').trim().toLowerCase()).filter(Boolean))].map(c=>c.charAt(0).toUpperCase()+c.slice(1));
-  const placesVisited = [...new Set(items.map(it=>(it.place||'').trim()).filter(Boolean))];
-  const placesCount = placesVisited.length || countryNames.length;
-  let totalHoursNum = 0; days.forEach(d=>{ timesByDay[d].forEach(t=>{ totalHoursNum += t.hoursNum; }); });
-  const totalHoursLabel = totalHoursNum ? posterFmtHours(totalHoursNum) : 'Varies';
-  /* The QR box shows a plain link/text rather than an actual scannable
-     code on purpose: a real QR image would either need to be fetched
-     from another domain (CORS risk for html2canvas, same class of issue
-     the country-map image below guards against separately) or generated
-     with an extra library, and a plain link is just as usable here since
-     the poster is a downloaded file, not something scanned off a screen. */
-  const qrTarget = 'https://diskoverus.com/' + (singleCountry ? 'places/'+slugify(countryNames[0])+'.html' : '');
-  return `<!DOCTYPE html><html><head><meta charset="UTF-8"><title>${title} · Diskover Us</title>
-<style>
-@page{ margin:12mm; }
-*{box-sizing:border-box;}
-body{margin:0; font-family:Georgia,'Times New Roman',serif; background:#efe8d8; color:#1c1a16;}
-.poster{max-width:900px; margin:0 auto; background:#f8f4e9; border:1px solid rgba(28,26,22,.08);}
-.poster-topbar{display:flex; justify-content:space-between; align-items:center; padding:18px 40px; border-bottom:2px solid #c9a876; font-family:Helvetica,Arial,sans-serif;}
-.poster-logo{display:flex; align-items:center; gap:8px; font-weight:700; font-size:13px; letter-spacing:.14em; color:#1c1a16;}
-.poster-logo svg{width:18px; height:18px; display:block;}
-.poster-tagline{display:flex; align-items:center; gap:6px; font-size:11px; color:#8a6529;}
-.poster-tagline img{width:13px; height:13px; opacity:.75;}
-.poster-hero{display:flex; justify-content:space-between; align-items:flex-start; gap:18px; padding:30px 40px 0;}
-.poster-headline{min-width:0;}
-.poster-eyebrow{font-family:Helvetica,Arial,sans-serif; font-size:10.5px; letter-spacing:.18em; text-transform:uppercase; color:#8a6529; display:block; margin-bottom:8px;}
-.poster-headline h1{font-size:44px; margin:0 0 12px; font-weight:700; text-transform:uppercase; letter-spacing:.01em; line-height:1;}
-.poster-date{font-family:Helvetica,Arial,sans-serif; font-size:12px; color:#6b6559; display:flex; align-items:center; gap:6px;}
-.poster-date img{width:13px; height:13px; opacity:.6;}
-/* Always rendered at full size (never hidden below a width breakpoint):
-   this box is captured off-screen now, at a fixed 900px poster width, so
-   there's no narrow-viewport case where hiding it would ever help. */
-.poster-mapdeco{position:relative; width:200px; height:130px; flex-shrink:0;}
-.poster-route-svg{position:absolute; inset:0; width:100%; height:100%;}
-.poster-stamp-svg{position:absolute; left:-6px; top:0; width:78px; height:78px;}
-.poster-country-map{position:absolute; inset:0; width:100%; height:100%; object-fit:contain; padding:6px;}
-.poster-stats{display:grid; grid-template-columns:repeat(5,1fr); gap:1px; background:rgba(28,26,22,.08); margin:26px 40px 6px; border:1px solid rgba(28,26,22,.08); border-radius:10px; overflow:hidden;}
-.poster-stat{background:#f8f4e9; padding:14px 8px; text-align:center;}
-.poster-stat img{width:18px; height:18px; margin-bottom:6px; opacity:.75;}
-.poster-stat b{display:block; font-size:17px; font-weight:700; color:#1c1a16; font-family:Georgia,serif;}
-.poster-stat span{display:block; font-family:Helvetica,Arial,sans-serif; font-size:9px; letter-spacing:.03em; text-transform:uppercase; color:#8a8072; margin-top:3px;}
-.poster-section-label{
-  font-family:Helvetica,Arial,sans-serif; font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:#8a6529;
-  display:flex; align-items:center; gap:12px; margin:30px 40px 14px;
-}
-.poster-section-label::after{content:''; flex:1; height:1px; background:rgba(28,26,22,.14);}
-.poster-body{display:flex; gap:26px; padding:0 40px; align-items:flex-start;}
-.poster-timeline{flex:1; min-width:0;}
-.poster-daylabel{
-  font-family:Helvetica,Arial,sans-serif; font-size:10.5px; letter-spacing:.14em; text-transform:uppercase;
-  color:#8a6529; background:rgba(201,168,118,.16); display:inline-block; padding:4px 11px; border-radius:10px;
-  margin:22px 0 16px 44px;
-}
-.poster-daylabel:first-child{margin-top:0;}
-.poster-day{position:relative;}
-.poster-stop{position:relative; display:flex; gap:14px; margin-bottom:22px;}
-.poster-stop.is-last{margin-bottom:4px;}
-.poster-stop-num{
-  flex-shrink:0; width:30px; height:30px; border-radius:50%; background:#c9a876; color:#1c1a16;
-  display:flex; align-items:center; justify-content:center; font-family:Helvetica,Arial,sans-serif;
-  font-size:12.5px; font-weight:700; position:relative;
-}
-.poster-stop:not(.is-last) .poster-stop-num::after{
-  content:''; position:absolute; top:30px; left:50%; transform:translateX(-50%);
-  width:0; height:24px; border-left:2px dashed rgba(201,168,118,.55);
-}
-.poster-stop-main{flex:1; min-width:0; padding-top:2px;}
-.poster-stop-time{font-family:Helvetica,Arial,sans-serif; font-size:11px; letter-spacing:.02em; color:#8a6529; margin:0 0 5px;}
-.poster-stop-hours{color:#a89a80; margin-left:9px; font-weight:400;}
-.poster-stop-main h3{font-size:16.5px; margin:0 0 3px; font-weight:600; color:#1c1a16; display:flex; align-items:baseline; gap:8px; flex-wrap:wrap;}
-.poster-stop-part{font-family:Helvetica,Arial,sans-serif; font-size:9.5px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:#8a6529; background:rgba(201,168,118,.18); border-radius:8px; padding:2px 8px;}
-.poster-stop-price{font-family:Helvetica,Arial,sans-serif; font-size:9.5px; font-weight:700; letter-spacing:.03em; color:#3e746f; background:rgba(79,147,143,.16); border-radius:8px; padding:2px 8px;}
-.poster-stop-place{display:inline-flex; align-items:center; gap:4px; font-family:Helvetica,Arial,sans-serif; font-size:11px; color:#7a7263; margin-bottom:6px;}
-.poster-stop-place svg{width:11px; height:11px; flex-shrink:0; color:#a9803f;}
-.poster-stop-desc{font-size:12.5px; line-height:1.55; color:#4a463d; margin:0; max-width:56ch;}
-.poster-stop-icon{flex-shrink:0; width:36px; height:36px; border-radius:50%; background:#efe4c8; border:1px solid rgba(201,168,118,.45); display:flex; align-items:center; justify-content:center; color:#8a6529; overflow:hidden;}
-.poster-stop-icon svg{width:16px; height:16px;}
-.poster-stop-icon img{width:18px; height:18px; object-fit:contain;}
-.poster-free{font-size:12.5px; color:#8a8072; font-style:italic; margin:2px 0 0;}
-.poster-sidebar{width:230px; flex-shrink:0;}
-/* One bordered card instead of three stacked ones (summary / quote / QR
-   used to each carry their own border and radius, which read as a small
-   stack of separate widgets). Same content, divided by hairlines instead
-   of by whitespace-and-borders, so it reads as one connected panel. */
-.poster-sidecard{border:1px solid rgba(28,26,22,.12); border-radius:14px; padding:16px 16px 18px;}
-.poster-summary-title{font-family:Helvetica,Arial,sans-serif; font-size:10px; letter-spacing:.12em; text-transform:uppercase; color:#8a6529; margin-bottom:12px;}
-.poster-summary-row{display:flex; align-items:center; gap:10px; padding-bottom:12px; margin-bottom:12px; border-bottom:1px solid rgba(28,26,22,.08);}
-.poster-summary-row:last-child{border-bottom:none; margin-bottom:0; padding-bottom:0;}
-.poster-summary-row img{width:15px; height:15px; opacity:.7; flex-shrink:0;}
-.poster-summary-label{display:block; font-family:Helvetica,Arial,sans-serif; font-size:8.5px; letter-spacing:.04em; text-transform:uppercase; color:#8a8072;}
-.poster-summary-val{display:block; font-size:13px; color:#1c1a16; margin-top:2px; line-height:1.3;}
-.poster-sidecard-div{height:1px; background:rgba(28,26,22,.1); margin:16px 0;}
-.poster-quote-text{font-style:italic; font-size:14px; margin:0; color:#4a463d; line-height:1.5; text-align:center;}
-.poster-qr-label{font-family:Helvetica,Arial,sans-serif; font-size:9.5px; letter-spacing:.06em; text-transform:uppercase; color:#8a6529; margin-bottom:6px; text-align:center;}
-.poster-qr-sub{font-family:Helvetica,Arial,sans-serif; font-size:9.5px; color:#8a8072; line-height:1.5; text-align:center;}
-.poster-qr-sub b{color:#1c1a16; font-weight:600;}
-.poster-highlights{padding:6px 0 10px;}
-.poster-hl-row{display:flex; gap:12px; flex-wrap:wrap; padding:0 40px;}
-.poster-hl-card{width:104px; text-align:center; position:relative;}
-.poster-hl-num{
-  position:absolute; top:6px; left:6px; width:18px; height:18px; border-radius:50%; background:#c9a876; color:#1c1a16;
-  font-family:Helvetica,Arial,sans-serif; font-size:9.5px; font-weight:700; display:flex; align-items:center; justify-content:center;
-}
-.poster-hl-card img{width:104px; height:78px; object-fit:cover; border-radius:10px; display:block;}
-.poster-hl-cap{display:block; font-family:Helvetica,Arial,sans-serif; font-size:9.5px; color:#6b6559; margin-top:5px; line-height:1.3;}
-.poster-footer{border-top:1px solid rgba(28,26,22,.1); margin:14px 40px 0; padding:20px 0 26px; display:flex; align-items:center; gap:14px; font-family:Helvetica,Arial,sans-serif; font-size:10.5px; color:#8a8072;}
-.poster-footer-badge{width:44px; height:44px; border-radius:50%; border:1px dashed #c9a876; display:flex; align-items:center; justify-content:center; flex-shrink:0;}
-.poster-footer-badge svg{width:20px; height:20px; display:block;}
-.poster-footer-text b{display:block; color:#8a6529; font-size:11px; letter-spacing:.05em;}
-.poster-footer-right{margin-left:auto; text-align:right;}
-</style></head>
-<div class="poster" id="posterCard">
-  <div class="poster-topbar">
-    <span class="poster-logo">${posterLogoSvg(18)}Diskover Us</span>
-    <span class="poster-tagline"><img src="assets/icons/worldwide.png" alt="">Plan less, wander more.</span>
-  </div>
-  <div class="poster-hero">
-    <div class="poster-headline">
-      <span class="poster-eyebrow">Your journey</span>
-      <h1>${heading}</h1>
-      <div class="poster-date"><img src="assets/icons/route.png" alt="">${today}${countryNames.length>1?' · '+countryNames.length+' countries':''}</div>
-    </div>
-    <div class="poster-mapdeco">${posterRouteDecoHtml()}${singleCountry?posterCountryMapHtml(countryNames[0]):''}</div>
-  </div>
-  <div class="poster-stats">
-    <div class="poster-stat"><img src="assets/icons/suitcase-on-wheels.png" alt=""><b>${items.length}</b><span>Stop${items.length===1?'':'s'}</span></div>
-    <div class="poster-stat"><img src="assets/icons/route.png" alt=""><b>${days.length}</b><span>Day${days.length===1?'':'s'}</span></div>
-    <div class="poster-stat"><img src="assets/icons/globe.png" alt=""><b>${countryNames.length}</b><span>${countryNames.length===1?'Country':'Countries'}</span></div>
-    <div class="poster-stat"><img src="assets/icons/five-stars.png" alt=""><b>${categories.length||1}</b><span>${categories.length===1?'Category':'Categories'}</span></div>
-    <div class="poster-stat"><img src="assets/icons/world-travel.png" alt=""><b>${cost||'Varies'}</b><span>Est. cost</span></div>
-  </div>
-  <div class="poster-section-label">Itinerary</div>
-  <div class="poster-body">
-    <div class="poster-timeline">${posterTimelineHtml(days, byDay, timesByDay, singleCountry)}</div>
-    <div class="poster-sidebar">
-      <div class="poster-sidecard">
-        <div class="poster-summary-title">Travel summary</div>
-        <div class="poster-summary-row"><img src="assets/icons/globe.png" alt=""><span><span class="poster-summary-label">Countries</span><span class="poster-summary-val">${countryNames.join(', ')||'Not set'}</span></span></div>
-        <div class="poster-summary-row"><img src="assets/icons/world-travel.png" alt=""><span><span class="poster-summary-label">Places visited</span><span class="poster-summary-val">${placesCount}</span></span></div>
-        <div class="poster-summary-row"><img src="assets/icons/five-stars.png" alt=""><span><span class="poster-summary-label">Categories</span><span class="poster-summary-val">${categories.join(', ')||'Mixed'}</span></span></div>
-        <div class="poster-summary-row"><img src="assets/icons/route.png" alt=""><span><span class="poster-summary-label">Planned time</span><span class="poster-summary-val">${totalHoursLabel}</span></span></div>
-        <div class="poster-summary-row"><img src="assets/icons/suitcase-on-wheels.png" alt=""><span><span class="poster-summary-label">Est. cost, no flights</span><span class="poster-summary-val">${cost||'Varies'}</span></span></div>
-        <p class="poster-free" style="font-style:normal;font-size:11px;line-height:1.5">${items.costNote||'Prices might change. Check before you book.'}</p>
-        <div class="poster-sidecard-div"></div>
-        <p class="poster-quote-text">&ldquo;Collect moments, not things.&rdquo;</p>
-        <div class="poster-sidecard-div"></div>
-        <div class="poster-qr-label">View this trip online</div>
-        <div class="poster-qr-sub">Visit ${countryNames.length===1?'the '+countryNames[0]+' guide':'the Diskover Us map'} at<br><b>${qrTarget.replace('https://','')}</b></div>
-      </div>
-    </div>
-  </div>
-  ${posterHighlightsHtml(items)}
-  <div class="poster-footer">
-    <span class="poster-footer-badge">${posterLogoSvg(20, '#8a6529')}</span>
-    <span class="poster-footer-text"><b>Your adventure, beautifully planned.</b>Built from real Diskover Us destination data, a starting point, not a fixed schedule.</span>
-    <span class="poster-footer-right"><b style="color:#8a6529">diskoverus.com</b><br>contact@diskoverus.com</span>
-  </div>
-</div>
-</html>`;
-}
-/* ---- Instant dual-file export -------------------------------------------
-   Clicking "Download" used to open a whole separate popup window with its
-   own "Save as PDF" (system print dialog) and "Download as image" buttons,
-   so getting a file meant reviewing that page and picking one. This
-   replaces all of that with one click producing both a PNG and a PDF
-   immediately, no popup, no dialog, no button to choose between them.
-
-   How: the poster is written into a hidden off-screen iframe (same markup
-   buildItineraryPosterDoc always produced, just never shown), captured
-   once with html2canvas, and that single canvas is the source for both
-   output files — a straight PNG data-URL download, and a PDF built with
-   jsPDF by slicing the canvas into page-height chunks. Both trigger as
-   real downloads via a clicked <a download>, which never opens a system
-   dialog the way window.print() does. */
-/* Tries each URL in order and only gives up once every one of them has
-   failed — a single blocked or unreachable CDN (an ad-blocker/privacy
-   extension flagging cdnjs.cloudflare.com, a network filter, a brief CDN
-   outage) used to fail the whole download instantly with no retry. Real
-   test on a real machine confirmed this exact failure: html2canvas from
-   cdnjs got blocked outright, so the very first script tag's onerror
-   fired and the whole pipeline aborted before it ever reached the
-   capture step. jsDelivr is tried next if cdnjs doesn't come through. */
 function loadScriptFromSources(sources, isLoaded){
   return new Promise((resolve, reject)=>{
     if(isLoaded()){ resolve(); return; }
@@ -5938,205 +5667,172 @@ function showPosterToast(msg){
   clearTimeout(posterToastEl._t);
   posterToastEl._t = setTimeout(()=>{ if(posterToastEl) posterToastEl.style.opacity = '0'; }, 3200);
 }
-/* html2canvas would happily slice a downloaded PDF page straight through
-   the middle of a stop card, a day label, or the sidebar. This finds the
-   set of elements that must never be split (the same ones the old
-   print-CSS break-inside:avoid rule protected) and nudges each page break
-   back to just before whichever one it would otherwise cut through. */
-function computePdfSliceBreaks(cardEl, idealSlicePx, scale){
-  const cardTop = cardEl.getBoundingClientRect().top;
-  /* Deliberately protects individual stop cards, not the whole .poster-day
-     wrapper around them — a day with five stops can span most of a page,
-     so treating the whole wrapper as unsplittable would pull every break
-     back to that day's first stop and waste most of the page below it. */
-  const avoidSelectors = '.poster-stop, .poster-hl-card, .poster-sidecard, .poster-stats, .poster-headline, .poster-daylabel';
-  const zones = Array.from(cardEl.querySelectorAll(avoidSelectors)).map(n=>{
-    const r = n.getBoundingClientRect();
-    return { top: (r.top-cardTop)*scale, bottom: (r.bottom-cardTop)*scale };
-  }).sort((a,b)=>a.top-b.top);
-  const totalPx = Math.round(cardEl.scrollHeight*scale);
-  const breaks = [0];
-  let cursor = 0;
-  while(cursor < totalPx){
-    let target = Math.min(cursor+idealSlicePx, totalPx);
-    if(target < totalPx){
-      for(const z of zones){ if(target > z.top && target < z.bottom){ target = z.top; break; } }
-      if(target <= cursor) target = Math.min(cursor+idealSlicePx, totalPx);
-    }
-    breaks.push(target);
-    cursor = target;
-  }
-  return breaks;
-}
-function canvasToPdfBlob(canvas, cardEl, scale){
-  const { jsPDF } = window.jspdf;
-  const pageW = 595.28, pageH = 841.89, margin = 24;
-  const usableW = pageW-margin*2, usableH = pageH-margin*2;
-  const pxPerPt = canvas.width/usableW;
-  const idealSlicePx = usableH*pxPerPt;
-  const breaks = computePdfSliceBreaks(cardEl, idealSlicePx, scale);
-  const pdf = new jsPDF({ unit:'pt', format:'a4', compress:true });
-  for(let i=0;i<breaks.length-1;i++){
-    const from = breaks[i], to = breaks[i+1];
-    const sliceH = Math.max(1, Math.round(to-from));
-    const slice = document.createElement('canvas');
-    slice.width = canvas.width; slice.height = sliceH;
-    slice.getContext('2d').drawImage(canvas, 0, from, canvas.width, sliceH, 0, 0, canvas.width, sliceH);
-    if(i>0) pdf.addPage();
-    pdf.addImage(slice.toDataURL('image/jpeg', 0.92), 'JPEG', margin, margin, usableW, sliceH/pxPerPt);
-  }
-  return pdf;
-}
-/* Renders the poster off-screen (positioned far outside the viewport via
-   left:-10000px — plain position, no opacity:0/visibility:hidden trick,
-   which some browsers can treat as "never needs painting" and skip work
-   on) and resolves the captured canvas once every image has either loaded
-   or failed — with a timeout so one slow or unreachable image (the
-   country-map API, an activity photo) can never leave the click hanging.
-
-   Rebuilt from the ground up around iframe.srcdoc + the iframe's own
-   'load' event, instead of calling contentDocument.open()/write()/close()
-   immediately after appendChild(). That older pattern raced the iframe's
-   own default about:blank navigation in some browsers — if that
-   navigation finished a tick after the manual write(), it silently wiped
-   the poster markup, getElementById('posterCard') came back null, and
-   the whole download failed with "could not generate the files" even
-   though nothing was actually wrong with the network. srcdoc has no such
-   race: the browser parses it as the iframe's one and only navigation,
-   and 'load' only fires once that's fully done. */
-function capturePosterCanvas(items, title){
-  return new Promise((resolve, reject)=>{
-    const iframe = document.createElement('iframe');
-    iframe.style.cssText = 'position:fixed; left:-10000px; top:0; width:960px; height:100px; border:0;';
-    let settled = false;
-    const cleanup = ()=>{ if(iframe.parentNode) iframe.remove(); };
-    const fail = (err)=>{ if(settled) return; settled = true; clearTimeout(timeoutId); cleanup(); reject(err); };
-    const finish = (val)=>{ if(settled) return; settled = true; clearTimeout(timeoutId); resolve(val); };
-    /* 20s was measured against a trivial test poster (two lines of text,
-       one placeholder image) and was never actually enough for the real
-       thing: real trips pull down several full-size photos plus the
-       country-outline map from a third party, then html2canvas has to
-       rasterize all of that at 2x resolution — confirmed on a real 7-day,
-       9-stop trip, which legitimately needs more than 20s on an ordinary
-       connection. Scales with trip size instead of one fixed number, so
-       a 2-stop trip still fails fast if something's actually wrong, but
-       a long one gets the time it genuinely needs. */
-    const timeoutMs = Math.min(60000, Math.max(30000, items.length * 3500));
-    const timeoutId = setTimeout(()=> fail(new Error('Rendering the itinerary timed out')), timeoutMs);
-
-    iframe.addEventListener('load', ()=>{
-      /* A couple of browsers have queued the 'load' event a hair before
-         srcdoc content finishes landing in contentDocument, so a null
-         posterCard here gets one retry a frame later before this is
-         treated as a real failure — costs nothing when (as almost always)
-         the content was already there. */
-      const findCard = ()=>{ try{ const d = iframe.contentDocument; return d && d.getElementById('posterCard'); }catch(err){ return null; } };
-      let card = findCard();
-      if(!card){
-        requestAnimationFrame(()=>{
-          card = findCard();
-          if(!card){ fail(new Error('poster card missing')); return; }
-          proceed(card);
-        });
-        return;
-      }
-      proceed(card);
-    }, { once:true });
-
-    function proceed(card){
-      const imgs = Array.from(card.querySelectorAll('img'));
-      /* This was the actual hang: onload/onerror waited forever on each
-         image, and a browser privacy feature (Edge's Tracking Prevention,
-         confirmed in the console on the real failing test — it was
-         visibly blocking storage/requests) can intercept an image request
-         without ever firing either event. One silently-blocked photo used
-         to stall every image on the poster, and from there the whole
-         capture, all the way out to the outer timeout. Every image now
-         gets its own short deadline: if it hasn't loaded by then, it's
-         dropped and capture moves on without it rather than waiting on a
-         request that may simply never call back. */
-      const IMG_DEADLINE = 6000;
-      const imagesReady = Promise.all(imgs.map(img=>{
-        if(img.complete) return Promise.resolve();
-        return new Promise(res=>{
-          let done = false;
-          const finish = ()=>{ if(done) return; done = true; res(); };
-          img.onload = finish;
-          img.onerror = finish;
-          setTimeout(finish, IMG_DEADLINE);
-        });
-      }));
-      imagesReady.then(()=>{
-        /* A broken, CORS-blocked, or still-not-arrived image (the
-           country-map request, an activity photo that missed its
-           deadline above) can taint the canvas even after visually
-           hiding itself, so anything that isn't a genuine loaded image is
-           removed from the DOM entirely before capture — belt and
-           suspenders on top of the crossorigin="anonymous" already set on
-           the map image. */
-        imgs.forEach(img=>{ if(!img.complete || !img.naturalWidth) img.remove(); });
-        return window.html2canvas(card, {
-          backgroundColor:'#f8f4e9', useCORS:true, scale:2,
-          scrollX:0, scrollY:0,
-          width: card.scrollWidth,
-          height: card.scrollHeight
-        });
-      }).then(canvas=> finish({ canvas, card, cleanup })).catch(fail);
-    }
-
-    iframe.srcdoc = buildItineraryPosterDoc(items, title);
-    document.body.appendChild(iframe);
+/* ---- Trip files: real A4 pages ------------------------------------------------
+   The trip is laid out off-screen as A4 pages (794 x 1123 px), so nothing is cut in half
+   and there is no white frame. Each page is captured once and used for both the PDF and
+   the image. Photos are cropped first on a canvas, because the capture tool can't crop. */
+const TRIP_W = 794, TRIP_H = 1123;
+function tripPhoto(src, w, h, shade){
+  return new Promise(ok=>{
+    if(!src){ ok(''); return; }
+    const im = new Image(); im.crossOrigin = 'anonymous';
+    const t = setTimeout(()=>ok(''), 9000);
+    im.onerror = ()=>{ clearTimeout(t); ok(''); };
+    im.onload = ()=>{ clearTimeout(t);
+      try{
+        const c = document.createElement('canvas'), k = 2; c.width = w*k; c.height = h*k;
+        const g = c.getContext('2d'), s = Math.max(c.width/im.naturalWidth, c.height/im.naturalHeight), iw = im.naturalWidth*s, ih = im.naturalHeight*s;
+        g.drawImage(im, (c.width - iw)/2, (c.height - ih)*0.45, iw, ih);
+        if(shade){ const l = g.createLinearGradient(0, 0, 0, c.height); l.addColorStop(0, 'rgba(0,0,0,.5)'); l.addColorStop(.35, 'rgba(0,0,0,.12)'); l.addColorStop(1, 'rgba(0,0,0,.82)'); g.fillStyle = l; g.fillRect(0, 0, c.width, c.height); }
+        ok(c.toDataURL('image/jpeg', .86));
+      }catch(e){ ok(''); }
+    };
+    im.src = src;
   });
 }
-function triggerDownload(href, filename){
-  const link = document.createElement('a');
-  link.download = filename;
-  link.href = href;
-  document.body.appendChild(link);
-  link.click();
-  link.remove();
+const TRIP_CSS = `
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:#fbf7ee;color:#17140f;font-family:Inter,Helvetica,Arial,sans-serif;width:${TRIP_W}px;}
+.page{position:relative;width:${TRIP_W}px;height:${TRIP_H}px;overflow:hidden;background:#fbf7ee;}
+.hero{position:relative;height:290px;background:#000;overflow:hidden;}
+.hero .bg{position:absolute;left:0;top:0;width:${TRIP_W}px;height:290px;}
+.brand{position:absolute;left:52px;top:36px;height:26px;color:#fff;}
+.brand svg{position:absolute;left:0;top:0;} .brand b{position:absolute;left:36px;top:2px;white-space:nowrap;font:600 18px/22px Fraunces,Georgia,serif;}
+.hero .kind{position:absolute;right:52px;top:39px;font-size:12.5px;line-height:18px;color:#ede1cc;}
+.hero h1{position:absolute;left:52px;right:52px;bottom:86px;font:600 52px/58px Fraunces,Georgia,serif;color:#fff;}
+.hero .sub{position:absolute;left:52px;right:150px;bottom:28px;font-size:15px;line-height:22px;color:#f3e9d6;}
+.facts{display:flex;min-height:92px;padding:20px 52px 18px;background:#000;color:#fff;}
+.facts div{padding-right:18px;} .facts span{display:block;font-size:11.5px;line-height:16px;color:#c9a876;} .facts b{display:block;margin-top:3px;font-size:15px;line-height:20px;font-weight:600;}
+.top{position:relative;height:74px;}
+.top .brand{top:28px;color:#17140f;} .top .t{position:absolute;right:52px;top:31px;font-size:12.5px;line-height:18px;color:#6e6450;}
+.body{padding:0 52px;}
+.day{padding:20px 0 10px;} .day h2{font:600 25px/30px Fraunces,Georgia,serif;color:#17140f;} .day h2 i{font-style:normal;color:#8a6529;}
+.stop{display:flex;padding:13px 0 13px;border-top:1px solid #dfd3ba;}
+.stop .when{width:104px;flex:none;font-size:13px;line-height:19px;color:#17140f;font-weight:600;} .stop .when small{display:block;font-size:12px;font-weight:400;color:#7a6f5b;}
+.stop .what{flex:1;padding-right:22px;} .stop h3{font:600 18px/23px Fraunces,Georgia,serif;} .stop p{margin-top:5px;font-size:13.5px;line-height:20px;color:#3d3629;} .stop .at{color:#8a6529;font-weight:600;}
+.stop .pic{flex:none;width:154px;height:94px;border-radius:10px;}
+.box{margin-top:22px;} .box h2{font:600 22px/28px Fraunces,Georgia,serif;padding-bottom:10px;}
+.row{display:flex;justify-content:space-between;padding:7px 0;border-top:1px solid #dfd3ba;font-size:13.5px;line-height:20px;} .row span{padding-right:26px;} .row b{white-space:nowrap;font-weight:600;}
+.row.sum{border-top:2px solid #17140f;font-size:16px;line-height:22px;font-weight:600;}
+.note{margin-top:8px;font-size:12.5px;line-height:19px;color:#5c5342;}
+.know{display:flex;flex-wrap:wrap;} .know div{width:25%;padding:7px 14px 7px 0;border-top:1px solid #dfd3ba;} .know span{display:block;font-size:11.5px;line-height:16px;color:#8a6529;} .know b{display:block;overflow-wrap:break-word;font-size:12.5px;line-height:17px;font-weight:500;}
+.cred{margin-top:14px;font-size:9.5px;line-height:14px;color:#857a66;}
+.foot{position:absolute;left:52px;right:52px;bottom:22px;height:30px;border-top:1px solid #dfd3ba;font-size:11.5px;line-height:16px;color:#6e6450;}
+.foot b{position:absolute;left:0;top:11px;font-weight:600;color:#8a6529;} .foot i{position:absolute;right:0;top:11px;font-style:normal;}`;
+async function buildTripPages(items, title){
+  const byDay = {}; items.forEach(it=>{ const d = it.day||1; (byDay[d] = byDay[d]||[]).push(it); });
+  const days = Object.keys(byDay).map(Number).sort((a,b)=>a-b);
+  const names = [...new Set(items.map(it=>it.countryName).filter(n=>n && CURATED[norm(n)]))];
+  const one = names.length === 1 ? CURATED[norm(names[0])] : null, lead = names.length ? CURATED[norm(names[0])] : null;
+  const heading = one ? one.name : names.length ? names.join(', ') : 'My trip';
+  const link = 'diskoverus.com' + (one ? '/places/' + slugify(one.name) : '');
+  const k = items.cost, costText = (k && k.text) || posterCostRange(days, byDay);
+  const src = it => { const c = CURATED[norm(it.countryName||'')], a = c && (c.activities||[]).find(x=>x.t === it.title); return a || null; };
+  const heroSrc = lead ? (lead.heroImage || CARD_IMG[lead.name] || '') : '';
+  const [hero, ...pics] = await Promise.all([tripPhoto(heroSrc.replace(/([?&]w=)\d+/, '$11400'), TRIP_W, 290, true)].concat(items.map(it=>tripPhoto(it.multiPart > 1 ? '' : (it.img||'').trim().replace(/([?&]w=)\d+/, '$1480'), 154, 94))));
+  const brand = fill => `<div class="brand">${posterLogoSvg(26, fill)}<b>Diskover Us</b></div>`;
+  const n = days.length, plural = (x, w) => x + ' ' + w + (x === 1 ? '' : 's');
+  const facts = [['Length', plural(n, 'day')], ['Stops', String(items.length)], costText ? ['About, per person', costText] : null, items.bestTime ? ['Best time', items.bestTime] : null].filter(Boolean);
+  const head = `<div class="hero">${hero?`<img class="bg" src="${hero}">`:''}${brand('#fff')}<span class="kind">Plan less, wander more.</span><h1 style="${heading.length > 22 ? 'font-size:38px;line-height:44px' : ''}">${escH(heading)}</h1><p class="sub">${escH(items.intro || plural(n, 'day') + ', ' + plural(items.length, 'stop') + ', planned on Diskover Us')}</p></div>
+    <div class="facts">${facts.map((f, i)=>`<div style="width:${facts.length < 4 ? '190px' : ['90px','70px','170px','360px'][i]}"><span>${f[0]}</span><b>${escH(f[1])}</b></div>`).join('')}</div>`;
+  const blocks = [];                                   // each: html, and whether it must stay with the next one
+  let i = 0;
+  days.forEach(d=>{
+    const times = posterComputeStopTimes(byDay[d]);
+    blocks.push({h:`<div class="day"><h2><i>Day ${d}</i></h2></div>`, keep:true});
+    byDay[d].forEach((it, j)=>{
+      const pic = pics[items.indexOf(it)], t = times[j], at = [it.place, one ? '' : it.countryName].filter(Boolean).map(escH).join(', ');
+      blocks.push({day:j ? d : 0, h:`<div class="stop"><div class="when">${t.start}<small>to ${t.end}</small></div><div class="what"><h3>${escH(it.title)}${it.multiTotal > 1 ? ` <span style="font-size:13px;color:#8a6529">(part ${+it.multiPart} of ${+it.multiTotal})</span>` : ''}</h3>${at?`<p class="at">${at}</p>`:''}${it.desc?`<p>${escH(it.desc)}</p>`:''}</div>${pic?`<img class="pic" src="${pic}">`:''}</div>`});
+    });
+  });
+  if(k && k.lines && k.lines.length) blocks.push({h:`<div class="box"><h2>What it costs, per person</h2>${k.lines.map(l=>`<div class="row"><span>${escH(l[0])}</span><b>${escH(l[1])}</b></div>`).join('')}<div class="row sum"><span>About</span><b>${escH(k.text)}</b></div><p class="note">Prices might change, so check before you book.${k.checked?` Checked ${niceDay(k.checked)}.`:''}${k.not?' Not included: '+escH(k.not):''}</p></div>`});
+  else if(costText) blocks.push({h:`<div class="box"><h2>What it costs, per person</h2><div class="row sum"><span>About, without flights, park permits and big tours</span><b>${escH(costText)}</b></div><p class="note">Prices might change, so check before you book.</p></div>`});
+  if(one && one.snapshot){
+    const s = one.snapshot, p = s.practical||{}, rows = [['Visa', s.visa], ['Currency', s.currency], ['Languages', s.languages], ['Power', p.voltage], ['Emergency number', p.emergency], ['Dialing code', p.dialingCode], ['Driving side', p.driving && p.driving[0].toUpperCase() + p.driving.slice(1)], ['Time zone', p.timezone]].filter(r=>r[1]);
+    blocks.push({h:`<div class="box"><h2>Good to know</h2><div class="know">${rows.map(r=>`<div><span>${r[0]}</span><b>${escH(r[1])}</b></div>`).join('')}</div><p class="note">Rules change. Check the visa rule for your own passport before you travel.</p></div>`});
+  }
+  const creds = [...new Set(items.map((it, x)=>{ const a = pics[x] && src(it); return a && a.credit ? `${it.title}: ${a.credit.by}, ${a.credit.lic}` : ''; }).filter(Boolean))];
+  if(creds.length) blocks.push({h:`<p class="cred">Photos: ${escH(creds.join('. '))}. Links to the originals are on ${link}.</p>`});
+
+  const frame = document.createElement('iframe');
+  frame.style.cssText = `position:fixed;left:-10000px;top:0;width:${TRIP_W}px;height:${TRIP_H}px;border:0;`;
+  frame.srcdoc = `<!DOCTYPE html><html><head><meta charset="UTF-8"><link rel="stylesheet" href="${new URL('assets/fonts.css', location.href)}"><style>${TRIP_CSS}</style></head><body></body></html>`;
+  await new Promise(ok=>{ frame.onload = ok; document.body.appendChild(frame); });
+  const doc = frame.contentDocument, pages = [];
+  // load the fonts before measuring, or lines would break in other places later
+  await Promise.race([Promise.all(['600 20px Fraunces','400 14px Inter','500 14px Inter','600 14px Inter'].map(f=>doc.fonts.load(f))).catch(()=>{}), new Promise(r=>setTimeout(r, 5000))]);
+  const newPage = ()=>{ const p = doc.createElement('div'); p.className = 'page'; p.innerHTML = (pages.length ? `<div class="top">${brand('#17140f')}<span class="t">${escH(heading)}, ${plural(n, 'day')}</span></div>` : head) + '<div class="body"></div>'; doc.body.appendChild(p); pages.push(p); return p.querySelector('.body'); };
+  let body = newPage(); const LIMIT = TRIP_H - 60;
+  const fits = ()=> body.offsetTop + body.offsetHeight <= LIMIT;
+  for(i = 0; i < blocks.length; i++){
+    const group = [blocks[i]]; while(group[group.length-1].keep && blocks[i+1]) group.push(blocks[++i]);
+    const els = group.map(b=>{ const t = doc.createElement('div'); t.innerHTML = b.h; body.appendChild(t); return t; });
+    if(!fits() && body.children.length > els.length){ body = newPage();
+      if(group[0].day){ const t = doc.createElement('div'); t.innerHTML = `<div class="day"><h2><i>Day ${group[0].day}</i>, continued</h2></div>`; body.appendChild(t); }
+      els.forEach(e=>body.appendChild(e)); }
+  }
+  pages.forEach((p, x)=>p.insertAdjacentHTML('beforeend', `<div class="foot"><b>${link}</b><i>${pages.length > 1 ? `Page ${x+1} of ${pages.length}` : 'contact@diskoverus.com'}</i></div>`));
+  await Promise.all([...doc.images].map(im=>im.decode ? im.decode().catch(()=>{}) : 0));
+  return {frame, pages, link: 'https://' + link};
+}
+async function makeTripFiles(items, title){
+  await Promise.all([
+    loadScriptFromSources(['assets/vendor/html2canvas-1.4.1.min.js'], ()=> typeof window.html2canvas==='function'),
+    loadScriptFromSources(['assets/vendor/jspdf-4.2.1.umd.min.js'], ()=> typeof window.jspdf!=='undefined')
+  ]);
+  const {frame, pages, link} = await buildTripPages(items, title);
+  try{
+    const pdf = new window.jspdf.jsPDF({unit:'pt', format:'a4', compress:true}), W = 595.28, H = 841.89;
+    pdf.setProperties({title:title + ' · Diskover Us', author:'Diskover Us'});
+    // one tall image too; phones refuse canvases over about 16 million pixels
+    const scale = 2, tall = document.createElement('canvas'), q = Math.min(scale, Math.sqrt(15.5e6/(TRIP_W*TRIP_H*pages.length)));
+    tall.width = Math.round(TRIP_W*q); tall.height = Math.round(TRIP_H*q)*pages.length;
+    const g = tall.getContext('2d');
+    for(let i = 0; i < pages.length; i++){
+      const c = await window.html2canvas(pages[i], {backgroundColor:'#fbf7ee', scale, width:TRIP_W, height:TRIP_H, windowWidth:TRIP_W, windowHeight:TRIP_H, scrollX:0, scrollY:0, logging:false});
+      if(i) pdf.addPage();
+      pdf.addImage(c.toDataURL('image/jpeg', .9), 'JPEG', 0, 0, W, H);
+      pdf.link(36, H - 34, 300, 24, {url:link});
+      g.drawImage(c, 0, i*Math.round(TRIP_H*q), tall.width, Math.round(TRIP_H*q));
+      if(i === 0) tall._first = c.toDataURL('image/jpeg', .7);
+      c.width = c.height = 0;
+    }
+    const jpg = await new Promise(ok=>tall.toBlob(ok, 'image/jpeg', .88));
+    const name = ('diskover-us-' + slugify(title)).slice(0, 70);
+    return {pdf: new File([pdf.output('blob')], name + '.pdf', {type:'application/pdf'}), jpg: new File([jpg], name + '.jpg', {type:'image/jpeg'}), preview: tall._first};
+  } finally { frame.remove(); }
+}
+/* Saving needs its own tap: an iPhone or iPad only opens the save sheet straight after one,
+   and without it Safari just shows the PDF in a tab. */
+const tripSave = document.getElementById('tripSave'), APPLE_TOUCH = navigator.maxTouchPoints > 1 && /iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent);
+let tripFiles = null, tripUrls = [];
+async function saveTripFile(file){
+  if(APPLE_TOUCH && navigator.canShare && navigator.canShare({files:[file]})){
+    try{ await navigator.share({files:[file]}); return; }
+    catch(e){ if(e && e.name === 'AbortError') return; }
+  }
+  const a = document.createElement('a'), u = URL.createObjectURL(file); tripUrls.push(u);
+  a.href = u; a.download = file.name; document.body.appendChild(a); a.click(); a.remove();
+  showPosterToast('Saved to your downloads.');
+}
+if(tripSave){
+  document.getElementById('tripPdf').addEventListener('click', ()=>tripFiles && saveTripFile(tripFiles.pdf));
+  document.getElementById('tripJpg').addEventListener('click', ()=>tripFiles && saveTripFile(tripFiles.jpg));
+  document.getElementById('tripClose').addEventListener('click', ()=>tripSave.close());
+  tripSave.addEventListener('click', e=>{ if(e.target === tripSave) tripSave.close(); });
+  tripSave.addEventListener('close', ()=>{ tripUrls.forEach(u=>setTimeout(()=>URL.revokeObjectURL(u), 60000)); tripUrls = []; });
+  document.getElementById('tripHint').textContent = APPLE_TOUCH ? 'Then choose "Save to Files" for the PDF, or "Save Image" for your photos.' : '';
 }
 function downloadItineraryFiles(items, title, btn){
   if(!items.length) return;
-  const originalLabel = btn ? btn.textContent : '';
-  if(btn){ btn.disabled = true; btn.textContent = 'Preparing your files…'; }
-  /* Longer trips can legitimately take a while now that the timeout
-     actually gives them room to finish (see capturePosterCanvas) — this
-     just keeps the button honest about that instead of sitting on
-     "Preparing…" long enough to look stuck. */
-  const slowLabelTimer = setTimeout(()=>{ if(btn && btn.disabled) btn.textContent = 'Still working, larger trips take longer…'; }, 6000);
-  const resetBtn = ()=>{ clearTimeout(slowLabelTimer); if(btn){ btn.disabled = false; btn.textContent = originalLabel; } };
-  Promise.all([
-    loadScriptFromSources([
-      'assets/vendor/html2canvas-1.4.1.min.js',
-      'https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js'
-    ], ()=> typeof window.html2canvas==='function'),
-    loadScriptFromSources([
-      'assets/vendor/jspdf-4.2.1.umd.min.js',
-      'https://cdn.jsdelivr.net/npm/jspdf@4.2.1/dist/jspdf.umd.min.js'
-    ], ()=> typeof window.jspdf!=='undefined')
-  ]).catch(err=>{ console.error('Diskover Us: export libraries failed to load', err); throw err; })
-  .then(()=> capturePosterCanvas(items, title))
-  .then(({canvas, card, cleanup})=>{
-    /* PNG and PDF are generated independently — a problem building the PDF
-       (e.g. jsPDF choking on a huge canvas) shouldn't also cost the person
-       the PNG they'd otherwise have gotten, and vice versa. */
-    let pngOk = false, pdfOk = false;
-    try{ triggerDownload(canvas.toDataURL('image/png'), 'diskoverus-itinerary.png'); pngOk = true; }
-    catch(err){ console.error('Diskover Us: PNG export failed', err); }
-    try{ canvasToPdfBlob(canvas, card, 2).save('diskoverus-itinerary.pdf'); pdfOk = true; }
-    catch(err){ console.error('Diskover Us: PDF export failed', err); }
-    cleanup();
-    resetBtn();
-    if(pngOk && pdfOk) showPosterToast('Downloaded. Image and PDF are in your downloads.');
-    else if(pngOk || pdfOk) showPosterToast('Downloaded one file. The other didn’t generate. Try again for both.');
-    else showPosterToast('Could not generate the files. Please try again.');
-  })
-  .catch(err=>{
-    console.error('Diskover Us: itinerary export failed', err);
-    showPosterToast('Could not generate the files. Please try again.');
-    resetBtn();
-  });
+  const label = btn ? btn.innerHTML : '';
+  if(btn){ btn.disabled = true; btn.textContent = 'Preparing…'; }
+  showPosterToast('Preparing your trip. This takes a few seconds.');
+  makeTripFiles(items, title).then(f=>{
+    tripFiles = f; document.getElementById('tripShot').src = f.preview;
+    tripSave.showModal();
+  }).catch(err=>{ console.error('Diskover Us: trip files failed', err); showPosterToast('Could not make the files. Please try again.'); })
+    .finally(()=>{ if(btn){ btn.disabled = false; btn.innerHTML = label; } });
 }
 document.getElementById('drawerDl').addEventListener('click', function(){ downloadItineraryFiles(itinerary, 'Your Trip', this); });
 
