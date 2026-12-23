@@ -2095,6 +2095,8 @@
     <p class="dl-note">Unsubscribe anytime. <a href="privacy.html">Privacy Policy</a></p>
   </dialog>
 
+  <form name="missed-question" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="bot-field"><input name="question"></form>
+
   <section class="newsletter" id="subscribe">
     <div class="newsletter-inner glass">
       <svg class="sparkle" width="22" height="22" viewBox="0 0 26 26" fill="none">
@@ -4201,7 +4203,7 @@ ${dayHtml}
   }
   /* ---- Talking about the trip itself: "I want to do this, this and this", "remove the surfing",
      "what's in my trip", "download it". The matching lives in assets/site.js, shared with the search. ---- */
-  const WISH_RE = /\b(?:i|we)(?:'d| would|'m going to| am going to| will)? ?(?:want|wanna|like|love|need|hope|plan|wish)\b|\b(?:i'd|we'd) (?:like|love)\b|\badd\b|\bput\b.*\b(?:trip|itinerary|day)\b|\binclude\b|\bon day \d/;
+  const WISH_RE = /^want\b|\b(?:i|we)(?:'d| would|'m going to| am going to| will)? ?(?:want|wanna|like|love|need|hope|plan|wish)\b|\b(?:i'd|we'd) (?:like|love)\b|\badd\b|\bput\b.*\b(?:trip|itinerary|plan|day)\b|\binclude\b|\bon day \d/;
   function tripButtons(extra){ return `<div class="chat-suggest chat-cta">${extra||''}<button type="button" data-bound="1" data-tripgo="open">Open My Trip</button><button type="button" data-bound="1" data-tripgo="download">Download it</button></div>`; }
   function wireTrip(msg, listNow){
     msg.querySelectorAll('[data-tripgo]').forEach(b=>b.addEventListener('click', ()=>{
@@ -4209,21 +4211,48 @@ ${dayHtml}
       else if(b.dataset.tripgo==='download'){ if(itinerary.length){ completeStops(); downloadItineraryFiles(itinerary, 'Your Trip', b); } else addMsg('Your trip is empty. Tell me something you want to do.', 'bot'); }
     }));
   }
-  function ownTitle(t){ t = t.replace(/^(?:please |and |then |also |i'?d |i'?m |i |we'?d |we |want to |wanna |would |like to |love to |need to |going to |add )+/i,'').trim() || t; return t[0].toUpperCase()+t.slice(1); }
+  function ownTitle(t){ t = t.replace(/^(?:please |and |then |also |i'?d |i'?m |i |we'?d |we |want to |want |wanna |would |like to |love to |like |love |some |need to |going to |add )+/i,'').trim() || t; return t[0].toUpperCase()+t.slice(1); }
+  /* Not sure? Show a few real options with an Add button instead of guessing. */
+  function pickRow(a, day){ return `<div class="wish"><span class="wish-t"><b>${escH(a.t)}</b><small>${escH(a.c.name)}${a.price?' · '+escH(a.price):''}</small></span><button type="button" data-bound="1" class="wish-add" data-pick="${a.i}" data-day="${day||0}" aria-label="Add ${escH(a.t)}">Add</button></div>`; }
+  function wirePicks(msg){
+    msg.querySelectorAll('[data-pick]').forEach(b=>b.addEventListener('click', ()=>{
+      const a = window.DU.db().a[+b.dataset.pick], T = window.DU.trip, on = T.has(a);
+      if(on) T.del([norm(a.c.name)+'|'+a.t]); else T.add([{a, day:+b.dataset.day}]);
+      b.textContent = on ? 'Add' : 'Added'; b.classList.toggle('on', !on);
+      if(!on && !msg.querySelector('.chat-cta')){ msg.insertAdjacentHTML('beforeend', tripButtons()); wireTrip(msg); }
+    }));
+  }
+  function sayPicks(text, acts, q){
+    addMsg(`<p>${text}</p><div class="wishes">${acts.slice(0, 4).map(a=>pickRow(a)).join('')}</div><div class="chat-suggest"><button type="button" data-bound="1" data-more>See more</button></div>`, 'bot');
+    const msg = chatMessages.lastElementChild; wirePicks(msg); msg.querySelector('[data-more]').addEventListener('click', ()=>window.DU.find(q));
+  }
+  /* Nothing understood: say so, give easy choices, and let the visitor send the sentence so the guides can improve. */
+  const MOODS = ['Beaches','See wild animals','Hiking','Street food','History','Somewhere quiet'];
+  function sayLost(raw){
+    addMsg(`<p>I didn't understand that one. What is it closest to?</p><div class="chat-suggest">${MOODS.map(m=>`<button type="button">${m}</button>`).join('')}</div><p class="chat-tip">Short works best: what you want to do, then where. Like "coffee and gorillas in Rwanda".</p><div class="chat-suggest"><button type="button" data-bound="1" data-missed>Tell Diskover this is missing</button></div>`, 'bot');
+    const msg = chatMessages.lastElementChild; bindSuggest(msg);
+    msg.querySelector('[data-missed]').addEventListener('click', function(){
+      this.disabled = true;
+      fetch('/', {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:new URLSearchParams({'form-name':'missed-question', 'bot-field':'', question:raw.slice(0, 200)}).toString()})
+        .then(r=>{ if(!r.ok) throw 0; this.textContent = 'Sent. Thank you!'; }).catch(()=>{ this.disabled = false; this.textContent = 'Not sent. Try again'; });
+    });
+  }
   function wishHtml(r, added){
     const row = (w, i)=> w.a
       ? `<div class="wish" data-w="${i}"><span class="wish-t"><b>${escH(w.a.t)}</b><small>${escH(w.a.c.name)}${w.a.price?' · '+escH(w.a.price):''}</small></span>${w.more.length?`<button type="button" data-bound="1" data-swap="${i}">Change</button>`:''}<button type="button" data-bound="1" data-drop="${i}" aria-label="Remove ${escH(w.a.t)}">✕</button></div>`
+      : w.pick ? `<div class="wish-ask"><p><b>${escH(ownTitle(w.text))}</b>: which one?</p>${w.pick.map(a=>pickRow(a, w.day)).join('')}</div>`
       : `<div class="wish none" data-w="${i}"><span class="wish-t"><b>${escH(ownTitle(w.text))}</b><small>Not in my guides yet</small></span><button type="button" data-bound="1" data-own="${i}">Add anyway</button></div>`;
     const n = r.list.filter(w=>w.a).length;
+    if(!n && r.list.some(w=>w.pick)) return `<div class="wishes">${r.list.map(row).join('')}</div>`;
     return `<p>${n ? (added ? `Done. I added ${added===1?'this':'these '+added} to your trip:` : 'These are already in your trip:') : "I couldn't match that to my guides."}</p><div class="wishes">${r.list.map(row).join('')}</div>`+(n?tripButtons():'');
   }
   function showWishes(r){
     const T = window.DU.trip, added = T.add(r.list.filter(w=>w.a).map(w=>({a:w.a, day:w.day})));
     addMsg(wishHtml(r, added), 'bot');
-    const msg = chatMessages.lastElementChild; wireTrip(msg);
+    const msg = chatMessages.lastElementChild; wireTrip(msg); wirePicks(msg);
     const key = a=>norm(a.c.name)+'|'+a.t;
     msg.querySelector('.wishes').addEventListener('click', e=>{
-      const b = e.target.closest('button'); if(!b) return;
+      const b = e.target.closest('button'); if(!b || b.dataset.pick) return;
       const i = +(b.dataset.swap||b.dataset.drop||b.dataset.own), w = r.list[i], el = b.closest('.wish');
       if(b.dataset.drop!==undefined){ T.del([key(w.a)]); el.classList.add('gone'); el.innerHTML = `<span class="wish-t"><small>Removed: ${escH(w.a.t)}</small></span>`; return; }
       if(b.dataset.own!==undefined){
@@ -4262,18 +4291,24 @@ ${dayHtml}
       addMsg(`Removed: <b>${escH(best.title)}</b>.${itinerary.length?tripButtons():''}`, 'bot'); wireTrip(chatMessages.lastElementChild); return true;
     }
     /* Questions stay questions: "do I need a visa", "which is better" */
-    const isQuestion = /\?|^(?:what|which|when|where|why|how|who|is|are|do|does|can|should|compare)\b|\b(?:visa|cost|price|budget|under \$|weather|safe|season|better|versus|vs|flights?|hotels?)\b/.test(q) && !/\badd\b/.test(q);
+    const polite = /\b(?:can|could|would|will) (?:you|u)\b|\bhelp me\b/.test(q) && !/\b(?:visa|cost|price|weather|safe)\b/.test(q);
+    const isQuestion = !polite && /\?|^(?:what|which|when|where|why|how|who|is|are|do|does|can|should|compare)\b|\b(?:visa|cost|price|budget|under \$|weather|safe|season|better|versus|vs|flights?|hotels?)\b/.test(q) && !/\badd\b/.test(q);
     const plan = detectItineraryIntent(q) && !/\badd\b|\bon day \d/.test(q);
     const many = /,|\band\b|\bthen\b|&/.test(q);
-    if(isQuestion || !(WISH_RE.test(q) || (many && !detectCountries(q).some(c=>norm(c.name).includes(' and '))))) return false;
+    if(isQuestion || !(WISH_RE.test(q) || polite || (many && !detectCountries(q).some(c=>norm(c.name).includes(' and '))))) return false;
     if(!window.DU.db()){
       const wait = document.createElement('div'); wait.className = 'chat-msg bot'; wait.textContent = 'One moment…'; chatMessages.appendChild(wait);
       window.DU.load().then(()=>{ wait.remove(); if(!tripTalk(raw, q)) ask(raw, true); }, ()=>{ wait.textContent = 'That did not load. Check your connection and try again.'; }); return true;
     }
-    const r = window.DU.wishes(raw), good = r.list.filter(w=>w.a);
+    const r = window.DU.wishes(raw);
+    /* "I like history" is a taste: offer, don't add */
+    if(/\b(?:i|we) (?:really |also )?(?:like|love|enjoy)\b/.test(q) && !/\b(?:want|would|'d|add|put)\b/.test(q)) r.list.forEach(w=>{ if(w.a){ w.pick = [w.a].concat(w.more.filter(a=>a.c!==w.a.c)).slice(0, 3); w.a = null; } });
+    const good = r.list.filter(w=>w.a || w.pick);
+    if(!good.length && polite && !/\badd\b|\bput\b/.test(q)) return false;
+    if(!r.countries.length && !r.list.some(w=>w.a) && r.list.filter(w=>w.pick).length === 1){ const w = r.list.find(w=>w.pick), more = window.DU.best(raw).acts; sayPicks('Which one do you like?', more.length > 2 ? more : w.pick, raw); return true; }
     if(plan && good.length < 2) return false;                                // "plan 5 days in Rwanda" keeps its own answer
     if(!r.list.length || (!good.length && !/\badd\b/.test(q))) return false;   // "I want to go to Japan" stays a country answer
-    if(!WISH_RE.test(q) && (good.length < 2 || (!r.countries.length && good.length < 3))) return false;   // "beaches and food" is a taste, not a list
+    if(!WISH_RE.test(q) && !polite && (good.length < 2 || (!r.countries.length && good.length < 3))) return false;   // "beaches and food" is a taste, not a list
     showWishes(r); return true;
   }
   function ask(text, again){
@@ -4281,7 +4316,7 @@ ${dayHtml}
     const raw = text.trim();
     if(!again) addMsg(escH(raw), 'user');
     chatInput.value = '';
-    const q = raw.toLowerCase().replace(/’/g,"'");
+    const q = window.DU ? window.DU.tidy(raw).text : raw.toLowerCase();
     if(/^(?:hi|hey|hello|hola|bonjour|muraho|good (?:morning|afternoon|evening))\b[\s!.,]*(?:there|diskover)?[\s!.]*$/.test(q)){
       sayIdeas("Hey! Tell me a country, a budget or a vibe, and I'll find you something. For example:", ROOT_IDEAS); return;
     }
@@ -4303,6 +4338,17 @@ ${dayHtml}
       renderChatItinerary(mentioned, detectDayCount(q) || 7);
       return;
     }
+    /* A city or a park: what there is to do right there */
+    if(mentioned && window.DU && !/\b(?:visa|cost|price|weather|safe|expensive|how|passport|need|season|best time|when)\b/.test(q)){
+      if(!window.DU.db()){ window.DU.load().then(()=>ask(raw, true), ()=>renderCountryProfile(mentioned.name)); return; }
+      const u = window.DU.understand(raw), days = detectDayCount(q), book = /\b(?:hotels?|flights?|hostels?|airbnb|book|booking)\b/.test(q);
+      if((u.spots.length && !u.words.filter(w=>!/^(hotel|flight|hostel|airbnb|book)$/.test(w)).length && !(days>3)) || book){
+        const here = window.DU.best(u.spots.length ? u.spots.join(' ') : mentioned.name).acts, name = u.spots.length ? u.spots[0].replace(/\b\w/g, x=>x.toUpperCase()) : mentioned.name;
+        if(here.length){ sayPicks(`${book?"I can't search or book hotels and flights. ":''}Here's what to do ${u.spots.length?'around':'in'} ${escH(name)}:`, here, name); return; }
+      }
+    }
+    /* "take me to Japan for a week": a place and a number of days is a plan */
+    if(mentioned && !noSuggest(mentioned) && /\b\d+ days?\b/.test(q) && !/\b(?:visa|cost|price|weather|safe|expensive|how|passport|need)\b/.test(q)){ renderChatItinerary(mentioned, detectDayCount(q) || 7); return; }
     if(mentioned){
       const t = topicAnswer(mentioned, q);
       if(t) sayCountry(mentioned, t); else renderCountryProfile(mentioned.name);
@@ -4317,14 +4363,22 @@ ${dayHtml}
     if(/\b(?:safe|safest|dangerous)\b/.test(q)){
       sayIdeas("Safety changes too fast for a ranking. Ask me about one country, like \"Is Rwanda safe?\", and always check your government's travel advice.", ['Is Rwanda safe?','Is Japan safe?','Is Morocco safe?']); return;
     }
-    const saved = savedAnswers(q);
+    const saved = regionOf(q) ? [] : savedAnswers(q);
+    /* Something concrete, like whales or snow: show the real activities, ready to add */
+    if(!saved.length && window.DU && !/\b(?:those|these|them|narrow|filter|different|else|visa)\b|\$/.test(q)){
+      if(!window.DU.db()){ window.DU.load().then(()=>ask(raw, true), ()=>addMsg('That did not load. Check your connection and try again.', 'bot')); return; }
+      const cheap = /\b(?:cheap|cheapest|affordable|low budget)\b/.test(q), b = window.DU.best(raw, cheap ? 75 : 0), known = w=>CHAT_CATS[w] || CHAT_CATS[w+'s'] || CHAT_CATS[w+'e'];
+      if(b.acts.length && b.u.words.length && (b.u.moods.length || b.u.not.length || cheap || !b.u.words.every(known))){
+        sayPicks(`${cheap?'Cheaper places for that':'Here\'s what fits'}${b.u.not.length?', without what you don\'t want':''}. Which do you like?`, b.acts, raw); return;
+      }
+    }
     if(saved.length){
       addMsg(saved.map(x=>`<p><b>${x.c.name}: ${x.f.q}</b><br>${x.f.a}</p>`).join('')+`<div class="chat-results">${saved.map(x=>resultCardHtml(x.c)).join('')}</div>`, 'bot');
       bindResultCards(chatMessages.lastElementChild); return;
     }
     const {text: reply, results, intent} = answerQuestion(raw);
     if(!reply){
-      sayIdeas("I don't have an answer for that yet. I work from the Diskover Us guides, so try a country, a budget, or an activity like gorillas or diving.", ROOT_IDEAS); return;
+      sayLost(raw); return;
     }
     let html = reply;
     if(results.length) html += `<div class="chat-results">${results.map(resultCardHtml).join('')}</div>`;

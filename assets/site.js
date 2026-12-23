@@ -37,13 +37,38 @@
   var STOP = {}; ('a an the to in on at of for from with and or but by is are be it its this that these those there here i im id ill we us our my me you your they he she '+
     'want wants wanna would like love need hope wish plan planning going go goes get gets do does doing did see sees seeing visit visits visiting try trying have has having take taking make sure add adds adding put include please can could should let lets '+
     'trip trips itinerary travel holiday vacation things thing stuff something somewhere some any few lot also then plus after before first next last day days time best good great nice top really very just maybe one two three show find search looking look where what which how when '+
-    'place places country countries experience activity activities enjoy spend day').split(' ').forEach(function(w){ STOP[w]=1; });
+    'place places country countries experience activity activities enjoy spend day '+
+    'hey hi hello yo bro sis dude guys man pls please thanks thank maybe actually kind sort type cheap budget affordable safe solo female male traveler travelers traveller person people friend friends wife husband girlfriend boyfriend partner mother father mom dad parents '+
+    'way more most other else already never ever seen been went know think heard hear weekend today tomorrow tonight month year summer everything anything all both each into about around near by not no without only instead idea ideas recommend suggest suggestion option options help prefer rather interested big little lots many much around over during while who whom will am was were has had us able every same because if so as than too week weeks children child kids kid small young').split(' ').forEach(function(w){ STOP[w]=1; });
   var SYN = {};
   ['hike trek trail','beach coast seaside sand','snorkel dive scuba reef','safari wildlife animal game','eat food cuisine dish taste','wine vineyard winery','party nightlife club bar nightclub','museum gallery exhibition',
    'temple shrine pagoda monastery','boat cruise sail ferry','kayak canoe mokoro paddle raft','ski snowboard snow','waterfall fall','aurora northern','desert dune sahara','volcano volcanic crater lava','ruin ancient archaeological',
    'castle fort fortress palace','market bazaar souk shop','spa hammam onsen massage','spring onsen thermal','bike cycl bicycl','church cathedral','gorilla primate','chimp chimpanze primate','climb summit mountain','surf wave','photo photograph scenic view',
-   'whal dolphin','elephant','lion leopard cheetah','tea plantation','coffe','balloon','relax slow spa beach','romantic honeymoon','history historic heritage','island archipelago','lake lagoon','forest jungle rainforest','camp tent glamp','music concert festival','craft weav pottery'].forEach(function(g){
+   'whal dolphin','elephant','lion leopard cheetah','tea plantation','coffe','balloon','relax slow spa beach chill unwind','romantic honeymoon','history historic heritage','island archipelago','lake lagoon','forest jungle rainforest','camp tent glamp','music concert festival','craft weav pottery','sea ocean beach','bird flamingo','monkey primate','building architecture','mountain summit peak hike','snow ski','old medieval ancient','rhino','turtl','giraff','fish'].forEach(function(g){
     var ws = g.split(' ').map(stem); ws.forEach(function(w){ SYN[w] = (SYN[w]||[]).concat(ws.filter(function(x){ return x!==w; })); }); });
+  /* Moods are not in any title, so they stand for things that are. They only count when nothing concrete was said. */
+  var MOOD = {romantic:'sunset island balloon beach', honeymoon:'sunset island balloon beach', anniversary:'sunset island balloon beach', warm:'beach island snorkel', sunny:'beach island snorkel', cold:'northern snow ski ice', winter:'snow ski northern', quiet:'lake forest island hike', peaceful:'lake forest island hike', nature:'forest lake waterfall wildlife hike', adventure:'raft bungee climb zip trek', fun:'festival carnival balloon night', birthday:'balloon cruise festival', family:'giraff turtl elephant beach', scenery:'viewpoint mountain lake'};
+  /* Travel words in French, Spanish, Portuguese, Swahili and Kinyarwanda, turned into English before searching */
+  var WORLD = {}; ('voir see|veux want|voudrais want|aimerais want|visiter visit|gorille gorilla|gorilles gorillas|plage beach|plages beaches|montagne mountain|montagnes mountains|randonnee hiking|manger eat|nourriture food|cuisine food|marche market|marches markets|animaux animals|lac lake|foret forest|musee museum|musees museums|ile island|iles islands|neige snow|plongee diving|cafe coffee|vin wine|baleines whales|elephants elephants|chutes waterfall|desert desert|bateau boat|'+
+    'quiero want|quisiera want|ver see|visitar visit|gorilas gorillas|playa beach|playas beaches|montanas mountains|senderismo hiking|comida food|mercado market|mercados markets|animales animals|lago lake|selva jungle|museo museum|museos museums|isla island|islas islands|nieve snow|buceo diving|ballenas whales|cascada waterfall|cascadas waterfalls|bosque forest|vino wine|barco boat|'+
+    'quero want|praia beach|praias beaches|montanha mountain|montanhas mountains|trilha hiking|animais animals|floresta forest|ilha island|ilhas islands|neve snow|mergulho diving|baleias whales|cachoeira waterfall|vinho wine|'+
+    'nataka want|kuona see|kutembelea visit|sokwe gorillas|pwani beach|ufukwe beach|mlima mountain|milima mountains|chakula food|soko market|wanyama animals|ziwa lake|msitu forest|kisiwa island|kahawa coffee|chai tea|simba lions|tembo elephants|twiga giraffes|'+
+    'nshaka want|ndashaka want|turashaka want|kureba see|gusura visit|kujya go|ingagi gorillas|inyamaswa animals|ikiyaga lake|imisozi mountains|umusozi mountain|ibirunga volcanoes|ishyamba forest|isoko market|ikawa coffee|icyayi tea|kurya eat|ibiryo food|inyanja beach|koga swimming|intare lions|inzovu elephants|ubwato boat|inguge chimpanzees|inkende monkeys').split('|').forEach(function(p){ p = p.split(' '); WORLD[p[0]] = p[1]; });
+  var LINK = {et:'and', y:'and', e:'and', na:'and', kandi:'and', puis:'then', luego:'then', en:'in', au:'in', aux:'in', mu:'in', em:'in', je:'i', yo:'i', eu:'i', les:'', le:'', la:'', las:'', los:'', el:'', des:'', du:'', un:'', una:'', une:'', os:'', de:'', a:'', i:''};
+  /* Makes a messy sentence simple: other languages, chat spelling, week counts, and "no beaches" */
+  function tidy(raw){
+    var t = ' '+(raw||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’`]/g,"'").replace(/\s+/g,' ')+' ', hits = 0;
+    t.split(/[^a-z']+/).forEach(function(w){ if(WORLD[w] && WORLD[w] !== w && !/^(elephants|desert|cafe|cuisine|chai|marche)$/.test(w)) hits++; });
+    if(hits) t = t.replace(/[a-z']+/g, function(w){ return WORLD[w] || (w in LINK ? LINK[w] : w); });
+    t = t.replace(/\b(?:nd|n)\b/g,'and').replace(/\bu\b/g,'you').replace(/\bur\b/g,'your').replace(/\b(?:pls|plz)\b/g,'please').replace(/\bwann?a\b/g,'want to').replace(/\bgonna\b/g,'going to').replace(/\bdont\b/g,"don't").replace(/\bbig animals\b/g,'safari').replace(/\bafter (?:that )?(?=(?:i |we )?(?:go|want|relax|visit|see)\b)/g,'then ')
+      .replace(/\bsafaris?\b.{0,3}\band\b (?:after|later) /g,'safari then ').replace(/\b(?:a|one) week\b/g,'7 days').replace(/\b(?:two|2) weeks\b/g,'14 days').replace(/\b(?:three|3) weeks\b/g,'21 days').replace(/\b(?:a |this |the |long )*weekend\b/g,'2 days')
+      .replace(/\b(two|three|four|five|six|seven|ten) days\b/g, function(m, n){ return {two:2, three:3, four:4, five:5, six:6, seven:7, ten:10}[n]+' days'; });
+    var not = [];
+    t = t.replace(/\b(?:(?:do not|don't|dont|not|no|without|hate|except|avoid|skip|nothing with)\b(?: (?:want|like|love|into|any|to|see|go|the|too|many|more|interested in|a fan of|really))*) ([a-z ]+?)(?= ?(?:[,.;!?]|\bbut\b|\bjust\b|\bonly\b|\bi\b|\bwe\b|$))/g, function(m, what){
+      if(/^(?:idea|sure|problem|matter|worries|limit|budget|rush|know|need|thanks|plan)\b/.test(what)) return m;
+      plain(what).split(' ').forEach(function(w){ if(!STOP[w]) not.push(stem(w)); }); return ' '; });
+    return {text:t.replace(/\s+/g,' ').trim(), not:not};
+  }
   var ALIAS = {'usa':'United States of America','america':'United States of America','united states':'United States of America','the states':'United States of America','new york':'United States of America','hawaii':'United States of America','california':'United States of America','las vegas':'United States of America',
     'uk':'United Kingdom','britain':'United Kingdom','england':'United Kingdom','scotland':'United Kingdom','wales':'United Kingdom','london':'United Kingdom','edinburgh':'United Kingdom','uae':'United Arab Emirates','emirates':'United Arab Emirates','dubai':'United Arab Emirates','abu dhabi':'United Arab Emirates',
     'drc':'Democratic Republic of the Congo','cote d ivoire':'Ivory Coast','vatican':'Holy See (Vatican City)','turkiye':'Turkey','holland':'Netherlands','amsterdam':'Netherlands','czech republic':'Czechia','prague':'Czechia','burma':'Myanmar','swaziland':'Eswatini','cape verde':'Cabo Verde','bosnia':'Bosnia and Herzegovina','trinidad':'Trinidad and Tobago','east timor':'Timor-Leste',
@@ -83,25 +108,29 @@
   function closest(w, list, first){ var max = w.length > 7 ? 2 : 1, best = null, bd = 9;
     list.forEach(function(x){ if(first && x[0] !== w[0]) return; near.pp = null; var d = near(w, x, max); if(d < bd || (d === bd && best && (DB.df[x]||0) > (DB.df[best]||0))){ bd = d; best = x; } }); return bd <= max ? best : null; }
   /* Splits a text into: countries named, words that matter, and what was corrected */
-  function understand(q, typing){
-    var text = ' '+plain(q)+' ', found = [], spots = [], fixed = '';
+  function understand(q, typing, clean){
+    var td = clean ? {text:q, not:[]} : tidy(q), text = ' '+plain(td.text)+' ', found = [], spots = [], fixed = '';
     DB.names.forEach(function(n){ var k = ' '+n[0]+' ', at = text.indexOf(k); if(at < 0) return;
       if(found.indexOf(n[1]) < 0) found.push(n[1]); if(n[2]) spots.push(n[0]);
       text = text.split(k).join(' '); });
     var region = null; REGIONS.some(function(r){ if(r[0].test(text)){ region = r[1]; text = text.replace(r[0], ' '); return true; } });
     var raw = text.split(' ').filter(function(w){ return w && !STOP[w] && !/^\d+$/.test(w); }), words = [];
+    var moods = [], unknown = [];
     raw.forEach(function(w, n){
+      if(MOOD[w]){ moods.push(w); return; }
       var s = stem(w), last = typing && n === raw.length-1;
-      if(DB.df[s] || SYN[s]){ words.push(s); return; }
+      if(DB.df[s] || (SYN[s] && SYN[s].length)){ words.push(s); return; }
       if(last && w.length > 1){ var k; for(k in DB.df) if(k.indexOf(w) === 0){ words.push(w); return; } if(DB.c.some(function(c){ return c.p.indexOf(w) === 0; })){ words.push(w); return; } }
       if(w.length > 3){
         var one = DB.names.filter(function(x){ return x[0].indexOf(' ') < 0; }).map(function(x){ return x[0]; }), cn = w.length > 4 && closest(w, one, true);
         if(cn){ var c = DB.names.filter(function(x){ return x[0] === cn; })[0]; if(found.indexOf(c[1]) < 0) found.push(c[1]); if(c[2]) spots.push(cn); fixed = c[1].name; return; }
-        var v = closest(s, Object.keys(DB.df), true); if(v){ words.push(v); fixed = fixed || v; return; }
+        var v = closest(s, DB.common || (DB.common = Object.keys(DB.df).filter(function(k){ return DB.df[k] > 2; })), true); if(v){ words.push(v); fixed = fixed || v; return; }
       }
-      words.push(s);
+      unknown.push(w);
     });
-    return {countries:found, spots:spots, region:region, words:words, fixed:fixed};
+    /* words the guides have never heard of don't block the ones they know */
+    if(!words.length){ if(moods.length){ var m = moods[0]; SYN[m] = MOOD[m].split(' ').map(stem); words.push(m); } else if(!found.length && !region) words = unknown.map(stem); }
+    return {countries:found, spots:spots, region:region, words:words, fixed:fixed, unknown:unknown, moods:moods, not:td.not};
   }
   function idf(w){ return Math.log(1 + DB.a.length/(1 + (DB.df[w]||0))); }
   function scoreActs(u, typing, only){
@@ -109,12 +138,15 @@
     var inC = only || u.countries; if(inC.length) pool = pool.filter(function(a){ return inC.indexOf(a.c) > -1; });
     else if(u.region) pool = pool.filter(function(a){ return u.region.test(a.c.region); });
     var total = words.reduce(function(s, w){ return s + Math.min(idf(w), 7); }, 0), phrase = words.join(' ');
+    var no = {}; (u.not||[]).forEach(function(w){ no[w] = 1; (SYN[w]||[]).forEach(function(y){ no[y] = 1; }); }); var anyNo = (u.not||[]).length;
     pool.forEach(function(a, n){
+      if(anyNo){ for(var z in a.T) if(no[z]) return; }
       var s = 0, hit = 0, strong = 0;
       words.forEach(function(w, x){
         var v = Math.min(idf(w), 7), g = 0;
         if(a.T[w]) g = 10; else if(a.D[w]) g = 3.4; else if(a.H[w]) g = 1.6;
-        if(!g && typing && x === words.length-1 && w.length > 2){ for(var k in a.T) if(k.indexOf(w) === 0){ g = 8; break; } }
+        if(w === 'mountain' && a.T.gorilla) g = 2;            // mountain gorillas are not a mountain trip
+        if(!g && typing && !MOOD[w] && x === words.length-1 && w.length > 2){ for(var k in a.T) if(k.indexOf(w) === 0){ g = 8; break; } }
         if(w === 'safari' && a.pt.indexOf('game drive') > -1) g = 13;
         if(g < 4 && SYN[w]) SYN[w].some(function(y){ if(a.T[y]){ g = Math.max(g, 5); return true; } if(a.D[y]) g = Math.max(g, 1.8); });
         if(g){ s += g*v; hit += v; if(g > 3) strong++; }
@@ -149,13 +181,14 @@
   /* "I want to see gorillas, visit a tea plantation in Rwanda and surf in Cape Town" → one activity for each wish.
      A wish without a country looks at the countries named around it first. */
   function wishes(text){
+    var said = text, td = tidy(text); text = td.text;
     var parts = text.split(/\s*(?:[,;\n!?]|\.(?!\d)|\band then\b|\bthen\b|\balso\b|\bplus\b|\bas well as\b|\bafter that\b|\band\b|&)\s*/i).filter(function(x){ return x && plain(x); });
-    var list = parts.map(function(x){ var u = understand(x), d = /\bday\s*(\d{1,2})\b/i.exec(x); return {text:x.trim(), u:u, day:d ? Math.min(30, +d[1]) : 0}; });
+    var list = parts.map(function(x){ var u = understand(x, false, true); u.not = td.not; var d = /\bday\s*(\d{1,2})\b/i.exec(x); var at = said.toLowerCase().indexOf(x.trim()); return {text:at > -1 ? said.substr(at, x.trim().length) : x.trim(), u:u, day:d ? Math.min(30, +d[1]) : 0}; });
     var fits = function(h){ return h && h.cover >= .6 && h.strong > 0; };
     for(var i = 0; i < list.length-1; i++){                     // "black and white rhinos" is one wish, not two
-      var a = list[i], b = list[i+1]; if(!a.u.words.length || !b.u.words.length) continue;
+      var a = list[i], b = list[i+1]; if(!a.u.words.length || !b.u.words.length || a.u.unknown.length || b.u.unknown.length) continue;
       if(a.u.words.length === 1 && /^(black|white|red|green|blue|big|small|old|new|local|wild|hot|cold)$/.test(a.u.words[0])){ list.splice(i, 2, {text:a.text+' and '+b.text, u:b.u, day:a.day||b.day}); continue; }
-      var both = understand(a.text+' '+b.text), h = scoreActs(both, false)[0];
+      var both = understand(a.text+' '+b.text, false, true), h = scoreActs(both, false)[0];
       if(h && h.cover > .97 && h.strong >= both.words.length && !fits(scoreActs(a.u, false)[0])){ list.splice(i, 2, {text:a.text+' and '+b.text, u:both, day:a.day||b.day}); }
     }
     var out = [], used = {}, all = []; list.forEach(function(w){ w.u.countries.forEach(function(c){ if(all.indexOf(c) < 0) all.push(c); }); });
@@ -171,6 +204,14 @@
       var hits = null, best = -1;
       near.forEach(function(cs){ var h = scoreActs(w.u, false, cs).filter(function(x){ return !used[x.a.i]; }); if(fits(h[0]) && h[0].s > best){ hits = h; best = h[0].s; } });
       if(!hits && !w.u.countries.length){ var h = scoreActs(w.u, false).filter(function(x){ return !used[x.a.i]; }); if(fits(h[0])) hits = h; }
+      /* Sure enough to add? A named place, or something so special that only a few guides have it.
+         "A beach" or "surfing" somewhere in the world is a choice, not an answer. */
+      var alt = / or /.test(' '+w.text+' ') ? w.text.split(/ or /).map(function(x){ var v = understand(x, false, true); v.not = td.not; return scoreActs(v, false, w.u.countries.length ? w.u.countries : (near[0]||null)).concat(near.length ? scoreActs(v, false) : []).slice(0, 2); }) : null;
+      if(alt && alt.every(function(x){ return x.length; })) hits = alt.reduce(function(m, x){ return m.concat(x); }, []);
+      var rare = w.u.words.slice().sort(function(x, y){ return idf(y) - idf(x); })[0];
+      var sure = hits && !alt && !w.u.moods.length && !w.u.unknown.length && (best > -1 || (hits[0].a.T[rare] && !/^(party|night|museum|market|food|festival|history|histor|templ|beach|surf|hik|mountain)$/.test(rare) && DB.a.filter(function(x){ return x.T[rare]; }).length < 13));
+      if(!hits && !w.u.unknown.length || (!hits && w.u.words.some(function(q){ return DB.df[q] || SYN[q]; }))){ var soft = scoreActs(w.u, false).filter(function(x){ return x.cover >= .6; }); if(soft.length) hits = soft; }
+      if(hits && !sure){ var one = {}; out.push({text:w.text, day:w.day, a:null, more:[], pick:hits.filter(function(x){ var k = x.a.c.i; if(one[k] && !w.u.countries.length) return false; return one[k] = 1; }).slice(0, 3).map(function(x){ return x.a; })}); return; }
       if(hits){ used[hits[0].a.i] = 1; out.push({text:w.text, day:w.day, a:hits[0].a, more:hits.slice(1, 5).filter(function(x){ return x.cover >= .6; }).map(function(x){ return x.a; })}); }
       else out.push({text:w.text, day:w.day, a:null, more:[], where:w.u.countries[0] || null});
     });
@@ -241,6 +282,7 @@
 
   /* ─────────── search panel ─────────── */
   var scrim, panel, input, results, tripBar, sel = -1, shown = 8, back = null, rows = [];
+  var TRY = ['Gorillas and coffee in Rwanda','Surf in Cape Town, then wine','Somewhere quiet, no crowds'];
   var IDEAS = ['Gorillas','Beaches','Safari','Street food','Surf','Temples','Hot springs','Rwanda'];
   function buildUI(){
     scrim = document.createElement('div'); scrim.className = 'ss-scrim';
@@ -301,7 +343,7 @@
     var html = '';
     if(!q){
       var rec = []; try{ rec = JSON.parse(localStorage.getItem('du_recent')||'[]'); }catch(e){}
-      html = (rec.length ? '<div class="ss-group">Recent</div>'+chips(rec) : '')+'<div class="ss-group">Ideas</div>'+chips(IDEAS)+
+      html = (rec.length ? '<div class="ss-group">Recent</div>'+chips(rec) : '')+'<div class="ss-group">Ideas</div>'+chips(IDEAS)+'<div class="ss-group">Or say it your way</div>'+chips(TRY)+
         '<div class="ss-group">Not sure yet?</div><div class="ss-tools"><button type="button" data-tool="match">Find my match</button><button type="button" data-tool="compare">Compare two countries</button><button type="button" data-tool="budget">Budget calculator</button><button type="button" data-ask="">Ask Diskover</button></div>';
       results.innerHTML = html; results.scrollTop = 0; paint(); return;
     }
@@ -319,7 +361,7 @@
     html += r.named ? pl+ac : ac+pl;
     if(r.journal.length) html += '<div class="ss-group">Journal</div>'+r.journal.map(function(j){ return item(PRE+'journal/'+j[2]+'.html', PAGE, j[0], j[1]); }).join('');
     if(r.photos.length) html += '<div class="ss-group">Photos</div>'+r.photos.map(function(g){ return item(PRE+'gallery.html', CAM, g[0], g[1]); }).join('');
-    if(!html) html = '<p class="ss-note">Nothing found for “'+esc(q)+'”. Try a shorter word, like gorillas or beach.</p>';
+    if(!html) html = '<p class="ss-note">I didn’t find “'+esc(q)+'”. What is it closest to?</p>'+chips(['Beaches','Safari','Hiking','Street food','Temples','Snow']);
     html += '<div class="ss-group">Have a question?</div><button type="button" class="ss-item ss-askrow" data-ask="'+esc(q)+'">'+icon(TALK)+'<span class="ss-txt"><b>Ask Diskover</b><span>“'+esc(q)+'”</span></span></button>';
     results.innerHTML = html; if(shown === 8) results.scrollTop = 0; paint();
   }
@@ -350,7 +392,7 @@
     document.querySelectorAll('[data-find]').forEach(function(b){ b.addEventListener('click', function(){ open(b.dataset.find || undefined); }); });
     document.querySelectorAll('[data-askfor]').forEach(function(b){ b.addEventListener('click', function(){ openAsk(b.dataset.askfor); }); });
   }
-  window.DU = {load:loadSearch, search:search, wishes:wishes, understand:function(q){ return understand(q); }, find:open, trip:{get:tripGet, set:tripSet, add:tripAdd, del:tripDel, has:inTrip, key:tkey, waiting:applyWaiting}, voice:voice, toast:toast, db:function(){ return DB; }};
+  window.DU = {load:loadSearch, search:search, wishes:wishes, understand:function(q){ return understand(q); }, tidy:tidy, best:function(q, max){ var u = understand(q), one = {}, h = scoreActs(u, false).filter(function(x){ return x.cover >= .6 && (!max || (x.a.c.low+x.a.c.high)/2 <= max) && (!x.a.c.skip || u.countries.length); }); return {u:u, acts:h.filter(function(x){ var k = x.a.c.i; if(u.countries.length) return true; if(one[k]) return false; return one[k] = 1; }).map(function(x){ return x.a; })}; }, find:open, trip:{get:tripGet, set:tripSet, add:tripAdd, del:tripDel, has:inTrip, key:tkey, waiting:applyWaiting}, voice:voice, toast:toast, db:function(){ return DB; }};
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup); else setup();
 
   /* ─────────── inject buttons ─────────── */

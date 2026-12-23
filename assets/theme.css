@@ -662,3 +662,5 @@ html[data-theme="light"] .itin-card-pin svg{color:#ede1cc;}
 .drawer-start{display:flex; gap:10px; margin-top:18px;} .drawer-start button{flex:1; min-height:48px; border:1px solid var(--brass); border-radius:24px; background:none; color:var(--brass); font:600 15px Inter,sans-serif; cursor:pointer;} .drawer-start button:first-child{background:var(--brass); color:#141414;} html[data-theme="light"] .drawer-start button:first-child{color:#fff;}
 @media (max-width:760px){ .drawer .drawer-dl{min-height:50px; font-size:16px;} .drawer .drawer-item-title{font-size:16px; line-height:1.35;} .drawer .drawer-item-country{font-size:12px;} }
 .chat-activity span{display:block;}
+.wish-ask{border-top:1px solid var(--line); padding-top:8px;} .wish-ask > p{margin:0 0 4px;} .wish-ask .wish{padding-left:12px;} .wish .wish-add{border-color:var(--brass); color:var(--brass); font-weight:600;} .wish .wish-add.on{background:var(--brass); color:#141414;} html[data-theme="light"] .wish .wish-add.on{color:#fff;}
+.chat-msg .chat-tip{margin:12px 0 0; font-size:14px; line-height:1.5; color:var(--text-dim);}
