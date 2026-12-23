@@ -799,6 +799,11 @@ collections:
         name: bestTime
         widget: string
         hint: e.g. June to October, the dry season
+      - label: Day-by-day plan (optional)
+        name: plan
+        widget: text
+        required: false
+        hint: One line per day. Use exact activity titles from the country guide, separated by " | ". Leave blank for an automatic plan.
 - name: blog
   label: Blog posts
   files:

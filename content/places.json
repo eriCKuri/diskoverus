@@ -225,7 +225,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112",
           "capital": "Paris",
           "dialingCode": "+33"
@@ -761,7 +761,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112",
           "capital": "Rome",
           "dialingCode": "+39"
@@ -1287,7 +1287,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+2 (UTC+3 in summer)",
           "emergency": "112",
           "capital": "Athens",
           "dialingCode": "+30"
@@ -1814,7 +1814,7 @@
         "practical": {
           "driving": "left",
           "voltage": "220V / 50Hz (Type A/C/O plug)",
-          "timezone": "UTC+7 to UTC+8",
+          "timezone": "UTC+7",
           "emergency": "Varies by country, save the local number on arrival.",
           "capital": "Bangkok",
           "dialingCode": "+66"
@@ -2341,7 +2341,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+0",
           "emergency": "112",
           "capital": "Reykjavik",
           "dialingCode": "+354"
@@ -2609,7 +2609,7 @@
         "practical": {
           "driving": "right",
           "voltage": "220V / 50Hz (Type C/E plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+0",
           "emergency": "19 (police) / 15 (ambulance)",
           "capital": "Rabat",
           "dialingCode": "+212"
@@ -2873,7 +2873,7 @@
         "practical": {
           "driving": "right",
           "voltage": "220V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+2 (UTC+3 in summer)",
           "emergency": "122 (police) / 123 (ambulance)",
           "capital": "Cairo",
           "dialingCode": "+20"
@@ -3137,7 +3137,7 @@
         "practical": {
           "driving": "right",
           "voltage": "220V / 50Hz (Type A/C/G plug)",
-          "timezone": "UTC+7 to UTC+8",
+          "timezone": "UTC+7",
           "emergency": "Varies by country. Save the local number on arrival.",
           "capital": "Hanoi",
           "dialingCode": "+84"
@@ -4184,7 +4184,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112",
           "capital": "Oslo",
           "dialingCode": "+47"
@@ -4460,7 +4460,7 @@
         "practical": {
           "driving": "left",
           "voltage": "240V / 50Hz (Type G plug)",
-          "timezone": "UTC+2 to UTC+3",
+          "timezone": "UTC+3",
           "emergency": "999 or 112",
           "capital": "Nairobi",
           "dialingCode": "+254"
@@ -4971,7 +4971,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112",
           "capital": "Zagreb",
           "dialingCode": "+385"
@@ -5250,7 +5250,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/J plug)",
-          "timezone": "UTC+2 to UTC+3",
+          "timezone": "UTC+2",
           "emergency": "112",
           "capital": "Kigali",
           "dialingCode": "+250"
@@ -5322,7 +5322,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type D/G plug)",
-          "timezone": "UTC+2 to UTC+3",
+          "timezone": "UTC+3",
           "emergency": "112",
           "capital": "Dodoma",
           "dialingCode": "+255"
@@ -5883,7 +5883,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112",
           "capital": "Bern",
           "dialingCode": "+41"
@@ -6138,7 +6138,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type C/D/M plug)",
-          "timezone": "UTC+5:30 to UTC+6",
+          "timezone": "UTC+5:30",
           "emergency": "112",
           "capital": "New Delhi",
           "dialingCode": "+91"
@@ -6393,7 +6393,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type D/G/M plug)",
-          "timezone": "UTC+5:30 to UTC+6",
+          "timezone": "UTC+5:30",
           "emergency": "112",
           "capital": "Colombo",
           "dialingCode": "+94"
@@ -6903,7 +6903,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+7 to UTC+8",
+          "timezone": "UTC+7 to UTC+9 (multiple zones)",
           "emergency": "Varies by country. Save the local number on arrival.",
           "capital": "Jakarta",
           "dialingCode": "+62"
@@ -7417,7 +7417,7 @@
         "practical": {
           "driving": "right",
           "voltage": "220V / 50Hz (Type C/L plug)",
-          "timezone": "UTC-3 to UTC-6",
+          "timezone": "UTC-6 to UTC-3 (multiple zones)",
           "emergency": "133 (police) / 131 (ambulance) / 132 (fire)",
           "capital": "Santiago",
           "dialingCode": "+56"
@@ -8488,7 +8488,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112",
           "capital": "Berlin",
           "dialingCode": "+49"
@@ -8998,7 +8998,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112",
           "capital": "Amsterdam",
           "dialingCode": "+31"
@@ -9508,7 +9508,7 @@
         "practical": {
           "driving": "right",
           "voltage": "127V or 220V / 60Hz (Type C/N plug: varies by state)",
-          "timezone": "UTC-3 to UTC-5",
+          "timezone": "UTC-5 to UTC-2 (multiple zones)",
           "emergency": "190 (police) / 192 (ambulance) / 193 (fire)",
           "capital": "Brasilia",
           "dialingCode": "+55"
@@ -10018,7 +10018,7 @@
         "practical": {
           "driving": "right",
           "voltage": "220V / 60Hz (Type A/B plug)",
-          "timezone": "UTC+7 to UTC+8",
+          "timezone": "UTC+8",
           "emergency": "Varies by country. Save the local number on arrival.",
           "capital": "Manila",
           "dialingCode": "+63"
@@ -10273,7 +10273,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/G plug)",
-          "timezone": "UTC+3",
+          "timezone": "UTC+4",
           "emergency": "999 or 112",
           "capital": "Abu Dhabi",
           "dialingCode": "+971"
@@ -10783,7 +10783,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112",
           "capital": "Warsaw",
           "dialingCode": "+48"
@@ -11293,7 +11293,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112",
           "capital": "Vienna",
           "dialingCode": "+43"
@@ -11548,7 +11548,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type G plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+0 (UTC+1 in summer)",
           "emergency": "999 or 112",
           "capital": "Dublin",
           "dialingCode": "+353"
@@ -11803,7 +11803,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type G plug)",
-          "timezone": "UTC+7 to UTC+8",
+          "timezone": "UTC+8",
           "emergency": "999 (police) / 995 (ambulance, fire)",
           "capital": "Singapore",
           "dialingCode": "+65"
@@ -12058,7 +12058,7 @@
         "practical": {
           "driving": "left",
           "voltage": "240V / 50Hz (Type G plug)",
-          "timezone": "UTC+7 to UTC+8",
+          "timezone": "UTC+8",
           "emergency": "Varies by country. Save the local number on arrival.",
           "capital": "Kuala Lumpur",
           "dialingCode": "+60"
@@ -12313,7 +12313,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/H plug)",
-          "timezone": "UTC+3",
+          "timezone": "UTC+2 (UTC+3 in summer)",
           "emergency": "100 (police) / 101 (ambulance) / 102 (fire)",
           "capital": "Jerusalem",
           "dialingCode": "+972"
@@ -13078,7 +13078,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type C/D/M plug)",
-          "timezone": "UTC+5:30 to UTC+6",
+          "timezone": "UTC+5:45",
           "emergency": "112",
           "capital": "Kathmandu",
           "dialingCode": "+977"
@@ -13333,7 +13333,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type D/G/J plug)",
-          "timezone": "UTC+5:30 to UTC+6",
+          "timezone": "UTC+5",
           "emergency": "112",
           "capital": "Male",
           "dialingCode": "+960"
@@ -13588,7 +13588,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112",
           "capital": "Stockholm",
           "dialingCode": "+46"
@@ -13843,7 +13843,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112",
           "capital": "Copenhagen",
           "dialingCode": "+45"
@@ -14098,7 +14098,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+2 (UTC+3 in summer)",
           "emergency": "112",
           "capital": "Helsinki",
           "dialingCode": "+358"
@@ -14353,7 +14353,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112",
           "capital": "Budapest",
           "dialingCode": "+36"
@@ -14608,7 +14608,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112",
           "capital": "Brussels",
           "dialingCode": "+32"
@@ -14863,7 +14863,7 @@
         "practical": {
           "driving": "right",
           "voltage": "110–220V / 60Hz (Type A/B plug: mixed)",
-          "timezone": "UTC-4 to UTC-5",
+          "timezone": "UTC-5 (UTC-4 in summer)",
           "emergency": "106 (police) / 104 (ambulance)",
           "capital": "Havana",
           "dialingCode": "+53"
@@ -15118,7 +15118,7 @@
         "practical": {
           "driving": "left",
           "voltage": "110V / 50Hz (Type A/B plug)",
-          "timezone": "UTC-4 to UTC-5",
+          "timezone": "UTC-5",
           "emergency": "119 (police) / 110 (ambulance, fire)",
           "capital": "Kingston",
           "dialingCode": "+1-876"
@@ -15373,7 +15373,7 @@
         "practical": {
           "driving": "right",
           "voltage": "120V / 60Hz (Type A/B plug)",
-          "timezone": "UTC-6",
+          "timezone": "UTC-5",
           "emergency": "911",
           "capital": "Panama City",
           "dialingCode": "+507"
@@ -15628,7 +15628,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type A/C/G plug)",
-          "timezone": "UTC+7 to UTC+8",
+          "timezone": "UTC+7",
           "emergency": "Varies by country. Save the local number on arrival.",
           "capital": "Phnom Penh",
           "dialingCode": "+855"
@@ -15883,7 +15883,7 @@
         "practical": {
           "driving": "right",
           "voltage": "220V / 50Hz (Type C/E plug)",
-          "timezone": "UTC+7 to UTC+8",
+          "timezone": "UTC+7 to UTC+8 (multiple zones)",
           "emergency": "112",
           "capital": "Ulaanbaatar",
           "dialingCode": "+976"
@@ -16393,7 +16393,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type D/G plug)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+0",
           "emergency": "112",
           "capital": "Accra",
           "dialingCode": "+233"
@@ -17158,7 +17158,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112",
           "capital": "Ljubljana",
           "dialingCode": "+386"
@@ -17413,7 +17413,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+2",
+          "timezone": "UTC+2 (UTC+3 in summer)",
           "emergency": "112",
           "capital": "Tallinn",
           "dialingCode": "+372"
@@ -17668,7 +17668,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+2",
+          "timezone": "UTC+2 (UTC+3 in summer)",
           "emergency": "112",
           "capital": "Riga",
           "dialingCode": "+371"
@@ -17923,7 +17923,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+2",
+          "timezone": "UTC+2 (UTC+3 in summer)",
           "emergency": "112",
           "capital": "Vilnius",
           "dialingCode": "+370"
@@ -18178,7 +18178,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+2",
+          "timezone": "UTC+2 (UTC+3 in summer)",
           "emergency": "112",
           "capital": "Bucharest",
           "dialingCode": "+40"
@@ -18433,7 +18433,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+2",
+          "timezone": "UTC+2 (UTC+3 in summer)",
           "emergency": "112",
           "capital": "Sofia",
           "dialingCode": "+359"
@@ -18688,7 +18688,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type G plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112",
           "capital": "Valletta",
           "dialingCode": "+356"
@@ -19495,7 +19495,7 @@
         "practical": {
           "driving": "left",
           "voltage": "240V / 50Hz (Type G plug)",
-          "timezone": "UTC+2 to UTC+3",
+          "timezone": "UTC+3",
           "emergency": "999 or 112",
           "capital": "Kampala",
           "dialingCode": "+256"
@@ -19767,7 +19767,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/D/G varies)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+0",
           "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
           "capital": "Dakar",
           "dialingCode": "+221"
@@ -20277,7 +20277,7 @@
         "practical": {
           "driving": "left",
           "voltage": "120V / 60Hz (Type A/B plug)",
-          "timezone": "UTC-5",
+          "timezone": "UTC-5 (UTC-4 in summer)",
           "emergency": "911 (most islands)",
           "capital": "Nassau",
           "dialingCode": "+1-242"
@@ -20787,7 +20787,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type C/D/G plug)",
-          "timezone": "UTC+5:30 to UTC+6",
+          "timezone": "UTC+6",
           "emergency": "112",
           "capital": "Thimphu",
           "dialingCode": "+975"
@@ -21042,7 +21042,7 @@
         "practical": {
           "driving": "right",
           "voltage": "240V / 50Hz (Type C/G plug)",
-          "timezone": "UTC+3",
+          "timezone": "UTC+4",
           "emergency": "9999",
           "capital": "Muscat",
           "dialingCode": "+968"
@@ -21297,7 +21297,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1 to UTC+2",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112",
           "capital": "Tirana",
           "dialingCode": "+355"
@@ -21807,7 +21807,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type G plug)",
-          "timezone": "UTC+2",
+          "timezone": "UTC+2 (UTC+3 in summer)",
           "emergency": "112",
           "capital": "Nicosia",
           "dialingCode": "+357"
@@ -22062,7 +22062,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112",
           "capital": "Bratislava",
           "dialingCode": "+421"
@@ -22317,7 +22317,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1 to UTC+2",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112",
           "capital": "Podgorica",
           "dialingCode": "+382"
@@ -22572,7 +22572,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112",
           "capital": "Luxembourg City",
           "dialingCode": "+352"
@@ -22827,7 +22827,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1 to UTC+2",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112",
           "capital": "Sarajevo",
           "dialingCode": "+387"
@@ -23082,7 +23082,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1 to UTC+2",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112",
           "capital": "Skopje",
           "dialingCode": "+389"
@@ -23337,7 +23337,7 @@
         "practical": {
           "driving": "right",
           "voltage": "120V / 60Hz (Type A/B plug)",
-          "timezone": "UTC-4 to UTC-5",
+          "timezone": "UTC-4",
           "emergency": "911 (most islands)",
           "capital": "Santo Domingo",
           "dialingCode": "+1-809"
@@ -23847,7 +23847,7 @@
         "practical": {
           "driving": "left",
           "voltage": "115V / 60Hz (Type A/B plug)",
-          "timezone": "UTC-4 to UTC-5",
+          "timezone": "UTC-4",
           "emergency": "999 (police) / 811 (ambulance)",
           "capital": "Port of Spain",
           "dialingCode": "+1-868"
@@ -24612,7 +24612,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/D/G varies)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+0",
           "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
           "capital": "Yamoussoukro",
           "dialingCode": "+225"
@@ -25122,7 +25122,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type C/G plug)",
-          "timezone": "UTC+2 to UTC+3",
+          "timezone": "UTC+4",
           "emergency": "999 or 112",
           "capital": "Port Louis",
           "dialingCode": "+230"
@@ -26142,7 +26142,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+2",
+          "timezone": "UTC+2 (UTC+3 in summer)",
           "emergency": "112",
           "capital": "Chisinau",
           "dialingCode": "+373"
@@ -26397,7 +26397,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1 to UTC+2",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112",
           "capital": "Belgrade",
           "dialingCode": "+381"
@@ -26652,7 +26652,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112",
           "capital": "Andorra la Vella",
           "dialingCode": "+376"
@@ -26907,7 +26907,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112",
           "capital": "Monaco",
           "dialingCode": "+377"
@@ -27162,7 +27162,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112",
           "capital": "San Marino",
           "dialingCode": "+378"
@@ -27417,7 +27417,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112",
           "capital": "Vaduz",
           "dialingCode": "+423"
@@ -28437,7 +28437,7 @@
         "practical": {
           "driving": "right",
           "voltage": "220V / 50Hz (Type C plug)",
-          "timezone": "UTC-4",
+          "timezone": "UTC-3",
           "emergency": "911",
           "capital": "Asuncion",
           "dialingCode": "+595"
@@ -28692,7 +28692,7 @@
         "practical": {
           "driving": "left",
           "voltage": "115V / 50Hz (Type A/B/G plug: mixed)",
-          "timezone": "UTC-4 to UTC-5",
+          "timezone": "UTC-4",
           "emergency": "211 (police) / 511 (ambulance)",
           "capital": "Bridgetown",
           "dialingCode": "+1-246"
@@ -28947,7 +28947,7 @@
         "practical": {
           "driving": "left",
           "voltage": "110–230V / 50–60Hz (varies by island: bring a universal adapter)",
-          "timezone": "UTC-4 to UTC-5",
+          "timezone": "UTC-4",
           "emergency": "911 (most islands)",
           "capital": "Castries",
           "dialingCode": "+1-758"
@@ -29202,7 +29202,7 @@
         "practical": {
           "driving": "left",
           "voltage": "240V / 50Hz (Type G plug)",
-          "timezone": "UTC+2 to UTC+3",
+          "timezone": "UTC+4",
           "emergency": "999",
           "capital": "Victoria",
           "dialingCode": "+248"
@@ -30753,7 +30753,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type A/B/C/D/G plug)",
-          "timezone": "UTC+3",
+          "timezone": "UTC+2 (UTC+3 in summer)",
           "emergency": "112 (police) / 140 (ambulance)",
           "capital": "Beirut",
           "dialingCode": "+961"
@@ -31008,7 +31008,7 @@
         "practical": {
           "driving": "right",
           "voltage": "220V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+5",
+          "timezone": "UTC+6",
           "emergency": "112",
           "capital": "Bishkek",
           "dialingCode": "+996"
@@ -31518,7 +31518,7 @@
         "practical": {
           "driving": "left",
           "voltage": "220V / 50Hz (Type A/C/D/G plug)",
-          "timezone": "UTC+5:30 to UTC+6",
+          "timezone": "UTC+6",
           "emergency": "112",
           "capital": "Dhaka",
           "dialingCode": "+880"
@@ -31773,7 +31773,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type A/C/E plug)",
-          "timezone": "UTC+7 to UTC+8",
+          "timezone": "UTC+7",
           "emergency": "Varies by country. Save the local number on arrival.",
           "capital": "Vientiane",
           "dialingCode": "+856"
@@ -32283,7 +32283,7 @@
         "practical": {
           "driving": "left",
           "voltage": "110–230V / 50–60Hz (varies by island: bring a universal adapter)",
-          "timezone": "UTC-4 to UTC-5",
+          "timezone": "UTC-4",
           "emergency": "911 (most islands)",
           "capital": "Saint John's",
           "dialingCode": "+1-268"
@@ -32538,7 +32538,7 @@
         "practical": {
           "driving": "left",
           "voltage": "110–230V / 50–60Hz (varies by island: bring a universal adapter)",
-          "timezone": "UTC-4 to UTC-5",
+          "timezone": "UTC-4",
           "emergency": "911 (most islands)",
           "capital": "Saint George's",
           "dialingCode": "+1-473"
@@ -32793,7 +32793,7 @@
         "practical": {
           "driving": "left",
           "voltage": "110–230V / 50–60Hz (varies by island: bring a universal adapter)",
-          "timezone": "UTC-4 to UTC-5",
+          "timezone": "UTC-4",
           "emergency": "911 (most islands)",
           "capital": "Roseau",
           "dialingCode": "+1-767"
@@ -33048,7 +33048,7 @@
         "practical": {
           "driving": "left",
           "voltage": "110–230V / 50–60Hz (varies by island: bring a universal adapter)",
-          "timezone": "UTC-4 to UTC-5",
+          "timezone": "UTC-4",
           "emergency": "911 (most islands)",
           "capital": "Basseterre",
           "dialingCode": "+1-869"
@@ -33303,7 +33303,7 @@
         "practical": {
           "driving": "left",
           "voltage": "110–230V / 50–60Hz (varies by island: bring a universal adapter)",
-          "timezone": "UTC-4 to UTC-5",
+          "timezone": "UTC-4",
           "emergency": "911 (most islands)",
           "capital": "Kingstown",
           "dialingCode": "+1-784"
@@ -34068,7 +34068,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC-1",
           "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
           "capital": "Praia",
           "dialingCode": "+238"
@@ -34323,7 +34323,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type D/G plug)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+1",
           "emergency": "112",
           "capital": "Abuja",
           "dialingCode": "+234"
@@ -34578,7 +34578,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/E plug)",
-          "timezone": "UTC+1 to UTC+2",
+          "timezone": "UTC+1",
           "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
           "capital": "Yaounde",
           "dialingCode": "+237"
@@ -34833,7 +34833,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/E plug)",
-          "timezone": "UTC+1 to UTC+2",
+          "timezone": "UTC+1",
           "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
           "capital": "Libreville",
           "dialingCode": "+241"
@@ -35088,7 +35088,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type D/G plug)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+0",
           "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
           "capital": "Freetown",
           "dialingCode": "+232"
@@ -35343,7 +35343,7 @@
         "practical": {
           "driving": "right",
           "voltage": "120V / 60Hz (Type A/B/C plug)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+0",
           "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
           "capital": "Monrovia",
           "dialingCode": "+231"
@@ -38424,7 +38424,7 @@
         "practical": {
           "driving": "left",
           "voltage": "240V / 50Hz (Type G plug)",
-          "timezone": "UTC+7 to UTC+8",
+          "timezone": "UTC+8",
           "emergency": "Varies by country. Save the local number on arrival.",
           "capital": "Bandar Seri Begawan",
           "dialingCode": "+673"
@@ -38679,7 +38679,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type C/D/G plug)",
-          "timezone": "UTC+5:30 to UTC+6",
+          "timezone": "UTC+5",
           "emergency": "112",
           "capital": "Islamabad",
           "dialingCode": "+92"
@@ -39189,7 +39189,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/D/G varies)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+1",
           "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
           "capital": "Porto-Novo",
           "dialingCode": "+229"
@@ -39444,7 +39444,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/D/G varies)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+0",
           "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
           "capital": "Lome",
           "dialingCode": "+228"
@@ -39699,7 +39699,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type G plug)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+0",
           "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
           "capital": "Banjul",
           "dialingCode": "+220"
@@ -39954,7 +39954,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/D/G varies)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+0",
           "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
           "capital": "Conakry",
           "dialingCode": "+224"
@@ -40209,7 +40209,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/D/G varies)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+0",
           "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
           "capital": "Bissau",
           "dialingCode": "+245"
@@ -40464,7 +40464,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/D/G varies)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+0",
           "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
           "capital": "Nouakchott",
           "dialingCode": "+222"
@@ -40719,7 +40719,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/E plug)",
-          "timezone": "UTC+1 to UTC+2",
+          "timezone": "UTC+1",
           "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
           "capital": "Brazzaville",
           "dialingCode": "+242"
@@ -41484,7 +41484,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/E plug)",
-          "timezone": "UTC+1 to UTC+2",
+          "timezone": "UTC+0",
           "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
           "capital": "Sao Tome",
           "dialingCode": "+239"
@@ -41739,7 +41739,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/E plug)",
-          "timezone": "UTC+1 to UTC+2",
+          "timezone": "UTC+1",
           "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
           "capital": "Malabo",
           "dialingCode": "+240"
@@ -41994,7 +41994,7 @@
         "practical": {
           "driving": "left",
           "voltage": "220V / 50Hz (Type C/E/F/I plug)",
-          "timezone": "UTC+7 to UTC+8",
+          "timezone": "UTC+9",
           "emergency": "Varies by country. Save the local number on arrival.",
           "capital": "Dili",
           "dialingCode": "+670"
@@ -42504,7 +42504,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/E plug)",
-          "timezone": "UTC+2 to UTC+3",
+          "timezone": "UTC+2",
           "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
           "capital": "Gitega",
           "dialingCode": "+257"
@@ -42759,7 +42759,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/E plug)",
-          "timezone": "UTC+2 to UTC+3",
+          "timezone": "UTC+3",
           "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
           "capital": "Asmara",
           "dialingCode": "+291"
@@ -43014,7 +43014,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+3",
+          "timezone": "UTC+3:30",
           "emergency": "999 or 112",
           "capital": "Tehran",
           "dialingCode": "+98"
@@ -43524,7 +43524,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+2",
+          "timezone": "UTC+3",
           "emergency": "112",
           "capital": "Minsk",
           "dialingCode": "+375"
@@ -43779,7 +43779,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/E plug)",
-          "timezone": "UTC+1 to UTC+2",
+          "timezone": "UTC+1",
           "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
           "capital": "N'Djamena",
           "dialingCode": "+235"
@@ -44544,7 +44544,7 @@
         "practical": {
           "driving": "right",
           "voltage": "120V / 60Hz (Type A/B plug)",
-          "timezone": "UTC+10 to UTC+11",
+          "timezone": "UTC+10 to UTC+11 (multiple zones)",
           "emergency": "911",
           "capital": "Palikir",
           "dialingCode": "+691"
@@ -46074,7 +46074,7 @@
         "practical": {
           "driving": "right",
           "voltage": "110V / 60Hz (Type A/B plug)",
-          "timezone": "UTC-5",
+          "timezone": "UTC-5 (UTC-4 in summer)",
           "emergency": "114 or 118",
           "capital": "Port-au-Prince",
           "dialingCode": "+509"
@@ -46329,7 +46329,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/D/G plug)",
-          "timezone": "UTC+7 to UTC+8",
+          "timezone": "UTC+6:30",
           "emergency": "Varies by country. Save the local number on arrival.",
           "capital": "Naypyidaw",
           "dialingCode": "+95"
@@ -47094,7 +47094,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/L plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+2",
           "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
           "capital": "Tripoli",
           "dialingCode": "+218"
@@ -48114,7 +48114,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/D/G varies)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+0",
           "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
           "capital": "Bamako",
           "dialingCode": "+223"
@@ -48369,7 +48369,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/D/G varies)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+0",
           "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
           "capital": "Ouagadougou",
           "dialingCode": "+226"
@@ -48624,7 +48624,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/D/G varies)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+1",
           "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
           "capital": "Niamey",
           "dialingCode": "+227"
@@ -48879,7 +48879,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/E plug)",
-          "timezone": "UTC+1 to UTC+2",
+          "timezone": "UTC+1",
           "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
           "capital": "Bangui",
           "dialingCode": "+236"
@@ -49134,7 +49134,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/E plug)",
-          "timezone": "UTC+1 to UTC+2",
+          "timezone": "UTC+1 to UTC+2 (multiple zones)",
           "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
           "capital": "Kinshasa",
           "dialingCode": "+243"
@@ -49389,7 +49389,7 @@
         "practical": {
           "driving": "right",
           "voltage": "220V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+5",
+          "timezone": "UTC+4:30",
           "emergency": "112",
           "capital": "Kabul",
           "dialingCode": "+93"
@@ -49899,7 +49899,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/G varies)",
-          "timezone": "UTC+3",
+          "timezone": "UTC+2 (UTC+3 in summer)",
           "emergency": "999 or 112",
           "capital": "Ramallah",
           "dialingCode": "+970"

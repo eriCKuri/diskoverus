@@ -225,7 +225,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -727,7 +727,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -1197,7 +1197,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+2 (UTC+3 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -1668,7 +1668,7 @@
         "practical": {
           "driving": "left",
           "voltage": "220V / 50Hz (Type A/C/O plug)",
-          "timezone": "UTC+7 to UTC+8",
+          "timezone": "UTC+7",
           "emergency": "Varies by country — save the local number on arrival."
         },
         "lodging": {
@@ -2139,7 +2139,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+0",
           "emergency": "112"
         },
         "lodging": {
@@ -2401,7 +2401,7 @@
         "practical": {
           "driving": "right",
           "voltage": "220V / 50Hz (Type C/E plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+0",
           "emergency": "19 (police) / 15 (ambulance)"
         },
         "lodging": {
@@ -2637,7 +2637,7 @@
         "practical": {
           "driving": "right",
           "voltage": "220V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+2 (UTC+3 in summer)",
           "emergency": "122 (police) / 123 (ambulance)"
         },
         "lodging": {
@@ -2873,7 +2873,7 @@
         "practical": {
           "driving": "right",
           "voltage": "220V / 50Hz (Type A/C/G plug)",
-          "timezone": "UTC+7 to UTC+8",
+          "timezone": "UTC+7",
           "emergency": "Varies by country — save the local number on arrival."
         },
         "lodging": {
@@ -3808,7 +3808,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -4056,7 +4056,7 @@
         "practical": {
           "driving": "left",
           "voltage": "240V / 50Hz (Type G plug)",
-          "timezone": "UTC+2 to UTC+3",
+          "timezone": "UTC+3",
           "emergency": "999 or 112"
         },
         "lodging": {
@@ -4537,7 +4537,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -4784,7 +4784,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/J plug)",
-          "timezone": "UTC+2 to UTC+3",
+          "timezone": "UTC+2",
           "emergency": "112"
         },
         "lodging": {
@@ -4854,7 +4854,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type D/G plug)",
-          "timezone": "UTC+2 to UTC+3",
+          "timezone": "UTC+3",
           "emergency": "112"
         },
         "lodging": {
@@ -5359,7 +5359,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -5586,7 +5586,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type C/D/M plug)",
-          "timezone": "UTC+5:30 to UTC+6",
+          "timezone": "UTC+5:30",
           "emergency": "112"
         },
         "lodging": {
@@ -5813,7 +5813,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type D/G/M plug)",
-          "timezone": "UTC+5:30 to UTC+6",
+          "timezone": "UTC+5:30",
           "emergency": "112"
         },
         "lodging": {
@@ -6267,7 +6267,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+7 to UTC+8",
+          "timezone": "UTC+7 to UTC+9 (multiple zones)",
           "emergency": "Varies by country — save the local number on arrival."
         },
         "lodging": {
@@ -6747,7 +6747,7 @@
         "practical": {
           "driving": "right",
           "voltage": "220V / 50Hz (Type C/L plug)",
-          "timezone": "UTC-3 to UTC-6",
+          "timezone": "UTC-6 to UTC-3 (multiple zones)",
           "emergency": "133 (police) / 131 (ambulance) / 132 (fire)"
         },
         "lodging": {
@@ -7750,7 +7750,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -8248,7 +8248,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -8746,7 +8746,7 @@
         "practical": {
           "driving": "right",
           "voltage": "127V or 220V / 60Hz (Type C/N plug — varies by state)",
-          "timezone": "UTC-3 to UTC-5",
+          "timezone": "UTC-5 to UTC-2 (multiple zones)",
           "emergency": "190 (police) / 192 (ambulance) / 193 (fire)"
         },
         "lodging": {
@@ -9244,7 +9244,7 @@
         "practical": {
           "driving": "right",
           "voltage": "220V / 60Hz (Type A/B plug)",
-          "timezone": "UTC+7 to UTC+8",
+          "timezone": "UTC+8",
           "emergency": "Varies by country — save the local number on arrival."
         },
         "lodging": {
@@ -9493,7 +9493,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/G plug)",
-          "timezone": "UTC+3",
+          "timezone": "UTC+4",
           "emergency": "999 or 112"
         },
         "lodging": {
@@ -9991,7 +9991,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -10489,7 +10489,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -10738,7 +10738,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type G plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+0 (UTC+1 in summer)",
           "emergency": "999 or 112"
         },
         "lodging": {
@@ -10987,7 +10987,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type G plug)",
-          "timezone": "UTC+7 to UTC+8",
+          "timezone": "UTC+8",
           "emergency": "999 (police) / 995 (ambulance, fire)"
         },
         "lodging": {
@@ -11236,7 +11236,7 @@
         "practical": {
           "driving": "left",
           "voltage": "240V / 50Hz (Type G plug)",
-          "timezone": "UTC+7 to UTC+8",
+          "timezone": "UTC+8",
           "emergency": "Varies by country — save the local number on arrival."
         },
         "lodging": {
@@ -11485,7 +11485,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/H plug)",
-          "timezone": "UTC+3",
+          "timezone": "UTC+2 (UTC+3 in summer)",
           "emergency": "100 (police) / 101 (ambulance) / 102 (fire)"
         },
         "lodging": {
@@ -12232,7 +12232,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type C/D/M plug)",
-          "timezone": "UTC+5:30 to UTC+6",
+          "timezone": "UTC+5:45",
           "emergency": "112"
         },
         "lodging": {
@@ -12481,7 +12481,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type D/G/J plug)",
-          "timezone": "UTC+5:30 to UTC+6",
+          "timezone": "UTC+5",
           "emergency": "112"
         },
         "lodging": {
@@ -12730,7 +12730,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -12979,7 +12979,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -13228,7 +13228,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+2 (UTC+3 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -13477,7 +13477,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -13726,7 +13726,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -13975,7 +13975,7 @@
         "practical": {
           "driving": "right",
           "voltage": "110–220V / 60Hz (Type A/B plug — mixed)",
-          "timezone": "UTC-4 to UTC-5",
+          "timezone": "UTC-5 (UTC-4 in summer)",
           "emergency": "106 (police) / 104 (ambulance)"
         },
         "lodging": {
@@ -14224,7 +14224,7 @@
         "practical": {
           "driving": "left",
           "voltage": "110V / 50Hz (Type A/B plug)",
-          "timezone": "UTC-4 to UTC-5",
+          "timezone": "UTC-5",
           "emergency": "119 (police) / 110 (ambulance, fire)"
         },
         "lodging": {
@@ -14473,7 +14473,7 @@
         "practical": {
           "driving": "right",
           "voltage": "120V / 60Hz (Type A/B plug)",
-          "timezone": "UTC-6",
+          "timezone": "UTC-5",
           "emergency": "911"
         },
         "lodging": {
@@ -14722,7 +14722,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type A/C/G plug)",
-          "timezone": "UTC+7 to UTC+8",
+          "timezone": "UTC+7",
           "emergency": "Varies by country — save the local number on arrival."
         },
         "lodging": {
@@ -14971,7 +14971,7 @@
         "practical": {
           "driving": "right",
           "voltage": "220V / 50Hz (Type C/E plug)",
-          "timezone": "UTC+7 to UTC+8",
+          "timezone": "UTC+7 to UTC+8 (multiple zones)",
           "emergency": "112"
         },
         "lodging": {
@@ -15469,7 +15469,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type D/G plug)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+0",
           "emergency": "112"
         },
         "lodging": {
@@ -16216,7 +16216,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -16465,7 +16465,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+2",
+          "timezone": "UTC+2 (UTC+3 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -16714,7 +16714,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+2",
+          "timezone": "UTC+2 (UTC+3 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -16963,7 +16963,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+2",
+          "timezone": "UTC+2 (UTC+3 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -17212,7 +17212,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+2",
+          "timezone": "UTC+2 (UTC+3 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -17461,7 +17461,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+2",
+          "timezone": "UTC+2 (UTC+3 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -17710,7 +17710,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type G plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -18499,7 +18499,7 @@
         "practical": {
           "driving": "left",
           "voltage": "240V / 50Hz (Type G plug)",
-          "timezone": "UTC+2 to UTC+3",
+          "timezone": "UTC+3",
           "emergency": "999 or 112"
         },
         "lodging": {
@@ -18769,7 +18769,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/D/G varies)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+0",
           "emergency": "Varies — save your hotel or embassy’s number on arrival."
         },
         "lodging": {
@@ -19267,7 +19267,7 @@
         "practical": {
           "driving": "left",
           "voltage": "120V / 60Hz (Type A/B plug)",
-          "timezone": "UTC-5",
+          "timezone": "UTC-5 (UTC-4 in summer)",
           "emergency": "911 (most islands)"
         },
         "lodging": {
@@ -19765,7 +19765,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type C/D/G plug)",
-          "timezone": "UTC+5:30 to UTC+6",
+          "timezone": "UTC+6",
           "emergency": "112"
         },
         "lodging": {
@@ -20014,7 +20014,7 @@
         "practical": {
           "driving": "right",
           "voltage": "240V / 50Hz (Type C/G plug)",
-          "timezone": "UTC+3",
+          "timezone": "UTC+4",
           "emergency": "9999"
         },
         "lodging": {
@@ -20263,7 +20263,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1 to UTC+2",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -20761,7 +20761,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type G plug)",
-          "timezone": "UTC+2",
+          "timezone": "UTC+2 (UTC+3 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -21010,7 +21010,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -21259,7 +21259,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1 to UTC+2",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -21508,7 +21508,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -21757,7 +21757,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1 to UTC+2",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -22006,7 +22006,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1 to UTC+2",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -22255,7 +22255,7 @@
         "practical": {
           "driving": "right",
           "voltage": "120V / 60Hz (Type A/B plug)",
-          "timezone": "UTC-4 to UTC-5",
+          "timezone": "UTC-4",
           "emergency": "911 (most islands)"
         },
         "lodging": {
@@ -22753,7 +22753,7 @@
         "practical": {
           "driving": "left",
           "voltage": "115V / 60Hz (Type A/B plug)",
-          "timezone": "UTC-4 to UTC-5",
+          "timezone": "UTC-4",
           "emergency": "999 (police) / 811 (ambulance)"
         },
         "lodging": {
@@ -23500,7 +23500,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/D/G varies)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+0",
           "emergency": "Varies — save your hotel or embassy’s number on arrival."
         },
         "lodging": {
@@ -23998,7 +23998,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type C/G plug)",
-          "timezone": "UTC+2 to UTC+3",
+          "timezone": "UTC+4",
           "emergency": "999 or 112"
         },
         "lodging": {
@@ -24994,7 +24994,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+2",
+          "timezone": "UTC+2 (UTC+3 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -25243,7 +25243,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1 to UTC+2",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -25492,7 +25492,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -25741,7 +25741,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -25990,7 +25990,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -26239,7 +26239,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+1 (UTC+2 in summer)",
           "emergency": "112"
         },
         "lodging": {
@@ -27235,7 +27235,7 @@
         "practical": {
           "driving": "right",
           "voltage": "220V / 50Hz (Type C plug)",
-          "timezone": "UTC-4",
+          "timezone": "UTC-3",
           "emergency": "911"
         },
         "lodging": {
@@ -27484,7 +27484,7 @@
         "practical": {
           "driving": "left",
           "voltage": "115V / 50Hz (Type A/B/G plug — mixed)",
-          "timezone": "UTC-4 to UTC-5",
+          "timezone": "UTC-4",
           "emergency": "211 (police) / 511 (ambulance)"
         },
         "lodging": {
@@ -27733,7 +27733,7 @@
         "practical": {
           "driving": "left",
           "voltage": "110–230V / 50–60Hz (varies by island — bring a universal adapter)",
-          "timezone": "UTC-4 to UTC-5",
+          "timezone": "UTC-4",
           "emergency": "911 (most islands)"
         },
         "lodging": {
@@ -27982,7 +27982,7 @@
         "practical": {
           "driving": "left",
           "voltage": "240V / 50Hz (Type G plug)",
-          "timezone": "UTC+2 to UTC+3",
+          "timezone": "UTC+4",
           "emergency": "999"
         },
         "lodging": {
@@ -29497,7 +29497,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type A/B/C/D/G plug)",
-          "timezone": "UTC+3",
+          "timezone": "UTC+2 (UTC+3 in summer)",
           "emergency": "112 (police) / 140 (ambulance)"
         },
         "lodging": {
@@ -29746,7 +29746,7 @@
         "practical": {
           "driving": "right",
           "voltage": "220V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+5",
+          "timezone": "UTC+6",
           "emergency": "112"
         },
         "lodging": {
@@ -30244,7 +30244,7 @@
         "practical": {
           "driving": "left",
           "voltage": "220V / 50Hz (Type A/C/D/G plug)",
-          "timezone": "UTC+5:30 to UTC+6",
+          "timezone": "UTC+6",
           "emergency": "112"
         },
         "lodging": {
@@ -30493,7 +30493,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type A/C/E plug)",
-          "timezone": "UTC+7 to UTC+8",
+          "timezone": "UTC+7",
           "emergency": "Varies by country — save the local number on arrival."
         },
         "lodging": {
@@ -30991,7 +30991,7 @@
         "practical": {
           "driving": "left",
           "voltage": "110–230V / 50–60Hz (varies by island — bring a universal adapter)",
-          "timezone": "UTC-4 to UTC-5",
+          "timezone": "UTC-4",
           "emergency": "911 (most islands)"
         },
         "lodging": {
@@ -31240,7 +31240,7 @@
         "practical": {
           "driving": "left",
           "voltage": "110–230V / 50–60Hz (varies by island — bring a universal adapter)",
-          "timezone": "UTC-4 to UTC-5",
+          "timezone": "UTC-4",
           "emergency": "911 (most islands)"
         },
         "lodging": {
@@ -31489,7 +31489,7 @@
         "practical": {
           "driving": "left",
           "voltage": "110–230V / 50–60Hz (varies by island — bring a universal adapter)",
-          "timezone": "UTC-4 to UTC-5",
+          "timezone": "UTC-4",
           "emergency": "911 (most islands)"
         },
         "lodging": {
@@ -31738,7 +31738,7 @@
         "practical": {
           "driving": "left",
           "voltage": "110–230V / 50–60Hz (varies by island — bring a universal adapter)",
-          "timezone": "UTC-4 to UTC-5",
+          "timezone": "UTC-4",
           "emergency": "911 (most islands)"
         },
         "lodging": {
@@ -31987,7 +31987,7 @@
         "practical": {
           "driving": "left",
           "voltage": "110–230V / 50–60Hz (varies by island — bring a universal adapter)",
-          "timezone": "UTC-4 to UTC-5",
+          "timezone": "UTC-4",
           "emergency": "911 (most islands)"
         },
         "lodging": {
@@ -32734,7 +32734,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC-1",
           "emergency": "Varies — save your hotel or embassy’s number on arrival."
         },
         "lodging": {
@@ -32983,7 +32983,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type D/G plug)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+1",
           "emergency": "112"
         },
         "lodging": {
@@ -33232,7 +33232,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/E plug)",
-          "timezone": "UTC+1 to UTC+2",
+          "timezone": "UTC+1",
           "emergency": "Varies — save your hotel or embassy’s number on arrival."
         },
         "lodging": {
@@ -33481,7 +33481,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/E plug)",
-          "timezone": "UTC+1 to UTC+2",
+          "timezone": "UTC+1",
           "emergency": "Varies — save your hotel or embassy’s number on arrival."
         },
         "lodging": {
@@ -33730,7 +33730,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type D/G plug)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+0",
           "emergency": "Varies — save your hotel or embassy’s number on arrival."
         },
         "lodging": {
@@ -33979,7 +33979,7 @@
         "practical": {
           "driving": "right",
           "voltage": "120V / 60Hz (Type A/B/C plug)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+0",
           "emergency": "Varies — save your hotel or embassy’s number on arrival."
         },
         "lodging": {
@@ -36988,7 +36988,7 @@
         "practical": {
           "driving": "left",
           "voltage": "240V / 50Hz (Type G plug)",
-          "timezone": "UTC+7 to UTC+8",
+          "timezone": "UTC+8",
           "emergency": "Varies by country — save the local number on arrival."
         },
         "lodging": {
@@ -37237,7 +37237,7 @@
         "practical": {
           "driving": "left",
           "voltage": "230V / 50Hz (Type C/D/G plug)",
-          "timezone": "UTC+5:30 to UTC+6",
+          "timezone": "UTC+5",
           "emergency": "112"
         },
         "lodging": {
@@ -37735,7 +37735,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/D/G varies)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+1",
           "emergency": "Varies — save your hotel or embassy’s number on arrival."
         },
         "lodging": {
@@ -37984,7 +37984,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/D/G varies)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+0",
           "emergency": "Varies — save your hotel or embassy’s number on arrival."
         },
         "lodging": {
@@ -38233,7 +38233,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type G plug)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+0",
           "emergency": "Varies — save your hotel or embassy’s number on arrival."
         },
         "lodging": {
@@ -38482,7 +38482,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/D/G varies)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+0",
           "emergency": "Varies — save your hotel or embassy’s number on arrival."
         },
         "lodging": {
@@ -38731,7 +38731,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/D/G varies)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+0",
           "emergency": "Varies — save your hotel or embassy’s number on arrival."
         },
         "lodging": {
@@ -38980,7 +38980,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/D/G varies)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+0",
           "emergency": "Varies — save your hotel or embassy’s number on arrival."
         },
         "lodging": {
@@ -39229,7 +39229,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/E plug)",
-          "timezone": "UTC+1 to UTC+2",
+          "timezone": "UTC+1",
           "emergency": "Varies — save your hotel or embassy’s number on arrival."
         },
         "lodging": {
@@ -39976,7 +39976,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/E plug)",
-          "timezone": "UTC+1 to UTC+2",
+          "timezone": "UTC+0",
           "emergency": "Varies — save your hotel or embassy’s number on arrival."
         },
         "lodging": {
@@ -40225,7 +40225,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/E plug)",
-          "timezone": "UTC+1 to UTC+2",
+          "timezone": "UTC+1",
           "emergency": "Varies — save your hotel or embassy’s number on arrival."
         },
         "lodging": {
@@ -40474,7 +40474,7 @@
         "practical": {
           "driving": "left",
           "voltage": "220V / 50Hz (Type C/E/F/I plug)",
-          "timezone": "UTC+7 to UTC+8",
+          "timezone": "UTC+9",
           "emergency": "Varies by country — save the local number on arrival."
         },
         "lodging": {
@@ -40972,7 +40972,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/E plug)",
-          "timezone": "UTC+2 to UTC+3",
+          "timezone": "UTC+2",
           "emergency": "Varies — save your hotel or embassy’s number on arrival."
         },
         "lodging": {
@@ -41221,7 +41221,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/E plug)",
-          "timezone": "UTC+2 to UTC+3",
+          "timezone": "UTC+3",
           "emergency": "Varies — save your hotel or embassy’s number on arrival."
         },
         "lodging": {
@@ -41470,7 +41470,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+3",
+          "timezone": "UTC+3:30",
           "emergency": "999 or 112"
         },
         "lodging": {
@@ -41968,7 +41968,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+2",
+          "timezone": "UTC+3",
           "emergency": "112"
         },
         "lodging": {
@@ -42217,7 +42217,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/E plug)",
-          "timezone": "UTC+1 to UTC+2",
+          "timezone": "UTC+1",
           "emergency": "Varies — save your hotel or embassy’s number on arrival."
         },
         "lodging": {
@@ -42964,7 +42964,7 @@
         "practical": {
           "driving": "right",
           "voltage": "120V / 60Hz (Type A/B plug)",
-          "timezone": "UTC+10 to UTC+11",
+          "timezone": "UTC+10 to UTC+11 (multiple zones)",
           "emergency": "911"
         },
         "lodging": {
@@ -44458,7 +44458,7 @@
         "practical": {
           "driving": "right",
           "voltage": "110V / 60Hz (Type A/B plug)",
-          "timezone": "UTC-5",
+          "timezone": "UTC-5 (UTC-4 in summer)",
           "emergency": "114 or 118"
         },
         "lodging": {
@@ -44707,7 +44707,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/D/G plug)",
-          "timezone": "UTC+7 to UTC+8",
+          "timezone": "UTC+6:30",
           "emergency": "Varies by country — save the local number on arrival."
         },
         "lodging": {
@@ -45454,7 +45454,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/L plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+2",
           "emergency": "Varies — save your hotel or embassy’s number on arrival."
         },
         "lodging": {
@@ -46450,7 +46450,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/D/G varies)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+0",
           "emergency": "Varies — save your hotel or embassy’s number on arrival."
         },
         "lodging": {
@@ -46699,7 +46699,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/D/G varies)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+0",
           "emergency": "Varies — save your hotel or embassy’s number on arrival."
         },
         "lodging": {
@@ -46948,7 +46948,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/D/G varies)",
-          "timezone": "UTC+0 to UTC+1",
+          "timezone": "UTC+1",
           "emergency": "Varies — save your hotel or embassy’s number on arrival."
         },
         "lodging": {
@@ -47197,7 +47197,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/E plug)",
-          "timezone": "UTC+1 to UTC+2",
+          "timezone": "UTC+1",
           "emergency": "Varies — save your hotel or embassy’s number on arrival."
         },
         "lodging": {
@@ -47446,7 +47446,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/E plug)",
-          "timezone": "UTC+1 to UTC+2",
+          "timezone": "UTC+1 to UTC+2 (multiple zones)",
           "emergency": "Varies — save your hotel or embassy’s number on arrival."
         },
         "lodging": {
@@ -47695,7 +47695,7 @@
         "practical": {
           "driving": "right",
           "voltage": "220V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+5",
+          "timezone": "UTC+4:30",
           "emergency": "112"
         },
         "lodging": {
@@ -48193,7 +48193,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/G varies)",
-          "timezone": "UTC+3",
+          "timezone": "UTC+2 (UTC+3 in summer)",
           "emergency": "999 or 112"
         },
         "lodging": {

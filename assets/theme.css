@@ -371,3 +371,7 @@ html[data-theme="light"] .pc-add.added{background:#8a6529;border-color:#8a6529;c
 .nav-avatar img{display:block;width:100%;height:100%;object-fit:cover;}
 html[data-theme="light"] .nav-avatar{background:rgba(138,101,41,0.08);border-color:rgba(138,101,41,0.35);}
 html[data-theme="light"] .nav-avatar:hover{background:rgba(138,101,41,0.16);}
+
+/* Long unbroken visa/plug text must wrap inside its cell */
+.pc-snap-item{min-width:0;}
+.pc-snap-item b{overflow-wrap:anywhere;}

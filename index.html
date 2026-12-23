@@ -18,15 +18,11 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- Warms the connection ahead of time for the itinerary download's
      html2canvas/jsPDF libraries and the poster's country-map image, so
      clicking "Download" doesn't pay a fresh DNS/TLS handshake cost. -->
-<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://borderly.dev" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="assets/fonts.css" rel="stylesheet">
 <script src="assets/config.js"></script>
 <link rel="preload" as="image" href="assets/hero.jpg">
 <script>(function(){try{var t=localStorage.getItem("du_theme");document.documentElement.setAttribute("data-theme",t==="light"?"light":"dark");}catch(e){}})();</script>
@@ -1990,7 +1986,8 @@
         <button type="submit">Subscribe</button>
       </form>
       <p class="subscribe-thanks" id="subscribeThanks">You're on the list. First route lands soon.</p>
-      <p class="subscribe-note">One email a month. Unsubscribe anytime.</p>
+      <p class="subscribe-error" id="subscribeError" role="alert" style="display:none; margin-top:14px;">That didn't go through. Please try again.</p>
+      <p class="subscribe-note">By subscribing you agree to get one email a month. Unsubscribe anytime. <a href="privacy.html" style="color:inherit">Privacy Policy</a></p>
     </div>
   </section>
 
@@ -2058,13 +2055,13 @@
     <svg viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
     Continue with Google
   </button>
-  <p class="auth-gnote">By continuing with Google you agree to our <a href="terms.html" target="_blank">Terms</a> &amp; <a href="privacy.html" target="_blank">Privacy Policy</a>.</p>
+  <p class="auth-gnote">By continuing with Google you agree to our <a href="terms.html" target="_blank" rel="noopener">Terms</a> &amp; <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</p>
   <div class="auth-divider"><span>or</span></div>
   <form id="authForm">
     <input type="text" id="authName" placeholder="Your name" autocomplete="name" style="display:none">
     <input type="email" id="authEmail" placeholder="you@email.com" autocomplete="email" required>
     <input type="password" id="authPass" placeholder="Password (6+ characters)" autocomplete="current-password" required minlength="6">
-    <label class="auth-agree" id="authAgreeWrap"><input type="checkbox" id="authAgree"><span>I agree to the <a href="terms.html" target="_blank">Terms</a> and <a href="privacy.html" target="_blank">Privacy Policy</a></span></label>
+    <label class="auth-agree" id="authAgreeWrap"><input type="checkbox" id="authAgree"><span>I agree to the <a href="terms.html" target="_blank" rel="noopener">Terms</a> and <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a></span></label>
     <p class="auth-error" id="authError"></p>
     <button type="submit" class="auth-submit" id="authSubmit">Sign in</button>
   </form>
@@ -2203,8 +2200,8 @@
   </div>
 </aside>
 
-<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
+<script src="assets/vendor/d3-7.9.0.min.js"></script>
+<script src="assets/vendor/topojson-client-3.1.0.min.js"></script>
 <script>
 
 /* ---- Content feeds (defined first so everything below can use them) ---- */
@@ -4255,13 +4252,18 @@ document.getElementById('subscribeForm').addEventListener('submit', e=>{
   e.preventDefault();
   const form = e.target;
   const thanks = document.getElementById('subscribeThanks');
+  const err = document.getElementById('subscribeError');
+  const btn = form.querySelector('button');
+  err.style.display = 'none'; btn.disabled = true;
   fetch('/', {
     method: 'POST',
     headers: {'Content-Type': 'application/x-www-form-urlencoded'},
     body: new URLSearchParams(new FormData(form)).toString()
-  }).catch(()=>{});
-  form.style.display = 'none';
-  thanks.style.display = 'block';
+  }).then(r=>{
+    if(!r.ok) throw new Error('subscribe failed: '+r.status);
+    form.style.display = 'none';
+    thanks.style.display = 'block';
+  }).catch(()=>{ err.style.display = 'block'; btn.disabled = false; });
 });
 
 /* ---------------- MAP ---------------- */
@@ -4406,7 +4408,7 @@ function renderHomeCuratedSections(){
   const wildlifeSec = document.getElementById('wildlifeSec');
   if(wildlife.length){
     const wildlifeGrid = document.getElementById('wildlifeGrid');
-    wildlifeGrid.innerHTML = wildlife.map((x,i)=>trendPanelHtml(x.c, {badge:'Wildlife', fact:starGlyphs(x.stars)+' rated', desc:x.c.blurb||''}, i===0)).join('');
+    wildlifeGrid.innerHTML = wildlife.map((x,i)=>trendPanelHtml(x.c, {badge:'Wildlife', fact:starGlyphs(x.stars)+' our rating', desc:x.c.blurb||''}, i===0)).join('');
     initTrendPanelStrip(wildlifeGrid);
     wildlifeSec.style.display = '';
   } else wildlifeSec.style.display = 'none';
@@ -4440,16 +4442,35 @@ const ITIN_ICON_CLOCK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentCol
 const ITIN_ICON_TAG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0l-7.2-7.2a2 2 0 0 1 0-2.8L10.6 3.4A2 2 0 0 1 12 2.8H18a2 2 0 0 1 2 2v6.6a2 2 0 0 1-.6 1.4Z"/><circle cx="7.5" cy="7.5" r="1"/></svg>';
 const ITIN_ICON_ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 const sampleItinPlans = {};
-function sampleItinPriceLine(c, days){
+/* Sum of the checked prices (permits etc.) for activities in a plan, per person. */
+function planPermitCost(c, plan){
+  return (plan||[]).flat().reduce((sum,a)=>{
+    const p = (a.multiPart>1) ? null : activityPrice(c.name, a.t);
+    return sum + (p ? p.usd : 0);
+  }, 0);
+}
+/* Optional hand-picked plan from the CMS: one line per day, activity titles
+   separated by " | ". Returns null if any title isn't in the country guide,
+   so a typo falls back to the automatic plan instead of a half-empty trip. */
+function handPickedPlan(c, days, text){
+  const lines = (text||'').split('\n').map(l=>l.trim()).filter(Boolean);
+  if(lines.length !== days) return null;
+  const plan = lines.map(l=>l.split('|').map(t=>(c.activities||[]).find(a=>a.t===t.trim())));
+  return plan.every(d=>d.every(Boolean)) ? plan : null;
+}
+function sampleItinPriceLine(c, days, plan){
   const db = c.snapshot && c.snapshot.dailyBudget;
   if(!db || typeof db.low!=='number' || typeof db.high!=='number') return '';
-  return `$${db.low*days}–$${db.high*days}`;
+  /* The daily budget covers lodging, food and local transport, so any
+     permit in this ready-made plan has to be added on top. */
+  const permits = planPermitCost(c, plan);
+  return `$${(db.low*days+permits).toLocaleString('en-US')}–$${(db.high*days+permits).toLocaleString('en-US')}`;
 }
-function itinCardHtml(c, days, row, key){
+function itinCardHtml(c, days, row, key, plan){
   const img = (row.image||'').trim() || c.heroImage || CARD_IMG[c.name] || '';
   const highlight = (row.highlight||c.blurb||'').trim();
   const shortHighlight = highlight.length>150 ? highlight.slice(0,150).trim()+'…' : highlight;
-  const price = sampleItinPriceLine(c, days);
+  const price = sampleItinPriceLine(c, days, plan);
   const bestTime = (row.bestTime||'').trim();
   return `<div class="itin-card">
     <div class="itin-card-thumb">
@@ -4485,11 +4506,11 @@ function renderSampleItineraries(){
       const c = CURATED[norm(row.country)];
       if(!c || !(c.activities||[]).length) return;
       const days = Math.max(1, parseInt(row.days,10)||3);
-      const plan = window.__buildSampleItinerary(c, days);
+      const plan = handPickedPlan(c, days, row.plan) || window.__buildSampleItinerary(c, days);
       if(!plan.some(d=>d.length)) return;
       const key = norm(row.country)+'-'+i;
       sampleItinPlans[key] = { c, days, plan, row };
-      cards.push(itinCardHtml(c, days, row, key));
+      cards.push(itinCardHtml(c, days, row, key, plan));
     });
     if(!cards.length){ sec.style.display='none'; return; }
     grid.innerHTML = cards.join('');
@@ -4502,50 +4523,21 @@ function renderSampleItineraries(){
     if(typeof openItinFromHash==='function') openItinFromHash();
   });
 }
-/* ---- Per-activity price hints ------------------------------------------
-   We don't have a clean numeric fee field per activity — entry fees live as
-   prose inside each country's FAQ (one or two flagship answers, e.g. the
-   Rwanda gorilla-permit price or the Tanzania park-fee stack), not a price
-   attached to every single activity. Rather than guess or apply one
-   country's fee to every activity in it, this only surfaces a figure when
-   an activity's title shares a distinctive, non-generic word with a FAQ
-   question that's actually about cost — e.g. "Trek to see mountain
-   gorillas" matches Rwanda's "How much does gorilla trekking cost?" FAQ,
-   but "Relax on Zanzibar's beaches" matches nothing and shows no price at
-   all, honestly, instead of a made-up number. */
-const FEE_KEYWORDS_RE = /\b(cost|costs|fee|fees|price|prices|priced|expensive|afford|entry|admission|permit|\$)\b/i;
-const GENERIC_TITLE_WORDS = new Set(['climb','visit','see','watch','walk','wander','explore','tour','tours','day','days','trip','the','and','into','over','from','with','your','via','route','sunrise','sunset','swim','drive','stand','descend','track','trek','trekking','hike','hiking','relax','beach','beaches','national','park','parks','city','island','islands','mountain','mountains','safari','ride','float','through','across','under','local','traditional','historic','ancient']);
-function extractPriceRange(text){
-  if(!text) return null;
-  /* Not every answer quotes a USD figure — plenty give the local currency
-     only (€, £), or a local figure with a "(about $X)" USD aside. Prefer a
-     $ match since that reads clearly for the broadest audience, but fall
-     back to whatever currency the answer actually uses rather than
-     surfacing nothing just because it wasn't dollars. */
-  const NUM = '[\\d,]+(?:\\.\\d+)?';
-  const dollar = text.match(new RegExp('\\$\\s?'+NUM+'(?:\\s*(?:-|–|—|to)\\s*\\$?\\s?'+NUM+')?'));
-  const m = dollar || text.match(new RegExp('[€£¥₹]\\s?'+NUM+'(?:\\s*(?:-|–|—|to)\\s*[€£¥₹]?\\s?'+NUM+')?'));
-  if(!m) return null;
-  return m[0].replace(/\s+to\s+/,'–').replace(/\s*-\s*/,'–').replace(/(\D)\s+(\d)/,'$1$2');
+/* ---- Per-activity prices ------------------------------------------------
+   Only prices someone has checked are shown. (This used to guess by matching
+   words between activity titles and the FAQ, which put, for example, the
+   gorilla permit price on a museum.) To add one: 'country|activity title'
+   in lowercase, exactly as the title is written, and note source and date.
+   Rwanda gorilla permit: $1,500 for foreign visitors, checked Dec 2026. */
+const VERIFIED_PRICES = {
+  'rwanda|trek mountain gorillas in volcanoes national park': {label:'$1,500', usd:1500}
+};
+function activityPrice(countryName, title){
+  return VERIFIED_PRICES[((countryName||'')+'|'+(title||'')).toLowerCase()] || null;
 }
 function activityFeeHint(countryName, title){
-  if(!countryName || !title) return null;
-  const c = CURATED[norm(countryName)];
-  if(!c || !Array.isArray(c.faq) || !c.faq.length) return null;
-  const titleWords = title.toLowerCase().replace(/[^a-z0-9\s]/g,' ').split(/\s+/).filter(w=>w.length>=5 && !GENERIC_TITLE_WORDS.has(w));
-  if(!titleWords.length) return null;
-  /* Cheap singular/plural tolerance ("gorillas" in the activity title vs.
-     "gorilla trekking" in the FAQ question) — check the word as-is and
-     with a trailing s stripped, in both directions. */
-  const stem = w => w.replace(/s$/,'');
-  let best = null;
-  for(const f of c.faq){
-    if(!FEE_KEYWORDS_RE.test(f.q||'')) continue;
-    const qHay = (f.q||'').toLowerCase();
-    if(titleWords.some(w=>qHay.includes(w) || qHay.includes(stem(w)))){ best = f; break; }
-  }
-  if(!best) return null;
-  return extractPriceRange(best.a);
+  const p = activityPrice(countryName, title);
+  return p ? p.label : null;
 }
 /* Same numbered-timeline language as the downloadable poster (time range,
    duration, real description, activity icon) so the on-page preview and
@@ -4606,7 +4598,7 @@ function openItinPreview(key, fromHistory){
   const { c, days, plan, row } = entry;
   itinModalCurrent = entry;
   itinModalCurrentKey = key;
-  const price = sampleItinPriceLine(c, days);
+  const price = sampleItinPriceLine(c, days, plan);
   const bestTime = (row.bestTime||'').trim();
   document.getElementById('itinModalBadge').textContent = days+'-Day Trip';
   document.getElementById('itinModalTitle').textContent = c.name+' Highlights';
@@ -4615,7 +4607,7 @@ function openItinPreview(key, fromHistory){
     <div class="itin-modal-facts-grid">
       <div class="itin-modal-fact-item"><span>Best time</span><b>${bestTime||'Year round'}</b></div>
       <div class="itin-modal-fact-item"><span>Length</span><b>${days} days</b></div>
-      <div class="itin-modal-fact-item"><span>Est. cost</span><b>${price||'Varies'}<small>excludes flights</small></b></div>
+      <div class="itin-modal-fact-item"><span>Est. cost</span><b>${price||'Varies'}<small>${planPermitCost(c, plan)?'includes permits shown below, excludes flights':'excludes flights, park fees and permits'}</small></b></div>
     </div>
     <p class="itin-modal-facts-caveat">Costs are rough estimates, and entry fees for parks and paid attractions can vary by nationality and season. Check ${c.name}'s <a href="places/${slugify(c.name)}.html">full guide</a> or the official site for current prices before you book.</p>
   `;
@@ -4990,7 +4982,7 @@ function foldToSphere(){
     });
 }
 
-fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json')
+fetch('assets/vendor/countries-50m-2.0.2.json')
   .then(r=>r.json())
   .then(topology=>{
     const geo = topojson.feature(topology, topology.objects.countries);
@@ -5150,6 +5142,10 @@ function posterCostRange(days, byDay){
     const c = top && CURATED[norm(top)];
     const db = c && c.snapshot && c.snapshot.dailyBudget;
     if(db && typeof db.low==='number' && typeof db.high==='number'){ lo+=db.low; hi+=db.high; known++; }
+    byDay[d].forEach(it=>{
+      const p = (it.multiPart>1) ? null : activityPrice(it.countryName, it.title);
+      if(p){ lo+=p.usd; hi+=p.usd; }
+    });
   });
   if(!known) return '';
   const suffix = known<days.length ? '+' : '';
@@ -5664,11 +5660,11 @@ function downloadItineraryFiles(items, title, btn){
   const resetBtn = ()=>{ clearTimeout(slowLabelTimer); if(btn){ btn.disabled = false; btn.textContent = originalLabel; } };
   Promise.all([
     loadScriptFromSources([
-      'https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js',
+      'assets/vendor/html2canvas-1.4.1.min.js',
       'https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js'
     ], ()=> typeof window.html2canvas==='function'),
     loadScriptFromSources([
-      'https://cdnjs.cloudflare.com/ajax/libs/jspdf/4.2.1/jspdf.umd.min.js',
+      'assets/vendor/jspdf-4.2.1.umd.min.js',
       'https://cdn.jsdelivr.net/npm/jspdf@4.2.1/dist/jspdf.umd.min.js'
     ], ()=> typeof window.jspdf!=='undefined')
   ]).catch(err=>{ console.error('Diskover Us: export libraries failed to load', err); throw err; })
@@ -6164,7 +6160,7 @@ window.__renderReviews = async function(slug, name){
       if(pf && pf.files[0]) photoUrl=await uploadPhoto(pf.files[0]);
       await addDoc(collection(db,'reviews'), {
         placeId:slug, placeName:name, uid:currentUser.uid,
-        author: currentUser.displayName || (currentUser.email? currentUser.email.split('@')[0]:'Traveler'),
+        author: currentUser.displayName || 'Traveler',
         rating:picked, text:text, rec:(document.getElementById('revRec')?.value||'').trim(),
         photoUrl:photoUrl, created:Date.now()
       });

@@ -117,7 +117,7 @@ async function render(){
       let photoUrl=''; const pf=document.getElementById('revPhoto');
       if(pf && pf.files[0]) photoUrl=await uploadPhoto(pf.files[0]);
       await addDoc(collection(db,'reviews'),{ placeId:slug, placeName:placeName, uid:currentUser.uid,
-        author: currentUser.displayName || (currentUser.email? currentUser.email.split('@')[0]:'Traveler'),
+        author: currentUser.displayName || 'Traveler',
         rating:picked, text:text, rec:(document.getElementById('revRec')?.value||'').trim(), photoUrl:photoUrl, created:Date.now() });
       render();
     }catch(e){ err.textContent='Could not post — check your connection and try again.'; btn.disabled=false; btn.textContent='Post experience'; }

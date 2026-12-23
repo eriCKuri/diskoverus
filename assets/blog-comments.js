@@ -109,7 +109,7 @@ async function renderThread(postId, postTitle, box){
         await addDoc(collection(db,'blogComments'), {
           postId, postTitle,
           uid: currentUser.uid,
-          author: currentUser.displayName || (currentUser.email ? currentUser.email.split('@')[0] : 'Traveler'),
+          author: currentUser.displayName || 'Traveler',
           text, created: Date.now()
         });
         renderThread(postId, postTitle, box);
