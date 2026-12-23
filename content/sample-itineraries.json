@@ -6,7 +6,7 @@
       "image": "",
       "highlight": "Savanna that runs to the horizon, the Great Migration crossing it twice a year, and Maasai guides who read the land like a language.",
       "bestTime": "July to October for the Mara River crossings, or January to February for calving season and fewer crowds",
-      "plan": "Feed an orphaned elephant | Visit the Giraffe Centre in Nairobi\nWatch the sunset over the Mara plains\nGo on a dawn game drive in the Maasai Mara | Visit a Maasai village\nWatch the Mara river crossings\nSpend a morning in a Nairobi market | Eat nyama choma",
+      "plan": "Watch orphaned elephants at feeding time | Visit the Giraffe Centre in Nairobi\nWatch the sunset over the Mara plains\nGo on a dawn game drive in the Maasai Mara | Visit a Maasai village\nWatch the Mara river crossings\nSpend a morning in a Nairobi market | Eat nyama choma",
       "costs": {
         "basicsDays": 2,
         "items": [
@@ -14,9 +14,66 @@
             "label": "3 days on safari in the Maasai Mara, with guide, room, meals and park fees ($200 to $500 a day)",
             "low": 600,
             "high": 1500
+          },
+          {
+            "stop": "Watch orphaned elephants at feeding time",
+            "low": 100,
+            "high": 100,
+            "note": "$20 donation and $80 park fee",
+            "start": "10:30",
+            "end": "12:00"
+          },
+          {
+            "stop": "Visit the Giraffe Centre in Nairobi",
+            "low": 12,
+            "high": 12,
+            "note": "KSh 1,500",
+            "start": "13:00",
+            "end": "15:00"
+          },
+          {
+            "stop": "Watch the sunset over the Mara plains",
+            "low": 0,
+            "high": 0,
+            "say": "In safari price"
+          },
+          {
+            "stop": "Go on a dawn game drive in the Maasai Mara",
+            "low": 0,
+            "high": 0,
+            "say": "In safari price",
+            "start": "06:00",
+            "end": "10:00"
+          },
+          {
+            "stop": "Visit a Maasai village",
+            "low": 20,
+            "high": 30,
+            "note": "Paid at the village",
+            "start": "11:00",
+            "end": "13:00"
+          },
+          {
+            "stop": "Watch the Mara river crossings",
+            "low": 0,
+            "high": 0,
+            "say": "In safari price"
+          },
+          {
+            "stop": "Spend a morning in a Nairobi market",
+            "low": 0,
+            "high": 0,
+            "say": "Free",
+            "note": "Pay for what you buy"
+          },
+          {
+            "stop": "Eat nyama choma",
+            "low": 0,
+            "high": 0,
+            "say": "In food budget"
           }
         ],
-        "notIncluded": "Flights, visa, small entry fees in Nairobi and tips. The Mara fee alone is $100 a day from January to June and $200 from July to December, so July to December trips sit at the higher end.",
+        "notIncluded": "Flights, visa and tips. The Mara fee alone is $100 a day from January to June and $200 from July to December, so July to December trips sit at the higher end.",
         "checked": "2026-12-23",
         "sources": [
           {
@@ -26,6 +83,22 @@
           {
             "name": "Nation, Maasai Mara fees by season",
             "url": "https://nation.africa/kenya/brand-book/the-complete-masai-mara-safari-planning-guide-11175308"
+          },
+          {
+            "name": "Sheldrick Wildlife Trust",
+            "url": "https://www.sheldrickwildlifetrust.org/nursery-visit"
+          },
+          {
+            "name": "Giraffe Centre",
+            "url": "https://www.giraffecentre.org"
+          },
+          {
+            "name": "Business Radar (Nairobi park fee)",
+            "url": "https://businessradar.co.ke/giraffe-centre-vs-sheldrick/"
+          },
+          {
+            "name": "TourRadar (village visit)",
+            "url": "https://www.tourradar.com/sg/masai-mara-activities"
           }
         ]
       }
@@ -44,6 +117,49 @@
             "label": "4 days on safari, with guide, room, meals and park fees ($250 to $500 a day)",
             "low": 1000,
             "high": 2000
+          },
+          {
+            "stop": "Watch flamingos on Lake Manyara",
+            "low": 0,
+            "high": 0,
+            "say": "In safari price"
+          },
+          {
+            "stop": "Visit Olduvai Gorge",
+            "low": 0,
+            "high": 0,
+            "say": "In safari price",
+            "note": "Ask if the museum is too"
+          },
+          {
+            "stop": "Watch the sunset over the Serengeti plains",
+            "low": 0,
+            "high": 0,
+            "say": "In safari price"
+          },
+          {
+            "stop": "Go on safari in the Serengeti",
+            "low": 0,
+            "high": 0,
+            "say": "In safari price"
+          },
+          {
+            "stop": "Descend into the Ngorongoro Crater",
+            "low": 0,
+            "high": 0,
+            "say": "In safari price"
+          },
+          {
+            "stop": "Wander Stone Town",
+            "low": 0,
+            "high": 0,
+            "say": "Free"
+          },
+          {
+            "stop": "Eat street food on Forodhani Gardens",
+            "low": 0,
+            "high": 0,
+            "say": "In food budget"
           }
         ],
         "notIncluded": "Flights (including the one to Zanzibar), visa, the $44 mainland travel insurance and tips.",
@@ -71,17 +187,45 @@
         "basicsDays": 4,
         "items": [
           {
-            "label": "Table Mountain cable car, return (R475)",
+            "stop": "Ride the cable car up Table Mountain",
             "low": 29,
-            "high": 29
+            "high": 29,
+            "note": "R475 return"
           },
           {
-            "label": "Cape of Good Hope park fee (R592)",
-            "low": 36,
-            "high": 36
+            "stop": "Watch the sunset from Signal Hill",
+            "low": 0,
+            "high": 0,
+            "say": "Free"
+          },
+          {
+            "stop": "Drive the Cape Peninsula to Cape Point",
+            "low": 53,
+            "high": 53,
+            "note": "R592 park, R282 penguins"
+          },
+          {
+            "stop": "Taste wine in Stellenbosch and Franschhoek",
+            "low": 11,
+            "high": 43,
+            "note": "2 estates, R90 to R350 each"
+          },
+          {
+            "stop": "Walk through District Six and the Bo-Kaap",
+            "low": 4,
+            "high": 5,
+            "note": "R60 to R75 museum",
+            "start": "09:00",
+            "end": "12:00"
+          },
+          {
+            "stop": "Surf or swim at Muizenberg",
+            "low": 0,
+            "high": 38,
+            "note": "Swim free, or a surf lesson"
           }
         ],
-        "notIncluded": "Flights, car hire, wine tastings and tips.",
+        "notIncluded": "Flights, car hire and tips.",
         "checked": "2026-12-23",
         "sources": [
           {
@@ -91,6 +235,22 @@
           {
             "name": "SANParks, fees to 31 October 2027 (PDF)",
             "url": "https://www.sanparks.org/wp-content/uploads/2026/02/daily_conservation_fees_2026_27.pdf"
+          },
+          {
+            "name": "SANParks (Cape Point and Boulders)",
+            "url": "https://www.sanparks.org/parks/table-mountain/rates-entry-fees"
+          },
+          {
+            "name": "District Six Museum",
+            "url": "https://www.districtsix.co.za/museum-information/"
+          },
+          {
+            "name": "Booking.com (wine tastings)",
+            "url": "https://www.booking.com/attractions/za/prguvrzrquir-private-wine-tour-cape-town-with-local-guide-tasting-fees-includ.en-gb.html"
+          },
+          {
+            "name": "Expedia (surf lesson)",
+            "url": "https://www.expedia.com/things-to-do/private-surf-lesson.a1079494.activity-details"
           }
         ]
       }
@@ -106,9 +266,39 @@
         "basicsDays": 3,
         "items": [
           {
-            "label": "Mountain gorilla permit for foreign visitors",
+            "stop": "Visit the Kigali Genocide Memorial",
+            "low": 0,
+            "high": 30,
+            "note": "Free, audio guide extra"
+          },
+          {
+            "stop": "Walk through a Kigali cooperative craft workshop",
+            "low": 0,
+            "high": 0,
+            "say": "Free",
+            "note": "Pay for what you buy"
+          },
+          {
+            "stop": "Trek mountain gorillas in Volcanoes National Park",
             "low": 1500,
-            "high": 1500
+            "high": 1500,
+            "note": "Foreign visitor permit",
+            "start": "07:00",
+            "end": "15:00"
+          },
+          {
+            "stop": "Visit the Ellen DeGeneres Campus of the Dian Fossey Gorilla Fund",
+            "low": 25,
+            "high": 25,
+            "note": "Suggested donation",
+            "start": "09:00",
+            "end": "12:00"
+          },
+          {
+            "stop": "Visit a Rwandan tea plantation",
+            "low": 81,
+            "high": 350,
+            "note": "Shared tour to private day"
           }
         ],
         "notIncluded": "Flights, visa, transport to the park and tips. Until 31 December 2026 the permit is announced at $200 for Rwandans and East African citizens, and $500 for other Africans.",
@@ -117,6 +307,22 @@
           {
             "name": "Our gorilla permit update, with sources",
             "url": "/news#rwanda-gorilla-offer-ends-december-2026"
+          },
+          {
+            "name": "Kigali Genocide Memorial",
+            "url": "https://kgm.rw/visit/know-before-you-go/"
+          },
+          {
+            "name": "Dian Fossey Gorilla Fund",
+            "url": "https://gorillafund.org/get-involved/visit-us/"
+          },
+          {
+            "name": "AAA (tea day trip)",
+            "url": "https://www.aaa.com/tripcanvas/thing-to-do/tea-plantation-experience-204636P12"
+          },
+          {
+            "name": "Expedia (tea and coffee tour)",
+            "url": "https://www.expedia.com.hk/things-to-do/a.a2092785.activity-details"
           }
         ]
       }
@@ -132,17 +338,40 @@
         "basicsDays": 4,
         "items": [
           {
-            "label": "Mokoro day trip from Maun",
-            "low": 164,
-            "high": 246
+            "stop": "Visit a local village near Maun",
+            "low": 77,
+            "high": 85,
+            "note": "3 hour culture tour"
           },
           {
-            "label": "Full day in Chobe National Park, park fee included",
+            "stop": "Birdwatch the delta's wetlands",
+            "low": 0,
+            "high": 0,
+            "say": "No set price",
+            "note": "Ask your guide"
+          },
+          {
+            "stop": "Glide through the Okavango Delta by mokoro",
+            "low": 164,
+            "high": 246,
+            "note": "Day trip from Maun"
+          },
+          {
+            "stop": "Take a sunset boat safari on the Chobe River",
+            "low": 75,
+            "high": 84,
+            "note": "Boat and park fee",
+            "start": "15:00",
+            "end": "18:00"
+          },
+          {
+            "stop": "Watch elephant herds along the Chobe riverfront",
             "low": 160,
-            "high": 198
+            "high": 198,
+            "note": "Full day with park fee"
           }
         ],
-        "notIncluded": "Flights, the trip from Maun to Kasane, the sunset boat and tips.",
+        "notIncluded": "Flights, the trip from Maun to Kasane and tips.",
         "checked": "2026-12-23",
         "sources": [
           {
@@ -152,6 +381,14 @@
           {
             "name": "SafariBookings, Chobe full day rates 2027",
             "url": "https://www.safaribookings.com/rates/t73096"
+          },
+          {
+            "name": "SafariBookings (village tour)",
+            "url": "https://www.safaribookings.com/request-quote/t102650"
+          },
+          {
+            "name": "Expedia (Chobe sunset boat)",
+            "url": "https://www.expedia.com/things-to-do/from-kasane-chobe-river-sunset-cruise.a4758496.activity-details"
           }
         ]
       }
@@ -167,17 +404,63 @@
         "basicsDays": 4,
         "items": [
           {
-            "label": "Bullet train Tokyo to Kyoto, one way (¥14,170)",
+            "stop": "Watch morning prayers at Sensō-ji",
+            "low": 0,
+            "high": 0,
+            "say": "Free"
+          },
+          {
+            "stop": "Stand at Shibuya Crossing at rush hour",
+            "low": 0,
+            "high": 0,
+            "say": "Free"
+          },
+          {
+            "stop": "Ride the shinkansen with Fuji on the right",
             "low": 85,
-            "high": 100
+            "high": 100,
+            "note": "¥14,170 to Kyoto"
+          },
+          {
+            "stop": "Find a six-seat izakaya",
+            "low": 0,
+            "high": 0,
+            "say": "In food budget"
+          },
+          {
+            "stop": "Take the temple circuit in Kyoto",
+            "low": 10,
+            "high": 20,
+            "note": "3 temples, ¥500 to ¥1,000 each"
+          },
+          {
+            "stop": "See Nara's deer among the temples",
+            "low": 0,
+            "high": 0,
+            "say": "Free",
+            "note": "Some temples charge"
+          },
+          {
+            "stop": "Eat standing up at a market counter",
+            "low": 0,
+            "high": 0,
+            "say": "In food budget"
           }
         ],
-        "notIncluded": "Flights, other trains and temple entry fees, usually ¥300 to ¥1,000 each.",
+        "notIncluded": "Flights, other trains and temple entry in Nara.",
         "checked": "2026-12-23",
         "sources": [
           {
             "name": "Hidden Japan Gems, Tokyo to Kyoto fares 2026-27",
             "url": "https://hiddenjapan-gems.com/tokyo-to-kyoto-shinkansen/"
+          },
+          {
+            "name": "Nippon.com (temple fees)",
+            "url": "https://www.nippon.com/en/articles/-/18581"
+          },
+          {
+            "name": "SelfGuide Japan (2026 Kyoto fees)",
+            "url": "https://selfguidejapan.com/blog/things-to-do-in-kyoto"
           }
         ]
       }
@@ -193,17 +476,43 @@
         "basicsDays": 3,
         "items": [
           {
-            "label": "Acropolis ticket (€30)",
-            "low": 35,
-            "high": 35
-          },
-          {
             "label": "Ferry from Athens to Santorini, one way (€46.50 to €90)",
             "low": 53,
             "high": 104
+          },
+          {
+            "stop": "Climb to the Acropolis early",
+            "low": 35,
+            "high": 35,
+            "note": "€30 ticket"
+          },
+          {
+            "stop": "See what came off the Acropolis, in the museum below",
+            "low": 23,
+            "high": 23,
+            "note": "€20 ticket"
+          },
+          {
+            "stop": "Watch the sun go down over the Santorini caldera",
+            "low": 0,
+            "high": 0,
+            "say": "Free"
+          },
+          {
+            "stop": "Spend a day doing nothing on a small island",
+            "low": 0,
+            "high": 0,
+            "say": "No ticket",
+            "note": "The boat there is extra"
+          },
+          {
+            "stop": "Eat in a taverna where there's no menu",
+            "low": 0,
+            "high": 0,
+            "say": "In food budget"
           }
         ],
-        "notIncluded": "Flights, the trip back from Santorini, the Acropolis Museum ticket and the island climate tax.",
+        "notIncluded": "Flights, the trip back from Santorini, boats to smaller islands and the island climate tax.",
         "checked": "2026-12-23",
         "sources": [
           {
@@ -213,6 +522,10 @@
           {
             "name": "Proto Thema, Acropolis ticket",
             "url": "https://en.protothema.gr/?p=565624"
+          },
+          {
+            "name": "Kids Love Greece (Acropolis Museum)",
+            "url": "https://www.kidslovegreece.com/22017-entrance-prices-acropolis-practical-information/"
           }
         ]
       }
@@ -228,24 +541,56 @@
         "basicsDays": 5,
         "items": [
           {
-            "label": "Machu Picchu ticket for 2027, standard route (S/163)",
-            "low": 47,
-            "high": 47
+            "stop": "Eat ceviche at a Lima market counter",
+            "low": 0,
+            "high": 0,
+            "say": "In food budget"
           },
           {
-            "label": "Train from Ollantaytambo and back",
+            "stop": "Try a pisco sour where it's argued over",
+            "low": 0,
+            "high": 0,
+            "say": "In food budget"
+          },
+          {
+            "stop": "See the circular terraces at Moray",
+            "low": 38,
+            "high": 38,
+            "note": "S/130 Cusco tourist ticket"
+          },
+          {
+            "stop": "Walk the salt pans at Maras",
+            "low": 6,
+            "high": 6,
+            "note": "S/20"
+          },
+          {
+            "stop": "Ride the train through the Sacred Valley",
             "low": 110,
-            "high": 190
+            "high": 190,
+            "note": "From Ollantaytambo and back"
           },
           {
-            "label": "Bus up to Machu Picchu and back",
-            "low": 24,
-            "high": 24
+            "stop": "Reach Machu Picchu early",
+            "low": 71,
+            "high": 71,
+            "note": "$47 ticket and $24 bus",
+            "start": "06:00",
+            "end": "10:00"
           },
           {
-            "label": "Cusco tourist ticket (S/130) and Maras salt pans (S/20)",
-            "low": 44,
-            "high": 44
+            "stop": "Look at the stonework at Sacsayhuamán",
+            "low": 0,
+            "high": 0,
+            "say": "Paid",
+            "note": "Same ticket as Moray"
+          },
+          {
+            "stop": "See how alpaca textiles are actually made",
+            "low": 0,
+            "high": 0,
+            "say": "Free",
+            "note": "Pay for what you buy"
           }
         ],
         "notIncluded": "Flights (including Lima to Cusco), guides and tips.",

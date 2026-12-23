@@ -828,11 +828,16 @@ collections:
           name: items
           widget: list
           required: false
-          summary: '{{fields.label}}'
+          summary: '{{fields.stop}}{{fields.label}}'
           fields:
-          - {label: What it is, name: label, widget: string}
-          - {label: Lowest price in US dollars, name: low, widget: number, value_type: int}
-          - {label: Highest price in US dollars, name: high, widget: number, value_type: int}
+          - {label: Activity it belongs to, name: stop, widget: string, required: false, hint: "Exact activity name from the day plan. Leave blank for costs like a ferry or a whole safari."}
+          - {label: What it is, name: label, widget: string, required: false, hint: Only for costs that don't belong to one activity.}
+          - {label: Lowest price in US dollars, name: low, widget: number, value_type: int, default: 0}
+          - {label: Highest price in US dollars, name: high, widget: number, value_type: int, default: 0}
+          - {label: Words instead of a price, name: say, widget: string, required: false, hint: "Used when the price is 0, like Free"}
+          - {label: Small note under the price, name: note, widget: string, required: false}
+          - {label: Start time, name: start, widget: string, required: false, hint: "Like 09:00, only when opening hours matter"}
+          - {label: End time, name: end, widget: string, required: false}
         - {label: Not included, name: notIncluded, widget: text, required: false}
         - {label: Date the prices were checked, name: checked, widget: string, required: false, hint: "Like 2026-12-23"}
         - label: Sources

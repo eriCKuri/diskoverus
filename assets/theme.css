@@ -500,17 +500,18 @@ html:not([data-theme="light"]) input, html:not([data-theme="light"]) select{colo
 .dl-ask{width:min(420px,calc(100vw - 32px)); box-sizing:border-box; padding:30px 26px 22px; border:1px solid rgba(201,168,118,.4); border-radius:20px; background:#0d0c0a; color:#f6f1e7; text-align:center;}
 .dl-ask::backdrop{background:rgba(0,0,0,.72);}
 .dl-ask h2{margin:0 26px 10px; outline:0; font:600 24px/1.2 Fraunces,serif;} .dl-ask p{margin:0 0 18px; font-size:15px; line-height:1.55;}
-.dl-ask input[type=email]{width:100%; box-sizing:border-box; min-height:48px; padding:0 18px; border-radius:24px; border:1px solid rgba(237,225,204,.4); background:rgba(237,225,204,.07); color:inherit; font:16px Inter,sans-serif;}
-.dl-ask input[type=email]::placeholder{color:rgba(237,225,204,.6);}
+.dl-ask input:is([type=email],[type=text]){width:100%; box-sizing:border-box; min-height:48px; padding:0 18px; border-radius:24px; border:1px solid rgba(237,225,204,.4); background:rgba(237,225,204,.07); color:inherit; font:16px Inter,sans-serif;}
+.dl-ask input::placeholder{color:rgba(237,225,204,.6);}
 .dl-ask #dlSend, .dl-ask .dl-main{width:100%; min-height:48px; border:0; border-radius:24px; background:#c9a876; color:#141414; font:600 15px Inter,sans-serif; cursor:pointer;}
 .dl-ask .dl-second{width:100%; min-height:48px; margin-top:10px; border:1px solid currentColor; border-radius:24px; background:none; color:inherit; font:600 15px Inter,sans-serif; cursor:pointer;}
-.trip-shot{display:block; width:auto; height:min(44vh,360px); margin:4px auto 20px; border-radius:8px; box-shadow:0 8px 26px rgba(0,0,0,.4);}
+.trip-shots{display:flex; justify-content:center; align-items:flex-end; gap:14px; margin:4px 0 16px;} .trip-shot{display:block; width:auto; height:min(30vh,50vw,250px); border-radius:8px; box-shadow:0 8px 26px rgba(0,0,0,.4);} #tripCard{height:min(36vh,62vw,300px);}
+.trip-name{display:block; margin:0 0 6px; font:500 14px Inter,sans-serif;} .dl-ask #tripName{margin-bottom:12px; text-align:center;} .dl-ask button:disabled{opacity:.5; cursor:default;}
 .dl-ask .dl-err{min-height:18px; margin:6px 0 8px; font-size:13px; color:#ffb4a0;}
 .dl-ask .dl-skip{margin:6px 0 2px; min-height:44px; padding:0 14px; border:0; background:none; color:inherit; font:500 14px Inter,sans-serif; text-decoration:underline; text-underline-offset:3px; cursor:pointer;}
 .dl-ask .dl-note{margin:4px 0 0; font-size:12.5px; opacity:.72;} .dl-ask .dl-note a{color:inherit;}
 .dl-ask .dl-close{position:absolute; top:8px; right:8px; width:44px; height:44px; border:0; background:none; color:inherit; font-size:16px; cursor:pointer;}
 html[data-theme="light"] .dl-ask{background:#fdf8ec; color:#17181a;}
-html[data-theme="light"] .dl-ask input[type=email]{border-color:rgba(20,20,20,.4); background:#fff;} html[data-theme="light"] .dl-ask input[type=email]::placeholder{color:rgba(20,20,20,.6);}
+html[data-theme="light"] .dl-ask input:is([type=email],[type=text]){border-color:rgba(20,20,20,.4); background:#fff;} html[data-theme="light"] .dl-ask input::placeholder{color:rgba(20,20,20,.6);}
 html[data-theme="light"] .dl-ask #dlSend, html[data-theme="light"] .dl-ask .dl-main{background:#8a6529; color:#fff;} html[data-theme="light"] .dl-ask .dl-err{color:#a3260d;}
 
 /* ── Footer, the same on every page (built by build_footer.py) ── */
