@@ -816,6 +816,33 @@ collections:
         widget: text
         required: false
         hint: One line per day. Use exact activity titles from the country guide, separated by " | ". Leave blank for an automatic plan.
+      - label: Costs (optional)
+        name: costs
+        widget: object
+        required: false
+        collapsed: true
+        hint: Added on top of the country's daily budget. Leave blank and the card uses the daily budget only.
+        fields:
+        - {label: Days on the normal daily budget, name: basicsDays, widget: number, value_type: int, min: 0, required: false}
+        - label: Paid parts
+          name: items
+          widget: list
+          required: false
+          summary: '{{fields.label}}'
+          fields:
+          - {label: What it is, name: label, widget: string}
+          - {label: Lowest price in US dollars, name: low, widget: number, value_type: int}
+          - {label: Highest price in US dollars, name: high, widget: number, value_type: int}
+        - {label: Not included, name: notIncluded, widget: text, required: false}
+        - {label: Date the prices were checked, name: checked, widget: string, required: false, hint: "Like 2026-12-23"}
+        - label: Sources
+          name: sources
+          widget: list
+          required: false
+          summary: '{{fields.name}}'
+          fields:
+          - {label: Name, name: name, widget: string}
+          - {label: Link, name: url, widget: string}
 - name: blog
   label: Blog posts
   files:

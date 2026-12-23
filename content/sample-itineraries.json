@@ -5,21 +5,95 @@
       "days": 5,
       "image": "",
       "highlight": "Savanna that runs to the horizon, the Great Migration crossing it twice a year, and Maasai guides who read the land like a language.",
-      "bestTime": "July to October for the Mara River crossings, or January to February for calving season and fewer crowds"
+      "bestTime": "July to October for the Mara River crossings, or January to February for calving season and fewer crowds",
+      "plan": "Feed an orphaned elephant | Visit the Giraffe Centre in Nairobi\nWatch the sunset over the Mara plains\nGo on a dawn game drive in the Maasai Mara | Visit a Maasai village\nWatch the Mara river crossings\nSpend a morning in a Nairobi market | Eat nyama choma",
+      "costs": {
+        "basicsDays": 2,
+        "items": [
+          {
+            "label": "3 days on safari in the Maasai Mara, with guide, room, meals and park fees ($200 to $500 a day)",
+            "low": 600,
+            "high": 1500
+          }
+        ],
+        "notIncluded": "Flights, visa, small entry fees in Nairobi and tips. The Mara fee alone is $100 a day from January to June and $200 from July to December, so July to December trips sit at the higher end.",
+        "checked": "2026-12-23",
+        "sources": [
+          {
+            "name": "SafariBookings, average Kenya safari costs",
+            "url": "https://www.safaribookings.com/kenya-safari-costs"
+          },
+          {
+            "name": "Nation, Maasai Mara fees by season",
+            "url": "https://nation.africa/kenya/brand-book/the-complete-masai-mara-safari-planning-guide-11175308"
+          }
+        ]
+      }
     },
     {
       "country": "Tanzania",
       "days": 5,
       "image": "",
-      "highlight": "The Serengeti's plains meeting Kilimanjaro's snowcap on the equator, then a ferry ride to Zanzibar's white sand and spice markets.",
-      "bestTime": "June to October for dry season safari viewing, or December to March for calving season in the southern Serengeti"
+      "highlight": "Flamingos on Lake Manyara, the Serengeti's endless plains and the floor of the Ngorongoro Crater, then a flight to Zanzibar's old stone streets and night food market.",
+      "bestTime": "June to October for dry season safari viewing, or December to March for calving season in the southern Serengeti",
+      "plan": "Watch flamingos on Lake Manyara\nVisit Olduvai Gorge | Watch the sunset over the Serengeti plains\nGo on safari in the Serengeti\nDescend into the Ngorongoro Crater\nWander Stone Town | Eat street food on Forodhani Gardens",
+      "costs": {
+        "basicsDays": 1,
+        "items": [
+          {
+            "label": "4 days on safari, with guide, room, meals and park fees ($250 to $500 a day)",
+            "low": 1000,
+            "high": 2000
+          }
+        ],
+        "notIncluded": "Flights (including the one to Zanzibar), visa, the $44 mainland travel insurance and tips.",
+        "checked": "2026-12-23",
+        "sources": [
+          {
+            "name": "SafariBookings, average Tanzania safari costs",
+            "url": "https://www.safaribookings.com/tanzania-safari-costs"
+          },
+          {
+            "name": "Duma Explorer, 2026 park fees with VAT",
+            "url": "https://www.dumaexplorer.com/blog/tanzania-safari-cost-per-person-guide"
+          }
+        ]
+      }
     },
     {
       "country": "South Africa",
       "days": 4,
       "image": "",
-      "highlight": "Kruger's Big Five country, Cape Town's mountain and coastline in the same frame, and vineyards old enough to have their own history.",
-      "bestTime": "May to September, the dry winter, when animals gather at waterholes and are easiest to spot"
+      "highlight": "Cape Town in four days: the mountain, the wild road to Cape Point, vineyards old enough to have their own history, and the colours of the Bo-Kaap.",
+      "bestTime": "November to March, warm and mostly dry in Cape Town",
+      "plan": "Ride the cable car up Table Mountain | Watch the sunset from Signal Hill\nDrive the Cape Peninsula to Cape Point\nTaste wine in Stellenbosch and Franschhoek\nWalk through District Six and the Bo-Kaap | Surf or swim at Muizenberg",
+      "costs": {
+        "basicsDays": 4,
+        "items": [
+          {
+            "label": "Table Mountain cable car, return (R475)",
+            "low": 29,
+            "high": 29
+          },
+          {
+            "label": "Cape of Good Hope park fee (R592)",
+            "low": 36,
+            "high": 36
+          }
+        ],
+        "notIncluded": "Flights, car hire, wine tastings and tips.",
+        "checked": "2026-12-23",
+        "sources": [
+          {
+            "name": "Table Mountain Cableway, prices to 30 June 2027",
+            "url": "https://www.tablemountain.net/plan-your-visit/ticket-prices"
+          },
+          {
+            "name": "SANParks, fees to 31 October 2027 (PDF)",
+            "url": "https://www.sanparks.org/wp-content/uploads/2026/02/daily_conservation_fees_2026_27.pdf"
+          }
+        ]
+      }
     },
     {
       "country": "Rwanda",
@@ -27,35 +101,170 @@
       "image": "",
       "highlight": "Volcanoes National Park's misted bamboo forest, home to mountain gorillas, and a capital clean and organized enough to surprise most first time visitors.",
       "bestTime": "June to September or December to February, the two dry seasons, for easier gorilla trekking",
-      "plan": "Visit the Kigali Genocide Memorial | Walk through a Kigali cooperative craft workshop\nTrek mountain gorillas in Volcanoes National Park\nVisit the Ellen DeGeneres Campus of the Dian Fossey Gorilla Fund | Visit a Rwandan tea plantation"
+      "plan": "Visit the Kigali Genocide Memorial | Walk through a Kigali cooperative craft workshop\nTrek mountain gorillas in Volcanoes National Park\nVisit the Ellen DeGeneres Campus of the Dian Fossey Gorilla Fund | Visit a Rwandan tea plantation",
+      "costs": {
+        "basicsDays": 3,
+        "items": [
+          {
+            "label": "Mountain gorilla permit for foreign visitors",
+            "low": 1500,
+            "high": 1500
+          }
+        ],
+        "notIncluded": "Flights, visa, transport to the park and tips. Until 31 December 2026 the permit is announced at $200 for Rwandans and East African citizens, and $500 for other Africans.",
+        "checked": "2026-12-23",
+        "sources": [
+          {
+            "name": "Our gorilla permit update, with sources",
+            "url": "/news#rwanda-gorilla-offer-ends-december-2026"
+          }
+        ]
+      }
     },
     {
       "country": "Botswana",
       "days": 4,
       "image": "",
-      "highlight": "The Okavango Delta flooding the Kalahari from the inside out, explored by mokoro canoe, ringed by some of Africa's most exclusive low impact safari camps.",
-      "bestTime": "May to October, the dry season, when wildlife concentrates around the shrinking waterways"
+      "highlight": "The Okavango Delta by mokoro canoe, then north to the Chobe River, where elephants come down to drink and the sun sets over the water.",
+      "bestTime": "May to October, the dry season, when wildlife concentrates around the shrinking waterways",
+      "plan": "Visit a local village near Maun | Birdwatch the delta's wetlands\nGlide through the Okavango Delta by mokoro\nTake a sunset boat safari on the Chobe River\nWatch elephant herds along the Chobe riverfront",
+      "costs": {
+        "basicsDays": 4,
+        "items": [
+          {
+            "label": "Mokoro day trip from Maun",
+            "low": 164,
+            "high": 246
+          },
+          {
+            "label": "Full day in Chobe National Park, park fee included",
+            "low": 160,
+            "high": 198
+          }
+        ],
+        "notIncluded": "Flights, the trip from Maun to Kasane, the sunset boat and tips.",
+        "checked": "2026-12-23",
+        "sources": [
+          {
+            "name": "SafariBookings, Okavango day trip rates 2027",
+            "url": "https://www.safaribookings.com/rates/t106271"
+          },
+          {
+            "name": "SafariBookings, Chobe full day rates 2027",
+            "url": "https://www.safaribookings.com/rates/t73096"
+          }
+        ]
+      }
     },
     {
       "country": "Japan",
       "days": 4,
       "image": "",
       "highlight": "Kyoto's temples at opening time, bullet trains that link the big cities in a few hours, and food stalls that outclass restaurants twice the price.",
-      "bestTime": "Late March into early April for cherry blossoms, or November for the maples in Kyoto"
+      "bestTime": "Late March into early April for cherry blossoms, or November for the maples in Kyoto",
+      "plan": "Watch morning prayers at Sensō-ji | Stand at Shibuya Crossing at rush hour\nRide the shinkansen with Fuji on the right | Find a six-seat izakaya\nTake the temple circuit in Kyoto\nSee Nara's deer among the temples | Eat standing up at a market counter",
+      "costs": {
+        "basicsDays": 4,
+        "items": [
+          {
+            "label": "Bullet train Tokyo to Kyoto, one way (¥14,170)",
+            "low": 85,
+            "high": 100
+          }
+        ],
+        "notIncluded": "Flights, other trains and temple entry fees, usually ¥300 to ¥1,000 each.",
+        "checked": "2026-12-23",
+        "sources": [
+          {
+            "name": "Hidden Japan Gems, Tokyo to Kyoto fares 2026-27",
+            "url": "https://hiddenjapan-gems.com/tokyo-to-kyoto-shinkansen/"
+          }
+        ]
+      }
     },
     {
       "country": "Greece",
       "days": 3,
       "image": "",
       "highlight": "Whitewashed islands stacked over a caldera, ferries that string them together, and ruins old enough to make most history feel recent.",
-      "bestTime": "Late May to mid June or September, warm without the August crowds and heat"
+      "bestTime": "Late May to mid June or September, warm without the August crowds and heat",
+      "plan": "Climb to the Acropolis early | See what came off the Acropolis, in the museum below\nWatch the sun go down over the Santorini caldera\nSpend a day doing nothing on a small island | Eat in a taverna where there's no menu",
+      "costs": {
+        "basicsDays": 3,
+        "items": [
+          {
+            "label": "Acropolis ticket (€30)",
+            "low": 35,
+            "high": 35
+          },
+          {
+            "label": "Ferry from Athens to Santorini, one way (€46.50 to €90)",
+            "low": 53,
+            "high": 104
+          }
+        ],
+        "notIncluded": "Flights, the trip back from Santorini, the Acropolis Museum ticket and the island climate tax.",
+        "checked": "2026-12-23",
+        "sources": [
+          {
+            "name": "Ferryhopper, Athens to Santorini",
+            "url": "https://www.ferryhopper.com/en/ferry-routes/direct/athens-piraeus-to-santorini"
+          },
+          {
+            "name": "Proto Thema, Acropolis ticket",
+            "url": "https://en.protothema.gr/?p=565624"
+          }
+        ]
+      }
     },
     {
       "country": "Peru",
       "days": 5,
       "image": "",
-      "highlight": "Inca stonework fitted without mortar, a desert coastline of ceviche stalls, and Andes peaks that seem to rearrange the sky.",
-      "bestTime": "May to September, the dry season in the highlands, is best for Machu Picchu and the Inca Trail"
+      "highlight": "Ceviche at a Lima market, Inca terraces and salt pans in the Sacred Valley, then the train to Machu Picchu.",
+      "bestTime": "May to September, the dry season in the highlands, is best for Machu Picchu and the Inca Trail",
+      "plan": "Eat ceviche at a Lima market counter | Try a pisco sour where it's argued over\nSee the circular terraces at Moray | Walk the salt pans at Maras\nRide the train through the Sacred Valley\nReach Machu Picchu early\nLook at the stonework at Sacsayhuamán | See how alpaca textiles are actually made",
+      "costs": {
+        "basicsDays": 5,
+        "items": [
+          {
+            "label": "Machu Picchu ticket for 2027, standard route (S/163)",
+            "low": 47,
+            "high": 47
+          },
+          {
+            "label": "Train from Ollantaytambo and back",
+            "low": 110,
+            "high": 190
+          },
+          {
+            "label": "Bus up to Machu Picchu and back",
+            "low": 24,
+            "high": 24
+          },
+          {
+            "label": "Cusco tourist ticket (S/130) and Maras salt pans (S/20)",
+            "low": 44,
+            "high": 44
+          }
+        ],
+        "notIncluded": "Flights (including Lima to Cusco), guides and tips.",
+        "checked": "2026-12-23",
+        "sources": [
+          {
+            "name": "Andina, Machu Picchu 2027 fees",
+            "url": "https://andina.pe/ingles/inicio.aspx/uc/images/js/img/www.gob.pe/noticia-peru-machu-picchu-and-inca-trail-tickets-to-cost-s5-more-for-domestic-tourists-in-2027-1102141.aspx"
+          },
+          {
+            "name": "Peru Explorer, train and bus prices 2026",
+            "url": "https://www.peru-explorer.com/getting-to-machu-picchu-2026-budget-guide-complete-cost-breakdown.htm"
+          },
+          {
+            "name": "Along Dusty Roads, Cusco tourist ticket",
+            "url": "https://alongdustyroads.com/posts/boleto-turistico-cusco"
+          }
+        ]
+      }
     }
   ]
 }

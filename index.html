@@ -22,7 +22,8 @@
 <!-- Warms the connection ahead of time for the itinerary download's
      html2canvas/jsPDF libraries and the poster's country-map image, so
      clicking "Download" doesn't pay a fresh DNS/TLS handshake cost. -->
-<link rel="preconnect" href="https://borderly.dev" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="dns-prefetch" href="https://borderly.dev">
 <link href="assets/fonts.css" rel="stylesheet">
 <script src="assets/config.js"></script>
 <link rel="preload" as="image" href="assets/hero-phone.webp" media="(max-width:500px)" fetchpriority="high">
@@ -326,7 +327,7 @@
   .rev-del:hover{color:var(--rust);}
   .rev-report{display:inline-block; color:var(--text-dim); font-size:10.5px; margin-top:8px; text-decoration:none; opacity:.7;}
   .rev-report:hover{color:var(--rust); opacity:1;}
-  .panel .rev-report{color:rgba(var(--surface-ink-rgb),0.45);}
+  .panel .rev-report{color:rgba(var(--surface-ink-rgb),0.64);}
   .panel .rev-report:hover{color:var(--rust);}
   .rev-empty{font-size:13px; color:var(--text-dim); line-height:1.55;}
   .rev-add{margin-top:16px;}
@@ -348,7 +349,7 @@
   .panel .rev-rec{background:rgba(var(--surface-ink-rgb),0.05); border:1px solid rgba(var(--surface-ink-rgb),0.2); color:var(--ink);}
   .rev-recline{font-size:12.5px; margin-top:8px;}
   .rev-recline b{color:var(--brass); font-weight:600;}
-  .panel .rev-recline b{color:#9a6f34;}
+  .panel .rev-recline b{color:var(--brass);}
   .rev-file{font-size:12px; color:var(--text-dim); display:flex; align-items:center; gap:8px;}
   .rev-file input{font-size:12px; color:var(--text-dim); max-width:200px;}
   .rev-submit{background:var(--brass); color:#141414; border:none; border-radius:12px; padding:11px;
@@ -359,27 +360,27 @@
   .rev-signin a{color:var(--brass); cursor:pointer; text-decoration:underline;}
 
   /* Reviews sit inside the LIGHT (paper) side panel — override to dark-on-light */
-  .panel .place-guide-link{color:#9a6f34;}
+  .panel .place-guide-link{color:var(--brass);}
   .panel .reviews{border-top:1px solid rgba(var(--surface-ink-rgb),0.12);}
   .panel .reviews-head h3{color:var(--ink);}
-  .panel .rev-avg{color:rgba(var(--surface-ink-rgb),0.6);}
+  .panel .rev-avg{color:rgba(var(--surface-ink-rgb),0.86);}
   .panel .star-off{color:rgba(var(--surface-ink-rgb),0.18);}
   .panel .rev-card{background:rgba(var(--surface-ink-rgb),0.045); border:1px solid rgba(var(--surface-ink-rgb),0.12);}
   .panel .rev-author{color:var(--ink);}
-  .panel .rev-date{color:rgba(var(--surface-ink-rgb),0.5);}
-  .panel .rev-text{color:rgba(var(--surface-ink-rgb),0.78);}
-  .panel .rev-empty{color:rgba(var(--surface-ink-rgb),0.55);}
+  .panel .rev-date{color:rgba(var(--surface-ink-rgb),0.64);}
+  .panel .rev-text{color:rgba(var(--surface-ink-rgb),0.86);}
+  .panel .rev-empty{color:rgba(var(--surface-ink-rgb),0.64);}
   .panel .rev-add-btn{background:var(--brass); color:#141414; border:none;}
   .panel .rev-add-btn:hover{opacity:.9; background:var(--brass);}
   .panel .rev-form textarea{background:rgba(var(--surface-ink-rgb),0.05); border:1px solid rgba(var(--surface-ink-rgb),0.2); color:var(--ink);}
-  .panel .rev-form textarea::placeholder{color:rgba(var(--surface-ink-rgb),0.4);}
+  .panel .rev-form textarea::placeholder{color:rgba(var(--surface-ink-rgb),0.64);}
   .panel .rev-form textarea:focus{border-color:var(--brass);}
-  .panel .rev-file{color:rgba(var(--surface-ink-rgb),0.6);}
-  .panel .rev-file input{color:rgba(var(--surface-ink-rgb),0.7);}
-  .panel .rev-del{color:rgba(var(--surface-ink-rgb),0.5);}
+  .panel .rev-file{color:rgba(var(--surface-ink-rgb),0.86);}
+  .panel .rev-file input{color:rgba(var(--surface-ink-rgb),0.86);}
+  .panel .rev-del{color:rgba(var(--surface-ink-rgb),0.64);}
   .panel .rev-del:hover{color:var(--rust);}
-  .panel .rev-signin{color:rgba(var(--surface-ink-rgb),0.6);}
-  .panel .rev-signin a{color:#9a6f34;}
+  .panel .rev-signin{color:rgba(var(--surface-ink-rgb),0.86);}
+  .panel .rev-signin a{color:var(--brass);}
 
   /* Panel expand + per-country photos */
   .panel{transition:transform .32s cubic-bezier(.22,.9,.32,1), width .3s ease;}
@@ -387,52 +388,52 @@
   .panel-expand{
     position:absolute; top:24px; right:66px; width:32px; height:32px; border-radius:50%;
     background:rgba(var(--surface-paper-rgb),.55); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px);
-    border:1px solid rgba(var(--surface-ink-rgb),0.25); color:rgba(var(--surface-ink-rgb),0.65); z-index:2;
+    border:1px solid rgba(var(--surface-ink-rgb),0.25); color:rgba(var(--surface-ink-rgb),0.86); z-index:2;
     cursor:pointer; font-size:14px; line-height:1;
   }
-  .panel-expand:hover{border-color:var(--brass); color:#9a6f34;}
+  .panel-expand:hover{border-color:var(--brass); color:var(--brass);}
   .panel-cmp-btn{
     position:absolute; top:24px; right:108px; height:32px; padding:0 13px; border-radius:16px;
     background:rgba(var(--surface-paper-rgb),.55); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px);
-    border:1px solid rgba(var(--surface-ink-rgb),0.25); color:rgba(var(--surface-ink-rgb),0.65); z-index:2;
+    border:1px solid rgba(var(--surface-ink-rgb),0.25); color:rgba(var(--surface-ink-rgb),0.86); z-index:2;
     cursor:pointer; font-size:11px; font-family:'IBM Plex Mono',monospace; letter-spacing:.04em;
     text-transform:uppercase; display:flex; align-items:center; gap:5px;
   }
-  .panel-cmp-btn:hover{border-color:var(--brass); color:#9a6f34;}
+  .panel-cmp-btn:hover{border-color:var(--brass); color:var(--brass);}
   #panelGallery{margin-top:6px;}
   .panel-gal-row{display:flex; gap:8px; overflow-x:auto; padding:6px 0 10px;}
   .panel-gal-row a{flex:0 0 auto;}
   .panel-gal-row img{height:88px; width:124px; object-fit:cover; border-radius:10px; display:block;}
-  .panel-unique{font-size:13.5px; line-height:1.65; color:rgba(var(--surface-ink-rgb),0.72);
+  .panel-unique{font-size:13.5px; line-height:1.65; color:rgba(var(--surface-ink-rgb),0.86);
     border-left:2px solid var(--brass); padding-left:13px; margin:0 0 20px;}
   .panel-snap{border:1px solid rgba(var(--surface-ink-rgb),0.1); border-radius:14px; padding:16px 17px; margin:0 0 18px; background:rgba(var(--surface-ink-rgb),0.02);}
   .panel-snap-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(120px,1fr)); gap:12px 16px;}
-  .panel-snap-item span{display:block; font-family:'IBM Plex Mono',monospace; font-size:9px; letter-spacing:.07em; text-transform:uppercase; color:#9a6f34; margin-bottom:3px;}
+  .panel-snap-item span{display:block; font-family:'IBM Plex Mono',monospace; font-size:9px; letter-spacing:.07em; text-transform:uppercase; color:var(--brass); margin-bottom:3px;}
   .panel-snap-item b{font-size:12.5px; font-weight:500; line-height:1.4; display:block; color:rgba(var(--surface-ink-rgb),0.85);}
   .panel-snap-stars{display:flex; flex-wrap:wrap; gap:10px 16px; margin-top:14px; padding-top:14px; border-top:1px solid rgba(var(--surface-ink-rgb),0.09);}
-  .panel-snap-stat{display:flex; align-items:center; gap:6px; font-size:11.5px; color:rgba(var(--surface-ink-rgb),0.68);}
+  .panel-snap-stat{display:flex; align-items:center; gap:6px; font-size:11.5px; color:rgba(var(--surface-ink-rgb),0.86);}
   .panel-stars{display:inline-flex; gap:1px;}
-  .panel-stars .on{color:#9a6f34;} .panel-stars .off{color:rgba(var(--surface-ink-rgb),0.18);}
+  .panel-stars .on{color:var(--brass);} .panel-stars .off{color:rgba(var(--surface-ink-rgb),0.18);}
   .when-block{margin:0 0 8px;}
   .when-row{display:grid; grid-template-columns:auto 1fr; gap:4px 10px; padding:9px 0;
     border-bottom:1px solid rgba(var(--surface-ink-rgb),0.09);}
   .when-row b{font-size:13px;}
   .when-row span{font-family:'IBM Plex Mono',monospace; font-size:10.5px; letter-spacing:.05em;
-    text-transform:uppercase; color:#9a6f34; align-self:center;}
-  .when-row p{grid-column:1 / -1; margin:2px 0 0; font-size:12.5px; line-height:1.55; color:rgba(var(--surface-ink-rgb),0.62);}
+    text-transform:uppercase; color:var(--brass); align-self:center;}
+  .when-row p{grid-column:1 / -1; margin:2px 0 0; font-size:12.5px; line-height:1.55; color:rgba(var(--surface-ink-rgb),0.86);}
   .pnl-filter{display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin:18px 0 6px;}
   .pnl-chip{font-family:'IBM Plex Mono',monospace; font-size:9.5px; letter-spacing:.05em;
     text-transform:uppercase; padding:6px 11px; border-radius:999px;
-    border:1px solid rgba(var(--surface-ink-rgb),0.18); background:none; color:rgba(var(--surface-ink-rgb),0.6); cursor:pointer;}
-  .pnl-chip:hover{border-color:#9a6f34; color:#9a6f34;}
-  .pnl-chip.on{background:#9a6f34; border-color:#9a6f34; color:#fff;}
-  .pnl-count{font-family:'IBM Plex Mono',monospace; font-size:9.5px; color:rgba(var(--surface-ink-rgb),0.45); margin-left:auto;}
+    border:1px solid rgba(var(--surface-ink-rgb),0.18); background:none; color:rgba(var(--surface-ink-rgb),0.86); cursor:pointer;}
+  .pnl-chip:hover{border-color:#7d5a22; color:var(--brass);}
+  .pnl-chip.on{background:#7d5a22; border-color:#7d5a22; color:#fff;}
+  .pnl-count{font-family:'IBM Plex Mono',monospace; font-size:9.5px; color:rgba(var(--surface-ink-rgb),0.64); margin-left:auto;}
   .pnl-group-head{display:flex; align-items:center; gap:9px; cursor:pointer; padding:13px 0 9px;
     border-top:1px solid rgba(var(--surface-ink-rgb),0.1);}
   .pnl-group-name{flex:1; font-family:'IBM Plex Mono',monospace; font-size:10.5px; letter-spacing:.12em;
-    text-transform:uppercase; color:#9a6f34;}
-  .pnl-group-head em{font-family:'IBM Plex Mono',monospace; font-style:normal; font-size:10px; color:rgba(var(--surface-ink-rgb),0.4);}
-  .pnl-caret{font-size:10px; color:#9a6f34; transition:transform .2s;}
+    text-transform:uppercase; color:var(--brass);}
+  .pnl-group-head em{font-family:'IBM Plex Mono',monospace; font-style:normal; font-size:10px; color:rgba(var(--surface-ink-rgb),0.64);}
+  .pnl-caret{font-size:10px; color:var(--brass); transition:transform .2s;}
   .pnl-group.closed .pnl-caret{transform:rotate(-90deg);}
   .pnl-group.closed .pnl-items{display:none;}
   .panel-link-row{display:flex; flex-direction:column; gap:8px; margin-top:6px;}
@@ -442,7 +443,7 @@
   .panel-link img{width:52px; height:40px; object-fit:cover; border-radius:7px; flex-shrink:0;}
   .panel-link b{display:block; font-size:13px; line-height:1.3;}
   .panel-link span{display:block; font-family:'IBM Plex Mono',monospace; font-size:9.5px;
-    letter-spacing:.07em; text-transform:uppercase; color:#9a6f34; margin-top:3px;}
+    letter-spacing:.07em; text-transform:uppercase; color:var(--brass); margin-top:3px;}
 
   /* Home: recent stories + gallery strip */
   .trending-head{display:flex; justify-content:space-between; align-items:flex-end; gap:16px;}
@@ -751,7 +752,7 @@
     text-transform:uppercase; color:var(--brass); margin-bottom:8px;
   }
   .panel h2{font-family:'Fraunces',serif; font-weight:600; font-size:32px; margin:0 0 10px;}
-  .panel .blurb{font-size:14px; line-height:1.65; color:rgba(var(--surface-ink-rgb),0.72); margin-bottom:26px;}
+  .panel .blurb{font-size:14px; line-height:1.65; color:rgba(var(--surface-ink-rgb),0.86); margin-bottom:26px;}
   .activity{border-top:1px solid rgba(var(--surface-ink-rgb),0.14); padding:18px 0; display:flex; gap:14px; align-items:flex-start;}
   .activity:last-child{border-bottom:1px solid rgba(var(--surface-ink-rgb),0.14);}
   .cat-dot{width:9px; height:9px; border-radius:50%; margin-top:6px; flex-shrink:0;}
@@ -762,10 +763,10 @@
   .activity-body{flex:1;}
   .activity-title{font-weight:600; font-size:14.5px; margin-bottom:4px;}
   .activity-price{display:inline-block; margin-left:8px; font-family:'IBM Plex Mono',monospace; font-weight:700; font-size:9.5px; letter-spacing:.03em; color:var(--brass); background:rgba(201,168,118,.14); border-radius:8px; padding:2px 7px; vertical-align:middle;}
-  .activity-desc{font-size:13px; line-height:1.55; color:rgba(var(--surface-ink-rgb),0.68);}
+  .activity-desc{font-size:13px; line-height:1.55; color:rgba(var(--surface-ink-rgb),0.86);}
   .activity-meta{
     font-family:'IBM Plex Mono',monospace; font-size:10.5px; letter-spacing:.04em;
-    text-transform:uppercase; color:rgba(var(--surface-ink-rgb),0.45); margin-top:6px;
+    text-transform:uppercase; color:rgba(var(--surface-ink-rgb),0.64); margin-top:6px;
   }
   .add-btn{
     width:30px; height:30px; border-radius:50%; border:1px solid rgba(var(--surface-ink-rgb),0.25);
@@ -776,14 +777,14 @@
   .add-btn.added{background:var(--brass); border-color:var(--brass); color:var(--ink);}
   .panel-empty{padding:6px 0 10px;}
   .legend{display:flex; flex-wrap:wrap; gap:14px; margin-bottom:22px; padding-bottom:20px; border-bottom:1px solid rgba(var(--surface-ink-rgb),0.12);}
-  .legend-item{display:flex; align-items:center; gap:6px; font-family:'IBM Plex Mono',monospace; font-size:10.5px; text-transform:uppercase; letter-spacing:.04em; color:rgba(var(--surface-ink-rgb),0.55);}
+  .legend-item{display:flex; align-items:center; gap:6px; font-family:'IBM Plex Mono',monospace; font-size:10.5px; text-transform:uppercase; letter-spacing:.04em; color:rgba(var(--surface-ink-rgb),0.64);}
   .sr-only{
     position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden;
     clip:rect(0,0,0,0); white-space:nowrap; border:0;
   }
   .avail-label{
     font-family:'IBM Plex Mono',monospace; font-size:11px; text-transform:uppercase;
-    letter-spacing:.06em; color:rgba(var(--surface-ink-rgb),0.5); margin-bottom:12px;
+    letter-spacing:.06em; color:rgba(var(--surface-ink-rgb),0.64); margin-bottom:12px;
   }
   .avail-chips{display:flex; flex-wrap:wrap; gap:8px;}
   .avail-chip{
@@ -1005,7 +1006,7 @@
     width:36px; height:36px; flex-shrink:0; cursor:pointer; font-size:15px; font-weight:700;
   }
   .panel-snap-budget-btn{
-    background:none; border:none; color:#9a6f34; font-family:'IBM Plex Mono',monospace;
+    background:none; border:none; color:var(--brass); font-family:'IBM Plex Mono',monospace;
     font-size:11px; text-transform:uppercase; letter-spacing:.05em; cursor:pointer;
     padding:0 0 18px; text-align:left; display:block;
   }
@@ -1078,7 +1079,7 @@
     cursor:pointer; line-height:1;
   }
   .cmp-modal h2{font-family:'Fraunces',serif; font-weight:600; font-size:24px; margin:0 0 4px;}
-  .cmp-modal .cmp-sub{font-size:13px; line-height:1.55; color:rgba(var(--surface-ink-rgb),0.62); margin:0 0 20px;}
+  .cmp-modal .cmp-sub{font-size:13px; line-height:1.55; color:rgba(var(--surface-ink-rgb),0.86); margin:0 0 20px;}
   .cmp-pickers{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:22px;}
   .cmp-select{
     width:100%; border:1px solid rgba(var(--surface-ink-rgb),0.22); border-radius:12px; padding:11px 13px;
@@ -1091,12 +1092,12 @@
   .budget-slider-head{
     display:flex; justify-content:space-between; align-items:center;
     font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:.03em;
-    text-transform:uppercase; color:rgba(var(--surface-ink-rgb),0.55); margin-bottom:10px;
+    text-transform:uppercase; color:rgba(var(--surface-ink-rgb),0.64); margin-bottom:10px;
   }
-  .budget-slider-head b{color:#9a6f34; font-weight:600; font-family:'Inter',sans-serif; text-transform:none; font-size:13px; letter-spacing:0;}
+  .budget-slider-head b{color:var(--brass); font-weight:600; font-family:'Inter',sans-serif; text-transform:none; font-size:13px; letter-spacing:0;}
   .range-wrap{position:relative; height:22px;}
   .range-track-bg{position:absolute; left:0; right:0; top:50%; transform:translateY(-50%); height:4px; background:rgba(var(--surface-ink-rgb),0.15); border-radius:2px;}
-  .range-track-fill{position:absolute; top:50%; transform:translateY(-50%); height:4px; background:#9a6f34; border-radius:2px;}
+  .range-track-fill{position:absolute; top:50%; transform:translateY(-50%); height:4px; background:#7d5a22; border-radius:2px;}
   .range-wrap input[type=range]{
     position:absolute; left:0; right:0; top:50%; transform:translateY(-50%);
     width:100%; margin:0; height:22px; background:none; pointer-events:none;
@@ -1106,35 +1107,35 @@
   .range-wrap input[type=range]::-moz-range-track{height:4px; background:transparent;}
   .range-wrap input[type=range]::-webkit-slider-thumb{
     -webkit-appearance:none; pointer-events:auto; width:16px; height:16px; border-radius:50%;
-    background:#9a6f34; cursor:pointer; margin-top:-6px; border:2px solid var(--paper); box-shadow:0 1px 3px rgba(0,0,0,.3);
+    background:#7d5a22; cursor:pointer; margin-top:-6px; border:2px solid var(--paper); box-shadow:0 1px 3px rgba(0,0,0,.3);
   }
   .range-wrap input[type=range]::-moz-range-thumb{
-    pointer-events:auto; width:16px; height:16px; border-radius:50%; background:#9a6f34;
+    pointer-events:auto; width:16px; height:16px; border-radius:50%; background:#7d5a22;
     cursor:pointer; border:2px solid var(--paper); box-shadow:0 1px 3px rgba(0,0,0,.3);
   }
   .cmp-grid{border-top:1px solid rgba(var(--surface-ink-rgb),0.12);}
   .cmp-row{display:grid; grid-template-columns:110px minmax(0,1fr) minmax(0,1fr); gap:8px; padding:11px 0; border-bottom:1px solid rgba(var(--surface-ink-rgb),0.09); align-items:start;}
-  .cmp-row-label{font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:.05em; text-transform:uppercase; color:#9a6f34; padding-top:2px;}
-  .cmp-cell{overflow-wrap:anywhere; font-size:13.5px; line-height:1.5; color:rgba(var(--surface-ink-rgb),0.82);}
-  .cmp-cell.dim{color:rgba(var(--surface-ink-rgb),0.35);}
+  .cmp-row-label{font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:.05em; text-transform:uppercase; color:var(--brass); padding-top:2px;}
+  .cmp-cell{overflow-wrap:anywhere; font-size:13.5px; line-height:1.5; color:rgba(var(--surface-ink-rgb),0.86);}
+  .cmp-cell.dim{color:rgba(var(--surface-ink-rgb),0.64);}
   .cmp-stars{display:inline-flex; gap:1px;}
-  .cmp-stars .on{color:#9a6f34;} .cmp-stars .off{color:rgba(var(--surface-ink-rgb),0.18);}
+  .cmp-stars .on{color:var(--brass);} .cmp-stars .off{color:rgba(var(--surface-ink-rgb),0.18);}
   .cmp-star-row{display:flex; justify-content:space-between; gap:6px; margin-bottom:3px; font-size:12px;}
-  .cmp-empty{padding:24px 0; text-align:center; font-size:13px; color:rgba(var(--surface-ink-rgb),0.5);}
+  .cmp-empty{padding:24px 0; text-align:center; font-size:13px; color:rgba(var(--surface-ink-rgb),0.64);}
   .match-chips{display:flex; flex-wrap:wrap; gap:8px; margin-bottom:18px;}
   .match-chip{
     border:1px solid rgba(var(--surface-ink-rgb),0.22); background:rgba(var(--surface-ink-rgb),0.03); border-radius:20px;
-    padding:8px 14px; font-size:12.5px; color:rgba(var(--surface-ink-rgb),0.7); cursor:pointer; transition:all .15s;
+    padding:8px 14px; font-size:12.5px; color:rgba(var(--surface-ink-rgb),0.86); cursor:pointer; transition:all .15s;
   }
-  .match-chip.on{background:#9a6f34; color:#fff; border-color:#9a6f34;}
+  .match-chip.on{background:#7d5a22; color:#fff; border-color:#7d5a22;}
   .match-result{
     border:1px solid rgba(var(--surface-ink-rgb),0.12); border-radius:14px; padding:14px 16px; margin-bottom:10px; cursor:pointer;
     transition:border-color .15s, transform .15s;
   }
-  .match-result:hover{border-color:#9a6f34; transform:translateY(-1px);}
+  .match-result:hover{border-color:#7d5a22; transform:translateY(-1px);}
   .match-result h4{font-family:'Fraunces',serif; font-weight:600; font-size:16px; margin:0 0 4px; color:rgba(var(--surface-ink-rgb),0.9);}
-  .match-result p{font-size:12.5px; color:rgba(var(--surface-ink-rgb),0.62); margin:0 0 6px; line-height:1.5;}
-  .match-result .match-meta{font-family:'IBM Plex Mono',monospace; font-size:11px; color:#9a6f34;}
+  .match-result p{font-size:12.5px; color:rgba(var(--surface-ink-rgb),0.86); margin:0 0 6px; line-height:1.5;}
+  .match-result .match-meta{font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--brass);}
   @media (max-width:520px){
     .cmp-pickers{grid-template-columns:1fr;}
     .cmp-row{grid-template-columns:78px minmax(0,1fr) minmax(0,1fr); gap:6px;}
@@ -1179,8 +1180,8 @@
   .drawer-head{display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:6px;}
   .drawer h3{font-family:'Fraunces',serif; font-size:22px; margin:0;}
   .drawer-close{border:none; background:none; font-size:16px; cursor:pointer; color:var(--ink);}
-  .drawer-sub{font-family:'IBM Plex Mono',monospace; font-size:11px; color:rgba(var(--surface-ink-rgb),0.55); margin-bottom:18px;}
-  .drawer-empty{font-size:13.5px; color:rgba(var(--surface-ink-rgb),0.55); padding:30px 0; text-align:center; line-height:1.6;}
+  .drawer-sub{font-family:'IBM Plex Mono',monospace; font-size:11px; color:rgba(var(--surface-ink-rgb),0.64); margin-bottom:18px;}
+  .drawer-empty{font-size:13.5px; color:rgba(var(--surface-ink-rgb),0.64); padding:30px 0; text-align:center; line-height:1.6;}
   .drawer-group{margin-bottom:20px;}
   .drawer-group h4{
     font-family:'IBM Plex Mono',monospace; font-size:11px; text-transform:uppercase;
@@ -1194,9 +1195,9 @@
   .drawer-item-title{font-weight:600; line-height:1.35;}
   .drawer-item-country{
     font-family:'IBM Plex Mono',monospace; font-size:10.5px; text-transform:uppercase;
-    letter-spacing:.04em; color:rgba(var(--surface-ink-rgb),0.5); display:block; margin-top:2px;
+    letter-spacing:.04em; color:rgba(var(--surface-ink-rgb),0.64); display:block; margin-top:2px;
   }
-  .drawer-remove{border:none; background:none; color:rgba(var(--surface-ink-rgb),0.45); font-size:14px; cursor:pointer; flex-shrink:0; padding:2px;}
+  .drawer-remove{border:none; background:none; color:rgba(var(--surface-ink-rgb),0.64); font-size:14px; cursor:pointer; flex-shrink:0; padding:2px;}
   .drawer-remove:hover{color:var(--rust);}
   .drawer-item-controls{display:flex; flex-wrap:wrap; align-items:center; gap:8px;}
   .drawer-time, .drawer-dur{
@@ -1213,7 +1214,7 @@
   .drawer-move:hover, .drawer-day-btn:hover{background:rgba(var(--surface-ink-rgb),0.12);}
   .drawer-day-step{
     display:flex; align-items:center; gap:5px; font-family:'IBM Plex Mono',monospace;
-    font-size:10.5px; color:rgba(var(--surface-ink-rgb),0.6); margin-left:auto;
+    font-size:10.5px; color:rgba(var(--surface-ink-rgb),0.86); margin-left:auto;
   }
   .drawer-day-step b{color:var(--ink); font-weight:600;}
   .drawer-item-place{
@@ -1221,12 +1222,12 @@
     background:rgba(var(--surface-ink-rgb),0.04); border:1px solid rgba(var(--surface-ink-rgb),0.12); border-radius:8px;
     padding:6px 9px; margin:1px 0 2px;
   }
-  .drawer-item-place::placeholder{color:rgba(var(--surface-ink-rgb),0.4);}
-  .drawer-time-dash{color:rgba(var(--surface-ink-rgb),0.4); font-size:12px;}
+  .drawer-item-place::placeholder{color:rgba(var(--surface-ink-rgb),0.64);}
+  .drawer-time-dash{color:rgba(var(--surface-ink-rgb),0.64); font-size:12px;}
   .drawer-add{margin-top:6px; border-top:1px solid rgba(var(--surface-ink-rgb),0.1); padding-top:14px;}
   .drawer-add-toggle{
     width:100%; background:none; border:1px dashed rgba(var(--surface-ink-rgb),0.28); border-radius:12px;
-    padding:10px; font-family:'Inter',sans-serif; font-size:12.5px; color:rgba(var(--surface-ink-rgb),0.65);
+    padding:10px; font-family:'Inter',sans-serif; font-size:12.5px; color:rgba(var(--surface-ink-rgb),0.86);
     cursor:pointer; transition:border-color .15s, color .15s;
   }
   .drawer-add-toggle:hover{border-color:var(--brass); color:var(--brass);}
@@ -1238,13 +1239,13 @@
   .drawer-add-row{display:flex; align-items:center; gap:8px; flex-wrap:wrap;}
   .drawer-add-daywrap{
     display:flex; align-items:center; gap:5px; font-family:'IBM Plex Mono',monospace;
-    font-size:11px; color:rgba(var(--surface-ink-rgb),0.6);
+    font-size:11px; color:rgba(var(--surface-ink-rgb),0.86);
   }
   .drawer-add-day{
     width:48px; font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink);
     background:rgba(var(--surface-ink-rgb),0.05); border:1px solid rgba(var(--surface-ink-rgb),0.14); border-radius:8px; padding:5px 6px;
   }
-  .drawer-add-dash{color:rgba(var(--surface-ink-rgb),0.4); font-size:12px;}
+  .drawer-add-dash{color:rgba(var(--surface-ink-rgb),0.64); font-size:12px;}
   .drawer-add-submit{align-self:flex-start;}
 
   /* TRENDING */
@@ -1263,8 +1264,8 @@
   .trend-card:not(:has(.trend-thumb)) .trend-body{padding-top:20px;}
   .trend-badge{
     display:inline-block; font-family:'IBM Plex Mono',monospace; font-size:10px;
-    letter-spacing:.06em; text-transform:uppercase; color:var(--ink);
-    background:linear-gradient(100deg,var(--gold-light),var(--gold-dark));
+    letter-spacing:.06em; text-transform:uppercase; color:#141414;
+    background:linear-gradient(100deg,#ede1cc,#c9a876);
     padding:3px 9px; border-radius:12px; margin-bottom:12px; align-self:flex-start;
   }
   .trend-card h3{font-family:'Fraunces',serif; font-weight:600; font-size:19px; margin:0 0 6px;}
@@ -1316,7 +1317,7 @@
      and clear). */
   @media (hover:hover) and (pointer:fine){
     .itin-fan{padding-left:56px; padding-right:56px;}
-    .itin-card{margin-right:-20px; transform:scale(.85); opacity:.55;}
+    .itin-card{margin-right:-20px; transform:scale(.9); opacity:1;}
     .itin-card:hover, .itin-card:focus-within{
       transform:scale(1.08); opacity:1; z-index:20; box-shadow:0 26px 50px rgba(0,0,0,.55);
     }
@@ -1331,8 +1332,8 @@
   .itin-card-pin svg{width:13px; height:13px; flex-shrink:0; color:var(--gold-light);}
   .itin-card-badge{
     position:absolute; top:12px; right:12px; font-family:'IBM Plex Mono',monospace; font-size:10px;
-    letter-spacing:.06em; text-transform:uppercase; color:#1c1a16;
-    background:linear-gradient(100deg,var(--gold-light),var(--gold-dark));
+    letter-spacing:.06em; text-transform:uppercase; color:#141414;
+    background:linear-gradient(100deg,#ede1cc,#c9a876);
     padding:3px 9px; border-radius:12px;
   }
   .itin-card-body{padding:15px 17px 17px;}
@@ -1411,7 +1412,7 @@
     --paper:#000000 !important;
     --paper-dim:#1d1d1d !important;
     --line:rgba(242,234,217,0.14) !important;
-    --text-dim:rgba(242,234,217,0.58) !important;
+    --text-dim:rgba(242,234,217,0.86) !important; --text-meta:rgba(242,234,217,0.6) !important;
     --surface-ink-rgb:242,234,217 !important;
     --surface-paper-rgb:0,0,0 !important;
     background:#000000 !important;
@@ -1447,7 +1448,7 @@
     --paper:#f6f1e7 !important;
     --paper-dim:#eae3d3 !important;
     --line:rgba(20,20,20,0.14) !important;
-    --text-dim:rgba(20,20,20,0.68) !important;
+    --text-dim:rgba(20,20,20,0.84) !important; --text-meta:rgba(20,20,20,0.64) !important;
     --surface-ink-rgb:16,27,36 !important;
     --surface-paper-rgb:246,241,231 !important;
     background:#f6f1e7 !important;
@@ -1489,7 +1490,7 @@
   .itin-page-nav-right .nav-drop > summary::-webkit-details-marker{display:none;}
   .itin-page-nav-right .nav-drop > summary::after{content:' ▾'; font-size:9px;}
   .itin-page-nav-right .nav-drop-menu{
-    position:absolute; top:calc(100% + 10px); right:0; background:var(--ink-2,#1a1a1a);
+    position:absolute; top:calc(100% + 10px); right:0; background:var(--paper-dim,#1a1a1a);
     border:1px solid var(--line); border-radius:12px; padding:8px; min-width:160px;
     box-shadow:0 14px 34px rgba(0,0,0,0.4); display:flex; flex-direction:column; gap:2px; z-index:5;
   }
@@ -1503,8 +1504,8 @@
      above. */
   .itin-nav-acct{
     width:32px; height:32px; border-radius:50%; padding:0; display:flex; align-items:center; justify-content:center;
-    background:var(--ink-3); border:1px solid rgba(201,168,118,0.55);
-    color:var(--gold-light); cursor:pointer; flex-shrink:0;
+    background:none; border:1px solid var(--brass);
+    color:var(--brass); cursor:pointer; flex-shrink:0;
   }
   .itin-nav-acct svg{width:15px; height:15px; display:block;}
   .itin-nav-acct:hover{border-color:var(--brass); color:var(--brass);}
@@ -1518,11 +1519,11 @@
   #itinModal h1{font-family:'Fraunces',serif; font-weight:600; font-size:clamp(28px,4vw,38px); margin:0 0 8px; line-height:1.12;}
   .itin-modal-badge{
     display:inline-block; font-family:'IBM Plex Mono',monospace; font-size:10px;
-    letter-spacing:.06em; text-transform:uppercase; color:var(--ink);
-    background:linear-gradient(100deg,var(--gold-light),var(--gold-dark));
+    letter-spacing:.06em; text-transform:uppercase; color:#141414;
+    background:linear-gradient(100deg,#ede1cc,#c9a876);
     padding:3px 9px; border-radius:12px; margin-bottom:10px;
   }
-  .itin-modal-highlight{font-size:14.5px; line-height:1.55; color:rgba(var(--surface-ink-rgb),0.78); margin:0 0 18px;}
+  .itin-modal-highlight{font-size:14.5px; line-height:1.55; color:rgba(var(--surface-ink-rgb),0.86); margin:0 0 18px;}
   /* Matches .pc-snap-card on the destination pages (places/*.html) —
      one unified bordered box with plain grid columns for label/value
      pairs — instead of the three separate individually-bordered pill
@@ -1538,7 +1539,7 @@
     letter-spacing:.05em; text-transform:uppercase; color:var(--brass); margin-bottom:4px;
   }
   .itin-modal-fact-item b{font-size:13px; font-weight:500; line-height:1.4; display:block; color:var(--ink);}
-  .itin-modal-fact-item small{display:block; font-size:10.5px; font-weight:400; color:rgba(var(--surface-ink-rgb),0.5); margin-top:2px;}
+  .itin-modal-fact-item small{display:block; font-size:10.5px; font-weight:400; color:rgba(var(--surface-ink-rgb),0.64); margin-top:2px;}
   .itin-modal-facts-caveat{margin:14px 0 0; padding-top:12px; border-top:1px solid var(--line); font-size:11.5px; line-height:1.6; color:var(--text-dim);}
   .itin-modal-facts-caveat a{color:var(--brass); text-decoration:underline; text-underline-offset:2px;}
   .itin-modal-facts-caveat a:hover{color:var(--brass);}
@@ -1548,17 +1549,17 @@
   .itin-tl-day{position:relative;}
   .itin-tl-stop{position:relative; display:flex; gap:12px; margin-bottom:16px;}
   .itin-tl-stop.is-last{margin-bottom:4px;}
-  .itin-tl-num{flex-shrink:0; width:27px; height:27px; border-radius:50%; background:var(--brass); color:var(--ink); display:flex; align-items:center; justify-content:center; font-family:'IBM Plex Mono',monospace; font-size:11.5px; font-weight:700; position:relative;}
+  .itin-tl-num{flex-shrink:0; width:27px; height:27px; border-radius:50%; background:var(--brass); color:#141414; display:flex; align-items:center; justify-content:center; font-family:'IBM Plex Mono',monospace; font-size:11.5px; font-weight:700; position:relative;}
   .itin-tl-stop:not(.is-last) .itin-tl-num::after{content:''; position:absolute; top:27px; left:50%; transform:translateX(-50%); width:0; height:18px; border-left:2px dashed rgba(201,168,118,.5);}
   .itin-tl-main{flex:1; min-width:0; padding-top:1px;}
   .itin-tl-time{font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:var(--brass); margin:0 0 4px;}
-  .itin-tl-hours{color:rgba(var(--surface-ink-rgb),0.4); margin-left:8px; font-weight:400;}
+  .itin-tl-hours{color:rgba(var(--surface-ink-rgb),0.64); margin-left:8px; font-weight:400;}
   .itin-tl-main h4{font-family:'Fraunces',serif; font-size:14.5px; margin:0 0 3px; font-weight:600; color:var(--ink); display:flex; align-items:baseline; gap:8px; flex-wrap:wrap;}
   .itin-tl-part{font-family:'IBM Plex Mono',monospace; font-size:9.5px; font-weight:700; letter-spacing:.04em; text-transform:uppercase; color:var(--brass); background:rgba(201,168,118,.18); border-radius:8px; padding:2px 8px;}
   .itin-tl-price{font-family:'IBM Plex Mono',monospace; font-size:9.5px; font-weight:700; letter-spacing:.04em; color:var(--brass); background:rgba(201,168,118,.14); border-radius:8px; padding:2px 8px;}
-  .itin-tl-place{display:inline-flex; align-items:center; gap:4px; font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:rgba(var(--surface-ink-rgb),0.5); margin-bottom:4px;}
+  .itin-tl-place{display:inline-flex; align-items:center; gap:4px; font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:rgba(var(--surface-ink-rgb),0.64); margin-bottom:4px;}
   .itin-tl-place svg{width:10px; height:10px; flex-shrink:0; color:var(--brass);}
-  .itin-tl-desc{font-size:12.5px; color:rgba(var(--surface-ink-rgb),0.62); line-height:1.5; margin:0;}
+  .itin-tl-desc{font-size:12.5px; color:rgba(var(--surface-ink-rgb),0.86); line-height:1.5; margin:0;}
   .itin-tl-icon{flex-shrink:0; width:30px; height:30px; border-radius:50%; background:rgba(201,168,118,.14); border:1px solid rgba(201,168,118,.35); display:flex; align-items:center; justify-content:center; color:var(--brass); overflow:hidden;}
   .itin-tl-icon svg{width:14px; height:14px;}
   /* The traveler-supplied icon set is solid black line art on a
@@ -1574,7 +1575,7 @@
      same markup, which is always dark regardless of site theme and
      needs to stay inverted via its own .chat-tl rule above. */
   html[data-theme="light"] #itinModal .itin-tl-icon img{filter:none;}
-  .itin-tl-free{font-size:12.5px; color:rgba(var(--surface-ink-rgb),0.5); font-style:italic; margin:2px 0 0;}
+  .itin-tl-free{font-size:12.5px; color:rgba(var(--surface-ink-rgb),0.64); font-style:italic; margin:2px 0 0;}
   .itin-modal-actions{display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:18px;}
   .itin-modal-actions .drawer-dl{width:auto; margin:0; padding:11px 20px;}
   .itin-modal-secondary{
@@ -1587,7 +1588,7 @@
     color:var(--brass); text-decoration:none; margin-left:auto;
   }
   .itin-modal-guide:hover{text-decoration:underline;}
-  .itin-modal-note{font-size:12.5px; color:rgba(var(--surface-ink-rgb),0.6); margin:12px 0 0; min-height:1em;}
+  .itin-modal-note{font-size:12.5px; color:rgba(var(--surface-ink-rgb),0.86); margin:12px 0 0; min-height:1em;}
 
   /* TRENDING — expanding panel strip */
   .trend-panels{
@@ -1623,8 +1624,8 @@
   .trend-panel.active .trend-panel-icon{ left:18px; bottom:140px; transform:translateX(0); }
   .trend-panel-badge{
     position:absolute; top:14px; left:16px; font-family:'IBM Plex Mono',monospace; font-size:10px;
-    letter-spacing:.06em; text-transform:uppercase; color:var(--ink);
-    background:linear-gradient(100deg,var(--gold-light),var(--gold-dark));
+    letter-spacing:.06em; text-transform:uppercase; color:#141414;
+    background:linear-gradient(100deg,#ede1cc,#c9a876);
     padding:3px 9px; border-radius:12px;
     opacity:0; transform:translateY(-4px); transition:opacity .35s ease, transform .35s ease;
   }
@@ -1962,6 +1963,21 @@
     </div>
   </div>
 
+  <dialog class="dl-ask" id="dlAsk" aria-labelledby="dlTitle">
+    <button type="button" class="dl-close" id="dlClose" aria-label="Close">✕</button>
+    <h2 id="dlTitle" tabindex="-1" autofocus>Where should I send new trips?</h2>
+    <p>Leave your email and I'll download your <b id="dlTrip"></b> now. You'll also get one fresh route a month, plus offers when I have some.</p>
+    <form id="dlForm" novalidate>
+      <p style="display:none"><label>Leave this empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <label class="sr-only" for="dlEmail">Your email</label>
+      <input type="email" id="dlEmail" name="email" placeholder="you@email.com" autocomplete="email" required>
+      <p class="dl-err" id="dlErr" role="alert"></p>
+      <button type="submit" id="dlSend">Join and download</button>
+    </form>
+    <button type="button" class="dl-skip" id="dlSkip">Just download it</button>
+    <p class="dl-note">Unsubscribe anytime. <a href="privacy.html">Privacy Policy</a></p>
+  </dialog>
+
   <section class="newsletter" id="subscribe">
     <div class="newsletter-inner glass">
       <svg class="sparkle" width="22" height="22" viewBox="0 0 26 26" fill="none">
@@ -1971,16 +1987,18 @@
         </linearGradient></defs>
       </svg>
       <h2>Need some <span class="accent">inspiration</span>?</h2>
-      <p>Get one fresh route in your inbox every month. No spam, just places worth going.</p>
+      <p>Get one fresh route in your inbox every month, plus offers when I have some. No spam.</p>
       <form class="subscribe-form" id="subscribeForm" name="subscribe" method="POST" data-netlify="true" netlify-honeypot="bot-field">
         <input type="hidden" name="form-name" value="subscribe">
+        <input type="hidden" name="source" value="Homepage newsletter">
+        <input type="hidden" name="trip" value="">
         <p style="display:none;"><label>Don't fill this out: <input name="bot-field"></label></p>
         <input type="email" id="subscribeEmail" name="email" placeholder="you@email.com" required>
         <button type="submit">Subscribe</button>
       </form>
       <p class="subscribe-thanks" id="subscribeThanks">You're on the list. First route lands soon.</p>
       <p class="subscribe-error" id="subscribeError" role="alert" style="display:none; margin-top:14px;">That didn't go through. Please try again.</p>
-      <p class="subscribe-note">By subscribing you agree to get one email a month. Unsubscribe anytime. <a href="privacy.html" style="color:inherit">Privacy Policy</a></p>
+      <p class="subscribe-note">By subscribing you agree to get these emails. Unsubscribe anytime. <a href="privacy.html" style="color:inherit">Privacy Policy</a></p>
     </div>
   </section>
 
@@ -2575,12 +2593,13 @@ async function loadAdminPlaces(file){
       window.__homeDrawn = true;
     }
     if(full) renderSampleItineraries();
+    return data;
   }catch(e){}
 }
 /* The small file draws the homepage. The full one (every activity in 195 countries)
    follows once the page is up, or as soon as someone touches anything. */
 const loadFullPlaces = (()=>{ let p; return ()=> p || (p = loadAdminPlaces('places')); })();
-loadAdminPlaces('home');
+window.__homeP = loadAdminPlaces('home');
 ['pointerdown','keydown'].forEach(ev=>window.addEventListener(ev, loadFullPlaces, {once:true, passive:true, capture:true}));
 window.addEventListener('load', ()=>setTimeout(loadFullPlaces, 2500));
 loadSheetContent();
@@ -2844,7 +2863,7 @@ function renderItemRow(c, a, opts){
   const dotHtml = catInfo
     ? `<span class="cat-dot ${catInfo.class}"></span>`
     : (a.cat ? `<span class="cat-dot cat-generic"></span>` : '');
-  const thumbHtml = a.img ? `<img class="activity-thumb" src="${a.img}" alt="" loading="lazy">` : '';
+  const thumbHtml = a.img ? `<img class="activity-thumb" src="${duImg(a.img,64)}" alt="" loading="lazy">` : '';
   const metaBits = [];
   if(catInfo) metaBits.push(catInfo.label);
   else if(a.cat) metaBits.push(a.cat.charAt(0).toUpperCase()+a.cat.slice(1));
@@ -2882,7 +2901,7 @@ function renderItemRow(c, a, opts){
 function renderCuratedPanel(c){
   const heroImg = document.getElementById('panelHeroImg');
   if(c.heroImage){
-    heroImg.innerHTML = `<img src="${c.heroImage}" alt="" loading="lazy">`;
+    heroImg.innerHTML = `<img src="${duImg(c.heroImage, panel.clientWidth||400)}" alt="" fetchpriority="high">`;
     heroImg.classList.add('show');
   } else {
     heroImg.innerHTML = '';
@@ -4307,7 +4326,7 @@ document.addEventListener('keydown', e=>{
 const trendGrid = document.getElementById('trendingGrid');
 function trendThumbHtml(name, fallbackImg){
   const img = CARD_IMG[name] || fallbackImg;
-  return img ? `<div class="trend-thumb"><img src="${img}" alt="" loading="lazy"></div>` : '';
+  return img ? `<div class="trend-thumb"><img src="${duImg(img,360)}" alt="" loading="lazy"></div>` : '';
 }
 const CAT_ICON_SVGS = {
   culture: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21h16M5 21V10M9 21V10M15 21V10M19 21V10M3 10l9-6 9 6"/></svg>',
@@ -4443,7 +4462,7 @@ function trendPanelHtml(c, opts, isFirst){
   const badgeTxt = opts.badge || 'Trending';
   const factTxt = opts.fact || '';
   const descTxt = (opts.desc || c.blurb || '').trim();
-  return `<a class="trend-panel${isFirst?' active':''}" href="places/${slugify(display)}.html">${bg?`<img class="trend-panel-bg" src="${bg}" alt="" loading="lazy" decoding="async">`:''}<span class="trend-panel-shade"></span><span class="trend-panel-badge">${badgeTxt}</span><span class="trend-panel-icon">${icon}</span><span class="trend-panel-info"><b>${display}</b>${factTxt?`<span class="trend-panel-fact">${factTxt}</span>`:''}${descTxt?`<span class="trend-panel-blurb">${descTxt}</span>`:''}<span class="trend-panel-cta">Explore →</span></span></a>`;
+  return `<a class="trend-panel${isFirst?' active':''}" href="places/${slugify(display)}.html">${bg?`<img class="trend-panel-bg" src="${duImg(bg, innerWidth<700 ? 330 : 640)}" alt="" loading="lazy" decoding="async">`:''}<span class="trend-panel-shade"></span><span class="trend-panel-badge">${badgeTxt}</span><span class="trend-panel-icon">${icon}</span><span class="trend-panel-info"><b>${display}</b>${factTxt?`<span class="trend-panel-fact">${factTxt}</span>`:''}${descTxt?`<span class="trend-panel-blurb">${descTxt}</span>`:''}<span class="trend-panel-cta">Explore →</span></span></a>`;
 }
 function initTrendPanelStrip(container){
   if(!container) return;
@@ -4694,23 +4713,39 @@ function handPickedPlan(c, days, text){
   const plan = lines.map(l=>l.split('|').map(t=>(c.activities||[]).find(a=>a.t===t.trim())));
   return plan.every(d=>d.every(Boolean)) ? plan : null;
 }
-function sampleItinPriceLine(c, days, plan){
-  const db = c.snapshot && c.snapshot.dailyBudget;
-  if(!db || typeof db.low!=='number' || typeof db.high!=='number') return '';
-  /* The daily budget covers lodging, food and local transport, so any
-     permit in this ready-made plan has to be added on top. */
-  const permits = planPermitCost(c, plan);
-  return `$${(db.low*days+permits).toLocaleString('en-US')}–$${(db.high*days+permits).toLocaleString('en-US')}`;
+/* The price of a ready-made trip: the country's own daily budget (the same numbers its guide
+   uses) plus the paid parts listed in content/sample-itineraries.json, each checked at a source. */
+const usd = n => '$' + n.toLocaleString('en-US');
+const usdRange = (a, b) => a === b ? usd(a) : usd(a) + '–' + usd(b);
+function tripCost(c, days, plan, row){
+  const db = c.snapshot && c.snapshot.dailyBudget, k = row && row.costs;
+  if(!db || typeof db.low!=='number' || typeof db.high!=='number') return null;
+  const n = k ? +k.basicsDays || 0 : days, items = k ? (k.items||[]) : [], permits = k ? 0 : planPermitCost(c, plan);
+  const sum = f => items.reduce((t,i)=>t + (+i[f]||0), 0), ten = x => Math.round(x/10)*10;
+  const lines = [];
+  if(n) lines.push([`${n} day${n>1?'s':''} of rooms, food and local transport (${usdRange(db.low, db.high)} a day)`, usdRange(db.low*n, db.high*n)]);
+  items.forEach(i=>lines.push([i.label, usdRange(+i.low, +i.high)]));
+  if(permits) lines.push(['Permits', usd(permits)]);
+  return {text: usdRange(ten(db.low*n + sum('low') + permits), ten(db.high*n + sum('high') + permits)), lines,
+    not: k ? k.notIncluded||'' : 'Flights, park fees and paid entries.', checked: k ? k.checked||'' : '', sources: k ? k.sources||[] : []};
+}
+function tripCostHtml(k, guide){
+  if(!k) return '';
+  return `<div class="itin-cost"><h2>What it costs, per person</h2>
+    <dl>${k.lines.map(l=>`<div><dt>${escH(l[0])}</dt><dd>${l[1]}</dd></div>`).join('')}<div class="itin-cost-sum"><dt>About</dt><dd>${k.text}</dd></div></dl>
+    <p><b>Prices might change.</b> They depend on the season, your passport and how you travel, so check before you book.</p>
+    ${k.not?`<p>Not included: ${escH(k.not)}</p>`:''}
+    <p class="itin-cost-src">${k.checked?`Checked ${niceDay(k.checked)}. `:''}${k.sources.length?'Sources: '+k.sources.map(x=>`<a href="${escH(x.url)}"${x.url[0]==='/'?'':' target="_blank" rel="noopener"'}>${escH(x.name)}</a>`).join(', ')+'. ':''}Daily budget from our <a href="${guide}">guide</a>.</p></div>`;
 }
 function itinCardHtml(c, days, row, key, plan){
   const img = (row.image||'').trim() || c.heroImage || CARD_IMG[c.name] || '';
   const highlight = (row.highlight||c.blurb||'').trim();
   const shortHighlight = highlight.length>150 ? highlight.slice(0,150).trim()+'…' : highlight;
-  const price = sampleItinPriceLine(c, days, plan);
+  const cost = tripCost(c, days, plan, row), price = cost && cost.text;
   const bestTime = (row.bestTime||'').trim();
   return `<div class="itin-card">
     <div class="itin-card-thumb">
-      ${img?`<img src="${img}" alt="" loading="lazy">`:''}
+      ${img?`<img src="${duImg(img,270)}" alt="" loading="lazy">`:''}
       <span class="itin-card-shade"></span>
       <span class="itin-card-badge">${days}-Day Trip</span>
       <span class="itin-card-pin">${ITIN_ICON_PIN}${c.name}</span>
@@ -4723,8 +4758,10 @@ function itinCardHtml(c, days, row, key, plan){
         <div class="itin-card-stat">${ITIN_ICON_CLOCK}<span class="itin-card-stat-label">Length</span><span class="itin-card-stat-val">${days} days</span></div>
         <div class="itin-card-stat">${ITIN_ICON_TAG}<span class="itin-card-stat-label">Est. cost</span><span class="itin-card-stat-val">${price||'Ask us'}</span></div>
       </div>
+      <p class="itin-card-note">Per person, no flights. Prices might change.</p>
       <div class="itin-actions">
-        <button class="itin-preview-btn" type="button" data-itin-preview="${key}">Preview itinerary</button>
+        <button class="itin-preview-btn" type="button" data-itin-preview="${key}">Preview</button>
+        <button class="itin-dl-btn" type="button" data-itin-dl="${key}" aria-label="Download the ${c.name} itinerary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Download</button>
         <a class="itin-card-guide" href="places/${slugify(c.name)}.html" aria-label="Open ${c.name} guide">${ITIN_ICON_ARROW}</a>
       </div>
     </div>
@@ -4753,6 +4790,7 @@ function renderSampleItineraries(){
     grid.querySelectorAll('[data-itin-preview]').forEach(btn=>{
       btn.addEventListener('click', ()=> openItinPreview(btn.dataset.itinPreview));
     });
+    grid.querySelectorAll('[data-itin-dl]').forEach(btn=>btn.addEventListener('click', ()=> askThenDownload(sampleItinPlans[btn.dataset.itinDl], btn)));
     sec.style.display='';
     /* sampleItinPlans only exists from this point on, so a direct link to
        #itinerary/<key> can only be honored now, not any earlier. */
@@ -4834,7 +4872,7 @@ function openItinPreview(key, fromHistory){
   const { c, days, plan, row } = entry;
   itinModalCurrent = entry;
   itinModalCurrentKey = key;
-  const price = sampleItinPriceLine(c, days, plan);
+  const cost = tripCost(c, days, plan, row), price = cost && cost.text;
   const bestTime = (row.bestTime||'').trim();
   document.getElementById('itinModalBadge').textContent = days+'-Day Trip';
   document.getElementById('itinModalTitle').textContent = c.name+' Highlights';
@@ -4843,9 +4881,9 @@ function openItinPreview(key, fromHistory){
     <div class="itin-modal-facts-grid">
       <div class="itin-modal-fact-item"><span>Best time</span><b>${bestTime||'Year round'}</b></div>
       <div class="itin-modal-fact-item"><span>Length</span><b>${days} days</b></div>
-      <div class="itin-modal-fact-item"><span>Est. cost</span><b>${price||'Varies'}<small>${planPermitCost(c, plan)?'includes permits shown below, excludes flights':'excludes flights, park fees and permits'}</small></b></div>
+      <div class="itin-modal-fact-item"><span>Est. cost</span><b>${price||'Varies'}<small>per person, no flights</small></b></div>
     </div>
-    <p class="itin-modal-facts-caveat">Costs are rough estimates, and entry fees for parks and paid attractions can vary by nationality and season. Check ${c.name}'s <a href="places/${slugify(c.name)}.html">full guide</a> or the official site for current prices before you book.</p>
+    ${tripCostHtml(cost, 'places/'+slugify(c.name)+'.html')}
   `;
   document.getElementById('itinModalSub').textContent = 'A rough pacing based on our top-rated activities for '+c.name+'. Swap days around freely, this is a starting point, not a fixed schedule.';
   document.getElementById('itinModalDays').innerHTML = itinDayHtml(plan, c.name);
@@ -4980,18 +5018,48 @@ if(itinModal){
     openDrawer();
   });
   document.getElementById('itinModalDownload').addEventListener('click', function(){
-    if(!itinModalCurrent || typeof downloadItineraryFiles!=='function') return;
-    const { c, days, plan } = itinModalCurrent;
-    const items = [];
-    plan.forEach((dayActs, i)=>{
-      dayActs.forEach(a=>{
-        items.push({title:a.t, countryName:c.name, place:'', cat:a.cat||'', desc:a.d||'', dur:a.dur||'half', day:i+1, time:'', timeEnd:'', img:a.img||'', multiPart:a.multiPart||0, multiTotal:a.multiTotal||0});
-      });
-    });
-    downloadItineraryFiles(items, days+'-Day '+c.name+' Highlights', this);
+    askThenDownload(itinModalCurrent, this);
   });
 }
-renderSampleItineraries();
+/* ---- Download a ready-made trip: asks for an email first (it joins the same Netlify list as
+   the newsletter form, tagged with the trip), then makes the files. Only asked once per visitor,
+   and it can be skipped, because joining a mailing list has to be a free choice. ---- */
+function downloadReadyTrip(entry, btn){
+  const { c, days, plan, row } = entry, items = [], cost = tripCost(c, days, plan, row);
+  plan.forEach((dayActs, i)=>dayActs.forEach(a=>{
+    items.push({title:a.t, countryName:c.name, place:'', cat:a.cat||'', desc:a.d||'', dur:a.dur||'half', day:i+1, time:'', timeEnd:'', img:a.img||'', multiPart:a.multiPart||0, multiTotal:a.multiTotal||0});
+  }));
+  if(cost){ items.costText = cost.text; items.costNote = 'Per person, no flights. ' + (cost.checked ? 'Checked '+niceDay(cost.checked)+'. ' : '') + 'Prices might change.'; }
+  downloadItineraryFiles(items, days+'-Day '+c.name+' Highlights', btn);
+}
+const dlAsk = document.getElementById('dlAsk');
+let dlEntry = null, dlBtnEl = null;
+function askThenDownload(entry, btn){
+  if(!entry || typeof downloadItineraryFiles!=='function') return;
+  let known = false; try{ known = !!localStorage.getItem('du_dl_ok'); }catch(e){}
+  if(known || !dlAsk || !dlAsk.showModal){ downloadReadyTrip(entry, btn); return; }
+  dlEntry = entry; dlBtnEl = btn;
+  document.getElementById('dlTrip').textContent = entry.days+'-day '+entry.c.name+' trip';
+  document.getElementById('dlErr').textContent = '';
+  dlAsk.showModal();
+}
+if(dlAsk){
+  const go = ()=>{ dlAsk.close(); downloadReadyTrip(dlEntry, dlBtnEl); };
+  document.getElementById('dlForm').addEventListener('submit', e=>{
+    e.preventDefault();
+    const email = document.getElementById('dlEmail'), send = document.getElementById('dlSend');
+    if(!email.value.trim() || !email.checkValidity()){ document.getElementById('dlErr').textContent = 'Please check your email address.'; email.focus(); return; }
+    send.disabled = true;
+    fetch('/', {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'},
+      body:new URLSearchParams({'form-name':'subscribe', 'bot-field':e.target.elements['bot-field'].value, email:email.value.trim(), source:'Itinerary download', trip:document.getElementById('dlTrip').textContent}).toString()
+    }).then(r=>{ if(!r.ok) throw 0; try{ localStorage.setItem('du_dl_ok','1'); }catch(e){} })
+      .catch(()=>showPosterToast('We could not add your email, but here is your trip.'))
+      .finally(()=>{ send.disabled = false; go(); });
+  });
+  document.getElementById('dlSkip').addEventListener('click', go);
+  document.getElementById('dlClose').addEventListener('click', ()=>dlAsk.close());
+  dlAsk.addEventListener('click', e=>{ if(e.target === dlAsk) dlAsk.close(); });
+}
 
 document.getElementById('zoomIn').addEventListener('click', ()=> svg.transition().duration(300).call(zoom.scaleBy, 1.5));
 document.getElementById('zoomOut').addEventListener('click', ()=> svg.transition().duration(300).call(zoom.scaleBy, 0.67));
@@ -5366,55 +5434,96 @@ window.__newsP.then(items=>{
   document.getElementById('newsSec').style.display = '';
 });
 
-/* ---- Moving cover: the main photo, then a wall of my gallery photos that slowly
-   zooms, then back. It waits until the page has loaded, and stays still for
-   people who ask for less motion or are saving data. ---- */
-Promise.all([window.__setgP, window.__galleryItemsP, new Promise(r=>document.readyState==='complete'?r():window.addEventListener('load',r))]).then(([s, gal])=>{
+/* ---- Moving cover: the camera pulls back from the main photo and shows it is one print
+   on a table of my gallery photos, tied together with string. It drifts, then moves back
+   into the main photo. It waits until the page has loaded, and stays still for people who
+   ask for less motion or are saving data. Photos and order: content/home.json ("cover"). ---- */
+Promise.all([window.__setgP, window.__homeP, new Promise(r=>document.readyState==='complete'?r():window.addEventListener('load',r))]).then(([s, home])=>{
   const box = document.getElementById('heroSlides'), hero = document.getElementById('homeHero');
-  const saver = navigator.connection && navigator.connection.saveData;
-  const photos = [...new Set(gal.items.map(g=>g.image))].filter(x=>x.startsWith('/assets/uploads/'));
-  const last = gal.items.map(g=>g.added||'').sort().pop(), newest = gal.items.filter(g=>(g.added||'')===last).map(g=>g.image);
-  if(!box || photos.length < 12 || (s.heroVideo||'').trim() || saver || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const saver = navigator.connection && navigator.connection.saveData, photos = (home && home.cover) || [];
+  if(!box || !box.animate || photos.length < 12 || (s.heroVideo||'').trim() || saver || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const cap = document.createElement('div'); cap.className = 'hero-cap';
   cap.innerHTML = '<button type="button" id="heroPause" aria-label="Pause the moving cover">❚❚</button><a href="gallery.html">From my gallery →</a>';
   hero.appendChild(cap);
   const btn = cap.querySelector('button');
-  // tiles per screen shape: columns, rows, and which tiles are big (left, top)
-  const shape = () => { const w = hero.clientWidth, r = w/hero.clientHeight;
-    return w < 600 ? {c:3, r:5, big:[[2,2]]} : r < 1.25 ? {c:4, r:4, big:[[1,1],[3,3]]} : {c:6, r:4, big:[[1,1],[5,3]]}; };
-  let on = false, paused = false, timer = null, first = 0;
-  const next = ms => { clearTimeout(timer); if(!paused) timer = setTimeout(step, ms); };
-  const tile = src => new Promise(ok=>{ const im = new Image(); im.alt = ''; im.onload = ()=>ok(im); im.onerror = ()=>ok(null); im.src = src; });
-  async function build(){
-    const g = shape(), n = g.c*g.r - g.big.length*3, wall = document.createElement('div');
-    wall.className = 'hero-wall'; wall.style.setProperty('--c', g.c); wall.style.setProperty('--r', g.r);
-    // the big tiles come from the newest gallery set; the rest are 5 apart, so similar photos aren't neighbours
-    const bigs = g.big.map((_,k)=>newest[(first + k*3) % newest.length]), rest = photos.filter(p=>!bigs.includes(p));
-    const step5 = rest.length % 5 ? 5 : 7;
-    const pick = bigs.concat(Array.from({length:n - bigs.length}, (_,k)=>rest[(first + k*step5) % rest.length]));
-    first += 1;
-    const ims = await Promise.all(pick.map((p,k)=>tile(duThumb(p, k < g.big.length ? 960 : 400))));
-    if(ims.some(x=>!x)) return null;
-    ims.forEach((im,k)=>{ if(g.big[k]) im.style.gridArea = g.big[k][1]+' / '+g.big[k][0]+' / span 2 / span 2'; im.style.transitionDelay = (k*7 % n)*70+'ms'; wall.appendChild(im); });
-    box.replaceChildren(wall);
-    await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
-    return wall;
+  const OUT = 3600, IN = 3400, ALL = 19000, HOLD = 7000;
+  /* c = where the main photo lies [x, y, width]; p = the other prints [x, y, width, turn], in % of the cover;
+     t = the order the string follows (-1 is the main photo) */
+  const LAY = {
+    phone:{c:[50,55,37], p:[[82,45,46,5],[17,46,44,-6],[80,67,47,-4],[18,66,45,5],[79,15,50,4],[20,13,48,-5],[80,88,48,3],[19,87,46,-4]], t:[5,1,-1,0,4,0,2,6,2,-1,3,7]},
+    tablet:{c:[50,54,33], p:[[83,42,32,5],[17,43,31,-5],[82,64,33,-4],[17,65,32,4],[80,13,34,-3],[20,14,33,5],[80,87,33,4],[18,88,32,-5]], t:[5,1,-1,0,4,0,2,6,2,-1,3,7]},
+    wide:{c:[50,57,25], p:[[76,47,18,4],[25,49,18,-5],[91,24,17,-4],[9,22,17,5],[90,66,17,5],[9,70,16,-4],[75,17,14,3],[25,17,14,-3],[74,83,16,-4],[26,85,16,4]], t:[3,7,1,-1,0,6,2,4,8,0,-1,1,9,5]}
+  };
+  const ease = x => { x = Math.max(0, Math.min(1, x)); return x*x*x*(x*(6*x - 15) + 10); };
+  let anims = [], on = false, paused = false, timer = null, first = 0, W = 0;
+  const next = ms => { clearTimeout(timer); if(!paused) timer = setTimeout(show, ms); };
+  const load = src => new Promise(ok=>{ const im = new Image(); im.alt = ''; im.onload = ()=>ok(im); im.onerror = ()=>ok(null); im.src = src; });
+  const el = (cls, style) => { const d = document.createElement('div'); d.className = cls; Object.assign(d.style, style); return d; };
+  const px = n => n.toFixed(1) + 'px';
+  async function show(){
+    if(document.hidden || hero.classList.contains('photo-gone') || window.scrollY > innerHeight*0.7){ next(2500); return; }
+    W = hero.clientWidth; const H = hero.clientHeight, L = LAY[W < 600 ? 'phone' : W/H < 1.1 ? 'tablet' : 'wide'];
+    const pick = L.p.map((_, i)=>photos[(first + i) % photos.length]);
+    const main = document.getElementById('heroBg');
+    const ims = await Promise.all(pick.map((x, i)=>load(duImg(x.src, W*L.p[i][2]/100))).concat(load(main.currentSrc || main.src)));
+    if(ims.some(x=>!x) || paused || hero.clientWidth !== W){ next(4000); return; }
+    first = (first + L.p.length) % photos.length;
+    const cam = el('hb-cam'), k = 100/L.c[2], cw = W/k, ch = H/k, cx = L.c[0]/100*W - cw/2, cy = L.c[1]/100*H - ch/2;
+    const edge = Math.max(5, W*0.007), pins = [];
+    anims = [];
+    pick.forEach((x, i)=>{
+      const [ax, ay, aw, turn] = L.p[i], w = aw/100*W*(x.r < 1.2 ? 0.8 : 1), h = w/x.r, top = ay/100*H - h/2;
+      const card = el('hb-print', {left:px(ax/100*W - w/2), top:px(top), width:px(w), padding:px(edge), paddingBottom:0, transform:`rotate(${turn}deg)`});
+      ims[i].style.height = px(h); card.append(ims[i]);
+      const name = document.createElement('span'); name.textContent = x.place; card.append(name); cam.append(card);
+      const a = turn*Math.PI/180, up = h/2 + edge*1.6 - 4;            // the pin sits in the top edge of the turned print
+      pins.push([ax/100*W + Math.sin(a)*up*0.9, ay/100*H - Math.cos(a)*up*0.9 + 2]);
+      anims.push(card.animate([
+        {opacity:0, transform:`translateY(${px(-H*0.05)}) rotate(${turn*2.6}deg) scale(1.3)`},
+        {opacity:1, offset:0.55}, {opacity:1, transform:`rotate(${turn}deg)`}
+      ], {duration:1100, delay:700 + i*210, easing:'cubic-bezier(.2,.8,.25,1)', fill:'both'}));
+    });
+    // the main photo: laid out full size and scaled down, so it is sharp when it fills the screen
+    const frame = el('hb-print hb-main', {left:px(cx - edge), top:px(cy - edge), width:px(cw + edge*2), height:px(ch + edge*2 + Math.max(16, edge*2.4))});
+    const label = document.createElement('span'); label.textContent = 'Where next?'; frame.append(label); cam.append(frame);
+    const big = ims[ims.length - 1]; big.className = 'hb-big';
+    Object.assign(big.style, {left:px(cx), top:px(cy), width:W+'px', height:H+'px', transform:`scale(${1/k})`}); cam.append(big);
+    const mainPin = [cx + cw/2, cy - edge*0.4], at = i => i < 0 ? mainPin : pins[i];
+    const lines = L.t.slice(1).map((b, i)=>{ const p = at(L.t[i]), q = at(b), sag = Math.hypot(q[0]-p[0], q[1]-p[1])*0.07;
+      return `<path pathLength="1" d="M${p[0].toFixed(1)} ${p[1].toFixed(1)}Q${((p[0]+q[0])/2).toFixed(1)} ${((p[1]+q[1])/2 + sag).toFixed(1)} ${q[0].toFixed(1)} ${q[1].toFixed(1)}"/>`; }).join('');
+    const dots = pins.concat([mainPin]).map(p=>`<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="${Math.max(3.4, W*0.0035).toFixed(1)}"/>`).join('');
+    cam.insertAdjacentHTML('beforeend', `<svg class="hb-string" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">${lines}${dots}</svg>`);
+    const svg = cam.lastChild;
+    svg.querySelectorAll('path').forEach((p, i)=>anims.push(p.animate([{strokeDashoffset:1}, {strokeDashoffset:0}], {duration:650, delay:2300 + i*230, easing:'ease-in-out', fill:'both'})));
+    svg.querySelectorAll('circle').forEach((c, i)=>anims.push(c.animate([{opacity:0}, {opacity:1}], {duration:200, delay:(i < pins.length ? 1500 + i*210 : 1200), fill:'both'})));
+    anims.push(svg.animate([{opacity:1}, {opacity:0}], {duration:700, delay:ALL - IN + 700, fill:'forwards'}));
+    // zooming around this one point takes the camera exactly from the whole table to the main photo
+    cam.style.transformOrigin = px(k*cx/(k - 1)) + ' ' + px(k*cy/(k - 1));
+    const lnK = Math.log(k), N = 110, frames = [];
+    for(let i = 0; i <= N; i++){
+      const t = i/N*ALL, inn = ease((t - (ALL - IN))/(IN - 450)), z = lnK*Math.max(1 - ease((t - 300)/OUT), inn) + 0.09*(t/ALL)*(1 - inn);
+      frames.push({transform:`scale(${Math.exp(Math.min(z, lnK)).toFixed(5)})`});
+    }
+    const move = cam.animate(frames, {duration:ALL, fill:'both'}); anims.push(move);
+    const board = el('hero-board'), light = el('hb-light');
+    board.append(cam, light);
+    anims.push(light.animate([{opacity:0}, {opacity:0, offset:0.05}, {opacity:.75, offset:0.085}, {opacity:.45, offset:0.095}, {opacity:1, offset:0.13}, {opacity:1, offset:0.86}, {opacity:0, offset:0.985}, {opacity:0}], {duration:ALL, fill:'both'}));
+    anims.push(board.animate([{opacity:0}, {opacity:1, offset:0.018}, {opacity:1, offset:0.982}, {opacity:0}], {duration:ALL, fill:'both'}));
+    anims.push(document.getElementById('heroOverlay').animate([{opacity:1}, {opacity:1, offset:.04}, {opacity:.45, offset:.17}, {opacity:.45, offset:.84}, {opacity:1, offset:.96}, {opacity:1}], {duration:ALL}));
+    box.replaceChildren(board); on = true;
+    setTimeout(()=>{ if(on) cap.classList.add('show'); }, 1500);
+    move.onfinish = ()=>{ clear(); next(HOLD); };
   }
-  async function step(){
-    if(document.hidden || hero.classList.contains('photo-gone') || window.scrollY > innerHeight){ if(!on){ next(2000); return; } }
-    if(on){ box.firstChild.classList.remove('on'); cap.classList.remove('show'); on = false; next(10000); return; }
-    const wall = await build();
-    if(!wall || paused) return;
-    wall.classList.add('on'); cap.classList.add('show'); on = true;
-    next(13000);
-  }
+  function clear(){ on = false; anims.forEach(a=>a.cancel()); anims = []; cap.classList.remove('show'); box.replaceChildren(); }
+  window.__heroShow = ()=>anims;                       // used by the tests
   btn.addEventListener('click', ()=>{
     paused = !paused; btn.textContent = paused ? '►' : '❚❚';
     btn.setAttribute('aria-label', paused ? 'Play the moving cover' : 'Pause the moving cover');
-    box.classList.toggle('paused', paused);
-    if(paused) clearTimeout(timer); else next(3000);
+    anims.forEach(a=>{ if(a.playState !== 'finished') paused ? a.pause() : a.play(); });
+    if(paused) clearTimeout(timer); else if(!on) next(2000);
   });
-  next(6000);
+  window.addEventListener('resize', ()=>{ if(on && hero.clientWidth !== W){ clear(); next(3000); } });
+  next(HOLD - 1500);
 });
 
 /* The floating buttons step aside while the footer is on screen */
@@ -5458,7 +5567,7 @@ function posterComputeStopTimes(dayItems){
     const durH = DUR_HOURS[it.dur] || 3;
     let startM = posterTimeToMinutes(it.time);
     const estimated = startM===null;
-    if(startM===null) startM = cursor;
+    if(startM===null) startM = it.dur==='evening' ? Math.max(cursor, 17*60) : cursor;   // sunsets and dinners don't start at 8 AM
     let endM = posterTimeToMinutes(it.timeEnd);
     /* A stored end time earlier than (or equal to) the start, from an old
        stray edit, would otherwise show a negative duration. Treat it as
@@ -5610,7 +5719,7 @@ function buildItineraryPosterDoc(items, title){
   const singleCountry = countryNames.length===1;
   const heading = singleCountry ? countryNames[0] : escH(title);
   const today = new Date().toLocaleDateString(undefined, {year:'numeric', month:'long', day:'numeric'});
-  const cost = posterCostRange(days, byDay);
+  const cost = items.costText || posterCostRange(days, byDay);
   const categories = [...new Set(items.map(it=>(it.cat||'').trim().toLowerCase()).filter(Boolean))].map(c=>c.charAt(0).toUpperCase()+c.slice(1));
   const placesVisited = [...new Set(items.map(it=>(it.place||'').trim()).filter(Boolean))];
   const placesCount = placesVisited.length || countryNames.length;
@@ -5753,6 +5862,7 @@ body{margin:0; font-family:Georgia,'Times New Roman',serif; background:#efe8d8; 
         <div class="poster-summary-row"><img src="assets/icons/five-stars.png" alt=""><span><span class="poster-summary-label">Categories</span><span class="poster-summary-val">${categories.join(', ')||'Mixed'}</span></span></div>
         <div class="poster-summary-row"><img src="assets/icons/route.png" alt=""><span><span class="poster-summary-label">Planned time</span><span class="poster-summary-val">${totalHoursLabel}</span></span></div>
         <div class="poster-summary-row"><img src="assets/icons/suitcase-on-wheels.png" alt=""><span><span class="poster-summary-label">Est. cost, no flights</span><span class="poster-summary-val">${cost||'Varies'}</span></span></div>
+        <p class="poster-free" style="font-style:normal;font-size:11px;line-height:1.5">${items.costNote||'Prices might change. Check before you book.'}</p>
         <div class="poster-sidecard-div"></div>
         <p class="poster-quote-text">&ldquo;Collect moments, not things.&rdquo;</p>
         <div class="poster-sidecard-div"></div>
@@ -6053,7 +6163,7 @@ if(window.__blogP) window.__blogP.then(data=>{
   grid.innerHTML = posts.slice(0,3).map(p=>{
     const sn=(p.excerpt||(p.body||'').replace(/[#>*_`\[\]!()]/g,'').slice(0,150)+'…');
     const imgUrl=(p.image||'').trim();
-    const thumb=imgUrl?`<div class="trend-thumb"><img src="${duThumb(imgUrl,960)}" alt="" loading="lazy"></div>`:'';
+    const thumb=imgUrl?`<div class="trend-thumb"><img src="${duImg(imgUrl,360)}" alt="" loading="lazy"></div>`:'';
     const badge=(p.countries&&p.countries[0])||'Journal';
     return `<a class="trend-card glass reveal in" href="journal/${p.slug}.html">${thumb}
       <div class="trend-body">
@@ -6084,7 +6194,7 @@ async function renderPanelLinked(name){
   let h='';
   if(posts.length){
     h+=`<div class="panel-section-label">Read about ${name}</div><div class="panel-link-row">`+
-      posts.map(p=>`<a class="panel-link" href="journal/${p.slug}.html">${p.image?`<img src="${p.image}" alt="">`:''}
+      posts.map(p=>`<a class="panel-link" href="journal/${p.slug}.html">${p.image?`<img src="${duImg(p.image,120)}" alt="" loading="lazy">`:''}
         <span><b>${p.title}</b><span>Journal</span></span></a>`).join('')+`</div>`;
   }
   if(clips.length){
@@ -6105,7 +6215,7 @@ async function renderPanelGallery(name){
   const items = (data.items||[]).filter(g=>norm(g.country||'')===norm(name));
   if(!items.length) return;
   box.innerHTML = `<div class="panel-section-label">Photos from ${name}</div>
-    <div class="panel-gal-row">${items.map(g=>`<a href="gallery.html"><img src="${g.image}" alt="${(g.caption||name).replace(/"/g,'&quot;')}" loading="lazy"></a>`).join('')}</div>`;
+    <div class="panel-gal-row">${items.map(g=>`<a href="gallery.html"><img src="${duImg(g.image,170)}" alt="${(g.caption||name).replace(/"/g,'&quot;')}" loading="lazy"></a>`).join('')}</div>`;
 }
 if(window.__galleryItemsP) window.__galleryItemsP.then(data=>{
   const all=(data.items||[]).map((g,i)=>({...g,_i:i}));

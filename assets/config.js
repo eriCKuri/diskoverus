@@ -30,6 +30,22 @@ window.duThumb = function(src, size){
   var m = /^\/assets\/uploads\/(.+)\.[a-z]+$/i.exec(src || '');
   return m ? 'assets/thumbs/' + m[1] + '-' + size + '.webp' : src;
 };
+/* Asks for a photo at the size it is really shown (sharper screens get a bit more),
+   so phones don't download desktop-size pictures. shown = width on screen, in px. */
+window.duImg = function(src, shown){
+  src = src || '';
+  var need = shown * Math.min(window.devicePixelRatio || 1, 2) * 0.95, sharp = (window.devicePixelRatio || 1) > 1.4;
+  if(/^https:\/\/images\.unsplash\.com\//.test(src)){
+    var w = [200, 320, 480, 640, 828, 1080].find(function(x){ return x >= need; }) || 1400;
+    return src.replace(/([?&]w=)\d+/, '$1' + w).replace(/([?&]q=)\d+/, '$1' + (sharp ? 50 : 60));
+  }
+  var m = /^(https:\/\/upload\.wikimedia\.org\/.+\/thumb\/.+\/)(\d+)(px-[^\/]+)$/.exec(src);
+  if(m){
+    var t = [120, 250, 330, 500, 960].find(function(x){ return x >= need; }) || 960;
+    return t < +m[2] ? m[1] + t + m[3] : src;
+  }
+  return window.duThumb(src, need <= 440 ? 400 : need <= 700 ? 640 : 960);
+};
 window.addEventListener('error', function(e){
   var t = e.target, m = t && t.tagName === 'IMG' && !t.dataset.big && /\/assets\/thumbs\/(.+)-\d+\.webp$/.exec(t.src);
   if(m && window.__galleryItemsP) window.__galleryItemsP.then(function(d){
