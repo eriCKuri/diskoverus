@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; media-src 'self' https:; connect-src 'self' data: blob: https://*.googleapis.com https://www.gstatic.com https://apis.google.com https://api.cloudinary.com https://opensheet.elk.sh; frame-src 'self' https://diskover-us.firebaseapp.com https://apis.google.com https://www.youtube.com https://www.youtube-nocookie.com https://www.google.com; form-action 'self'; base-uri 'self'; object-src 'none'">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Diskover Us | Interactive Travel Map, Country Guides &amp; Trip Planner</title>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://diskoverus.com/#org", "name": "Diskover Us", "url": "https://diskoverus.com/", "logo": "https://diskoverus.com/assets/logo.png", "email": "contact@diskoverus.com", "sameAs": ["https://www.instagram.com/diskover_us/", "https://x.com/diskover_us", "https://www.youtube.com/@Diskover-Us", "https://www.facebook.com/profile.php?id=61579535657840"]}, {"@type": "WebSite", "name": "Diskover Us", "url": "https://diskoverus.com/", "publisher": {"@id": "https://diskoverus.com/#org"}}]}</script>
 <meta name="description" content="A living atlas of places worth the trip. Pick a country on the map, see what's actually worth doing, and chart your own route.">
@@ -1840,8 +1840,8 @@
   const saver = navigator.connection && navigator.connection.saveData, photos = JSON.parse(document.getElementById('coverPhotos').textContent);
   if(!box || !box.animate || photos.length < 12 || saver || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const cap = document.createElement('div'); cap.className = 'hero-cap';
-  cap.innerHTML = '<button type="button" id="heroPause" aria-label="Pause the moving cover">❚❚</button><a href="gallery.html">From my gallery →</a>';
-  hero.appendChild(cap);
+  cap.innerHTML = '<button type="button" id="heroPause" aria-label="Pause the moving cover">❚❚</button><a href="gallery.html"><span class="wide-only">From my gallery →</span><span class="phone-only">My photos</span></a>';
+  (matchMedia('(max-width:760px)').matches ? document.querySelector('.map-stage') || hero : hero).appendChild(cap);
   const btn = cap.querySelector('button');
   const OUT = 3600, IN = 3400, ALL = 19000, HOLD = 7000;
   /* c = where the main photo lies [x, y, width]; p = the other prints [x, y, width, turn], in % of the cover;
@@ -1894,7 +1894,12 @@
     svg.querySelectorAll('path').forEach((p, i)=>anims.push(p.animate([{strokeDashoffset:1}, {strokeDashoffset:0}], {duration:650, delay:2300 + i*230, easing:'ease-in-out', fill:'both'})));
     svg.querySelectorAll('circle').forEach((c, i)=>anims.push(c.animate([{opacity:0}, {opacity:1}], {duration:200, delay:(i < pins.length ? 1500 + i*210 : 1200), fill:'both'})));
     anims.push(svg.animate([{opacity:1}, {opacity:0}], {duration:700, delay:ALL - IN + 700, fill:'forwards'}));
+    const board = el('hero-board');
     // zooming around this one point takes the camera exactly from the whole table to the main photo
+    // names of prints that lie behind the title and search would only clash with the words
+    const words = hero.querySelector('.hero-find'), low = words && W <= 760 ? words.getBoundingClientRect().bottom - hero.getBoundingClientRect().top : 0;
+    if(low) cam.querySelectorAll('.hb-print:not(.hb-main)').forEach(c=>{ if(c.offsetTop + c.offsetHeight < low + 26) c.lastChild.style.visibility = 'hidden'; });
+    if(low) board.style.setProperty('--words', px(low));
     cam.style.transformOrigin = px(k*cx/(k - 1)) + ' ' + px(k*cy/(k - 1));
     const lnK = Math.log(k), N = 110, frames = [];
     for(let i = 0; i <= N; i++){
@@ -1902,11 +1907,11 @@
       frames.push({transform:`scale(${Math.exp(Math.min(z, lnK)).toFixed(5)})`});
     }
     const move = cam.animate(frames, {duration:ALL, fill:'both'}); anims.push(move);
-    const board = el('hero-board'), light = el('hb-light');
+    const light = el('hb-light');
     board.append(cam, light);
     anims.push(light.animate([{opacity:0}, {opacity:0, offset:0.05}, {opacity:.75, offset:0.085}, {opacity:.45, offset:0.095}, {opacity:1, offset:0.13}, {opacity:1, offset:0.86}, {opacity:0, offset:0.985}, {opacity:0}], {duration:ALL, fill:'both'}));
     anims.push(board.animate([{opacity:0}, {opacity:1, offset:0.018}, {opacity:1, offset:0.982}, {opacity:0}], {duration:ALL, fill:'both'}));
-    anims.push(document.getElementById('heroOverlay').animate([{opacity:1}, {opacity:1, offset:.04}, {opacity:.45, offset:.17}, {opacity:.45, offset:.84}, {opacity:1, offset:.96}, {opacity:1}], {duration:ALL}));
+    anims.push(window.__heroShade = document.getElementById('heroOverlay').animate([{opacity:1}, {opacity:1, offset:.04}, {opacity:.45, offset:.17}, {opacity:.45, offset:.84}, {opacity:1, offset:.96}, {opacity:1}], {duration:ALL}));
     box.replaceChildren(board); on = true;
     setTimeout(()=>{ if(on) cap.classList.add('show'); }, 1500);
     move.onfinish = ()=>{ clear(); next(HOLD); };
@@ -2237,7 +2242,7 @@
   <div class="chat-sub">Tell me what you want to do and I'll add it to your trip.</div>
   <div class="chat-messages" id="chatMessages"></div>
   <form class="chat-input-row" id="chatForm">
-    <input type="text" id="chatInput" placeholder="Tell me what you want to do" autocomplete="off" enterkeyhint="send">
+    <input type="text" id="chatInput" placeholder="What sounds fun?" autocomplete="off" enterkeyhint="send">
     <button type="button" class="du-mic" id="chatMic"></button>
     <button type="submit" aria-label="Send">→</button>
   </form>
@@ -3183,8 +3188,10 @@ function closePanel(){
 document.getElementById('panelClose').addEventListener('click', closePanel);
 scrim.addEventListener('click', ()=>{ closePanel(); closeDrawer(); closeCompare(); closeBudget(); closeMatch(); if(typeof closeItinModal==='function') closeItinModal(); });
 
-function openDrawer(){ drawer.classList.add('show'); scrim.classList.add('show'); }
-function closeDrawer(){ drawer.classList.remove('show'); scrim.classList.remove('show'); }
+function tripView(on){ document.documentElement.classList.toggle('du-trip', on); document.dispatchEvent(new Event('du:view')); }
+function openDrawer(){ drawer.classList.add('show'); scrim.classList.add('show'); tripView(true); }
+function closeDrawer(){ drawer.classList.remove('show'); scrim.classList.remove('show'); tripView(false); }
+window.__closeTrip = closeDrawer;
 document.getElementById('itineraryBtn').addEventListener('click', openDrawer);
 document.getElementById('drawerClose').addEventListener('click', closeDrawer);
 
@@ -4466,6 +4473,7 @@ function renderItinerary(){
   saveItinerary();
   document.getElementById('itineraryCount').textContent = itinerary.length;
   const dlBtn=document.getElementById('drawerDl'); if(dlBtn) dlBtn.disabled = itinerary.length===0;
+  drawer.classList.toggle('is-empty', !itinerary.length);
   const body = document.getElementById('drawerBody');
   const totalDays = itinerary.length ? Math.max(...itinerary.map(it=>it.day||1)) : 0;
   document.getElementById('drawerSub').textContent = `${itinerary.length} stop${itinerary.length===1?'':'s'} · ${totalDays} day${totalDays===1?'':'s'}`;
@@ -5392,6 +5400,7 @@ function goHome(){
   if(mapState==='flat') foldToSphere();
   window.scrollTo({top:0, behavior:'smooth'});
 }
+window.__goHome = goHome;
 const homeLogo = document.getElementById('homeLogo');
 homeLogo.addEventListener('click', goHome);
 homeLogo.addEventListener('keydown', e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); goHome(); } });
@@ -5581,6 +5590,14 @@ function setChromeVisible(visible){
   document.getElementById('zoomControls').classList.toggle('hide', !visible);
 }
 
+/* On phones the cover and the open map have different layouts: glide the globe between the two spots */
+function coverMode(open){
+  const stage = document.querySelector('.map-stage'), a = stage.getBoundingClientRect().top;
+  document.getElementById('homeHero').classList.toggle('photo-gone', open);
+  if(open && window.__heroShade) window.__heroShade.cancel();   // or the cover's shade stays over the map
+  const d = a - stage.getBoundingClientRect().top;
+  if(Math.abs(d) > 1 && stage.animate && !matchMedia('(prefers-reduced-motion: reduce)').matches) stage.animate([{transform:`translateY(${d}px)`}, {transform:'none'}], {duration:1100, easing:'cubic-bezier(.4,0,.2,1)'});
+}
 function unfoldToFlat(){
   if(mapState !== 'sphere'){ return; }
   if(!countryFeatures.length){ pendingExplore = true; loadMap(); return; }
@@ -5590,7 +5607,7 @@ function unfoldToFlat(){
   document.getElementById('heroChrome').classList.remove('show');
   document.getElementById('heroBg').classList.add('faded');
   document.getElementById('heroOverlay').classList.add('faded');
-  document.getElementById('homeHero').classList.add('photo-gone');
+  coverMode(true);
   ensureMorphLayer();
   refreshMorphData();
   svg.node().classList.add('morphing');
@@ -5620,7 +5637,7 @@ function foldToSphere(){
   document.querySelector('.map-stage').classList.remove('flat-mode');
   document.getElementById('heroBg').classList.remove('faded');
   document.getElementById('heroOverlay').classList.remove('faded');
-  document.getElementById('homeHero').classList.remove('photo-gone');
+  coverMode(false);
   setTimeout(()=>{ try{ svg.node().classList.remove('morphing'); }catch(e){} }, 2300);
   ensureMorphLayer();
   refreshMorphData();
