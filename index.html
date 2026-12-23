@@ -25,7 +25,10 @@
 <link rel="preconnect" href="https://borderly.dev" crossorigin>
 <link href="assets/fonts.css" rel="stylesheet">
 <script src="assets/config.js"></script>
-<link rel="preload" as="image" href="assets/hero.jpg">
+<link rel="preload" as="image" href="assets/hero-phone.webp" media="(max-width:500px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/hero.webp" media="(min-width:500.1px)" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/fraunces-latin-opsz-italic.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter-latin-wght-normal.woff2" crossorigin>
 <script>(function(){try{var t=localStorage.getItem("du_theme");document.documentElement.setAttribute("data-theme",t==="light"?"light":"dark");}catch(e){}})();</script>
 <link rel="stylesheet" href="assets/theme.css">
 <style>
@@ -98,7 +101,7 @@
     mask-size:contain; mask-repeat:no-repeat; mask-position:center;
     mix-blend-mode:overlay;
     pointer-events:none;
-    animation:logoShine 5s ease-in-out infinite;
+    animation:logoShine 5s ease-in-out 3;
   }
   @keyframes logoShine{
     0%, 25%{background-position:-140% 0;}
@@ -597,11 +600,13 @@
     opacity:0; pointer-events:none;
     transition:opacity .5s ease, transform .2s ease;
   }
+  .mini-globe{position:absolute; top:50%; left:50%; width:136px; height:136px; transform:translate(-50%,-50%); pointer-events:none; z-index:5;}
+  .mini-globe.off{display:none;}
   .explore-btn::before{
     content:''; position:absolute; inset:-18px; border-radius:50%;
     border:1px solid rgba(201,168,118,0.28); pointer-events:none;
   }
-  .explore-btn.show{opacity:1; pointer-events:auto; animation:pulseRing 2.6s ease-out infinite, chatBorderSpin 5s linear infinite;}
+  .explore-btn.show{opacity:1; pointer-events:auto; animation:chatBorderSpin 5s linear 4;}
   .explore-btn:hover{
     transform:translate(-50%,-50%) scale(1.08);
     background:
@@ -866,7 +871,7 @@
     padding:13px 20px; font-family:'Inter',sans-serif; font-weight:600; font-size:13px;
     cursor:pointer; display:flex; align-items:center; gap:8px;
     box-shadow:0 10px 30px rgba(0,0,0,0.5);
-    animation:chatBorderSpin 4.5s linear infinite;
+    animation:chatBorderSpin 4.5s linear 4;
   }
   .chat-fab:hover{filter:brightness(1.08);}
   /* Same fix as the other floating buttons: this pill is intentionally
@@ -886,6 +891,7 @@
     animation:chatGlowPulse 2.8s ease-in-out infinite;
     pointer-events:none;
   }
+  /* a few slow turns, then it rests: a light that never stops keeps phones busy and warm */
   @keyframes chatBorderSpin{ to{ --angle:360deg; } }
   @keyframes chatGlowPulse{ 0%,100%{opacity:.5;} 50%{opacity:1;} }
   @media (max-width:520px){ .chat-fab{bottom:calc(70px + env(safe-area-inset-bottom, 0px)); right:16px; padding:11px 16px; font-size:12px;} }
@@ -1760,7 +1766,7 @@
 <div class="app">
 
   <div class="home-hero" id="homeHero">
-  <img class="home-hero-bg" id="heroBg" src="assets/hero.jpg" alt="">
+  <picture><source media="(max-width:500px)" srcset="assets/hero-phone.webp" type="image/webp"><source srcset="assets/hero.webp" type="image/webp"><img class="home-hero-bg" id="heroBg" src="assets/hero.jpg" alt="" fetchpriority="high"></picture>
   <div class="hero-slides" id="heroSlides" aria-hidden="true"></div>
   <div class="home-hero-overlay" id="heroOverlay"></div>
 
@@ -1799,6 +1805,7 @@
 
     <div class="map-stage">
       <svg id="worldmap" viewBox="0 0 960 500" xmlns="http://www.w3.org/2000/svg"></svg>
+      <canvas class="mini-globe" id="miniGlobe" aria-hidden="true"></canvas>
       <button class="explore-btn" id="exploreBtn"><span>Tap to<br>Diskover</span></button>
       <div class="hero-chrome" id="heroChrome">
         <span class="hero-dot"></span>
@@ -2528,9 +2535,10 @@ async function loadSheetContent(){
   }
 }
 /* Admin-managed destinations (content/places.json via /admin) — merged first */
-async function loadAdminPlaces(){
+async function loadAdminPlaces(file){
+  const full = file === 'places';
   try{
-    const r = await fetch('content/places.json',{cache:'no-cache'});
+    const r = await fetch('content/'+file+'.json',{cache:'no-cache'});
     if(!r.ok) return;
     const data = await r.json();
     (data.countries||[]).forEach(c=>{
@@ -2561,12 +2569,20 @@ async function loadAdminPlaces(){
       const cur=CURATED[norm(document.getElementById('panelName').textContent)];
       if(cur) renderCuratedPanel(cur);
     }
-    if(typeof renderHomeCuratedSections==='function') renderHomeCuratedSections();
-    if(typeof renderSampleItineraries==='function') renderSampleItineraries();
-    if(typeof paintTrending==='function' && trendCurrentNames.length) paintTrending(trendCurrentNames);
+    if(!window.__homeDrawn){
+      renderHomeCuratedSections();
+      if(trendCurrentNames.length) paintTrending(trendCurrentNames);
+      window.__homeDrawn = true;
+    }
+    if(full) renderSampleItineraries();
   }catch(e){}
 }
-loadAdminPlaces();
+/* The small file draws the homepage. The full one (every activity in 195 countries)
+   follows once the page is up, or as soon as someone touches anything. */
+const loadFullPlaces = (()=>{ let p; return ()=> p || (p = loadAdminPlaces('places')); })();
+loadAdminPlaces('home');
+['pointerdown','keydown'].forEach(ev=>window.addEventListener(ev, loadFullPlaces, {once:true, passive:true, capture:true}));
+window.addEventListener('load', ()=>setTimeout(loadFullPlaces, 2500));
 loadSheetContent();
 
 /* ---- Full country coverage list: lon, lat, continent, plus aliases for
@@ -5056,6 +5072,9 @@ function recomputeSmallScale(){
 const graticuleObj = d3.geoGraticule()();
 const sphereObj = {type:'Sphere'};
 
+/* A simpler outline of the world, drawn as one shape. The detailed one takes over when the map is flat. */
+let globeShapes = null;
+fetch('assets/vendor/countries-110m-2.0.2.json').then(r=>r.json()).then(t=>{ globeShapes = topojson.feature(t, t.objects.countries); ensureMorphLayer(); refreshMorphData(); drawMiniGlobe(); }).catch(()=>{});
 let introG, sphereSel, gratSel, introCountrySel, introMarkerSel;
 function ensureMorphLayer(){
   if(introG) return;
@@ -5067,7 +5086,7 @@ function ensureMorphLayer(){
 }
 function refreshMorphData(){
   introCountrySel.selectAll('path.intro-country')
-    .data(countryFeatures).join('path').attr('class','intro-country');
+    .data(globeShapes ? [globeShapes] : []).join('path').attr('class','intro-country');
   introMarkerSel.selectAll('circle.intro-marker')
     .data(fallbackMarkers).join('circle').attr('class','intro-marker').attr('r', 2.2);
 }
@@ -5094,7 +5113,7 @@ function morphFrame(t, rotate){
   const countryOpacity = 0.4 + 0.6*t;
   sphereSel.attr('d', p(sphereObj)).style('opacity', 0.22*(1-t));
   gratSel.attr('d', p(graticuleObj)).style('opacity', 0.28*(1-t));
-  introCountrySel.selectAll('path.intro-country').attr('d', p).style('opacity', countryOpacity);
+  introCountrySel.selectAll('path.intro-country').attr('d', p.digits ? p.digits(1) : p).style('opacity', countryOpacity);
   introMarkerSel.selectAll('circle.intro-marker')
     .attr('cx', d=>{ const c = proj([d.lon,d.lat]); return c ? c[0] : -9999; })
     .attr('cy', d=>{ const c = proj([d.lon,d.lat]); return c ? c[1] : -9999; })
@@ -5104,7 +5123,6 @@ function morphFrame(t, rotate){
 
 window.addEventListener('resize', ()=>{
   recomputeSmallScale();
-  if(mapState === 'sphere') morphFrame(0, [idleLambda, IDLE_PHI, 0]);
 });
 
 let idleTimer = null;
@@ -5121,13 +5139,52 @@ function updateHeroCoords(){
   const lonDir = lon >= 0 ? 'E' : 'W';
   el.textContent = `${Math.abs(lat).toFixed(2)}° ${latDir}, ${Math.abs(lon).toFixed(2)}° ${lonDir}`;
 }
+/* The small resting globe is drawn on a canvas: far less work for a phone than
+   redrawing 177 map shapes many times a second. Points behind the horizon slide to
+   its edge. The map shapes only take over when the globe opens into the flat map. */
+let globePts = null;
+function drawMiniGlobe(){
+  const cv = document.getElementById('miniGlobe'); if(!cv || !globeShapes) return;
+  if(!globePts){
+    const rad = Math.PI/180;
+    globePts = [];
+    globeShapes.features.forEach(f=>(f.geometry.type==='Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates).forEach(poly=>{
+      const ring = poly[0], a = new Float32Array(ring.length*3);
+      ring.forEach(([lo,la],i)=>{ const c = Math.cos(la*rad); a[i*3] = c*Math.sin(lo*rad); a[i*3+1] = Math.sin(la*rad); a[i*3+2] = c*Math.cos(lo*rad); });
+      globePts.push(a);
+    }));
+    const d = Math.min(2, window.devicePixelRatio||1); cv.width = cv.height = 136*d;
+  }
+  const x = cv.getContext('2d'), k = cv.width/136, R = 66, rad = Math.PI/180;
+  const sl = Math.sin(idleLambda*rad), cl = Math.cos(idleLambda*rad), sp = Math.sin(IDLE_PHI*rad), cp = Math.cos(IDLE_PHI*rad);
+  x.setTransform(k,0,0,k,cv.width/2,cv.height/2); x.clearRect(-68,-68,136,136);
+  x.beginPath(); x.arc(0,0,R,0,7); x.fillStyle = 'rgba(10,10,10,.22)'; x.fill(); x.strokeStyle = 'rgba(201,168,118,.14)'; x.lineWidth = 1; x.stroke();
+  x.beginPath();
+  for(const a of globePts){
+    let seen = false; const n = a.length/3, q = [];
+    for(let i=0;i<n;i++){
+      const X = a[i*3]*cl + a[i*3+2]*sl, Z0 = a[i*3+2]*cl - a[i*3]*sl, Y = a[i*3+1]*cp + Z0*sp, Z = Z0*cp - a[i*3+1]*sp;
+      let m = R; if(Z < 0) m = R/(Math.hypot(X,Y)||1); else seen = true;
+      q.push(X*m, -Y*m);
+    }
+    if(!seen) continue;
+    x.moveTo(q[0],q[1]); for(let i=2;i<q.length;i+=2) x.lineTo(q[i],q[i+1]);
+  }
+  x.fillStyle = 'rgba(20,20,20,.4)'; x.fill(); x.strokeStyle = 'rgba(237,225,204,.16)'; x.lineWidth = .6; x.stroke();
+}
+function miniGlobe(on){
+  document.getElementById('miniGlobe').classList.toggle('off', !on);
+  if(introG) introG.style('visibility', on ? 'hidden' : 'visible');
+}
 function startIdle(){
-  ensureMorphLayer();
+  ensureMorphLayer(); miniGlobe(true);
   stopIdle();
   recomputeSmallScale();
-  idleTimer = d3.timer(()=>{
-    idleLambda += 0.09;
-    morphFrame(0, [idleLambda, IDLE_PHI, 0]);
+  let last = 0;
+  idleTimer = d3.timer(now=>{
+    if(now - last < 66) return;          // it turns less than half a pixel per drawing, so 15 a second looks smooth
+    idleLambda += 0.0054 * Math.min(now - last, 100); last = now;
+    drawMiniGlobe();
     updateHeroCoords();
   });
 }
@@ -5140,9 +5197,9 @@ function setChromeVisible(visible){
 
 function unfoldToFlat(){
   if(mapState !== 'sphere'){ return; }
-  if(!countryFeatures.length){ pendingExplore = true; return; }
+  if(!countryFeatures.length){ pendingExplore = true; loadMap(); return; }
   mapState = 'morphing';
-  stopIdle();
+  stopIdle(); miniGlobe(false);
   document.getElementById('exploreBtn').classList.remove('show');
   document.getElementById('heroChrome').classList.remove('show');
   document.getElementById('heroBg').classList.add('faded');
@@ -5202,9 +5259,10 @@ function foldToSphere(){
     });
 }
 
-fetch('assets/vendor/countries-50m-2.0.2.json')
-  .then(r=>r.json())
-  .then(topology=>{
+const loadMap = (()=>{ let p; return ()=> p || (p = fetch('assets/vendor/countries-50m-2.0.2.json').then(r=>r.json()).then(drawMap).catch(mapFailed)); })();
+window.addEventListener('load', ()=>setTimeout(loadMap, 800));
+window.addEventListener('pointerdown', loadMap, {once:true, passive:true, capture:true});
+function drawMap(topology){
     const geo = topojson.feature(topology, topology.objects.countries);
     countryFeatures = geo.features.filter(f=>f.properties && f.properties.name);
     projection.fitExtent([[12,12],[width-12,height-12]], geo);
@@ -5282,11 +5340,11 @@ fetch('assets/vendor/countries-50m-2.0.2.json')
     setupSearch();
     refreshMorphData();
     if(pendingExplore){ pendingExplore = false; unfoldToFlat(); }
-  })
-  .catch(()=>{
+}
+function mapFailed(){
     document.getElementById('mapLoading').textContent = "The map couldn't load. Check your connection and refresh.";
     document.getElementById('mapLoading').style.display = 'flex';
-  });
+}
 
 /* ---- Admin-managed hero background (image or video) ---- */
 fetch('content/settings.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(s=>{
@@ -5298,7 +5356,7 @@ fetch('content/settings.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then
     vid.autoplay=true; vid.muted=true; vid.loop=true; vid.playsInline=true; vid.setAttribute('playsinline','');
     vid.src=v; if(im) vid.poster=im;
     hb.replaceWith(vid);
-  } else if(im){ hb.src=im; }
+  } else if(im){ hb.parentNode.querySelectorAll('source').forEach(x=>x.remove()); hb.src=im; }
 }).catch(()=>{});
 
 window.__newsP.then(items=>{
@@ -5308,41 +5366,55 @@ window.__newsP.then(items=>{
   document.getElementById('newsSec').style.display = '';
 });
 
-/* ---- Moving cover: the main photo, then a few gallery highlights, then back.
-   The photos come from content/settings.json (heroSlides). It waits until the
-   page has loaded, and stays still for people who ask for less motion or are
-   saving data. ---- */
-Promise.all([window.__setgP, new Promise(r=>document.readyState==='complete'?r():window.addEventListener('load',r))]).then(([s])=>{
-  const slides = (s.heroSlides||[]).filter(x=>x && x.image), box = document.getElementById('heroSlides'), hero = document.getElementById('homeHero');
+/* ---- Moving cover: the main photo, then a wall of my gallery photos that slowly
+   zooms, then back. It waits until the page has loaded, and stays still for
+   people who ask for less motion or are saving data. ---- */
+Promise.all([window.__setgP, window.__galleryItemsP, new Promise(r=>document.readyState==='complete'?r():window.addEventListener('load',r))]).then(([s, gal])=>{
+  const box = document.getElementById('heroSlides'), hero = document.getElementById('homeHero');
   const saver = navigator.connection && navigator.connection.saveData;
-  if(!slides.length || !box || (s.heroVideo||'').trim() || saver || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const photos = [...new Set(gal.items.map(g=>g.image))].filter(x=>x.startsWith('/assets/uploads/'));
+  const last = gal.items.map(g=>g.added||'').sort().pop(), newest = gal.items.filter(g=>(g.added||'')===last).map(g=>g.image);
+  if(!box || photos.length < 12 || (s.heroVideo||'').trim() || saver || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const cap = document.createElement('div'); cap.className = 'hero-cap';
-  cap.innerHTML = '<button type="button" id="heroPause" aria-label="Pause the moving cover">❚❚</button><a href="gallery.html"></a>';
+  cap.innerHTML = '<button type="button" id="heroPause" aria-label="Pause the moving cover">❚❚</button><a href="gallery.html">From my gallery →</a>';
   hero.appendChild(cap);
-  const link = cap.querySelector('a'), btn = cap.querySelector('button');
-  let i = -1, paused = false, timer = null;
-  const imgs = slides.map(()=>null);
-  const load = k => imgs[k] || (imgs[k] = new Promise((ok,no)=>{ const im = new Image(); im.alt=''; im.onload=()=>{ box.appendChild(im); ok(im); }; im.onerror=no; im.src = slides[k].image; }));
+  const btn = cap.querySelector('button');
+  // tiles per screen shape: columns, rows, and which tiles are big (left, top)
+  const shape = () => { const w = hero.clientWidth, r = w/hero.clientHeight;
+    return w < 600 ? {c:3, r:5, big:[[2,2]]} : r < 1.25 ? {c:4, r:4, big:[[1,1],[3,3]]} : {c:6, r:4, big:[[1,1],[5,3]]}; };
+  let on = false, paused = false, timer = null, first = 0;
   const next = ms => { clearTimeout(timer); if(!paused) timer = setTimeout(step, ms); };
+  const tile = src => new Promise(ok=>{ const im = new Image(); im.alt = ''; im.onload = ()=>ok(im); im.onerror = ()=>ok(null); im.src = src; });
+  async function build(){
+    const g = shape(), n = g.c*g.r - g.big.length*3, wall = document.createElement('div');
+    wall.className = 'hero-wall'; wall.style.setProperty('--c', g.c); wall.style.setProperty('--r', g.r);
+    // the big tiles come from the newest gallery set; the rest are 5 apart, so similar photos aren't neighbours
+    const bigs = g.big.map((_,k)=>newest[(first + k*3) % newest.length]), rest = photos.filter(p=>!bigs.includes(p));
+    const step5 = rest.length % 5 ? 5 : 7;
+    const pick = bigs.concat(Array.from({length:n - bigs.length}, (_,k)=>rest[(first + k*step5) % rest.length]));
+    first += 1;
+    const ims = await Promise.all(pick.map((p,k)=>tile(duThumb(p, k < g.big.length ? 960 : 400))));
+    if(ims.some(x=>!x)) return null;
+    ims.forEach((im,k)=>{ if(g.big[k]) im.style.gridArea = g.big[k][1]+' / '+g.big[k][0]+' / span 2 / span 2'; im.style.transitionDelay = (k*7 % n)*70+'ms'; wall.appendChild(im); });
+    box.replaceChildren(wall);
+    await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+    return wall;
+  }
   async function step(){
-    if(document.hidden || hero.classList.contains('photo-gone') || window.scrollY > innerHeight){ next(2000); return; }
-    const to = i+1 < slides.length ? i+1 : -1;
-    let im = null;
-    if(to >= 0){ try{ im = await load(to); await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))); }catch(e){ i = to; next(200); return; } }
-    box.querySelectorAll('.on').forEach(x=>x.classList.remove('on'));
-    if(im) im.classList.add('on');
-    i = to;
-    cap.classList.toggle('show', to>=0);
-    if(to>=0) link.textContent = slides[to].place+' · my gallery →';
-    if(to+1 < slides.length) load(to+1).catch(()=>{});
-    next(to>=0 ? 6000 : 9000);
+    if(document.hidden || hero.classList.contains('photo-gone') || window.scrollY > innerHeight){ if(!on){ next(2000); return; } }
+    if(on){ box.firstChild.classList.remove('on'); cap.classList.remove('show'); on = false; next(10000); return; }
+    const wall = await build();
+    if(!wall || paused) return;
+    wall.classList.add('on'); cap.classList.add('show'); on = true;
+    next(13000);
   }
   btn.addEventListener('click', ()=>{
     paused = !paused; btn.textContent = paused ? '►' : '❚❚';
     btn.setAttribute('aria-label', paused ? 'Play the moving cover' : 'Pause the moving cover');
-    if(paused) clearTimeout(timer); else next(1200);
+    box.classList.toggle('paused', paused);
+    if(paused) clearTimeout(timer); else next(3000);
   });
-  next(7000);
+  next(6000);
 });
 
 /* The floating buttons step aside while the footer is on screen */
@@ -5981,7 +6053,7 @@ if(window.__blogP) window.__blogP.then(data=>{
   grid.innerHTML = posts.slice(0,3).map(p=>{
     const sn=(p.excerpt||(p.body||'').replace(/[#>*_`\[\]!()]/g,'').slice(0,150)+'…');
     const imgUrl=(p.image||'').trim();
-    const thumb=imgUrl?`<div class="trend-thumb"><img src="${imgUrl}" alt="" loading="lazy"></div>`:'';
+    const thumb=imgUrl?`<div class="trend-thumb"><img src="${duThumb(imgUrl,960)}" alt="" loading="lazy"></div>`:'';
     const badge=(p.countries&&p.countries[0])||'Journal';
     return `<a class="trend-card glass reveal in" href="journal/${p.slug}.html">${thumb}
       <div class="trend-body">
@@ -6043,7 +6115,7 @@ if(window.__galleryItemsP) window.__galleryItemsP.then(data=>{
   if(!items.length) return;
   document.getElementById('homeGallerySec').style.display='';
   document.getElementById('homeGalRow').innerHTML = items.map(g=>
-    `<a class="home-gal-card" href="gallery.html"><img src="${g.image}" alt="${(g.caption||g.country||'').replace(/"/g,'&quot;')}" loading="lazy"><span class="home-gal-cap">${g.country||''}</span></a>`).join('');
+    `<a class="home-gal-card" href="gallery.html"><img src="${duThumb(g.image,400)}" alt="${(g.caption||g.country||'').replace(/"/g,'&quot;')}" loading="lazy"><span class="home-gal-cap">${g.country||''}</span></a>`).join('');
 });
 
 /* ---- UX polish: sign-up scroll, scroll-reveal, back to top ---- */

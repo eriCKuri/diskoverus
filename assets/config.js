@@ -23,3 +23,17 @@ window.SITE_CONFIG = {
   sheetUrl: "",           // e.g. "https://opensheet.elk.sh/1AbC.../Content"
   blogUrl:  ""            // e.g. "https://opensheet.elk.sh/1AbC.../Blog"
 };
+
+/* Small copies of the gallery photos, made by build_light.py. A brand-new photo that
+   has no small copy yet falls back to the original. */
+window.duThumb = function(src, size){
+  var m = /^\/assets\/uploads\/(.+)\.[a-z]+$/i.exec(src || '');
+  return m ? 'assets/thumbs/' + m[1] + '-' + size + '.webp' : src;
+};
+window.addEventListener('error', function(e){
+  var t = e.target, m = t && t.tagName === 'IMG' && !t.dataset.big && /\/assets\/thumbs\/(.+)-\d+\.webp$/.exec(t.src);
+  if(m && window.__galleryItemsP) window.__galleryItemsP.then(function(d){
+    var o = (d.items || []).find(function(g){ return g.image.indexOf('/' + m[1] + '.') > -1; });
+    if(o){ t.dataset.big = 1; t.src = o.image; }
+  });
+}, true);

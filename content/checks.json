@@ -114,6 +114,36 @@
       "checked": "2026-12-23",
       "what": "visa rules",
       "links": []
+    },
+    "Malawi": {
+      "checked": "2026-12-23",
+      "what": "visa rules",
+      "links": [
+        {
+          "name": "UK government: Malawi entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/malawi/entry-requirements"
+        }
+      ]
+    },
+    "Sao Tome and Principe": {
+      "checked": "2026-12-23",
+      "what": "entry rules",
+      "links": [
+        {
+          "name": "UK government: São Tomé entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/sao-tome-and-principe/entry-requirements"
+        }
+      ]
+    },
+    "Egypt": {
+      "checked": "2026-12-23",
+      "what": "visa rules",
+      "links": [
+        {
+          "name": "UK government: Egypt entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/egypt/entry-requirements"
+        }
+      ]
     }
   }
 }

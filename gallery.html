@@ -417,7 +417,7 @@ function render(){
     const subline=i.place?(i.country+(i.location?' · '+i.location:'')):(i.location||'');
     const desc=(i.caption||subline||'').trim();
     return `<div class="gal-panel" data-i="${idx}" tabindex="0" role="button" aria-label="Open ${esc(i.place||i.country||'photo')}">
-    <img class="gal-panel-bg" src="${esc(i.img)}" alt="${esc(i.place||i.caption||i.country)}" decoding="async" fetchpriority="${idx<6?'high':'auto'}">
+    <img class="gal-panel-bg" src="${esc(duThumb(i.img,960))}" onerror="this.onerror=null;this.src=this.dataset.full" data-full="${esc(i.img)}" loading="${idx<8?'eager':'lazy'}" alt="${esc(i.place||i.caption||i.country)}" decoding="async" fetchpriority="${idx<6?'high':'auto'}">
     <span class="gal-panel-shade"></span>
     <span class="gal-panel-num">${String(idx+1).padStart(2,'0')}</span>
     <span class="gal-panel-expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></span>

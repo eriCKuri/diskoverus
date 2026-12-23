@@ -2,7 +2,8 @@
 journal list (blog.html), the "From the journal" links on country pages, and the sitemap.
 Run from the repo root after every change to content/blog.json:  python3 build_posts.py
 Post fields: title, date (label), postDate, image, excerpt, countries, body (markdown), and optional
-youtube (video id) and sources [{name, url}]. 'slug' is written here once and never changes,
+youtube (video id), sources [{name, url}], and imageCaption, imageCredit, imageLicence, imageSource
+(always fill these for a photo that isn't Kuri's own). 'slug' is written here once and never changes,
 so links to a post keep working even if its title changes."""
 import datetime, glob, html, json, os, re
 
@@ -36,7 +37,7 @@ def md(src):
         if not l: flush()
         elif re.fullmatch(r'-{3,}|_{3,}|\*{3,}', l): flush(); out.append('<hr>')
         elif h: flush(); n = max(2, len(h[1])); out.append('<h%d>%s</h%d>' % (n, inline(h[2]), n))
-        elif im: flush(); out.append('<figure><img src="%s" alt="%s" loading="lazy"><figcaption>%s</figcaption></figure>' % (e(im[2]), e(im[1]), e(im[1])))
+        elif im: flush(); out.append('<figure><img src="%s" alt="%s" loading="lazy"><figcaption>%s</figcaption></figure>' % (e(small(im[2], 960, '../')), e(im[1]), e(im[1])))
         elif q: flush(); out.append('<blockquote>%s</blockquote>' % inline(q[1]))
         elif ul or ol:
             kind = 'ul' if ul else 'ol'
@@ -49,8 +50,15 @@ def md(src):
     return '\n'.join(out)
 
 
+def small(src, size, root):
+    """The light copy of one of Kuri's photos, when build_light.py has made one."""
+    m = re.fullmatch(r'/assets/uploads/(.+)\.\w+', src)
+    f = m and 'assets/thumbs/%s-%d.webp' % (m[1], size)
+    return root + f if f and os.path.exists(f) else src
+
+
 def card(p, root):
-    img = '<img src="%s" alt="" loading="lazy">' % e(p['image']) if p.get('image') else ''
+    img = '<img src="%s" alt="" loading="lazy">' % e(small(p['image'], 960, root)) if p.get('image') else ''
     c = [x for x in p.get('countries') or [] if x]
     return ('<a class="jr-card" href="%sjournal/%s.html" data-countries="%s">%s<div><span>%s</span><h3>%s</h3><p>%s</p></div></a>'
             % (root, p['slug'], e('|'.join(c)), img, e(p.get('date')), e(p['title']), e(p.get('excerpt'))))
@@ -110,7 +118,8 @@ window.addEventListener('load',function(){ document.dispatchEvent(new CustomEven
 </body>
 </html>
 ''' % (head, meta, header, p['slug'], e(p['title']), e(p.get('date')), mins,
-       '<img class="post-img" src="%s" alt="%s">' % (e(p['image']), e(p['title'])) if p.get('image') else '',
+       ('<img class="post-img" src="%s" alt="%s" fetchpriority="high">' % (e(small(p['image'], 960, '../')), e(p.get('imageCaption') or p['title'])) + (
+           '<p class="jr-credit">%s. Photo: <a href="%s" target="_blank" rel="noopener">%s</a>, %s</p>' % (e(p.get('imageCaption')), e(p['imageSource']), e(p['imageCredit']), e(p['imageLicence'])) if p.get('imageCredit') else '')) if p.get('image') else '',
        body, video, cta, src, tags, ''.join(card(o, '../') for o in rest), foot,
        json.dumps({'id': 'post-' + p['slug'], 'title': p['title']}, ensure_ascii=False).replace('</', '<\\/'))
 

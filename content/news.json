@@ -258,6 +258,62 @@
       "added": "2026-12-23",
       "checked": "2026-12-23",
       "history": []
+    },
+    {
+      "id": "congo-visa-free-africans-2027",
+      "title": "Congo-Brazzaville plans to drop visas for all Africans on 1 January 2027",
+      "topic": "Visas",
+      "area": "Congo",
+      "countries": [
+        "Congo"
+      ],
+      "body": [
+        "The Republic of the Congo says citizens of every African country will be able to enter without a visa from 1 January 2027. The president repeated the date on 28 November 2026. This is Congo-Brazzaville, not the Democratic Republic of the Congo.",
+        "It isn't fully free of paperwork. The draft law approved in October still asks for an online travel authorization (ETA) before you travel. I couldn't confirm that the law has passed, what the ETA costs, or when it opens."
+      ],
+      "tip": "Don't book for early January on this news alone. Ask a Congolese embassy what they accept that week.",
+      "sources": [
+        {
+          "name": "African Travel and Tourism Association (ATTA)",
+          "author": "",
+          "published": "2026-12-10",
+          "url": "https://atta.travel/resource/congo-speeds-up-e-visa-and-eta-rollout-ahead-of-visa-free-travel-for-africans.html"
+        },
+        {
+          "name": "Africanews",
+          "author": "",
+          "published": "2026-05-26",
+          "url": "https://www.africanews.com/2026/05/26/congo-throws-open-its-borders-to-africa/"
+        }
+      ],
+      "added": "2026-12-23",
+      "checked": "2026-12-23",
+      "history": []
+    },
+    {
+      "id": "egypt-total-eclipse-august-2027",
+      "title": "A total solar eclipse crosses Luxor on 2 August 2027",
+      "topic": "Events",
+      "area": "Egypt",
+      "countries": [
+        "Egypt"
+      ],
+      "body": [
+        "On 2 August 2027 the sun will be fully covered over Luxor for about 6 minutes and 20 seconds. No total eclipse seen from land will last longer until 2114.",
+        "The path also crosses southern Spain and North Africa, so Egypt isn't the only choice. It has the longest darkness, but also August heat that can pass 40°C."
+      ],
+      "tip": "Book your room early and buy proper eclipse glasses. Bringing a telescope? Customs in Egypt may inspect or hold it, so ask about permits first.",
+      "sources": [
+        {
+          "name": "Sky & Telescope",
+          "author": "Jamie Carter",
+          "published": "2026-08-02",
+          "url": "https://skyandtelescope.org/astronomy-news/plan-for-the-2027-eclipse-of-the-century-one-year-from-now/"
+        }
+      ],
+      "added": "2026-12-23",
+      "checked": "2026-12-23",
+      "history": []
     }
   ]
 }
