@@ -193,6 +193,12 @@
      and adds a "Show all" toggle — pure display, the links themselves and
      their SEO value are unchanged, still all in the page's HTML. */
   function collapseFooterDests(){
+    document.querySelectorAll('[data-to-top]').forEach(function(a){
+      a.addEventListener('click', function(e){
+        e.preventDefault();
+        window.scrollTo({top:0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+      });
+    });
     document.querySelectorAll('.foot-dests .cols').forEach(function(cols){
       if(cols.dataset.collapseWired) return;
       cols.dataset.collapseWired = '1';
