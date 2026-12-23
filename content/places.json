@@ -1788,7 +1788,7 @@
       ],
       "snapshot": {
         "budget": "$",
-        "visa": "Visa exemption ~30 days for most nationalities, policy has changed recently, check before booking",
+        "visa": "Visa-free for up to 30 days for tourism for 60 countries and territories, since 15 September 2026. Check your passport",
         "currency": "Thai baht (฿)",
         "languages": "Thai",
         "tripLength": "10-14 days",
@@ -1841,7 +1841,7 @@
         },
         {
           "q": "Do I need a visa for Thailand?",
-          "a": "Most nationalities, including the US, UK, EU and Australia, can enter visa-free for tourism, typically for 30 to 60 days depending on current policy. Confirm the exact allowance for your passport before booking, since Thailand has adjusted visa-exemption periods more than once in recent years."
+          "a": "Visitors from 60 countries and territories, including the US, can enter visa-free for tourism for up to 30 days. The earlier 60-day stay ended on 15 September 2026, and the country list changed too, so check your passport with a Thai embassy before booking."
         },
         {
           "q": "What's the best time to visit Thailand?",
@@ -5296,7 +5296,7 @@
       "uniqueness": "Tanzania holds the largest share of the Serengeti-Mara ecosystem, so the Great Migration spends most of the year on its side of the border, not Kenya's. It's also one of the few countries where you can plausibly combine a snow-capped mountain summit, a Big Five safari, and a tropical island in a single two-week trip.",
       "snapshot": {
         "budget": "$$",
-        "visa": "e-Visa or visa on arrival, roughly $50-100 depending on nationality",
+        "visa": "e-Visa or visa on arrival, roughly $50-100 depending on nationality. Most visitors to the mainland also need the $44 government travel insurance",
         "currency": "Tanzanian shilling (TZS)",
         "languages": "Swahili, English",
         "tripLength": "10-14 days",

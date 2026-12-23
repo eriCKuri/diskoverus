@@ -375,3 +375,10 @@ html[data-theme="light"] .nav-avatar:hover{background:rgba(138,101,41,0.16);}
 /* Long unbroken visa/plug text must wrap inside its cell */
 .pc-snap-item{min-width:0;}
 .pc-snap-item b{overflow-wrap:anywhere;}
+
+/* Travel update box on country pages (built by build_news.py) */
+.pc-news{border:1px solid var(--brass);border-radius:16px;padding:16px 20px;margin:26px auto 0;width:calc(100% - 2*clamp(20px,4vw,48px));max-width:calc(1100px - 2*clamp(20px,4vw,48px));box-sizing:border-box;display:flex;flex-direction:column;gap:8px;}
+.pc-news b{font:500 12px 'IBM Plex Mono',monospace;letter-spacing:.05em;color:var(--brass);}
+.pc-news a{color:var(--paper);text-decoration:none;line-height:1.5;}
+.pc-news a:hover{text-decoration:underline;}
+.pc-news span{color:var(--text-dim);font-size:13px;white-space:nowrap;}
