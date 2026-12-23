@@ -515,3 +515,39 @@ body.at-footer #toolsFab, body.at-footer #itineraryBtn, body.at-footer #chatFab,
 .newsletter-inner .subscribe-note{margin:16px auto 0; max-width:400px; font:400 12.5px/1.6 Inter,sans-serif; letter-spacing:0; color:var(--text-dim);}
 .site-foot .foot-dests .cols{display:flex; flex-wrap:wrap; gap:8px;}
 .site-foot .foot-dests .cols a{margin:0; padding:8px 14px; font-size:13px;}
+
+/* ── Journal: cards and post pages (built by build_posts.py) ── */
+.jr{max-width:860px; margin:0 auto; padding:34px clamp(20px,4vw,40px) 0;}
+.jr h1{font:500 clamp(30px,5.4vw,50px)/1.12 Fraunces,serif; margin:14px 0 14px; color:var(--paper); text-wrap:balance;}
+.jr-by{margin:0 0 26px; font-size:14px; color:var(--text-dim);}
+.jr .post-img{display:block; width:100%; height:auto; max-height:520px; object-fit:cover; border-radius:18px; margin:0 0 34px;}
+.jr .post-body{padding:0; max-width:680px;}
+.jr .post-body p, .jr .post-body li{font-size:17px; line-height:1.75; color:var(--paper);}
+.jr .post-body p{margin:0 0 20px;}
+.jr .post-body h2{font:500 clamp(22px,3vw,28px)/1.25 Fraunces,serif; margin:42px 0 12px; color:var(--paper);}
+.jr .post-body h3{font:500 20px/1.3 Fraunces,serif; margin:30px 0 10px; color:var(--paper);}
+.jr .post-body ul, .jr .post-body ol{margin:0 0 22px; padding-left:22px;}
+.jr .post-body li{margin-bottom:8px;} .jr .post-body li::marker{color:var(--brass);}
+.jr .post-body a{color:var(--brass);}
+.jr figure{margin:28px 0;} .jr figure img{display:block; width:100%; border-radius:16px;}
+.jr figcaption{margin-top:9px; font-size:13px; color:var(--text-dim);}
+.jr blockquote{margin:26px 0; padding-left:20px; border-left:2px solid var(--brass); font:italic 400 19px/1.6 Fraunces,serif;}
+.jr-video{position:relative; aspect-ratio:16/9; border-radius:16px; overflow:hidden; background:#000;} .jr-video iframe{position:absolute; inset:0; width:100%; height:100%; border:0;}
+.jr .post-body .jr-cta{margin:34px 0;} .jr-cta a{display:inline-block; padding:12px 20px; border:1px solid var(--brass); border-radius:999px; font-size:15px; text-decoration:none;}
+.jr .jr-src h2{font-size:18px; margin-top:34px;} .jr .jr-src li{font-size:14px; line-height:1.6;}
+.jr .post-tags{display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:30px;}
+.jr .post-tag, .jr .post-share{font:400 13.5px Inter,sans-serif; padding:9px 16px; border:1px solid var(--line); border-radius:999px; background:none; color:var(--paper); text-decoration:none; cursor:pointer; min-height:40px; box-sizing:border-box; display:inline-flex; align-items:center;}
+.jr .post-share{margin-left:auto;} .jr .post-tag:hover, .jr .post-share:hover{border-color:var(--brass); color:var(--brass);}
+.jr-more{margin-top:60px; padding-top:34px; border-top:1px solid var(--line);} .jr-more h2, .jr-place h2{font:500 24px/1.25 Fraunces,serif; margin:0 0 18px; color:var(--paper);}
+.jr-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr)); gap:18px;}
+.jr-list{max-width:1200px; margin:40px auto 0; padding:0 clamp(20px,4vw,40px); grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr)); gap:24px;}
+.jr-card{display:flex; flex-direction:column; border:1px solid var(--line); border-radius:18px; overflow:hidden; color:var(--paper); text-decoration:none; transition:border-color .2s;} .jr-card[hidden]{display:none;}
+.jr-card:hover{border-color:var(--brass);}
+.jr-card img{width:100%; aspect-ratio:16/10; object-fit:cover; display:block; background:rgba(128,128,128,.12);}
+.jr-card div{padding:17px 18px 20px;} .jr-card span{font-size:12.5px; color:var(--brass);}
+.jr-card h3{font:500 18.5px/1.32 Fraunces,serif; margin:7px 0 8px; color:var(--paper);} .jr-card p{margin:0; font-size:14px; line-height:1.6; color:var(--text-dim);}
+.jr-place{max-width:1100px; margin:56px auto 0; padding:0 clamp(20px,4vw,48px); box-sizing:border-box;}
+@media (max-width:640px){
+  .blog-filter{flex-wrap:nowrap !important; justify-content:flex-start !important; overflow-x:auto; scrollbar-width:none; -webkit-overflow-scrolling:touch;}
+  .blog-filter::-webkit-scrollbar{display:none;} .blog-filter .bf-chip{flex:0 0 auto;}
+}

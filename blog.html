@@ -270,133 +270,29 @@ document.addEventListener('DOMContentLoaded', function(){
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg>
       <input type="search" class="blog-search" id="blogSearch" placeholder="Search the journal…">
     </div>
-    <select class="blog-jump" id="blogJump"><option value="">Jump to a post…</option></select>
   </div>
   <div class="blog-filter" id="blogFilter"></div>
   <p class="blog-empty" id="blogEmpty">Nothing matches that search: try a different word, or clear the filter above.</p>
-  <section class="posts" id="postsWrap">
-
-    <!-- ══════════════════════════════════════════════════════════
-         HOW TO ADD A NEW POST:
-         Posts here are shown ONLY as a fallback, in case the live
-         fetch of content/blog.json fails. The real, live posts are
-         written and managed at /admin (Journal → Blog posts), and that
-         is the only place you should add or edit posts day to day.
-         If you do add one here manually, copy an <article> block,
-         paste it above this comment (newest on top), and update the
-         image, date, title, and paragraphs.
-    ══════════════════════════════════════════════════════════ -->
-
-    <article class="post glass">
-      <img class="post-img" src="https://images.unsplash.com/photo-1713201746661-7176fc733a14?auto=format&fit=crop&w=1200&q=60" alt="Sunrise seen through an airplane window" loading="lazy">
-      <div class="post-body">
-        <p class="post-date">July 2026 · Travel science</p>
-        <h2>Jet Lag Is a Light Problem, Not a Sleep Problem</h2>
-        <p>Most jet lag advice focuses on sleep: nap or don't nap, take melatonin, power through. But the thing that actually resets your circadian rhythm is light, specifically when your eyes see it relative to your body's internal clock.</p>
-        <p>Traveling east means your body needs to catch up to a later time. Get outside in the morning at your destination and avoid bright light in the evening for the first two or three days. Traveling west works the opposite way: seek out afternoon and evening light, and don't fight the urge to stay up a little later than usual.</p>
-        <p>If the time difference is more than five or six hours, start shifting a day or two before you fly, moving your bedtime by 30 to 60 minutes in the direction you'll need once you land. It's a small adjustment, but it means your first real day at the destination isn't spent recovering from the flight.</p>
-      </div>
-    </article>
-
-    <article class="post glass">
-      <img class="post-img" src="https://images.unsplash.com/photo-1500835556837-99ac94a94552?auto=format&fit=crop&w=1200&q=60" alt="Airplane wing over clouds at sunset" loading="lazy">
-      <div class="post-body">
-        <p class="post-date">June 2026 · Booking tips</p>
-        <h2>The 24-Hour Rule Most Travelers Don't Know About</h2>
-        <p>If you're booking a flight that departs from or arrives in the United States, and you book it at least seven days before departure, US regulations require the airline to either hold that fare without payment for 24 hours or let you cancel for a full refund within that window, no fee, no questions asked.</p>
-        <p>That's a real window to keep comparing prices, check dates against a companion's schedule, or just sleep on a big purchase without losing the fare you found. Most major airlines apply this automatically at checkout, though it's worth confirming with the specific carrier since not all of them advertise it clearly.</p>
-        <p>This protection is specific to US-linked flights. Booking within or between other countries, refund and hold policies vary a lot by airline, so it's worth reading the fare rules before you pay. Budget carriers in particular tend to charge a fee for any change, even minutes after booking.</p>
-      </div>
-    </article>
-
-    <article class="post glass">
-      <img class="post-img" src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=60" alt="Canoe on a still mountain lake" loading="lazy">
-      <div class="post-body">
-        <p class="post-date">May 2026 · Field notes</p>
-        <h2>Why Shoulder Season Beats Peak Season</h2>
-        <p>Every popular destination has a peak season, the weeks everyone books because the weather is reliably good and it shows up first in searches. Shoulder season is the stretch just before or after that window, when conditions are still solid but demand has dropped off.</p>
-        <p>The upside is consistent almost everywhere: fewer people at the places worth seeing, more room to book accommodation you actually want instead of whatever's left, and meaningfully lower prices on flights and hotels since airlines and properties are working to fill seats and rooms rather than turning people away. The tradeoff is usually smaller than people expect, a few degrees cooler, a slightly shorter window of daylight, maybe one or two attractions running reduced hours.</p>
-        <p>The exception is anywhere with a genuine wet or monsoon season, where the shoulder months can mean real weather risk rather than just quieter streets. For everywhere else, the two or three weeks flanking peak season are often the best version of a trip you can plan.</p>
-      </div>
-    </article>
-
-    <article class="post glass">
-      <img class="post-img" src="https://images.unsplash.com/photo-1745526180300-443ef46e6a73?auto=format&fit=crop&w=1200&q=60" alt="Elephant on the African savanna in Kenya" loading="lazy">
-      <div class="post-body">
-        <p class="post-date">April 2026 · Field notes</p>
-        <h2>What Nobody Tells You About Planning an African Safari</h2>
-        <p>Most first-time safari planners try to cram in three or four countries and end up seeing less wildlife than someone who stayed in one region and let the animals come to them. Kenya's Maasai Mara, Tanzania's Serengeti, and Botswana's Okavango Delta each reward patience more than mileage.</p>
-        <p>Timing matters more than most guides admit. The Great Migration isn't a single event, it moves through the Serengeti and Mara on a rough annual loop, so "best time for a safari" really means "best time for the part of the migration you want to see." River crossings cluster around July through September in the Mara, while calving season runs January through March further south in the Serengeti.</p>
-        <p>Budget-wise, the biggest lever isn't the flight, it's the number of parks you visit and how far apart they are. Picking two well-matched reserves and staying four or five nights in each usually beats a rushed five-country loop, both for the wallet and for what you actually get to see.</p>
-      </div>
-    </article>
-
-    <article class="post glass">
-      <img class="post-img" src="https://images.unsplash.com/photo-1531662439848-a7ed93c51468?auto=format&fit=crop&w=1200&q=60" alt="Rice terraces in Bali, Indonesia" loading="lazy">
-      <div class="post-body">
-        <p class="post-date">March 2026 · Field notes</p>
-        <h2>Why Southeast Asia's Best Time to Visit Depends on the Coast</h2>
-        <p>Southeast Asia doesn't run on one weather calendar. Thailand, Vietnam, and the Philippines all have a west coast and an east coast, and the monsoon hits them at opposite times of year, so "rainy season in Thailand" is really only true for half the country at once.</p>
-        <p>Thailand's Andaman coast (Phuket, Krabi) gets its rain from roughly May through October, while the Gulf coast (Koh Samui, Koh Phangan) sees its wettest stretch from October through December, almost the opposite pattern. A similar split shows up across Vietnam, where the north and south run on different rhythms entirely.</p>
-        <p>The practical upshot: if a trip spans multiple regions, pack for two different weather systems, not one. There's almost always a coastline in the region having its good season while another one is having its wet one.</p>
-      </div>
-    </article>
-
-    <article class="post glass">
-      <img class="post-img" src="https://images.unsplash.com/photo-1641492599677-eb904ad3dc75?auto=format&fit=crop&w=1200&q=60" alt="Cobblestone street in Riquewihr, France" loading="lazy">
-      <div class="post-body">
-        <p class="post-date">February 2026 · Field notes</p>
-        <h2>Skip the Big Three: Why Europe's Second Cities Are Worth the Detour</h2>
-        <p>Paris, Rome, and Barcelona get the visitors, but they also get the crowds, the inflated prices, and the version of a place shaped by tourism rather than by the people who actually live there. An hour or two away, the story often changes completely.</p>
-        <p>Lyon instead of Paris gets you the food culture without the queue at the Eiffel Tower. Porto instead of Lisbon trades a bit of nightlife for steep, tiled streets and river views that are arguably more photogenic. Bologna instead of Rome or Florence has the arcaded old town, the food, and a fraction of the foot traffic.</p>
-        <p>None of this means skip the famous cities entirely, they're famous for real reasons. It means building in at least one stop that isn't on everyone else's list, since that's usually where a trip stops feeling like a checklist and starts feeling like a place.</p>
-      </div>
-    </article>
-
-    <article class="post glass">
-      <img class="post-img" src="https://images.unsplash.com/photo-1755128368298-198903712688?auto=format&fit=crop&w=1200&q=60" alt="Yosemite Valley with El Capitan and Half Dome" loading="lazy">
-      <div class="post-body">
-        <p class="post-date">January 2026 · Field notes</p>
-        <h2>The National Park Timing Trick Most Visitors Miss</h2>
-        <p>A handful of US national parks make you book ahead for part of the year, and the list changes every season. For 2026, Rocky Mountain kept its timed entry system from late May to mid-October, while Yosemite, Arches and Glacier dropped theirs. Some single spots need a booking too, like sunrise at Haleakalā or the Angels Landing hike in Zion. Showing up without one can mean driving for hours and getting turned away.</p>
-        <p>The trick isn't avoiding the parks in peak season. It's checking the park's own page on nps.gov for the year you're going, then booking on Recreation.gov as soon as slots open. Many visitors don't realize a system exists until they're already at the gate.</p>
-        <p>Going outside the busiest months can mean fewer rules and fewer people, but don't assume it: Rocky Mountain's 2026 season ran well into October.</p>
-      </div>
-    </article>
-
-    <article class="post glass">
-      <img class="post-img" src="https://images.unsplash.com/photo-1765031039993-11b3730d5a94?auto=format&fit=crop&w=1200&q=60" alt="Machu Picchu in the Andes mountains, Peru" loading="lazy">
-      <div class="post-body">
-        <p class="post-date">December 2025 · Field notes</p>
-        <h2>Altitude Sickness Is Preventable, If You Plan for It</h2>
-        <p>La Paz sits above 3,600 meters, Cusco above 3,400, and Quito above 2,800, high enough that altitude sickness is a real risk for most visitors, not just the unlucky few. Headaches, nausea, and shortness of breath in the first day or two aren't a sign something went wrong, they're the normal response to less oxygen.</p>
-        <p>The single most effective fix is also the most ignored: build in one full rest day at altitude before doing anything strenuous, and avoid flying straight into a high-altitude city and starting a trek the next morning. Hydration matters more than usual too, since the dry mountain air speeds up dehydration.</p>
-        <p>Routing helps as much as pacing. Where possible, ascend gradually rather than jumping straight to the highest point, and treat Cusco or La Paz as a place to acclimatize for a day or two before continuing on to Machu Picchu or the Uyuni salt flats.</p>
-      </div>
-    </article>
-
-    <article class="post glass">
-      <img class="post-img" src="https://images.unsplash.com/photo-1760129744152-14bbc87f21b6?auto=format&fit=crop&w=1200&q=60" alt="Sydney Opera House and Harbour Bridge at sunset" loading="lazy">
-      <div class="post-body">
-        <p class="post-date">November 2025 · Field notes</p>
-        <h2>The Real Distances Behind a Quick Trip to Australia or New Zealand</h2>
-        <p>Australia is roughly the same size as the continental United States, and flying from Sydney to Perth takes around five hours. Trying to fit Sydney, the Great Barrier Reef, Uluru, and Perth into one week usually means spending more time in transit than at any single destination.</p>
-        <p>New Zealand looks smaller on a map, but its two islands aren't as close together as they appear, and driving from Auckland to Queenstown means a ferry crossing and more than one full day on the road, even before stops. Renting a car and expecting to cover both islands in under ten days usually means driving past the scenery rather than experiencing it.</p>
-        <p>The trips that work best treat Australia and New Zealand as multiple separate destinations rather than one country to check off. Picking one region per trip tends to leave people with a much better trip than trying to see everything at once.</p>
-      </div>
-    </article>
-
-    <article class="post glass">
-      <img class="post-img" src="https://images.unsplash.com/photo-1745512751454-710500481a82?auto=format&fit=crop&w=1200&q=60" alt="Icebergs in the dark waters of Antarctica" loading="lazy">
-      <div class="post-body">
-        <p class="post-date">October 2025 · Field notes</p>
-        <h2>Antarctica Isn't as Out of Reach as It Sounds</h2>
-        <p>Antarctica has a reputation as the one continent ordinary travelers don't actually visit, but tens of thousands of people do it every year, almost all of them through the same route: a flight to Ushuaia, Argentina, the southernmost city in the world, followed by a two-day crossing of the Drake Passage by ship.</p>
-        <p>The season is short and fixed, running roughly November through March, Antarctica's summer, when the ice retreats enough for ships to land. Outside that window, it's genuinely not accessible to tourists at all.</p>
-        <p>Cost is the real barrier rather than logistics. Trips typically run into five figures, though last-minute bookings out of Ushuaia can be considerably cheaper for travelers with flexible dates. For anyone building an itinerary around Argentina or Chile, it's closer to reachable than most people assume.</p>
-      </div>
-    </article>
-
+  <section class="jr-grid jr-list" id="postsWrap">
+<!--posts-->
+<a class="jr-card" href="journal/lake-ruhondo-rwanda-how-to-visit-the-quiet-lake-below-the-volcanoes.html" data-countries="Rwanda"><img src="/assets/uploads/mwyd2rlu-7e7yq-img-20261126-104401-914-01-17.jpg" alt="" loading="lazy"><div><span>December 2026 · Rwanda guide</span><h3>Lake Ruhondo, Rwanda: How to Visit the Quiet Lake Below the Volcanoes</h3><p>Boats, islands and volcano views, half an hour from Musanze. How to get there, when to go and what to bring.</p></div></a>
+<a class="jr-card" href="journal/a-handful-of-new-nonstop-routes-are-quietly-redrawing-the-easy-to-reach-map.html" data-countries="Spain|Malaysia"><img src="https://images.unsplash.com/photo-1707550283340-6f47c3343a13?auto=format&amp;fit=crop&amp;w=1200&amp;q=60" alt="" loading="lazy"><div><span>December 2026 · Field notes</span><h3>A Handful of New Nonstop Routes Are Quietly Redrawing the Easy-to-Reach Map</h3><p>A few airlines opened routes this year that used to require a layover no matter what you did. Here&#x27;s where that actually matters.</p></div></a>
+<a class="jr-card" href="journal/the-currency-math-making-a-few-destinations-an-unusually-good-deal-right-now.html" data-countries="Japan|Turkey|Vietnam"><img src="https://images.unsplash.com/photo-1544298903-35eee5a95b4d?auto=format&amp;fit=crop&amp;w=1200&amp;q=60" alt="" loading="lazy"><div><span>November 2026 · Field notes</span><h3>The Currency Math Making a Few Destinations an Unusually Good Deal Right Now</h3><p>Exchange rates rarely make headlines, but a few of them have quietly turned certain trips into serious bargains this year.</p></div></a>
+<a class="jr-card" href="journal/not-every-country-is-making-entry-harder-this-year.html" data-countries="United Arab Emirates"><img src="https://images.unsplash.com/photo-1718057483555-c9336f50dc8f?auto=format&amp;fit=crop&amp;w=1200&amp;q=60" alt="" loading="lazy"><div><span>October 2026 · Booking tips</span><h3>Not Every Country Is Making Entry Harder This Year</h3><p>While Europe adds border scans and Japan raises visa fees, the UAE has a tourist visa that lets you come and go for five years at a time.</p></div></a>
+<a class="jr-card" href="journal/the-new-wave-of-tourist-fees-landing-in-2026-and-which-ones-actually-add-up.html" data-countries="Italy|Spain|Japan"><img src="https://images.unsplash.com/photo-1543055131-ac87bf2f6ac1?auto=format&amp;fit=crop&amp;w=1200&amp;q=60" alt="" loading="lazy"><div><span>September 2026 · Field notes</span><h3>The New Wave of Tourist Fees Landing in 2026, and Which Ones Actually Add Up</h3><p>Venice, Barcelona and Kyoto all raised or added tourist fees this year. Most are small on their own, but a few change the math on when you should go.</p></div></a>
+<a class="jr-card" href="journal/the-new-european-border-check-isn-t-what-half-the-headlines-say.html" data-countries="France|Italy|Spain"><img src="https://images.unsplash.com/photo-1600158362217-37e9db30b17a?auto=format&amp;fit=crop&amp;w=1200&amp;q=60" alt="" loading="lazy"><div><span>August 2026 · Booking tips</span><h3>The New European Border Check Isn&#x27;t What Half the Headlines Say</h3><p>Europe&#x27;s new fingerprint-and-photo border system is live, but the pre-travel visa people keep warning about still isn&#x27;t.</p></div></a>
+<a class="jr-card" href="journal/what-wildfire-season-actually-means-for-a-trip-to-southern-europe.html" data-countries="Greece|Spain|Portugal"><img src="https://images.unsplash.com/photo-1615092296061-e2ccfeb2f3d6?auto=format&amp;fit=crop&amp;w=1200&amp;q=60" alt="" loading="lazy"><div><span>August 2026 · Field notes</span><h3>What Wildfire Season Actually Means for a Trip to Southern Europe</h3><p>Wildfires have disrupted parts of Greece, Spain and Portugal this month. Here&#x27;s what that actually means if you already have a trip booked.</p></div></a>
+<a class="jr-card" href="journal/jet-lag-is-a-light-problem-not-a-sleep-problem.html" data-countries=""><img src="https://images.unsplash.com/photo-1713201746661-7176fc733a14?auto=format&amp;fit=crop&amp;w=1200&amp;q=60" alt="" loading="lazy"><div><span>July 2026 · Travel science</span><h3>Jet Lag Is a Light Problem, Not a Sleep Problem</h3><p>Your body clock resets on light exposure, not willpower. Here&#x27;s the timing that actually works.</p></div></a>
+<a class="jr-card" href="journal/the-24-hour-rule-most-travelers-don-t-know-about.html" data-countries="United States of America"><img src="https://images.unsplash.com/photo-1500835556837-99ac94a94552?auto=format&amp;fit=crop&amp;w=1200&amp;q=60" alt="" loading="lazy"><div><span>June 2026 · Booking tips</span><h3>The 24-Hour Rule Most Travelers Don&#x27;t Know About</h3><p>A little-known US rule lets you lock in a flight fare and still change your mind for free within 24 hours.</p></div></a>
+<a class="jr-card" href="journal/why-shoulder-season-beats-peak-season.html" data-countries=""><img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&amp;fit=crop&amp;w=1200&amp;q=60" alt="" loading="lazy"><div><span>May 2026 · Field notes</span><h3>Why Shoulder Season Beats Peak Season</h3><p>The weeks just outside a destination&#x27;s high season are usually where the actual value is.</p></div></a>
+<a class="jr-card" href="journal/what-nobody-tells-you-about-planning-an-african-safari.html" data-countries="Kenya|Tanzania|Botswana"><img src="https://images.unsplash.com/photo-1745526180300-443ef46e6a73?auto=format&amp;fit=crop&amp;w=1200&amp;q=60" alt="" loading="lazy"><div><span>April 2026 · Field notes</span><h3>What Nobody Tells You About Planning an African Safari</h3><p>Fewer countries, more time in each, usually beats a five-country migration chase.</p></div></a>
+<a class="jr-card" href="journal/why-southeast-asia-s-best-time-to-visit-depends-on-the-coast.html" data-countries="Thailand|Vietnam|Philippines"><img src="https://images.unsplash.com/photo-1531662439848-a7ed93c51468?auto=format&amp;fit=crop&amp;w=1200&amp;q=60" alt="" loading="lazy"><div><span>March 2026 · Field notes</span><h3>Why Southeast Asia&#x27;s Best Time to Visit Depends on the Coast</h3><p>The monsoon hits each coast on its own schedule, so rainy season depends on exactly where you&#x27;re headed.</p></div></a>
+<a class="jr-card" href="journal/skip-the-big-three-why-europe-s-second-cities-are-worth-the-detour.html" data-countries="France|Portugal|Italy"><img src="https://images.unsplash.com/photo-1641492599677-eb904ad3dc75?auto=format&amp;fit=crop&amp;w=1200&amp;q=60" alt="" loading="lazy"><div><span>February 2026 · Field notes</span><h3>Skip the Big Three: Why Europe&#x27;s Second Cities Are Worth the Detour</h3><p>An hour outside the famous cities is often where the better version of the trip is waiting.</p></div></a>
+<a class="jr-card" href="journal/the-national-park-timing-trick-most-visitors-miss.html" data-countries="United States of America"><img src="https://images.unsplash.com/photo-1755128368298-198903712688?auto=format&amp;fit=crop&amp;w=1200&amp;q=60" alt="" loading="lazy"><div><span>January 2026 · Field notes</span><h3>The National Park Timing Trick Most Visitors Miss</h3><p>Some US parks and trails need a booking, and the list changes every year. Check before you drive to the gate.</p></div></a>
+<a class="jr-card" href="journal/altitude-sickness-is-preventable-if-you-plan-for-it.html" data-countries="Bolivia|Peru|Ecuador"><img src="https://images.unsplash.com/photo-1765031039993-11b3730d5a94?auto=format&amp;fit=crop&amp;w=1200&amp;q=60" alt="" loading="lazy"><div><span>December 2025 · Field notes</span><h3>Altitude Sickness Is Preventable, If You Plan for It</h3><p>The fix isn&#x27;t medication first, it&#x27;s one boring rest day before you do anything else.</p></div></a>
+<a class="jr-card" href="journal/the-real-distances-behind-a-quick-trip-to-australia-or-new-zealand.html" data-countries="Australia|New Zealand"><img src="https://images.unsplash.com/photo-1760129744152-14bbc87f21b6?auto=format&amp;fit=crop&amp;w=1200&amp;q=60" alt="" loading="lazy"><div><span>November 2025 · Field notes</span><h3>The Real Distances Behind a Quick Trip to Australia or New Zealand</h3><p>Australia and New Zealand look small on a map. The flight times tell a different story.</p></div></a>
+<a class="jr-card" href="journal/antarctica-isn-t-as-out-of-reach-as-it-sounds.html" data-countries="Argentina"><img src="https://images.unsplash.com/photo-1745512751454-710500481a82?auto=format&amp;fit=crop&amp;w=1200&amp;q=60" alt="" loading="lazy"><div><span>October 2025 · Field notes</span><h3>Antarctica Isn&#x27;t as Out of Reach as It Sounds</h3><p>The seventh continent has a real, bookable route. It&#x27;s just short, seasonal, and not cheap.</p></div></a>
+<!--/posts-->
   </section>
 
   <div class="about-scrim" id="aboutScrim"></div>
@@ -440,218 +336,27 @@ document.addEventListener('DOMContentLoaded', function(){
 
 </div>
 <script>
-/* Blog posts from content/blog.json (managed at /admin), newest first,
-   full markdown rendering, country tags + filtering + search + reading
-   time + share links + related posts. Comments live in a separate module
-   (assets/blog-comments.js) that listens for the du:postsRendered event
-   fired at the end of this script, so it works the same whether posts
-   came from the live JSON or the static fallback markup below. */
-(async ()=>{
-  const esc = s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-  const slugify = s=>(s||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
-  const SHARE_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>';
-  function readingTime(text){
-    const words=(text||'').trim().split(/\s+/).filter(Boolean).length;
-    return Math.max(1, Math.round(words/200));
-  }
-  function stripTags(html){ const d=document.createElement('div'); d.innerHTML=html; return d.textContent||''; }
-  function inline(t){
-    t = esc(t);
-    t = t.replace(/!\[([^\]]*)\]\(([^)\s]+)[^)]*\)/g,'<img src="$2" alt="$1" loading="lazy">');
-    t = t.replace(/\[([^\]]+)\]\(([^)\s]+)[^)]*\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>');
-    t = t.replace(/\*\*\*([^*]+)\*\*\*/g,'<strong><em>$1</em></strong>');
-    t = t.replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>');
-    t = t.replace(/(^|[^*])\*([^*\n]+)\*/g,'$1<em>$2</em>');
-    t = t.replace(/__([^_]+)__/g,'<strong>$1</strong>');
-    t = t.replace(/`([^`]+)`/g,'<code>$1</code>');
-    return t;
-  }
-  function md(src){
-    const lines=(src||'').replace(/\r/g,'').split('\n');
-    let out=[], list=null, tbl=null, para=[];
-    const flushP=()=>{ if(para.length){ out.push('<p>'+inline(para.join(' '))+'</p>'); para=[]; } };
-    const flushL=()=>{ if(list){ out.push('</'+list+'>'); list=null; } };
-    const flushT=()=>{ if(tbl){ out.push('</tbody></table>'); tbl=null; } };
-    const flushAll=()=>{ flushP(); flushL(); flushT(); };
-    for(const raw of lines){
-      const l=raw.trim();
-      if(!l){ flushAll(); continue; }
-      let m;
-      if(/^(-{3,}|_{3,}|\*{3,})$/.test(l)){ flushAll(); out.push('<hr>'); continue; }
-      if((m=l.match(/^(#{1,6})\s+(.*)$/))){ flushAll(); const n=Math.min(m[1].length+1,6); out.push('<h'+n+'>'+inline(m[2])+'</h'+n+'>'); continue; }
-      if((m=l.match(/^>\s?(.*)$/))){ flushAll(); out.push('<blockquote>'+inline(m[1])+'</blockquote>'); continue; }
-      if((m=l.match(/^!\[([^\]]*)\]\(([^)\s]+)[^)]*\)$/))){ flushAll(); out.push('<img src="'+m[2]+'" alt="'+esc(m[1])+'" loading="lazy">'); continue; }
-      if((m=l.match(/^[-*+]\s+(.*)$/))){ flushP(); flushT(); if(list!=='ul'){ flushL(); out.push('<ul>'); list='ul'; } out.push('<li>'+inline(m[1])+'</li>'); continue; }
-      if((m=l.match(/^\d+[.)]\s+(.*)$/))){ flushP(); flushT(); if(list!=='ol'){ flushL(); out.push('<ol>'); list='ol'; } out.push('<li>'+inline(m[1])+'</li>'); continue; }
-      if(l.includes('|') && l.split('|').length>2){
-        if(/^[\s|:-]+$/.test(l)) continue;
-        const cells=l.split('|').map(c=>c.trim()).filter((c,i,a)=>!((i===0&&!c)||(i===a.length-1&&!c)));
-        flushP(); flushL();
-        if(!tbl){ out.push('<table><thead><tr>'+cells.map(c=>'<th>'+inline(c)+'</th>').join('')+'</tr></thead><tbody>'); tbl=1; continue; }
-        out.push('<tr>'+cells.map(c=>'<td>'+inline(c)+'</td>').join('')+'</tr>'); continue;
-      }
-      flushL(); flushT(); para.push(l);
-    }
-    flushAll();
-    return out.join('\n');
-  }
-  function relatedHtml(p, all){
-    const cs=(p.countries||[]).filter(Boolean);
-    if(!cs.length) return '';
-    const others=all.filter(o=>o!==p && (o.countries||[]).some(c=>cs.includes(c))).slice(0,3);
-    if(!others.length) return '';
-    return '<div class="related-posts"><h3>Related reading</h3><div class="related-grid">'+
-      others.map(o=>{
-        const id='post-'+slugify(o.title);
-        return '<a class="related-card" href="#'+id+'" data-related-link="'+id+'">'+
-          (o.image?('<img src="'+esc(o.image)+'" alt="" loading="lazy">'):'')+
-          '<div class="related-card-body"><span>'+esc(o.title)+'</span></div></a>';
-      }).join('')+'</div></div>';
-  }
-  function metaHtml(id, dateline, bodyPlainText){
-    const rt=readingTime(bodyPlainText);
-    return '<div class="post-meta">'+
-      (dateline?('<p class="post-date">'+esc(dateline)+'</p><span class="post-dot">·</span>'):'')+
-      '<span class="post-readtime">'+rt+' min read</span>'+
-      '<button type="button" class="post-share" data-share="'+id+'">'+SHARE_ICON+'<span>Share</span></button>'+
-    '</div>';
-  }
-  function bindShareButtons(){
-    document.querySelectorAll('.post-share').forEach(btn=>{
-      if(btn.dataset.bound) return; btn.dataset.bound='1';
-      btn.addEventListener('click', async ()=>{
-        const url=location.origin+location.pathname+'#'+btn.dataset.share;
-        let ok=true;
-        try{
-          if(navigator.share){ await navigator.share({title:document.title, url}); }
-          else{ await navigator.clipboard.writeText(url); }
-        }catch(e){ ok=false; }
-        if(!ok) return;
-        const label=btn.querySelector('span'); const prev=label.textContent;
-        btn.classList.add('copied'); label.textContent=navigator.share?'Shared':'Copied!';
-        setTimeout(()=>{ btn.classList.remove('copied'); label.textContent=prev; }, 1800);
-      });
-    });
-  }
-  function bindRelatedLinks(){
-    document.querySelectorAll('[data-related-link]').forEach(a=>{
-      if(a.dataset.bound) return; a.dataset.bound='1';
-      a.addEventListener('click', e=>{
-        e.preventDefault();
-        const target=document.getElementById(a.dataset.relatedLink);
-        if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
-      });
-    });
-  }
-  function render(posts){
-    document.getElementById('postsWrap').innerHTML = posts.map(p=>{
-      const cs=(p.countries||[]).filter(Boolean);
-      const id='post-'+slugify(p.title);
-      const tags = cs.length ? '<div class="post-tags">'+cs.map(c=>'<a class="post-tag" href="places/'+slugify(c)+'.html">'+esc(c)+'</a>').join('')+'</div>' : '';
-      const cover = (p.image||'').trim() ? '<img class="post-img" src="'+esc(p.image.trim())+'" alt="'+esc(p.title)+'" loading="lazy">' : '';
-      const bodyHtml = md(p.body||'');
-      const meta = metaHtml(id, (p.date||'').trim(), stripTags(bodyHtml));
-      return '<article class="post glass" id="'+id+'" data-countries="'+esc(cs.join('|'))+'">'+cover+
-        '<div class="post-body">'+meta+'<h2>'+esc(p.title)+'</h2>'+tags+bodyHtml+relatedHtml(p,posts)+'</div></article>';
-    }).join('');
-    bindShareButtons(); bindRelatedLinks();
-  }
-  /* Fallback path: content/blog.json didn't load, so the static <article>
-     blocks already in the page are what's showing. They don't carry
-     country tags, so filtering/related-posts have nothing to work with —
-     but reading time, share links, search and jump-to all still work off
-     whatever's already in the DOM. */
-  function enhanceFallback(){
-    return [...document.querySelectorAll('#postsWrap article.post')].map(a=>{
-      const h2=a.querySelector('h2');
-      const title=h2?h2.textContent.trim():'';
-      const id='post-'+slugify(title);
-      a.id=id;
-      if(!a.dataset.countries) a.dataset.countries='';
-      const dateP=a.querySelector('.post-date');
-      const dateline=dateP?dateP.textContent.trim():'';
-      const bodyEl=a.querySelector('.post-body');
-      const meta=document.createElement('div');
-      meta.innerHTML=metaHtml(id, dateline, bodyEl?bodyEl.textContent:'');
-      const metaNode=meta.firstElementChild;
-      if(dateP) dateP.replaceWith(metaNode); else if(h2) h2.before(metaNode);
-      return {title, countries:[], image:'', date:dateline, body:''};
-    });
-  }
-  let activeCountry='All', searchTerm='';
-  function applyVisibility(){
-    let any=false;
-    document.querySelectorAll('article.post').forEach(a=>{
-      const cs=(a.dataset.countries||'').split('|');
-      const matchesCountry=(activeCountry==='All'||cs.includes(activeCountry));
-      const hay=(a.textContent||'').toLowerCase();
-      const matchesSearch=!searchTerm||hay.includes(searchTerm);
-      const show=matchesCountry&&matchesSearch;
-      a.style.display=show?'':'none';
-      if(show) any=true;
-    });
-    document.getElementById('blogEmpty').style.display=any?'none':'block';
-  }
-  function filters(posts){
-    const box=document.getElementById('blogFilter');
-    const all=[...new Set(posts.flatMap(p=>p.countries||[]).filter(Boolean))].sort();
-    if(!all.length){ box.style.display='none'; return; }
-    const paint=()=>{
-      box.innerHTML=['All'].concat(all).map(c=>'<button class="bf-chip'+(c===activeCountry?' on':'')+'" data-c="'+esc(c)+'">'+esc(c)+'</button>').join('');
-      box.querySelectorAll('.bf-chip').forEach(b=>b.addEventListener('click',()=>{
-        activeCountry=b.dataset.c; paint(); applyVisibility();
-      }));
-    };
-    paint();
-  }
-  function setupSearch(){
-    const input=document.getElementById('blogSearch');
-    let t;
-    input.addEventListener('input', ()=>{
-      clearTimeout(t);
-      t=setTimeout(()=>{ searchTerm=input.value.trim().toLowerCase(); applyVisibility(); }, 150);
-    });
-  }
-  function setupJump(posts){
-    const sel=document.getElementById('blogJump');
-    sel.innerHTML='<option value="">Jump to a post…</option>'+posts.map(p=>{
-      const id='post-'+slugify(p.title);
-      return '<option value="'+id+'">'+esc(p.title)+'</option>';
-    }).join('');
-    sel.addEventListener('change', ()=>{
-      if(!sel.value) return;
-      const target=document.getElementById(sel.value);
-      if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
-      sel.value='';
-    });
-  }
-  let posts;
-  try{
-    const r=await fetch('content/blog.json',{cache:'no-cache'});
-    if(!r.ok) throw new Error('fetch failed');
-    const data=await r.json();
-    const today=new Date().toISOString().slice(0,10);
-    // A postDate in the future means the post is staged but not yet
-    // published — it stays out of the visible list and RSS-style
-    // sort until that date arrives, same rule as the homepage.
-    posts=(data.posts||[]).filter(p=>(p.title||'').trim() && (!p.postDate || p.postDate<=today));
-    if(!posts.length) throw new Error('no posts');
-    posts.sort((a,b)=>String(b.postDate||'').localeCompare(String(a.postDate||'')));
-    render(posts);
-  }catch(e){
-    posts=enhanceFallback();
-  }
-  filters(posts); setupSearch(); setupJump(posts);
-  if(location.hash && location.hash.indexOf('#post-')===0){
-    const target=document.getElementById(location.hash.slice(1));
-    if(target) setTimeout(()=>target.scrollIntoView({behavior:'smooth', block:'start'}), 150);
-  }
-  document.dispatchEvent(new CustomEvent('du:postsRendered', {
-    detail:{posts: posts.map(p=>({id:'post-'+slugify(p.title), title:p.title}))}
-  }));
+/* The cards are written into this page by build_posts.py. This only filters and searches them. */
+(()=>{
+  // old links looked like blog#post-some-title; send them to the post's own page
+  const m=location.hash.match(/^#post-([a-z0-9-]+)$/);
+  const cards=[...document.querySelectorAll('.jr-card')];
+  if(m){ const c=cards.find(x=>x.getAttribute('href').includes('/'+m[1]+'.html')); if(c){ location.replace(c.href); return; } }
+  const box=document.getElementById('blogFilter'), input=document.getElementById('blogSearch'), empty=document.getElementById('blogEmpty');
+  let country='';
+  const paint=()=>{
+    const q=input.value.trim().toLowerCase(); let any=false;
+    cards.forEach(c=>{ const on=(!country||c.dataset.countries.split('|').includes(country)) && (!q||(c.textContent+' '+c.dataset.countries).toLowerCase().includes(q)); c.hidden=!on; any=any||on; });
+    empty.style.display=any?'none':'block';
+  };
+  ['All',...[...new Set(cards.flatMap(c=>c.dataset.countries.split('|')).filter(Boolean))].sort()].forEach((n,i)=>{
+    const b=document.createElement('button'); b.type='button'; b.className='bf-chip'+(i?'':' on'); b.textContent=n; b.setAttribute('aria-pressed', i?'false':'true');
+    b.addEventListener('click',()=>{ country=i?n:''; box.querySelectorAll('.bf-chip').forEach(x=>{ x.classList.toggle('on',x===b); x.setAttribute('aria-pressed',x===b); }); paint(); });
+    box.appendChild(b);
+  });
+  input.addEventListener('input',paint);
 })();
 </script>
-<script type="module" src="assets/blog-comments.js"></script>
 <script type="module" src="assets/nav-auth.js"></script>
 <script src="assets/site.js" defer></script>
 </body>

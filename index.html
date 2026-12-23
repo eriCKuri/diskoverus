@@ -5966,6 +5966,7 @@ document.getElementById('drawerDl').addEventListener('click', function(){ downlo
    second upload. Compared as plain YYYY-MM-DD strings, which sort
    correctly without needing a Date object. */
 function isPostLive(p){
+  if(!p.slug) return false;   // its page is made by build_posts.py
   if(!p.postDate) return true;
   const today = new Date().toISOString().slice(0,10);
   return p.postDate <= today;
@@ -5982,7 +5983,7 @@ if(window.__blogP) window.__blogP.then(data=>{
     const imgUrl=(p.image||'').trim();
     const thumb=imgUrl?`<div class="trend-thumb"><img src="${imgUrl}" alt="" loading="lazy"></div>`:'';
     const badge=(p.countries&&p.countries[0])||'Journal';
-    return `<a class="trend-card glass reveal in" href="blog.html">${thumb}
+    return `<a class="trend-card glass reveal in" href="journal/${p.slug}.html">${thumb}
       <div class="trend-body">
       <span class="trend-badge">${badge}</span>
       <h3>${p.title}</h3>
@@ -6011,7 +6012,7 @@ async function renderPanelLinked(name){
   let h='';
   if(posts.length){
     h+=`<div class="panel-section-label">Read about ${name}</div><div class="panel-link-row">`+
-      posts.map(p=>`<a class="panel-link" href="blog.html">${p.image?`<img src="${p.image}" alt="">`:''}
+      posts.map(p=>`<a class="panel-link" href="journal/${p.slug}.html">${p.image?`<img src="${p.image}" alt="">`:''}
         <span><b>${p.title}</b><span>Journal</span></span></a>`).join('')+`</div>`;
   }
   if(clips.length){

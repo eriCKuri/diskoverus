@@ -1,7 +1,7 @@
 /* Diskover Us — shared site chrome: theme toggle + site-wide search.
    Loaded on every page. No dependencies. */
 (function(){
-  var PRE = location.pathname.indexOf('/places/') > -1 ? '../' : '';
+  var PRE = /\/(places|journal)\//.test(location.pathname) ? '../' : '';
 
   /* ─────────── theme ─────────── */
   var SUN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>';
@@ -49,9 +49,9 @@
         var items=[], seen={};
 
         (blog.posts||[]).forEach(function(p){
-          if(!(p.title||'').trim()) return;
+          if(!(p.title||'').trim() || !p.slug) return;
           items.push({ g:'Journal', t:p.title, s:(p.excerpt||p.date||'Blog post'),
-            u:PRE+'blog.html', img:(p.image||'').trim(),
+            u:PRE+'journal/'+p.slug+'.html', img:(p.image||'').trim(),
             k:[p.title, p.excerpt, p.body, (p.countries||[]).join(' ')].join(' ') });
         });
 

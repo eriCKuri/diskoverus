@@ -88,7 +88,7 @@ async function renderThread(postId, postTitle, box){
           <button type="button" class="pc-submit" id="pcSubmit-${postId}">Post comment</button>
         </div>
       </div>`
-    : `<p class="pc-signin"><a href="index.html#signin">Sign in</a> to leave a comment.</p>`;
+    : `<p class="pc-signin"><a href="/index.html#signin">Sign in</a> to leave a comment.</p>`;
 
   box.innerHTML = `<h3>Comments${comments.length?' ('+comments.length+')':''}</h3>` + list + form;
 

@@ -800,4 +800,14 @@ collections:
       - label: Body
         name: body
         widget: markdown
-        hint: Use the toolbar for bold, italic, headings, lists, quotes and images. Click the + to insert an image mid-article.
+        hint: Use the toolbar for bold, italic, headings, lists, quotes and images. Click the + to insert an image mid-article. New posts and changes get their page at the next daily check, around 8 in the morning in Kigali.
+      - {label: YouTube video ID, name: youtube, widget: string, required: false}
+      - {label: Last updated, name: updated, widget: string, required: false, hint: 'YYYY-MM-DD, only after a real change'}
+      - {label: Page address, name: slug, widget: hidden, required: false}
+      - label: Sources
+        name: sources
+        widget: list
+        required: false
+        fields:
+        - {label: Name, name: name, widget: string}
+        - {label: Link, name: url, widget: string}
