@@ -1,0 +1,25 @@
+'use strict';
+// What makes a racing lap feel like one: the hole in the air behind another car, kerbs that shake you, sparks, smoke, and sector times in colour.
+const FX1={sp:null,n:0,list:[]};
+function sparkInit(){const N=[60,120,220][Q],g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(new Float32Array(N*6),3));g.setAttribute('color',new T.BufferAttribute(new Float32Array(N*6),3));const m=new T.LineSegments(g,new T.LineBasicMaterial({vertexColors:true,transparent:true,blending:T.AdditiveBlending,depthWrite:false,fog:false}));m.frustumCulled=false;m.renderOrder=9;scene.add(m);FX1.sp=m;for(let i=0;i<N;i++)FX1.list.push({l:0})}
+function spark(x,y,z,vx,vy,vz){const s=FX1.list[FX1.n=(FX1.n+1)%FX1.list.length];Object.assign(s,{x,y,z,vx,vy,vz,l:.35+Math.random()*.5,L:.8})}
+function sparkTick(dt){const m=FX1.sp;if(!m)return;const p=m.geometry.attributes.position,c=m.geometry.attributes.color;let any=0;FX1.list.forEach((s,i)=>{if(s.l<=0){if(p.array[i*6+1]!=-999){for(const k of[1,4])p.array[i*6+k]=-999;any=1}return}any=1;s.l-=dt;s.vy-=9.8*dt;s.x+=s.vx*dt;s.y+=s.vy*dt;s.z+=s.vz*dt;const g=HT(s.x,s.z)+.3;if(s.y<g){s.y=g;s.vy=Math.abs(s.vy)*.35}p.array.set([s.x,s.y,s.z,s.x-s.vx*.022,s.y-s.vy*.022,s.z-s.vz*.022],i*6);const k=Math.max(0,s.l/s.L);c.array.set([2.2*k,1.25*k*k+.2*k,.45*k*k,1.1*k,.4*k*k,.08*k],i*6)});m.visible=!!any;if(any){p.needsUpdate=c.needsUpdate=true}}
+function f1fxTick(dt){
+  if(!race||race.st!='go'||!P.car){if(FX1.sp)FX1.sp.visible=false;const b=$('towb');if(b)b.hidden=true;return}
+  if(!FX1.sp)sparkInit();const R=race,v=P.car,av=Math.abs(v.v),s=Math.sin(v.a),c=Math.cos(v.a),L=TRK.len;sparkTick(dt);
+  // slipstream: tuck in behind a car on the straight and the air lets you go
+  let tow=0,who=null;if(!v.pit&&av>40&&Math.abs(TRK.curv(R.s))<.004)for(const r of rivals){if(r.pit)continue;const dx=r.x-v.x,dz=r.z-v.z,f=dx*s+dz*c,l=Math.abs(dx*c-dz*s);if(f>4.5&&f<46&&l<2.6){const k=(1-(f-4.5)/46)*(1-l/3.4);if(k>tow){tow=k;who=r}}}
+  v.tow=(v.tow||0)+(tow-(v.tow||0))*Math.min(1,dt*(tow>v.tow?2.4:1.1));v.v+=v.tow*dt*(av<v.K.max*1.02?(save.lvl>1?1.5:1.9):0);for(const r of rivals)if(!r.pit&&r.v>48&&(!r.tt||r.tt<R.tt)){r.tt=R.tt+.4;const a=[...rivals,{prog:R.prog,o:R.o||0}].some(q=>q!==r&&q.prog-r.prog>4&&q.prog-r.prog<38&&Math.abs((q.o||0)-(r.o||0))<2.4);r.tw2=a&&Math.abs(TRK.curv(((r.prog%L)+L)%L))<.004?1:0}for(const r of rivals)if(r.tw2)r.v+=dt*1.5;
+  let b=$('towb');if(!b){b=document.createElement('div');b.id='towb';b.innerHTML='<i></i><span>Slipstream</span>';$('hud').append(b)}b.hidden=v.tow<.16;b.style.setProperty('--t',Math.min(1,v.tow*1.5).toFixed(2));
+  // kerbs
+  const o=Math.abs(R.o||0),kerb=o>6.7&&o<8.5&&Math.abs(TRK.curv(R.s))>.0035&&!v.pit;if(kerb&&av>12){shake=Math.max(shake,.035+av*.0006);v.bv=(v.bv||0)+(Math.random()-.5)*av*.012;if((FX1.kr=(FX1.kr||0)-dt)<0){FX1.kr=1.5/av;sfx.noise(.05,95,.5);navigator.vibrate&&navigator.vibrate(8)}}
+  // the plank touches the road at speed
+  const low=av>66&&!v.pit&&(Math.random()<dt*(kerb?14:R.night?3.2:1.5)||v.b<-.05&&Math.random()<dt*20);if(low)for(let i=0;i<9;i++)spark(v.x-s*1.7+c*(Math.random()-.5)*.8,v.y+.1,v.z-c*1.7-s*(Math.random()-.5)*.8,s*av*(.35+Math.random()*.3)+(Math.random()-.5)*5,.6+Math.random()*2.6,c*av*(.35+Math.random()*.3)+(Math.random()-.5)*5);
+  for(const r of rivals)if(r.v>70&&r.g.visible&&Math.random()<dt*(R.night?1.6:.7))for(let i=0;i<7;i++)spark(r.x-Math.sin(r.a)*1.7,r.y+.1,r.z-Math.cos(r.a)*1.7,Math.sin(r.a)*r.v*.5+(Math.random()-.5)*5,.6+Math.random()*2.4,Math.cos(r.a)*r.v*.5+(Math.random()-.5)*5);
+  // a locked front wheel: smoke and a squeal
+  const brk=(touch.brake||keys.KeyS||keys.ArrowDown)&&av>26,lock=brk&&(Math.abs(v.steer)>.22||v.gk<.9)&&!v.pit&&WET.uW.value<.5;FX1.lk=lerp(FX1.lk||0,lock?1:0,Math.min(1,dt*7));if(FX1.lk>.3){v.skid=1;if(Math.random()<dt*26){const k=Math.sign(v.steer)||1;puff(v.x+s*1.75+c*k*.8,v.y+.16,v.z+c*1.75-s*k*.8,(Math.random()-.5),.9,(Math.random()-.5),.55,3.2,1,.92,.34)}}
+  // three sectors: purple is the best of the race, green your own best, yellow slower
+  const S3=R.sec=R.sec||{i:-1,t:0,c:[0,0,0],b:[0,0,0],all:[0,0,0],d:['','','']},e=R.me,ph=((e.prog%L)+L)%L,k=Math.min(2,Math.floor(ph/L*3));if(e.prog>0&&k!=S3.i){if(S3.i>=0&&(S3.i+1)%3==k){const t=R.tt-S3.t,j=S3.i;S3.c[j]=t;if(!S3.all[j])S3.all[j]=RC.t/3/[.965,.985,1.005][save.lvl];const best=!S3.b[j]||t<S3.b[j];S3.d[j]=t<S3.all[j]?'p':best?'g':'y';if(t<S3.all[j])S3.all[j]=t;if(best)S3.b[j]=t;if(j==2)S3.clr=R.tt+4}S3.i=k;S3.t=R.tt;if(k==1&&S3.c[1]){S3.d[1]=S3.d[2]='';S3.c[1]=S3.c[2]=0}secDraw(S3)}
+  // places won and lost
+  if(R.pos!=FX1.pos){if(FX1.pos&&R.tt>4&&!R.done&&R.mode=='gp'&&R.pos<FX1.pos){const l=$('tw').querySelector('.me');if(l){l.classList.remove('up');void l.offsetWidth;l.classList.add('up')}if(TRK.st.some(q=>{let d=Math.abs(q[0]-R.s);return Math.min(d,L-d)<160}))sfx.cheer()}FX1.pos=R.pos}}
+function secDraw(S3){let d=$('secs');if(!d){d=document.createElement('div');d.id='secs';$('f1i').append(d)}d.innerHTML=[0,1,2].map(i=>`<span class="${S3.d[i]}"><i>S${i+1}</i>${S3.c[i]?S3.c[i].toFixed(1):'–'}</span>`).join('')}

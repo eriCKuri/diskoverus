@@ -12,10 +12,10 @@ function rules(dt){
   if(lastS&&lastS.e==e&&sp>1.5){for(const[n,st]of[[e.b,e.t1-7],[e.a,e.t0+7]])if(SIGNALS.has(n)&&(n==e.b)==(dir>0)&&(lastS.s-st)*(r.s-st)<0&&sigState(n,e.i)=='r'){infringe('red','You went through a red light.',15,25000);witness('You went through a red light.')};
     for(const z of e.zeb)if((lastS.s-z)*(r.s-z)<0&&sp>2.5&&peds.some(p=>p.cross&&p.cross.w<=0&&p.e==e&&Math.abs(p.s-z)<2.5&&Math.sign(p.lat||1)==Math.sign(lat||1)))infringe('zeb','Give way to people on the crossing.',10,15000)}
   lastS={e,s:r.s};if(sp>2&&!P.over){cleanM+=sp*dt;if(cleanM>180){cleanM=0;if(permit<100){permit++;save.permit=permit}}}
-  if(v.skid&&Math.random()<dt*14)sfx.noise(.12,1500+Math.random()*500,.05);
+  
 }
 let lastN='';
-function hudRoad(){const v=P.car,r=P.nr;$('dash').hidden=!v;if(v){const k=Math.round(Math.abs(v.v)*3.6);$('speed').textContent=k;$('gear').textContent=v.kind=='bike'?'':v.v<-.4?'R':k<1?'N':Math.min(7,1+Math.floor(k/(v.K.max*3.6/6.4)));$('lim').textContent=P.lim||'';$('dash').classList.toggle('over',!!P.over);$('permit').style.setProperty('--p',permit+'%');$('pv').textContent='Permit '+permit}
+function hudRoad(){const v=P.car,r=P.nr;$('dash').hidden=!v;if(v){const k=Math.round(Math.abs(v.v)*3.6);$('speed').textContent=k;$('gear').textContent=v.kind=='bike'?'':v.v<-.4?'R':k<1?'N':Math.min(7,1+Math.floor(k/(v.K.max*3.6/6.4)));$('lim').textContent=P.lim||'';$('dash').classList.toggle('over',!!P.over);{const g=v.K.max/6.4,q=Math.abs(v.v)%g/g;$('dash').style.setProperty('--rv',(k<1?.08:.18+.82*q).toFixed(2))}$('pv').textContent='Permit '+permit}
   const n=r&&r.d<14&&r.e.n>=0?C.names[r.e.n]:'';if(n!=lastN){lastN=n;$('street').textContent=n;$('street').hidden=!n}}
 const VIEWS=['Behind','High','Driver’s eyes','On board','Driver close-up'],nView=()=>P.car&&P.car.kind=='race'?5:3;function setView(i){view=i%nView();camD=7;toast('View: '+(AIR?['Behind','Far','From the front seat'][view]:VIEWS[view]))}
 

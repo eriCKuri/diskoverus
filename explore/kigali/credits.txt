@@ -25,3 +25,7 @@ Sky, overcast sky, asphalt, paving and grass surfaces: Poly Haven (polyhaven.com
 Sports cars: our own design and model. No real make. The race engineer is invented.
 
 Glass towers, white office tower, clay tiles, metal roof, volcanic stone, interlocking paving, red brick and grass: pictures Kuri generated with Gemini for this game, cut and given relief here.
+
+Radio music (Hills FM, Night Drive, Inanga, Pit Lane): original pieces composed and synthesised by computer for this game. Engine and city sounds: made in the browser, no recordings.
+Crowd, race asphalt, pit garage, tyre wall and apron slabs: pictures Kuri generated with Gemini. The people in the crowd are not real.
+Sport motorcycle, home and airport ground vehicles: our own models. The house is invented. The airport ground layout was checked by eye against satellite pictures; nothing was copied from them.
