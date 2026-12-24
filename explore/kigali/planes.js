@@ -1,7 +1,8 @@
 'use strict';
 // Airports, aircraft and flying. Kanombe follows the map; the Bugesera airport follows published plans and is still being built.
-const RW={a:[4484,1152],b:[7936,1746],y:126.2,w:45},BUG={x:4600,z:12600,a:.62,y:44,L:3750},PLANES=[];let AIR=null;
-function farH(x,z){const d=Math.hypot(Math.max(0,x-C.E,-x-C.W),Math.max(0,Math.abs(z)-C.H)),nz=Math.sin(x*.0017+1)*Math.cos(z*.0021)+.6*Math.sin(x*.0041+z*.0033)+.3*Math.sin(z*.009-x*.006);let y=d<150?-60:lerp((Math.abs(z)<C.H&&x>-C.W&&x<C.E?H(x,z):H(clamp(x,-C.W+2,C.E-2),clamp(z,-C.H+2,C.H-2)))-14,130+nz*105,sst(100,1700,d));
+const RW={a:[4484,1152],b:[7936,1746],y:126.2,w:45},BUG={x:4600,z:12600,a:.62,y:52,L:3750},PLANES=[];let AIR=null;
+function farD(x,z){const F=C.far,f=clamp((x-F.x)/F.d,0,F.nx-1.001),g=clamp((z-F.z)/F.d,0,F.nz-1.001),i=f|0,j=g|0,u=f-i,v=g-j,k=j*F.nx+i;return lerp(lerp(F.h[k],F.h[k+1],u),lerp(F.h[k+F.nx],F.h[k+F.nx+1],u),v)}
+function farH(x,z){const d=Math.hypot(Math.max(0,x-C.E,-x-C.W),Math.max(0,Math.abs(z)-C.H));let y=d<120?-60:lerp(H(clamp(x,-C.W+2,C.E-2),clamp(z,-C.H+2,C.H-2))-8,farD(x,z),sst(60,500,d));
   const dt=Math.hypot(Math.max(0,Math.abs(x-TC.x)-1500),Math.max(0,Math.abs(z-TC.z)-1500));if(dt<1900)y=dt<130?-60:lerp(HT(x,z)-12,y,sst(60,1800,dt));
   const c=Math.cos(BUG.a),s=Math.sin(BUG.a),u=Math.abs((x-BUG.x)*c-(z-BUG.z)*s),v=Math.abs((x-BUG.x)*s+(z-BUG.z)*c),db=Math.hypot(Math.max(0,u-2300),Math.max(0,v-900));return db<1500?lerp(BUG.y-(db<1?3:0),y,sst(0,1500,db)):y}
 const inBug=(x,z)=>{const c=Math.cos(BUG.a),s=Math.sin(BUG.a);return Math.abs((x-BUG.x)*c-(z-BUG.z)*s)<2200&&Math.abs((x-BUG.x)*s+(z-BUG.z)*c)<820};
@@ -106,7 +107,7 @@ function endFly(quiet){const A=AIR;if(!A)return;AIR=null;scene.remove(A.g);$('hu
   P.y=P.car?P.car.y:ground(P.x,P.z);camYaw=P.a;camPitch=.17;camY=undefined;cam.up.set(0,1,0);gear();for(const c of cars.splice(0))drop(c);for(const p of peds.splice(0))people.splice(people.indexOf(p),1);for(let i=0;i<NCAR*.6;i++)spawnCar(1);for(let i=0;i<NPED*.6;i++)spawnPed(1);if(!quiet)toast(near?'Nice landing. Your ride is waiting.':'Back on the street')}
 function airKeys(){const k=keys,kx=(k.KeyA||k.ArrowLeft?1:0)-(k.KeyD||k.ArrowRight?1:0),ky=(k.ArrowUp?1:0)-(k.ArrowDown?1:0),pw=(k.KeyW||touch.gas?1:0)-(k.KeyS||touch.brake?1:0);return{x:clamp(kx-stick.x+(MOBILE&&steerMode=='tilt'?steerIn:0),-1,1),y:clamp(ky-stick.y,-1,1),pw}}
 function airTick(dt){
-  const A=AIR,K=A.K,I=paused||dlg?{x:0,y:0,pw:0}:airKeys(),e=(x,r)=>x*(1-Math.exp(-dt*r));A.t+=dt;const g0=airH(A.x,A.z);let bt=solidTop(A.x,A.z);if(A.x>C.E||A.x<-C.W||Math.abs(A.z)>C.H)bt=-1e9;
+  const A=AIR,K=A.K,I=paused||dlg?{x:0,y:0,pw:0}:airKeys(),e=(x,r)=>x*(1-Math.exp(-dt*r));A.t+=dt;const g0=airH(A.x,A.z);if(!A.pz&&A.t>4&&A.y-g0>9){A.pz=1;passHit('@fly')}let bt=solidTop(A.x,A.z);if(A.x>C.E||A.x<-C.W||Math.abs(A.z)>C.H)bt=-1e9;
   if(A.auto){if(Math.abs(I.x)>.3||Math.abs(I.y)>.3||I.pw){A.auto=null;toast('You have the controls')}else autoFly(A,I)}
   if(A.kind=='drone'){const sp=K.vm*(keys.ShiftLeft||touch.nos?1.8:1);A.yr+=e(I.x*1.5-A.yr,5);A.a+=A.yr*dt;const f=I.y*sp,tx=Math.sin(A.a)*f,tz=Math.cos(A.a)*f;A.vx+=e(tx-A.vx,1.9);A.vz+=e(tz-A.vz,1.9);A.vy+=e(I.pw*9-A.vy,3);if(A.t<2.2)A.vy=Math.max(A.vy,6);
     A.x+=A.vx*dt;A.z+=A.vz*dt;A.y+=A.vy*dt;const t2=solidTop(A.x,A.z);const fl=Math.max(airH(A.x,A.z)+.25,t2>-1e8&&A.y>t2-3?t2+.3:-1e9);if(t2>-1e8&&A.y<t2-3){A.x-=A.vx*dt*1.6;A.z-=A.vz*dt*1.6;A.vx*=-.3;A.vz*=-.3;shake=.12}if(A.y<fl){A.y=fl;A.vy=Math.max(0,A.vy)}A.y=Math.min(A.y,g0+520);const c=Math.cos(A.a),s=Math.sin(A.a),fw=A.vx*s+A.vz*c;A.p+=e(fw*.013-A.p,5);A.r+=e(-A.yr*.16-A.r,5);A.v=Math.hypot(A.vx,A.vz)}

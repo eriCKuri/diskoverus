@@ -5,7 +5,7 @@ let arr=null;
 const ctlKey=()=>innerWidth>innerHeight?'l':'p',ctlSave=()=>{const c=save.ctl=save.ctl||{size:1};return c[ctlKey()]=c[ctlKey()]||{}};
 const inset=n=>parseFloat(getComputedStyle(document.documentElement).getPropertyValue(n))||0;
 let SAFE=null;function safe(){const d=document.createElement('div');d.style.cssText='position:fixed;visibility:hidden;padding:var(--T) var(--R) var(--B) var(--L)';document.body.append(d);const s=getComputedStyle(d);SAFE={t:parseFloat(s.paddingTop),r:parseFloat(s.paddingRight),b:parseFloat(s.paddingBottom),l:parseFloat(s.paddingLeft)};d.remove()}
-function ctlUnit(){const W=innerWidth,H=innerHeight,m=Math.min(W,H),s=(save.ctl||{}).size||1,room=(W-SAFE.l-SAFE.r-10)/(steerMode=='buttons'?358:328),tall=(H-SAFE.b-SAFE.t-128)/212;return clamp(Math.min((.59+m*.00142)*s,room,tall),.6,2.3)}
+function ctlUnit(){const W=innerWidth,H=innerHeight,m=Math.min(W,H),s=(save.ctl||{}).size||1,room=(W-SAFE.l-SAFE.r-10)/(steerMode=='buttons'?358:328),tall=(H-SAFE.b-SAFE.t-128)/212;const base=m<560?.84+clamp((m-320)/110,0,1)*.17:1.36+clamp((m-740)/290,0,1)*.24;return clamp(Math.min(base*s,room,tall),.6,2.4)}
 function layoutCtl(){
   if(!MOBILE)return;safe();const u=ctlUnit(),W=innerWidth,H=innerHeight,mine=ctlSave();
   for(const k in CTL){const[sd,x,y,w,h]=CTL[k],e=$(k),o=mine[k]||{},s=u*(o.s||1),w2=w*s,h2=h*s;let cx=sd=='L'?SAFE.l+x*u+w*u/2:W-SAFE.r-x*u-w*u/2,cy=H-SAFE.b-y*u-h*u/2;if(o.x!==undefined){cx=o.x*W;cy=o.y*H}cx=clamp(cx,w2/2+2,W-w2/2-2);cy=clamp(cy,h2/2+2,H-h2/2-2);

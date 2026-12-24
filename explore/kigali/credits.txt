@@ -1,8 +1,9 @@
 Explore Kigali: credits
 
 Map data: (c) OpenStreetMap contributors, Open Database License. https://www.openstreetmap.org/copyright
+Hills: Terrain Tiles on the AWS Open Data registry (Mapzen), built from NASA SRTM and other public height data. https://registry.opendata.aws/terrain-tiles/
 Sports car: adapted from "Car Concept" by Eric Chadwick and Unity Fan, CC BY 4.0. https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
-Hatchback, sedan, SUV, pickup and bus: adapted from the Gazebo Models collection, Nathan Koenig, CC BY 3.0. https://github.com/osrf/gazebo_models
+Hatchback, sedan, SUV, pickup and bus: adapted from the Gazebo Models collection, Nathan Koenig, CC BY 3.0, with the paint and window pictures redone. https://github.com/osrf/gazebo_models
 People: adapted from Microsoft Rocketbox avatars, (c) Microsoft Corporation, MIT License. https://github.com/microsoft/Microsoft-Rocketbox
 Sky light: Poly Haven, CC0. https://polyhaven.com
 3D engine: three.js, MIT License. https://threejs.org

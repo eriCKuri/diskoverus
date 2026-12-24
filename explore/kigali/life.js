@@ -30,7 +30,12 @@ const diners=[];let dinT=0;const NDIN=[5,10,26][Q];
 function dineTick(dt){
   const S=WORLD.eat||[];if((dinT-=dt)<0&&P.z<TZ0){dinT=.7;for(let i=diners.length-1;i>=0;i--){const p=diners[i];if(Math.hypot(p.x-P.x,p.z-P.z)>85||race){freeBody(p);people.splice(people.indexOf(p),1);p.seat.used=0;diners.splice(i,1)}}
     if(!race&&diners.length<NDIN){const L=S.filter(s=>!s.used&&Math.hypot(s[0]-P.x,s[1]-P.z)<62).sort((a,b)=>Math.hypot(a[0]-P.x,a[1]-P.z)-Math.hypot(b[0]-P.x,b[1]-P.z));for(const s of L.slice(0,3)){const n=Math.min(1+((s[2]*7+3)%3),NDIN-diners.length);if(n<1)break;s.used=n;for(let i=0;i<n;i++){const a=(s[4]||0)+i*(n==2?2:1)*1.5708,p=person({x:s[0]+Math.sin(a)*.86,z:s[1]+Math.cos(a)*.86,a:a+Math.PI,pose:'sit'});p.v=0;p.y=(s[3]===undefined?H(s[0],s[1])+LIFT[roadAt(s[0],s[1])]:s[3])+.52;p.eat=1;p.seat=s;s.used=n;diners.push(p)}}}}
-  for(const p of diners)p.ph=0;for(let i=parkedCops.length-1;i>=0;i--){const v=parkedCops[i];v.bar.material.color.setHex((clock*3|0)%2?0x2a62ff:0x0a1650);if(Math.hypot(v.x-P.x,v.z-P.z)>120){drop(v);parkedCops.splice(i,1)}}}
+  standTick(dt);for(const p of diners)p.ph=0;for(let i=parkedCops.length-1;i>=0;i--){const v=parkedCops[i];v.bar.material.color.setHex((clock*3|0)%2?0x2a62ff:0x0a1650);if(Math.hypot(v.x-P.x,v.z-P.z)>120){drop(v);parkedCops.splice(i,1)}}}
+
+// ---------- people standing about: at the bus park, by the shops
+const standers=[];let stT=0;
+function standTick(dt){const S=WORLD.stand||[];if((stT-=dt)>0||P.z>TZ0)return;stT=.8;const N=[6,10,26][Q];for(let i=standers.length-1;i>=0;i--){const p=standers[i];if(Math.hypot(p.x-P.x,p.z-P.z)>80||race){freeBody(p);people.splice(people.indexOf(p),1);p.seat.used=0;standers.splice(i,1)}}
+  if(race||standers.length>=N)return;const L=S.filter(s=>!s.used&&Math.hypot(s[0]-P.x,s[1]-P.z)<58&&Math.hypot(s[0]-P.x,s[1]-P.z)>3&&solidTop(s[0],s[1])<-1e8);for(let k=0;k<4&&L.length;k++){const s=L.splice(Math.random()*L.length|0,1)[0],p=person({x:s[0],z:s[1],a:s[2]});p.v=0;p.y=H(s[0],s[1])+LIFT[roadAt(s[0],s[1])]+.04;p.seat=s;s.used=1;standers.push(p)}}
 
 // ---------- three against three at Club Rafiki
 let game=null;

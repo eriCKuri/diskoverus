@@ -1,9 +1,9 @@
 'use strict';
 // What the ground is: forest, golf, wetland, fields, streets of houses. One square is 8 m, read from the map.
 let LANDD=null,LW=1730,LH=788;
-async function loadLand(){const im=new Image();im.src='land.png?v=1e4d571b';await im.decode();const c=document.createElement('canvas');c.width=LW;c.height=LH;const g=c.getContext('2d',{willReadFrequently:true});g.drawImage(im,0,0);const d=g.getImageData(0,0,LW,LH).data;LANDD=new Uint8Array(LW*LH);for(let i=0;i<LANDD.length;i++)LANDD[i]=Math.round(d[i*4]/16)}
+async function loadLand(){const im=new Image();im.src='land.png?v=6e6f7b64';await im.decode();const c=document.createElement('canvas');c.width=LW;c.height=LH;const g=c.getContext('2d',{willReadFrequently:true});g.drawImage(im,0,0);const d=g.getImageData(0,0,LW,LH).data;LANDD=new Uint8Array(LW*LH);for(let i=0;i<LANDD.length;i++)LANDD[i]=Math.round(d[i*4]/16)}
 const landAt=(x,z)=>{const i=(x+C.W)/8|0,j=(z+C.H)/8|0;return i<0||j<0||i>=LW||j>=LH?0:LANDD[j*LW+i]};
-const LANDC={1:'#41602f',2:'#5d7a3c',3:'#6f9a43',4:'#6c9c44',5:'#6b9444',6:'#7d8748',7:'#5f7d3c',8:'#5a9a4c',9:'#6b6f74',10:'#8f8877',11:'#6f7f3f',12:'#6a7440',13:'#737d47',14:'#567a45'};
+const LANDC={1:'#41602f',2:'#5d7a3c',3:'#6f9a43',4:'#6c9c44',5:'#6b9444',6:'#7d8748',7:'#5f7d3c',8:'#5a9a4c',9:'#7f7e7a',10:'#918b80',11:'#6c7640',12:'#6f6d47',13:'#737d47',14:'#567a45'};
 function landCanvas(k){                 // painted ground, soft at the edges
   const s=document.createElement('canvas');s.width=LW;s.height=LH;const g=s.getContext('2d'),I=g.createImageData(LW,LH);for(const q in LANDC){const n=parseInt(LANDC[q].slice(1),16);LANDC[q]=[n>>16,n>>8&255,n&255]}for(let i=0;i<LANDD.length;i++){const c=LANDC[LANDD[i]]||LANDC[12],v=.94+rnd()*.12;I.data[i*4]=c[0]*v;I.data[i*4+1]=c[1]*v;I.data[i*4+2]=c[2]*v;I.data[i*4+3]=255}g.putImageData(I,0,0);return s}
 function buildLand(scene){
@@ -15,7 +15,7 @@ function buildLand(scene){
   // forests, parks and reeds
   const leaf=new T.MeshLambertMaterial({map:TEX.leaf,vertexColors:true,alphaTest:.42,side:T.DoubleSide});leaf.onBeforeCompile=q=>{q.fragmentShader=q.fragmentShader.replace(/gl_FrontFacing/g,'true')};
   const tall=treeGeo([[cylAB([0,-.2,0],[0,8,0],.2,.1,5),'#a89a84']],[cards([5,7,9][Q],2,3.6,9,2.1,'#7fa070',2)]),round=treeGeo([[cylAB([0,-.2,0],[0,3.4,0],.24,.15,5),'#6a5442']],[cards([5,8,11][Q],3.1,2,5,2,'#6f9b45',0)]),reed=treeGeo([],[cards(4,.9,.7,.7,.75,'#93a052',1)]),A=[],B=[],D=[],K=[1.9,1.1,.62][Q];
-  for(let j=0;j<LH;j++)for(let i=0;i<LW;i++){const c=LANDD[j*LW+i],d={1:.62,2:.2,3:.05,4:.02,5:.12,7:.5,11:.035,14:.12,6:.03}[c];if(!d||rnd()>d/K)continue;const x=(i+rnd())*8-C.W,z=(j+rnd())*8-C.H;if(roadAt(x,z)||roadAt(x+4,z)||roadAt(x-4,z)||roadAt(x,z+4)||roadAt(x,z-4)||solidTop(x,z)>-1e8||solidTop(x+3,z)>-1e8||solidTop(x-3,z)>-1e8)continue;const t=c==7?D:c==1&&rnd()<.72||c==2&&rnd()<.4?A:B;t.push([x,z,rnd()*6,.75+rnd()*.6,-.1]);if(c!=7)prop(x,z,.28,0)}
+  for(let j=0;j<LH;j++)for(let i=0;i<LW;i++){const c=LANDD[j*LW+i],d={1:.62,2:.2,3:.05,4:.02,5:.12,7:.5,11:.035,14:.12,6:.03}[c];if(!d||rnd()>d/K)continue;const x=(i+rnd())*8-C.W,z=(j+rnd())*8-C.H;if((WORLD.clear||[]).some(p=>inPoly(p,x,z)))continue;if(roadAt(x,z)||roadAt(x+4,z)||roadAt(x-4,z)||roadAt(x,z+4)||roadAt(x,z-4)||solidTop(x,z)>-1e8||solidTop(x+3,z)>-1e8||solidTop(x-3,z)>-1e8)continue;const t=c==7?D:c==1&&rnd()<.72||c==2&&rnd()<.4?A:B;t.push([x,z,rnd()*6,.75+rnd()*.6,-.1]);if(c!=7)prop(x,z,.28,0)}
   chunked(scene,A,tall,leaf,[520,1000,2600][Q],[300,380,520][Q],Q>1);chunked(scene,B,round,leaf,[340,760,2000][Q],[300,380,520][Q],Q>1);chunked(scene,D,reed,leaf,[90,200,520][Q],260,false);WORLD.trees=A.length+B.length+D.length;
   // the golf course: flags on the greens, sand beside them
   const gs=[];for(let k=0;k<6000&&gs.length<18;k++){const x=(rnd()*2-1)*C.W,z=(rnd()*2-1)*C.H;if(landAt(x,z)!=3&&landAt(x,z)!=4)continue;if(landAt(x+30,z)<3||landAt(x-30,z)>5||roadAt(x,z)||solidTop(x,z)>-1e8||gs.some(g=>Math.hypot(g[0]-x,g[1]-z)<150)||x<300||z>-900)continue;gs.push([x,z])}
