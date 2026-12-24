@@ -1,6 +1,6 @@
 'use strict';
 // Trips, stars and rewards: choose a start and a destination, drive it, get rated, unlock things.
-const DEFS={stars:0,pts:0,best:{},who:'w',weather:'wet',daily:{},st:{km:0,clean:0,trips:0,cams:0,night:0,far:0,perfect:0}};
+const DEFS={stars:0,pts:0,best:{},who:'w',weather:'dry',daily:{},st:{km:0,clean:0,trips:0,cams:0,night:0,far:0,perfect:0}};
 for(const k in DEFS)if(save[k]===undefined)save[k]=DEFS[k];save.st=Object.assign({},DEFS.st,save.st);if(!save.v3){save.v3=1;save.ride='sport';save.color='#c4161c'}
 const UNLOCK=[[5,'paint','#1b1550','Midnight paint'],[10,'gold','wheels','Gold wheels'],[20,'paint','#b98a1e','Gold paint'],[30,'ride','bus','Drive a minibus'],[45,'glow','glow','Neon underglow']];
 const has=k=>{const u=UNLOCK.find(u=>u[2]==k);return !u||save.stars>=u[0]};
