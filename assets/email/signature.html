@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; media-src 'self' https:; connect-src 'self' data: blob: https://*.googleapis.com https://www.gstatic.com https://apis.google.com https://api.cloudinary.com https://opensheet.elk.sh; frame-src 'self' https://diskover-us.firebaseapp.com https://apis.google.com https://www.youtube.com https://www.youtube-nocookie.com https://www.google.com; form-action 'self'; base-uri 'self'; object-src 'none'">
+<title>Email signature: Diskover Us</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link href="/assets/fonts.css" rel="stylesheet">
+<style>
+  body{margin:0;min-height:100vh;background:#000;color:#f6f1e7;font:16px/1.55 Inter,sans-serif;}
+  main{box-sizing:border-box;width:min(520px,100%);margin:0 auto;padding:48px 22px;}
+  h1{margin:0 0 8px;font:600 32px/1.15 Fraunces,serif;} p{margin:0 0 24px;}
+  #sig{padding:26px 24px;border-radius:16px;background:#fff;color:#222;-webkit-user-select:text;user-select:text;}
+  #sig.dark{background:#1e1e1e;color:#eee;}
+  button{width:100%;min-height:54px;margin:16px 0 0;border:0;border-radius:27px;background:#c9a876;color:#141414;font:600 17px Inter,sans-serif;cursor:pointer;}
+  button.quiet{background:none;color:#f6f1e7;border:1px solid rgba(237,225,204,.35);margin-top:10px;}
+  #msg{min-height:26px;margin:14px 0 0;color:#ede1cc;}
+</style>
+</head>
+<body>
+<main>
+  <h1>Email signature</h1>
+  <p>Tap copy, then paste it in the signature box in Gmail settings.</p>
+  <div id="sig"><div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.5"><div>Kuri</div><div style="margin:4px 0"><a href="https://diskoverus.com" style="text-decoration:none"><img src="https://diskoverus.com/assets/email/diskover-us.gif" width="210" height="52" alt="Diskover Us" border="0" style="width:210px;height:52px;border:0;display:block"></a></div><div style="margin:0 0 10px"><a href="https://diskoverus.com" style="color:#a67c3d;text-decoration:none">diskoverus.com</a></div><div><a href="https://www.instagram.com/diskover_us/" style="text-decoration:none"><img src="https://diskoverus.com/assets/email/instagram.png" width="20" height="20" alt="Instagram" border="0" style="width:20px;height:20px;border:0;vertical-align:middle"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.youtube.com/@Diskover-Us" style="text-decoration:none"><img src="https://diskoverus.com/assets/email/youtube.png" width="20" height="20" alt="YouTube" border="0" style="width:20px;height:20px;border:0;vertical-align:middle"></a>&nbsp;&nbsp;&nbsp;<a href="https://x.com/diskover_us" style="text-decoration:none"><img src="https://diskoverus.com/assets/email/x.png" width="20" height="20" alt="X" border="0" style="width:20px;height:20px;border:0;vertical-align:middle"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.facebook.com/profile.php?id=61579535657840" style="text-decoration:none"><img src="https://diskoverus.com/assets/email/facebook.png" width="20" height="20" alt="Facebook" border="0" style="width:20px;height:20px;border:0;vertical-align:middle"></a></div></div></div>
+  <button id="copy" type="button">Copy signature</button>
+  <button id="mode" class="quiet" type="button">See it in dark mode</button>
+  <p id="msg" role="status"></p>
+</main>
+<script>
+(function(){
+  var sig=document.getElementById('sig'),msg=document.getElementById('msg'),mode=document.getElementById('mode');
+  function old(){var r=document.createRange();r.selectNodeContents(sig);var s=getSelection();s.removeAllRanges();s.addRange(r);var ok=false;
+    try{ok=document.execCommand('copy');}catch(e){}
+    if(ok)s.removeAllRanges();say(ok);}
+  function say(ok){msg.textContent=ok?'Copied. Now paste it in Gmail.':'Copy did not work. The signature is selected: hold on it and tap Copy.';}
+  document.getElementById('copy').onclick=function(){
+    if(!(navigator.clipboard&&window.ClipboardItem))return old();
+    navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([sig.innerHTML],{type:'text/html'}),'text/plain':new Blob(['Kuri\nDiskover Us\nhttps://diskoverus.com'],{type:'text/plain'})})]).then(function(){say(true);},old);
+  };
+  mode.onclick=function(){mode.textContent=sig.classList.toggle('dark')?'See it in light mode':'See it in dark mode';};
+})();
+</script>
+</body>
+</html>
