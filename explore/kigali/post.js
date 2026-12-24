@@ -10,8 +10,9 @@ function initPost(){if(save.fx===undefined)save.fx=1;POST.cam=new T.Orthographic
 void main(){vec2 d=v-vp;float r=length(d*vec2(1.,1.15));vec3 c=texture2D(t,v).rgb;
 if(b>.002){float k=b*smoothstep(.16,.72,r);float j=fract(sin(dot(gl_FragCoord.xy,vec2(12.9898,78.233)))*43758.5453);vec3 s=c;for(int i=1;i<7;i++)s+=texture2D(t,v-d*k*(float(i)-.5+j*.8)/6.).rgb;c=s/7.;}
 vec3 q=texture2D(g,v).rgb;c=1.-(1.-c)*(1.-q*ga);
-float l=dot(c,vec3(.299,.587,.114));c=mix(vec3(l),c,1.07);c=mix(c,c*c*(3.-2.*c),.22);c+=mix(vec3(-.008,.0,.012),vec3(.014,.004,-.012),smoothstep(.15,.8,l));
-c*=1.-.30*smoothstep(.42,.95,length(v-.5)*1.25);gl_FragColor=vec4(c,1.);}`);POST.sz=new T.Vector2();POST.on=Q>0&&save.fx?1:0}
+float l=dot(c,vec3(.299,.587,.114)),mx=max(c.r,max(c.g,c.b)),mn=min(c.r,min(c.g,c.b)),gx=max(0.,c.g-max(c.r,c.b)),dy=1.-n;
+c+=vec3(.42,-.16,.10)*gx*dy;float yg=max(0.,min(c.r,c.g)-c.b)*step(c.r,c.g+.015);c*=1.-.34*smoothstep(.10,.42,yg)*dy;l=dot(c,vec3(.299,.587,.114));c=mix(c,vec3(l),(.10+.26*smoothstep(.28,.85,mx-mn))*dy);c=mix(c,c*c*(3.-2.*c),.12);c=mix(c,c*vec3(1.015,1.,.965)+vec3(.012,.012,.016),dy);
+c*=1.-.15*smoothstep(.5,1.,length(v-.5)*1.25);c+=(fract(sin(dot(gl_FragCoord.xy,vec2(12.9898,78.233)))*43758.5453)-.5)/255.;gl_FragColor=vec4(c,1.);}`);POST.sz=new T.Vector2();POST.on=Q>0&&save.fx?1:0}
 function paint(){ren.render(scene,cam);if(!POST.on||!POST.fin)return;const w=ren.getDrawingBufferSize(POST.sz).x|0,h=POST.sz.y|0;let t=POST.t;if(!t||t.image.width!=w||t.image.height!=h){if(t)t.dispose();t=POST.t=new T.DataTexture(null,w,h,T.RGBFormat);t.minFilter=t.magFilter=T.LinearFilter;t.generateMipmaps=false;t.needsUpdate=true;const a=Math.max(2,w>>2),b=Math.max(2,h>>2);POST.a.setSize(a,b);POST.c.setSize(a,b)}
   const n=WORLD.night.value,car=playing&&!paused?AIR?AIR.v||0:P.car?Math.abs(P.car.v):0:0,cock=race&&view>1;POST.b+=((garage||paused?0:clamp((car-14)/70,0,1)*(cock?.075:.12))-POST.b)*.12;
   ren.copyFramebufferToTexture(new T.Vector2(0,0),t);POST.fb.value=t;const sh=ren.shadowMap.autoUpdate,ac=ren.autoClear;ren.shadowMap.autoUpdate=false;ren.autoClear=false;const go=(m,rt)=>{POST.q.material=m;ren.setRenderTarget(rt);ren.render(POST.sc,POST.cam)};
