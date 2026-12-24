@@ -48,7 +48,7 @@ function autoInput(dt){       // steer along the guidance line, slow for bends a
   let lim=Math.min(v.K.max*.9,roadAt(P.x,P.z)==2?(P.nr&&P.nr.e.lim==60?14.5:10.6):8.6)*(Math.max(Math.abs(da),bend*.7)>.4?.5:1);if(D<40)lim=Math.min(lim,Math.max(2.5,D*.32));const s=Math.sin(v.a),c=Math.cos(v.a);let blocker=null;
   for(const u of cars){const x=u.x-v.x,z=u.z-v.z,f=x*s+z*c,g=Math.abs(x*c-z*s);if(f>0&&f<7+v.v*1.1&&g<2){lim=Math.min(lim,Math.max(0,(f-6)*.9));blocker=u}}for(const p of peds){const x=p.x-v.x,z=p.z-v.z,f=x*s+z*c;if(f>0&&f<9&&Math.abs(x*c-z*s)<1.3)lim=Math.min(lim,2)}
   let red=0;if(P.nr&&P.nr.e.k==2){const e=P.nr.e,dir=Math.sin(v.a)*Math.sin(P.nr.a)+Math.cos(v.a)*Math.cos(P.nr.a)>0?1:-1,n=dir>0?e.b:e.a,Dn=dir>0?e.len-P.nr.s:P.nr.s,st=(dir>0?e.len-e.t1:e.t0)+7;if(SIGNALS.has(n)&&Dn>st-2&&Dn<st+6+v.v*v.v/8&&sigState(n,e.i)!='g'){lim=Math.min(lim,Math.max(0,(Dn-st)*.8));red=1}for(const z of e.zeb){const f=(z-P.nr.s)*dir;if(f>2&&f<16&&peds.some(p=>p.cross&&p.e==e&&Math.abs(p.s-z)<2)){lim=Math.min(lim,Math.max(0,(f-5)*.8));red=1}}}
-  autoStuck=v.v<1&&D>14&&!red?autoStuck+dt:0;if(autoStuck>4){if(blocker){drop(blocker);cars.splice(cars.indexOf(blocker),1)}else{const n=nearestRoad(P.x,P.z);v.x=n.x;v.z=n.z;v.a=Math.abs(Math.atan2(Math.sin(n.a-w),Math.cos(n.a-w)))<1.6?n.a:n.a+Math.PI;v.lat=0}autoStuck=0}
+  autoStuck=v.v<1&&D>14&&!red?autoStuck+dt:0;if(autoStuck>4){if(blocker){drop(blocker);cars.splice(cars.indexOf(blocker),1)}else{const n=nearestRoad(P.x,P.z);v.x=n.x;v.z=n.z;v.a=Math.abs(Math.atan2(Math.sin(n.a-w),Math.cos(n.a-w)))<1.6?n.a:n.a+Math.PI;{const o=n.e?laneO(n.e,1):0;v.x-=Math.cos(v.a)*o;v.z+=Math.sin(v.a)*o}v.lat=0}autoStuck=0}
   return{x:clamp(da*2.4,-1,1),y:D<9?-1*(v.v>.4):v.v<lim-.4?1:v.v>lim+1.2?-.7:0,hand:0}
 }
 
