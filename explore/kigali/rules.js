@@ -17,7 +17,7 @@ function rules(dt){
 let lastN='';
 function hudRoad(){const v=P.car,r=P.nr;$('dash').hidden=!v;if(v){const k=Math.round(Math.abs(v.v)*3.6);$('speed').textContent=k;$('gear').textContent=v.kind=='bike'?'':v.v<-.4?'R':k<1?'N':Math.min(7,1+Math.floor(k/(v.K.max*3.6/6.4)));$('lim').textContent=P.lim||'';$('dash').classList.toggle('over',!!P.over);$('permit').style.setProperty('--p',permit+'%');$('pv').textContent='Permit '+permit}
   const n=r&&r.d<14&&r.e.n>=0?C.names[r.e.n]:'';if(n!=lastN){lastN=n;$('street').textContent=n;$('street').hidden=!n}}
-const VIEWS=['Behind','High','Driver'];function setView(i){view=i;camD=7;toast('View: '+VIEWS[i])}
+const VIEWS=['Behind','High','Driver’s eyes','On board','Driver close-up'],nView=()=>P.car&&P.car.kind=='race'?5:3;function setView(i){view=i%nView();camD=7;toast('View: '+(AIR?['Behind','Far','From the front seat'][view]:VIEWS[view]))}
 
 // ---------- steering: thumb stick, two buttons, a wheel, or tilting the device
 const MODES=[['stick','Thumb stick'],['buttons','Buttons'],['wheel','Wheel'],['tilt','Tilt']];if(window.claude)MODES.pop();let tiltOn=false,tiltSeen=0;
@@ -33,6 +33,6 @@ function bindControls(){
   const w=$('wheel');let wa=null,rot=0;const ang=e=>{const r=w.getBoundingClientRect();return Math.atan2(e.clientY-r.top-r.height/2,e.clientX-r.left-r.width/2)},set=()=>{w.style.transform=`rotate(${rot}rad)`;steerIn=clamp(-rot/1.9,-1,1)};
   w.addEventListener('pointerdown',e=>{e.preventDefault();w.setPointerCapture(e.pointerId);wa=ang(e);w.style.transition='none'});w.addEventListener('pointermove',e=>{if(wa===null)return;const a=ang(e);rot=clamp(rot+Math.atan2(Math.sin(a-wa),Math.cos(a-wa)),-2.3,2.3);wa=a;set()});for(const u of['pointerup','pointercancel'])w.addEventListener(u,()=>{wa=null;rot=0;w.style.transition='transform .22s';set()});
   const h=$('hand');h.addEventListener('pointerdown',e=>{e.preventDefault();h.setPointerCapture(e.pointerId);touch.hand=1;h.classList.add('on')});for(const u of['pointerup','pointercancel'])h.addEventListener(u,()=>{touch.hand=0;h.classList.remove('on')});
-  $('camb').onclick=()=>setView((view+1)%3);
+  $('flyb').onclick=()=>openFly();$('flyx').onclick=closeFly;$('camb').onclick=()=>setView(view+1);$('dhelp').value=save.help===0?'0':'1';$('dhelp').onchange=e=>{save.help=+e.target.value;store()};
 }
 boot();

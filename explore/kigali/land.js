@@ -1,7 +1,7 @@
 'use strict';
 // What the ground is: forest, golf, wetland, fields, streets of houses. One square is 8 m, read from the map.
-let LANDD=null,LW=1320,LH=788;
-async function loadLand(){const im=new Image();im.src='land.png?v=a30963df';await im.decode();const c=document.createElement('canvas');c.width=LW;c.height=LH;const g=c.getContext('2d',{willReadFrequently:true});g.drawImage(im,0,0);const d=g.getImageData(0,0,LW,LH).data;LANDD=new Uint8Array(LW*LH);for(let i=0;i<LANDD.length;i++)LANDD[i]=Math.round(d[i*4]/16)}
+let LANDD=null,LW=1730,LH=788;
+async function loadLand(){const im=new Image();im.src='land.png?v=1e4d571b';await im.decode();const c=document.createElement('canvas');c.width=LW;c.height=LH;const g=c.getContext('2d',{willReadFrequently:true});g.drawImage(im,0,0);const d=g.getImageData(0,0,LW,LH).data;LANDD=new Uint8Array(LW*LH);for(let i=0;i<LANDD.length;i++)LANDD[i]=Math.round(d[i*4]/16)}
 const landAt=(x,z)=>{const i=(x+C.W)/8|0,j=(z+C.H)/8|0;return i<0||j<0||i>=LW||j>=LH?0:LANDD[j*LW+i]};
 const LANDC={1:'#41602f',2:'#5d7a3c',3:'#6f9a43',4:'#6c9c44',5:'#6b9444',6:'#7d8748',7:'#5f7d3c',8:'#5a9a4c',9:'#6b6f74',10:'#8f8877',11:'#6f7f3f',12:'#6a7440',13:'#737d47',14:'#567a45'};
 function landCanvas(k){                 // painted ground, soft at the edges
