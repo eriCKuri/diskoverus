@@ -54,6 +54,7 @@ function land(){if(!flyS)return;const s=flyS.s;flyS=null;$('hud').classList.remo
 // start walking or driving at a place, straight from the opening page or a link
 function goPlace(s){fixS(s);$('title').hidden=true;$('hud').hidden=false;if(!P.body)play('explore',0,0,1);if(garage)closeGarage();leaveRace();jump(s);if(s.t){showCard(s);flyTo(s)}}
 function initAtlas(){
+  SPOTS.find(s=>s.n=='Kimironko Market').lm='kmarket';
   {const e=EDGES.filter(e=>e.paint).sort((a,b)=>b.len-a.len)[0],s=SPOTS.find(s=>/^Biryogo/.test(s.n));if(e){const q=at(e,e.len*.5);s.g=[30.0835+q[0]/111130,-1.9555-q[1]/110600]}}
   for(const s of SPOTS)if(s.lm){const p=C.lm[s.lm],x=p.reduce((a,q)=>a+q[0],0)/p.length,z=p.reduce((a,q)=>a+q[1],0)/p.length;s.g=[30.0835+x/111130,-1.9555-z/110600]}
 }
