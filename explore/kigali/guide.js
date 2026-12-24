@@ -23,7 +23,7 @@ save.ride=save.ride||'moto';save.color=save.color||COLORS[0];
 
 function prepSpots(){for(const s of SPOTS){const[x,z]=geo2(...s.g),q=nearestDrive(x,z);Object.assign(s,{x,z,sx:q.x,sz:q.z,sa:q.a})}}
 function signs(){             // a named post at the kerb of every place
-  for(const s of SPOTS){const c=document.createElement('canvas');c.width=512;c.height=160;const g=c.getContext('2d');g.fillStyle=s.quiet?'#3c4a46':'#0f3a33';g.fillRect(0,0,512,160);g.fillStyle=s.quiet?'#d8ded9':'#ffd23f';g.fillRect(0,0,14,160);g.fillStyle='#fff';let f=54;do g.font=`700 ${--f}px Figtree,sans-serif`;while(g.measureText(s.n).width>460);g.fillText(s.n,36,84);g.font='500 30px Figtree,sans-serif';g.fillStyle='#bfe0d7';g.fillText(s.a,36,130);
+  for(const s of SPOTS){const c=document.createElement('canvas');c.width=512;c.height=160;const g=c.getContext('2d');g.fillStyle=s.quiet?'#3c4a46':'#0f3a33';g.fillRect(0,0,512,160);g.fillStyle=s.quiet?'#d8ded9':'#ffd23f';g.fillRect(0,0,14,160);g.fillStyle='#fff';let f=54;do g.font=`700 ${--f}px Inter,sans-serif`;while(g.measureText(s.n).width>460);g.fillText(s.n,36,84);g.font='500 30px Inter,sans-serif';g.fillStyle='#bfe0d7';g.fillText(s.a,36,130);
     const tx=new T.CanvasTexture(c);tx.encoding=T.sRGBEncoding;const E0=nearestRoad(s.sx,s.sz).e,o=E0.k==2?9.8+E0.x:E0.asp?6.8:4.9,x=s.sx+Math.cos(s.sa)*-o,z=s.sz+Math.sin(s.sa)*o,G=new T.Group(),m=new T.MeshLambertMaterial({map:tx,emissive:0xffffff,emissiveMap:tx,emissiveIntensity:.25}),d=new T.MeshLambertMaterial({color:col('#22302d')}),b=new T.Mesh(box(3.6,1.12,.1),[d,d,d,d,m,m]);b.position.y=2.7;G.add(b);for(const k of[-1.5,1.5]){const p=new T.Mesh(box(.1,2.3,.1),d);p.position.set(k,1.1,0);G.add(p)}G.position.set(x,H(x,z),z);G.rotation.y=s.sa+Math.PI*.82;scene.add(G)}
 }
 
@@ -53,8 +53,8 @@ function autoInput(dt){       // steer along the guidance line, slow for bends a
 }
 
 // ---------- arriving, touring, the guide itself
-const leave=()=>{card=null;$('card').hidden=true};
-function showCard(s,big){card=s;$('cn').textContent=s.n;$('ca').textContent=s.a;$('ct').textContent=s.t;$('ck').textContent=s.tip;$('card').hidden=false;$('next').textContent=tour&&seenSpots.size<SPOTS.length?'Next stop':'Next place'}
+const leave=()=>{if(flyS)land();card=null;$('card').hidden=true};
+function showCard(s,big){card=s;$('cn').textContent=s.n;$('ca').textContent=s.a;$('ct').textContent=s.t;$('ck').textContent=s.tip;$('card').hidden=false;$('cg').href=gmap(s);$('next').textContent=tour&&seenSpots.size<SPOTS.length?'Next stop':'Next place'}
 function exploreTick(dt){
   let n=null,bd=1e9;for(const s of SPOTS){const d=Math.min(Math.hypot(s.sx-P.x,s.sz-P.z),Math.hypot(s.x-P.x,s.z-P.z)*.62);if(d<bd){bd=d;n=s}}
   hush=n.quiet&&bd<170;if(trip){if(bd<45&&!seenSpots.has(n.n)){seenSpots.add(n.n);save.seen=[...seenSpots];store();toast(`Passing ${n.n}. ${seenSpots.size} of ${SPOTS.length} places seen`)}}else if(bd<38&&card!=n&&n.left!==true){if(!seenSpots.has(n)&&!seenSpots.has(n.n)){seenSpots.add(n.n);save.seen=[...seenSpots];store();if(!n.quiet)sfx.win();toast(`${seenSpots.size} of ${SPOTS.length} places visited`)}n.left=true;showCard(n)}
@@ -66,7 +66,7 @@ function exploreTick(dt){
 let hush=false,area='';
 function headTo(s,by){leave();if(!P.car){toast('Get on your ride first');by=false}way=null;setTarget({x:s.sx,z:s.sz,label:s.n,spot:s});gps=route(P.x,P.z,s.sx,s.sz);const t=tour;setAuto(!!by);tour=t}
 function jump(s){leave();tour=false;setAuto(false);setTarget(null);s.left=false;const b=nearestRoad(s.sx,s.sz);for(const c of cars.splice(0))drop(c);for(const p of peds.splice(0))people.splice(people.indexOf(p),1);const d=30;putPlayer(b.x-Math.sin(b.a)*d,b.z-Math.cos(b.a)*d,0,s.x,s.z);camYaw=Math.atan2(s.x-P.x,s.z-P.z);camPitch=.16;camFree=3;for(let i=0;i<NCAR*.6;i++)spawnCar(1);for(let i=0;i<NPED;i++)spawnPed(1)}
-function nextStop(){let b=null,bd=1e9;for(const s of SPOTS){if(seenSpots.has(s.n)||s==card)continue;const d=Math.hypot(s.sx-P.x,s.sz-P.z);if(d<bd){bd=d;b=s}}if(!b){b=pick(SPOTS.filter(s=>s!=card));}const t=tour;headTo(b,true);tour=t;tourT=11;
+function nextStop(){if(flyS)land();let b=null,bd=1e9;for(const s of SPOTS){if(seenSpots.has(s.n)||s==card)continue;const d=Math.hypot(s.sx-P.x,s.sz-P.z);if(d<bd){bd=d;b=s}}if(!b){b=pick(SPOTS.filter(s=>s!=card));}const t=tour;headTo(b,true);tour=t;tourT=11;
   if(P.car&&gps&&gps.length>9){let d=0,i=gps.length-1;while(i>1&&d<620){d+=Math.hypot(gps[i][0]-gps[i-1][0],gps[i][1]-gps[i-1][1]);i--}let rest=0;for(let k=1;k<=i;k++)rest+=Math.hypot(gps[k][0]-gps[k-1][0],gps[k][1]-gps[k-1][1]);
     if(rest>500){const q=gps[i],n=gps[i+1],v=P.car;for(const c of cars.splice(0))drop(c);for(const p of peds.splice(0))people.splice(people.indexOf(p),1);Object.assign(v,{x:q[0],z:q[1],a:Math.atan2(n[0]-q[0],n[1]-q[1]),v:6,lat:0});place(v,1);P.x=v.x;P.z=v.z;P.y=v.y;P.a=camYaw=v.a;for(let k=0;k<NCAR*.6;k++)spawnCar(1);for(let k=0;k<NPED;k++)spawnPed(1);gps=route(P.x,P.z,b.sx,b.sz);toast('Skipping ahead to '+b.a)}}}
 function startTour(){closeGuide();tour=true;nextStop();tour=true;toast('Sit back. Touch the controls any time to take over.')}
@@ -77,7 +77,7 @@ function drawGuide(tab){
   $('count').textContent=`${seenSpots.size} of ${SPOTS.length} visited`;
   if(tab=='tips'){for(const[a,b]of TIPS){const c=el('article',null,w);el('h3',a,c);el('p',b,c)}el('p','Gathered in December 2026. Check prices, opening times and entry rules before you travel.',w,'note');return}
   if(tab=='time'){const g=el('div',null,w,'times');for(const[n,h]of[['Sunrise',6.3],['Morning',9.5],['Sunset',17.75],['Night',20]]){const b=el('button',n,g);b.onclick=()=>{hour=h;closeGuide()}}el('p','Weather',w,'note');{const g=el('div',null,w,'times');for(const k in WEATHER){const b=el('button',WEATHER[k][0],g);b.onclick=()=>{setWeather(k);closeGuide()}}}el('p','A full day passes in about 40 minutes. Kigali sits close to the equator, so the sun rises and sets near six all year.',w,'note');return}
-  const D=s=>Math.hypot(s.sx-P.x,s.sz-P.z);for(const s of SPOTS.slice().sort((a,b)=>D(a)-D(b))){const c=el('article',null,w),h=el('h3',s.n,c);if(seenSpots.has(s.n))el('span','Visited',h,'seen');el('small',`${s.a}, ${D(s)>950?(D(s)/1000).toFixed(1)+' km':Math.round(D(s)/50)*50+' m'} away`,c);el('p',s.t,c);el('p',s.tip,c,'tip');const r=el('div',null,c,'row');for(const[n,f]of[['Ride me there',()=>headTo(s,true)],['Show the way',()=>headTo(s)],['Jump there',()=>jump(s)]])el('button',n,r).onclick=()=>{tour=false;closeGuide();f()}}
+  const D=s=>Math.hypot(s.sx-P.x,s.sz-P.z);for(const s of SPOTS.slice().sort((a,b)=>D(a)-D(b))){const c=el('article',null,w),h=el('h3',s.n,c);if(seenSpots.has(s.n))el('span','Visited',h,'seen');el('small',`${s.a}, ${D(s)>950?(D(s)/1000).toFixed(1)+' km':Math.round(D(s)/50)*50+' m'} away`,c);el('p',s.t,c);el('p',s.tip,c,'tip');const r=el('div',null,c,'row');for(const[n,f]of[['Ride me there',()=>headTo(s,true)],['Show the way',()=>headTo(s)],['See it in 3D',()=>goPlace(s)]])el('button',n,r).onclick=()=>{tour=false;closeGuide();f()};const l=el('a','Real directions',r);l.href=gmap(s);l.target='_blank';l.rel='noopener'}
 }
 function bindGuide(){bindControls();
   $('go').onclick=closeGarage;$('gd').onclick=()=>openGuide();$('gx').onclick=closeGuide;$('tour').onclick=startTour;$('cx').onclick=leave;$('next').onclick=()=>{tour=true;nextStop();tour=true};

@@ -22,3 +22,10 @@
 /admin/*
   X-Robots-Tag: noindex, nofollow
   Cache-Control: no-store
+
+# the 3D city: big files carry a version in their address, so devices can keep them
+/explore/kigali/*.json
+  Cache-Control: public, max-age=31536000, immutable
+
+/explore/kigali/*.js
+  Cache-Control: public, max-age=31536000, immutable
