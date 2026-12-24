@@ -6,12 +6,12 @@ const NOISE=`float h2w(vec2 p){p=fract(p*vec2(.1031,.1030));p+=dot(p,p.yx+33.33)
 float vnw(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h2w(i),h2w(i+vec2(1,0)),f.x),mix(h2w(i+vec2(0,1)),h2w(i+vec2(1,1)),f.x),f.y);}`;
 const HEADGLSS=`vec3 hv=vWp-uHP;float hq=dot(hv,hv),hc=dot(hv/sqrt(hq+.01),uHD);float hl=smoothstep(.78,.98,hc)*uHI*1.15/(1.+hq*.0035);gl_FragColor.rgb+=(diffuseColor.rgb*1.5+.02)*vec3(1.,.93,.78)*hl;`;
 function wetMat(m,k){          // the frame drawn so far, looked up along the mirrored view ray
-  m.onBeforeCompile=s=>{Object.assign(s.uniforms,{uW:WET.uW,uFB:WET.fb,uVP:WET.vp,uSky:WET.sky,uCam:WORLD.cam,uT:WORLD.time,uHP:HEAD.p,uHD:HEAD.d,uHI:HEAD.i});
+  m.onBeforeCompile=s=>{Object.assign(s.uniforms,{uW:WET.uW,uFB:WET.fb,uVP:WET.vp,uSky:WET.sky,uCam:WORLD.cam,uT:WORLD.time,uHP:HEAD.p,uHD:HEAD.d,uHI:HEAD.i,uDt:WET.det=WET.det||{value:PIC.d_road?picTex('d_road'):null},uSun:{value:sunDir}});
     s.vertexShader=s.vertexShader.replace('#include <common>','#include <common>\nvarying vec3 vWp;').replace('#include <begin_vertex>','#include <begin_vertex>\nvWp=(modelMatrix*vec4(position,1.)).xyz;');
     s.fragmentShader=s.fragmentShader.replace('#include <common>',`#include <common>
-varying vec3 vWp;uniform float uW,uT,uHI;uniform sampler2D uFB;uniform mat4 uVP;uniform vec3 uSky,uCam,uHP,uHD;float pud;
+varying vec3 vWp;uniform float uW,uT,uHI;uniform sampler2D uFB,uDt;uniform vec3 uSun;uniform mat4 uVP;uniform vec3 uSky,uCam,uHP,uHD;float pud;
 ${NOISE}`).replace('#include <color_fragment>',`#include <color_fragment>
-float pn=vnw(vWp.xz*.11)*.55+vnw(vWp.xz*.37)*.3+vnw(vWp.xz*1.3)*.15;pud=smoothstep(.42,.60,pn);diffuseColor.rgb*=mix(1.,mix(.52,.30,pud),uW*${k.toFixed(2)});diffuseColor.rgb*=.93+.14*vnw(vWp.xz*.21);`)
+float pn=vnw(vWp.xz*.11)*.55+vnw(vWp.xz*.37)*.3+vnw(vWp.xz*1.3)*.15;pud=smoothstep(.42,.60,pn);diffuseColor.rgb*=mix(1.,mix(.52,.30,pud),uW*${k.toFixed(2)});diffuseColor.rgb*=.93+.14*vnw(vWp.xz*.21);{float rd=length(vWp-uCam);vec3 dt=texture2D(uDt,vWp.xz*.62).rgb,d3=texture2D(uDt,vWp.zx*.143+.37).rgb;vec2 sl=(dt.rg-.5)*(1.-smoothstep(14.,46.,rd));float gr=mix(1.,dt.b*2.,1.-smoothstep(20.,80.,rd))*mix(1.,d3.b*2.,.55);diffuseColor.rgb*=gr*(1.+dot(sl,normalize(uSun.xz+1e-4))*1.5*step(0.,uSun.y));vec3 vD=normalize(vWp-uCam),rN=normalize(vec3(sl.x*1.3,1.,sl.y*1.3));diffuseColor.rgb+=vec3(.9,.86,.78)*pow(max(dot(reflect(vD,rN),uSun),0.),14.)*.16*(1.-uW);}`)
     .replace('#include <dithering_fragment>',`#include <dithering_fragment>
 vec3 vv=vWp-uCam;float vd=length(vv);vv/=vd;${HEADGLSS}
 if(uW>.01){vec2 rp=(vec2(vnw(vWp.xz*2.3+uT*.15),vnw(vWp.xz*2.3+31.))-.5)*mix(.09,.012,pud)/(1.+vd*.035);
@@ -20,7 +20,7 @@ vec3 rc=(texture2D(uFB,uv).rgb*.4+texture2D(uFB,uv+vec2(0.,bl)).rgb*.25+texture2
 float in_=smoothstep(0.,.14,uv.x)*smoothstep(1.,.86,uv.x)*smoothstep(1.,.86,uv.y);rc=mix(uSky,rc,in_);
 float F=.07+.93*pow(1.-clamp(-vv.y,0.,1.),2.7);gl_FragColor.rgb=mix(gl_FragColor.rgb,rc,clamp(F*mix(.55,1.15,pud),0.,.92)*uW*${k.toFixed(2)});}`)};return m}
 function grab(ren){            // copy what is on screen once per frame, just before the first road is drawn
-  if(WET.frame==ren.info.render.frame||WET.uW.value<.01)return;WET.frame=ren.info.render.frame;ren.getDrawingBufferSize(WET.size);const w=WET.size.x|0,h=WET.size.y|0,t=WET.fb.value;
+  if(POST.rt||WET.frame==ren.info.render.frame||WET.uW.value<.01)return;WET.frame=ren.info.render.frame;ren.getDrawingBufferSize(WET.size);const w=WET.size.x|0,h=WET.size.y|0,t=WET.fb.value;
   if(t.image.width!=w||t.image.height!=h){t.dispose();const n=new T.DataTexture(null,w,h,T.RGBFormat);n.minFilter=n.magFilter=T.LinearFilter;n.generateMipmaps=false;n.needsUpdate=true;WET.fb.value=n}
   ren.copyFramebufferToTexture(new T.Vector2(0,0),WET.fb.value)}
 WET.fb.value=new T.DataTexture(new Uint8Array(3),1,1,T.RGBFormat);
