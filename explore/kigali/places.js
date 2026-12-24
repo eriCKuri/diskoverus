@@ -57,7 +57,7 @@ function buildPlaces(scene,h){
 }
 // parked cars, one simple shared body
 // each parked car is one of the real car models up close, and a plain shape far away
-const FLEET=[['hatch',.36],['sedan',.37],['suv',.05],['pickup',.12],['bus',.1]];
+const FLEET=[['hatch',.2],['cityL',.2],['sedan',.28],['suvL',.13],['pickup',.1],['bus',.09]];
 function buildParked(scene){
   const L=(WORLD.parked||[]).filter(p=>solidTop(p[0],p[1])<-1e8).concat(WORLD.lift||[]),lots={},cells={},N=[70,90,140][Q],F1=[60,85,170][Q],F2=[190,330,900][Q],up=new T.Vector3(),q1=new T.Quaternion(),q2=new T.Quaternion(),yy=new T.Vector3(0,1,0);
   for(const p of L){let k=p[3];if(!k){let r=rnd();k='hatch';for(const[a,b]of FLEET)if((r-=b)<0){k=a;break}}const n0=k=='coach'||k=='coaster'?N/2:N,key=[k,Math.floor(p[0]/n0),Math.floor(p[1]/n0)].join();(lots[key]=lots[key]||[]).push(p);const ck=[k=='coach'?2:k=='coaster'?1:0,Math.floor(p[0]/n0),Math.floor(p[1]/n0)].join();(cells[ck]=cells[ck]||[]).push(p)}

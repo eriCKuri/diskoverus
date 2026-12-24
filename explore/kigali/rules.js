@@ -33,6 +33,6 @@ function bindControls(){
   const w=$('wheel');let wa=null,rot=0;const ang=e=>{const r=w.getBoundingClientRect();return Math.atan2(e.clientY-r.top-r.height/2,e.clientX-r.left-r.width/2)},set=()=>{w.style.transform=`rotate(${rot}rad)`;steerIn=clamp(-rot/1.9,-1,1)};
   w.addEventListener('pointerdown',e=>{e.preventDefault();w.setPointerCapture(e.pointerId);wa=ang(e);w.style.transition='none'});w.addEventListener('pointermove',e=>{if(wa===null)return;const a=ang(e);rot=clamp(rot+Math.atan2(Math.sin(a-wa),Math.cos(a-wa)),-2.3,2.3);wa=a;set()});for(const u of['pointerup','pointercancel'])w.addEventListener(u,()=>{wa=null;rot=0;w.style.transition='transform .22s';set()});
   const h=$('hand');h.addEventListener('pointerdown',e=>{e.preventDefault();h.setPointerCapture(e.pointerId);touch.hand=1;h.classList.add('on')});for(const u of['pointerup','pointercancel'])h.addEventListener(u,()=>{touch.hand=0;h.classList.remove('on')});
-  $('flyb').onclick=()=>openFly();$('flyx').onclick=closeFly;$('camb').onclick=()=>setView(view+1);$('dhelp').value=save.help===0?'0':'1';$('dhelp').onchange=e=>{save.help=+e.target.value;store()};
+  $('flyb').onclick=()=>openFly();$('flyx').onclick=closeFly;$('camb').onclick=()=>setView(view+1);$('fixc').onclick=()=>{$('pause').hidden=true;paused=false;fixCar(0)};$('crsh').value=save.crash===0?'0':'1';$('crsh').onchange=e=>{save.crash=+e.target.value;store()};$('dhelp').value=save.help===0?'0':'1';$('dhelp').onchange=e=>{save.help=+e.target.value;store()};
 }
 boot();

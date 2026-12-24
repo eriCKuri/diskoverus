@@ -44,6 +44,7 @@ function buildKCC(scene,h){
     const inner=[];for(let i=0;i<=30;i++){const t=i/30;inner.push([Math.max(.1,r(t)-1.5),yT(t)])}const ty=yT(1);
     const rc=r(1)*.92,crown=[[lat(inner,Q>1?64:40),'#1a2126'],[new T.CylinderGeometry(rc,rc+.4,1.1,40),'#d9dddd',M4(0,ty+.3,0)],[new T.CylinderGeometry(rc-.5,rc-.5,.2,40),'#27323a',M4(0,ty+.92,0)]];for(let i=0;i<5;i++){const a=i*1.2566;crown.push([cylAB([0,ty+1.3,0],[Math.cos(a)*(rc-.2),ty+1.02,Math.sin(a)*(rc-.2)],.11,.11,5),'#f0f2f2'])}crown.push([new T.TorusGeometry(rc,.16,6,40).rotateX(Math.PI/2),'#f0f2f2',M4(0,ty+1,0)]);
     crown.push([new T.CylinderGeometry(33.4,33.4,.7,72,1,true),'#cfccc3',M4(0,.3,0)]);add(crown,cx,cz,T0+.6);
+    for(let i=0;i<14;i++){const t=i/14,q=r(t)+.8;put(ring(q,q,22)(cx,cz),T0+yT(Math.min(1,t+.075))+.6)}
     // points of light along the edge of the ribbon
     const li=[];for(let u=0;u<N-.1;u+=1/Math.max(26,92*r(u/N)/33)){const t=u/N,a=u*6.28319,R=r(t)+1.12;li.push([box(.26,.17,.5),u<1?'#ffd27a':u>7?'#ff9dff':'#e6f0ff',M4(Math.cos(a)*R,yT(t)+.02,Math.sin(a)*R,0,-a)])}WORLD.domeMat=new T.MeshBasicMaterial({vertexColors:true});const gl=new T.Mesh(bake(li),WORLD.domeMat);gl.position.set(cx,T0+.6,cz);scene.add(gl)}
 
