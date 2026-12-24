@@ -8,7 +8,8 @@ Sky light: Poly Haven, CC0. https://polyhaven.com
 3D engine: three.js, MIT License. https://threejs.org
 
 Landmarks were modelled by hand from public photographs and simplified. Company and hotel names mark real buildings and do not mean that those companies are involved.
-The race circuit is a concept drawn from published details of the planned Bugesera circuit. It is not the final design and is not linked to Formula 1 or the FIA.
+The race circuit follows the outline shown in the first public preview of the planned Bugesera circuit, and published details. Buildings, colours and heights are our own. It is not the final design and is not linked to Formula 1 or the FIA.
+Shop, hotel and bank names and positions come from OpenStreetMap. The name boards are ours and are not company logos.
 Not a navigation tool.
 
 MIT License text (Rocketbox, three.js)

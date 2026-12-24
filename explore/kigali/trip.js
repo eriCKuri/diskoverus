@@ -58,10 +58,10 @@ function openRewards(){
   hd('Unlock with stars');for(const u of UNLOCK)row(u[3],save.stars/u[0],save.stars>=u[0],save.stars>=u[0]?'Unlocked':`${save.stars} of ${u[0]}`);hd('Goals');for(const[k,n,m,un]of GOALS){const v=save.st[k];row(n,v/m,v>=m,v>=m?'Done':`${un?v.toFixed(1):v} of ${m}${un?' '+un:''}`)}row('Visit every place',seenSpots.size/SPOTS.length,seenSpots.size>=SPOTS.length,`${seenSpots.size} of ${SPOTS.length}`)}
 
 // ---------- who is driving
-const WHO={w:{model:'wCasual',style:'braids',top:'#ff4f7b',bot:'#27303f',skin:'#6f4630',h:.98,bag:'#ffd23f'},m:{model:'mCasual',style:'short',top:'#2f7dc0',bot:'#27303f',skin:'#754c34',h:1.0,bag:'#ffd23f'}};
+const WHO={w:{model:'wCasual',style:'braids',top:'#ff4f7b',bot:'#27303f',skin:'#6f4630',h:.98},m:{model:'mCasual',style:'short',top:'#2f7dc0',bot:'#27303f',skin:'#754c34',h:1.0},k:{model:'mKit',style:'short',top:'#2f7dc0',bot:'#27303f',skin:'#754c34',h:1.0},d:{model:'wKit',style:'braids',top:'#ff4f7b',bot:'#27303f',skin:'#6f4630',h:.98}};
 function freeBody(p){if(p.body){p.body.p=null;p.body.m.visible=false;p.body=null}}
-function setWho(k){save.who=k;store();const b=P.body;if(!b)return;freeBody(b);Object.assign(b,WHO[k],{skirt:0});b.bagC=col(b.bag)}
-const nm=s=>save.who=='m'?s.replace(/Keza/g,'Ganza').replace('sensible girl','sensible boy'):s;
+function setWho(k){save.who=k;store();const b=P.body;if(!b)return;freeBody(b);Object.assign(b,WHO[k],{skirt:0});b.bag=0}
+const nm=s=>save.who=='m'||save.who=='k'?s.replace(/Keza/g,'Ganza').replace('sensible girl','sensible boy'):s;
 FACE.Ganza=['#5f3d2b','#2f7dc0','short'];
 function bindTrip(){
   $('pt').onclick=openPlan;$('pgo').onclick=startPlan;$('px').onclick=closePlan;$('pa').onchange=e=>{plan.a=+e.target.value;drawPlan()};$('pb').onchange=e=>{plan.b=+e.target.value;drawPlan()};$('pswap').onclick=()=>{[plan.a,plan.b]=[plan.b,plan.a];drawPlan()};$('prand').onclick=()=>{plan.a=Math.random()*TP.length|0;do plan.b=Math.random()*TP.length|0;while(plan.b==plan.a||Math.hypot(TP[plan.a].x-TP[plan.b].x,TP[plan.a].z-TP[plan.b].z)<1200);drawPlan()};

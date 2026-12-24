@@ -63,5 +63,5 @@ function buildPlaces(scene,h){
   parkRows(...geo2(30.1168,-1.9533),.1,5,70);parkRows(...geo2(30.1128,-1.9559),.5,4,44);
 }
 // parked cars, one simple shared body
-function buildParked(scene){const l=(WORLD.parked||[]).filter(p=>solidTop(p[0],p[1])<-1e8),geo=bake([[rbox(1.72,.62,4.1,.2),'#ffffff',M4(0,.62,0)],[rbox(1.5,.56,2.2,.22),'#2a3339',M4(0,1.16,-.15)],[rbox(1.36,.1,1.6,.04),'#ffffff',M4(0,1.44,-.15)],...[-1,1].flatMap(s=>[1.3,-1.3].map(z=>[new T.CylinderGeometry(.32,.32,.22,10).rotateZ(Math.PI/2),'#17191b',M4(s*.8,.32,z)]))]);
+function buildParked(scene){const RB=Q>1?rbox:(a,b,c)=>box(a,b,c);const l=(WORLD.parked||[]).filter(p=>solidTop(p[0],p[1])<-1e8),geo=bake([[RB(1.72,.62,4.1,.2),'#ffffff',M4(0,.62,0)],[RB(1.5,.56,2.2,.22),'#2a3339',M4(0,1.16,-.15)],[RB(1.36,.1,1.6,.04),'#ffffff',M4(0,1.44,-.15)],...[-1,1].flatMap(s=>[1.3,-1.3].map(z=>[new T.CylinderGeometry(.32,.32,.22,Q>1?10:7).rotateZ(Math.PI/2),'#17191b',M4(s*.8,.32,z)]))]);
   chunked(scene,l.map(p=>[p[0],p[1],p[2],1,.16,col(PAINT[rnd()*PAINT.length|0])]),geo,shiny({vertexColors:true,color:0xffffff,roughness:.35,metalness:.2}),[220,450,1200][Q],500,true,p=>prop(p[0],p[1],1.3,0))}
