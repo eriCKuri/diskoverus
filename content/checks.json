@@ -144,6 +144,96 @@
           "url": "https://www.gov.uk/foreign-travel-advice/egypt/entry-requirements"
         }
       ]
+    },
+    "Rwanda": {
+      "checked": "2026-12-24",
+      "what": "visa rules, visa fee and gorilla permit offer",
+      "links": [
+        {
+          "name": "Rwanda immigration: visitor visas",
+          "url": "https://www.migration.gov.rw/visa/visitors-visa"
+        },
+        {
+          "name": "Visit Rwanda: park offers",
+          "url": "https://visitrwanda.com/special-national-park-offers/"
+        },
+        {
+          "name": "UK government: Rwanda entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/rwanda/entry-requirements"
+        }
+      ]
+    },
+    "Kenya": {
+      "checked": "2026-12-24",
+      "what": "eTA and travel insurance rules",
+      "links": [
+        {
+          "name": "Kenya Embassy, Ankara: travel insurance",
+          "url": "https://mfa.go.ke/missions/ankara/news/mandatory-travel-health-insurance-for-inbound-travellers-to-kenya"
+        },
+        {
+          "name": "UK government: Kenya entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/kenya/entry-requirements"
+        }
+      ]
+    },
+    "Uganda": {
+      "checked": "2026-12-24",
+      "what": "visa rules",
+      "links": [
+        {
+          "name": "Uganda immigration: tourist visa",
+          "url": "https://www.immigration.go.ug/services/tourist-visa"
+        },
+        {
+          "name": "UK government: Uganda entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/uganda/entry-requirements"
+        }
+      ]
+    },
+    "Tanzania": {
+      "checked": "2026-12-24",
+      "what": "visa and travel insurance rules",
+      "links": [
+        {
+          "name": "UK government: Tanzania entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/tanzania/entry-requirements"
+        }
+      ]
+    },
+    "Morocco": {
+      "checked": "2026-12-24",
+      "what": "visa rules for UK passports",
+      "links": [
+        {
+          "name": "UK government: Morocco entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/morocco/entry-requirements"
+        }
+      ]
+    },
+    "South Africa": {
+      "checked": "2026-12-24",
+      "what": "visa rules for UK passports",
+      "links": [
+        {
+          "name": "UK government: South Africa entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/south-africa/entry-requirements"
+        }
+      ]
+    },
+    "Mexico": {
+      "checked": "2026-12-24",
+      "what": "visa rules for UK passports and the entry tax",
+      "links": [
+        {
+          "name": "UK government: Mexico entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/mexico/entry-requirements"
+        },
+        {
+          "name": "Mexico's official gazette: 2027 fees",
+          "url": "https://dof.gob.mx/nota_detalle_popup.php?codigo=5803759"
+        }
+      ]
     }
   }
 }

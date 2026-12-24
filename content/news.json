@@ -1,6 +1,114 @@
 {
   "items": [
     {
+      "id": "kenya-mandatory-travel-health-insurance",
+      "title": "Kenya now requires its own travel health insurance, about $44",
+      "topic": "Entry rules",
+      "area": "Kenya",
+      "countries": [
+        "Kenya"
+      ],
+      "body": [
+        "Since 5 October 2026, most visitors staying in Kenya for less than a year need a travel health insurance policy arranged through the Kenyan government. Every traveler needs their own, children included. It lasts 90 days, and a policy from another country doesn't replace it.",
+        "Citizens of East African Community countries, Kenyan residents and transit passengers who don't pass immigration are exempt. The official notice doesn't give a price. The Rio Times found $44 plus small charges on the government site, on top of the $30 eTA."
+      ],
+      "tip": "Buy it while you apply for your eTA. Already have a valid eTA? Get the insurance on Kenya's eCitizen insurance site before you fly.",
+      "sources": [
+        {
+          "name": "Kenya Embassy, Ankara (official)",
+          "author": "",
+          "published": "2026-10-19",
+          "url": "https://mfa.go.ke/missions/ankara/news/mandatory-travel-health-insurance-for-inbound-travellers-to-kenya"
+        },
+        {
+          "name": "UK government: Kenya entry rules",
+          "author": "",
+          "published": "",
+          "url": "https://www.gov.uk/foreign-travel-advice/kenya/entry-requirements"
+        },
+        {
+          "name": "The Rio Times, for the price",
+          "author": "Amina Diarra",
+          "published": "2026-10-12",
+          "url": "https://www.riotimesonline.com/kenya-eta-travel-insurance-2026/"
+        }
+      ],
+      "added": "2026-12-24",
+      "checked": "2026-12-24",
+      "history": []
+    },
+    {
+      "id": "us-entry-ban-after-uganda-visit",
+      "title": "After Uganda, the DRC or South Sudan, most non-US citizens must wait 21 days to enter the US",
+      "topic": "Entry rules",
+      "area": "United States",
+      "countries": [
+        "United States of America",
+        "Uganda",
+        "Democratic Republic of the Congo",
+        "South Sudan"
+      ],
+      "body": [
+        "Because of Ebola in the Democratic Republic of the Congo, the US is refusing entry to most people who aren't US citizens or nationals if they were in Uganda, the DRC or South Sudan in the last 21 days. Green card holders are included. The current order runs until 9 January 2027, and it has been extended several times.",
+        "US citizens coming from Uganda or South Sudan can fly home, but only through certain airports with health checks. Anyone who was in the DRC in the last 21 days, US citizens included, can't board a flight to the US. Uganda's own outbreak was declared over on 27 August 2026."
+      ],
+      "tip": "Planning Uganda and the US in one trip? Do the US first, or leave more than 21 days between them, and check the CDC website before you book.",
+      "sources": [
+        {
+          "name": "US Centers for Disease Control and Prevention (official)",
+          "author": "",
+          "published": "2026-10-28",
+          "url": "https://www.cdc.gov/ebola/php/emergency-guidance/index.html"
+        },
+        {
+          "name": "AILA, summary of the official notice 91 FR 82244",
+          "author": "",
+          "published": "2026-12-14",
+          "url": "https://www.aila.org/library/cdc-91-fr-82244-12-14-26"
+        },
+        {
+          "name": "Fragomen",
+          "author": "",
+          "published": "2026-12-10",
+          "url": "https://www.fragomen.com/insights/united-states-cdc-extends-entry-ban-for-foreign-nationals-recently-in-dr-congo-uganda-or-south-sudan-for-additional-30-days-us-citizen-travel-restrictions-remain.html"
+        }
+      ],
+      "added": "2026-12-24",
+      "checked": "2026-12-24",
+      "history": []
+    },
+    {
+      "id": "mexico-entry-tax-january-2027",
+      "title": "Mexico's entry tax goes up on 1 January 2027",
+      "topic": "Fees",
+      "area": "Mexico",
+      "countries": [
+        "Mexico"
+      ],
+      "body": [
+        "Mexico's federal entry tax for visitors rises from 983 to 1,158 pesos (about $58) on 1 January 2027. It also applies to people who don't need a visa.",
+        "If you fly in, it's normally already in your ticket price. If you arrive by land, you pay it yourself, though some short stays are exempt. The state of Quintana Roo, home to Cancún and Tulum, has its own separate tax called Visitax."
+      ],
+      "tip": "Flying in? Look for the tax in your ticket breakdown before you pay anyone for it again.",
+      "sources": [
+        {
+          "name": "Diario Oficial de la Federación, Mexico's official gazette",
+          "author": "",
+          "published": "",
+          "url": "https://dof.gob.mx/nota_detalle_popup.php?codigo=5803759"
+        },
+        {
+          "name": "VisasNews",
+          "author": "VisasNews editorial team",
+          "published": "2026-12-21",
+          "url": "https://visasnews.com/en/mexico-to-raise-visa-fees-and-tourist-entry-tax-on-january-1-2027/"
+        }
+      ],
+      "added": "2026-12-24",
+      "checked": "2026-12-24",
+      "history": []
+    },
+    {
       "id": "rwanda-gorilla-offer-ends-december-2026",
       "title": "Rwanda's gorilla permit offer for Africans is only announced until 31 December",
       "topic": "Prices",
@@ -28,7 +136,7 @@
         }
       ],
       "added": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "history": []
     },
     {
@@ -112,7 +220,7 @@
     },
     {
       "id": "tanzania-mandatory-travel-insurance",
-      "title": "Mainland Tanzania now requires its own $44 travel insurance",
+      "title": "Tanzania now requires its own travel insurance, $44 on the mainland",
       "topic": "Entry rules",
       "countries": [
         "Tanzania"
@@ -120,9 +228,9 @@
       "area": "Tanzania",
       "body": [
         "Since 1 October 2026, most foreign visitors to mainland Tanzania need a government travel insurance policy. It costs the shilling equivalent of $44 and covers up to 92 days.",
-        "Residents of East African Community and SADC countries are exempt. Zanzibar has had its own insurance scheme since 2024."
+        "Residents of East African Community and SADC countries are exempt on the mainland. Zanzibar has had its own insurance scheme since 2024. You only buy one policy, for the place you land first."
       ],
-      "tip": "Going to both the mainland and Zanzibar? Check which policy you need before you fly.",
+      "tip": "Landing in Zanzibar first? Buy from the Zanzibar Insurance Corporation. Landing on the mainland first? Buy from the National Insurance Corporation. You can do it online or on arrival.",
       "sources": [
         {
           "name": "TanzaniaInvest",
@@ -135,11 +243,22 @@
           "author": "",
           "published": "",
           "url": "https://inbound.nicinsurance.co.tz/"
+        },
+        {
+          "name": "UK government: Tanzania entry rules",
+          "author": "",
+          "published": "",
+          "url": "https://www.gov.uk/foreign-travel-advice/tanzania/entry-requirements"
         }
       ],
       "added": "2026-12-23",
-      "checked": "2026-12-23",
-      "history": []
+      "checked": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "note": "One policy covers both the mainland and Zanzibar. You buy it for your first port of entry."
+        }
+      ]
     },
     {
       "id": "thailand-visa-free-stay-30-days",

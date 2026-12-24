@@ -3691,7 +3691,7 @@
         },
         {
           "q": "Do I need a visa for Mexico?",
-          "a": "US, UK, Canadian, EU and most other passport holders can enter visa-free for up to 180 days as tourists. Check the current list for your specific nationality, since a smaller number of countries do need a visa arranged in advance."
+          "a": "US, UK, Canadian, EU and most other passport holders can enter visa-free for up to 180 days as tourists. Check the current list for your specific nationality, since a smaller number of countries do need a visa arranged in advance. There's also a federal entry tax, 1,158 pesos (about $58) from 1 January 2027, which airlines normally include in the ticket."
         },
         {
           "q": "What's the best time to visit Mexico?",
@@ -4487,7 +4487,7 @@
       ],
       "snapshot": {
         "budget": "$$",
-        "visa": "eTA required online before boarding: no visa on arrival, about $30",
+        "visa": "eTA required online before boarding, about $30: no visa on arrival. Most visitors also need Kenya's own travel health insurance, about $44",
         "currency": "Kenyan shilling (KES)",
         "languages": "Swahili, English",
         "tripLength": "7-10 days",
@@ -4539,7 +4539,7 @@
         },
         {
           "q": "Do I need a visa or eTA for Kenya?",
-          "a": "Yes. Kenya requires an Electronic Travel Authorization (eTA) for nearly all visitors, applied for online before you fly. There is no visa on arrival anymore, so this has to be sorted before you board, not after you land."
+          "a": "Yes. Kenya requires an Electronic Travel Authorization (eTA) for nearly all visitors, applied for online before you fly. There is no visa on arrival anymore, so this has to be sorted before you board, not after you land. Since 5 October 2026 most visitors also need Kenya's own travel health insurance, about $44, which you buy during the eTA application. Citizens of East African Community countries don't need the insurance."
         },
         {
           "q": "How many days do you need for a Kenya safari?",
@@ -5390,7 +5390,7 @@
       "uniqueness": "Tanzania holds the largest share of the Serengeti-Mara ecosystem, so the Great Migration spends most of the year on its side of the border, not Kenya's. It's also one of the few countries where you can plausibly combine a snow-capped mountain summit, a Big Five safari, and a tropical island in a single two-week trip.",
       "snapshot": {
         "budget": "$$",
-        "visa": "e-Visa or visa on arrival, roughly $50-100 depending on nationality. Most visitors to the mainland also need the $44 government travel insurance",
+        "visa": "e-Visa or visa on arrival, roughly $50-100 depending on nationality. Most visitors also need the government travel insurance ($44 on the mainland)",
         "currency": "Tanzanian shilling (TZS)",
         "languages": "Swahili, English",
         "tripLength": "10-14 days",
@@ -5700,7 +5700,7 @@
         },
         {
           "q": "Do I need a visa for Tanzania?",
-          "a": "Most nationalities need a visa, available as an e-Visa in advance or on arrival for roughly $50 to $100 depending on your passport. US citizens pay a higher single-entry fee than many other nationalities, so check the exact cost for your country before you fly."
+          "a": "Most nationalities need a visa, available as an e-Visa in advance or on arrival for roughly $50 to $100 depending on your passport. US citizens pay a higher single-entry fee than many other nationalities, so check the exact cost for your country before you fly. Most visitors also need Tanzania's own government travel insurance ($44 on the mainland), online or on arrival."
         },
         {
           "q": "What's the best time for the wildebeest migration?",
