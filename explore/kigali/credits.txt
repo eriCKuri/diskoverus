@@ -1,0 +1,16 @@
+Explore Kigali: credits
+
+Map data: (c) OpenStreetMap contributors, Open Database License. https://www.openstreetmap.org/copyright
+Sports car: adapted from "Car Concept" by Eric Chadwick and Unity Fan, CC BY 4.0. https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
+Hatchback, sedan, SUV, pickup and bus: adapted from the Gazebo Models collection, Nathan Koenig, CC BY 3.0. https://github.com/osrf/gazebo_models
+People: adapted from Microsoft Rocketbox avatars, (c) Microsoft Corporation, MIT License. https://github.com/microsoft/Microsoft-Rocketbox
+Sky light: Poly Haven, CC0. https://polyhaven.com
+3D engine: three.js, MIT License. https://threejs.org
+
+Landmarks were modelled by hand from public photographs and simplified. Company and hotel names mark real buildings and do not mean that those companies are involved.
+The race circuit is a concept drawn from published details of the planned Bugesera circuit. It is not the final design and is not linked to Formula 1 or the FIA.
+Not a navigation tool.
+
+MIT License text (Rocketbox, three.js)
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

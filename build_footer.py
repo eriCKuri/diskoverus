@@ -19,6 +19,7 @@ def footer(root, dests, home):
       <nav class="sf-col" aria-label="Explore">
         <h4>Explore</h4>
         <a href="{root}index.html">World map</a>
+        <a href="{root}explore/kigali/">Explore Kigali in 3D</a>
         <a href="{root}news.html">Travel updates</a>
         <a href="{root}gallery.html">Gallery</a>
       </nav>
