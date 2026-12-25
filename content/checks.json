@@ -234,6 +234,74 @@
           "url": "https://dof.gob.mx/nota_detalle_popup.php?codigo=5803759"
         }
       ]
+    },
+    "France": {
+      "checked": "2026-12-25",
+      "what": "visa rules for UK passports",
+      "links": [
+        {
+          "name": "UK government: France entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/france/entry-requirements"
+        }
+      ]
+    },
+    "Japan": {
+      "checked": "2026-12-25",
+      "what": "visa rules",
+      "links": [
+        {
+          "name": "Japan Ministry of Foreign Affairs: visa-free entry",
+          "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html"
+        }
+      ]
+    },
+    "United States of America": {
+      "checked": "2026-12-25",
+      "what": "ESTA rules and price",
+      "links": [
+        {
+          "name": "USA.gov: ESTA",
+          "url": "https://www.usa.gov/visa-waiver-esta"
+        }
+      ]
+    },
+    "Malaysia": {
+      "checked": "2026-12-25",
+      "what": "visa rules for UK passports",
+      "links": [
+        {
+          "name": "UK government: Malaysia entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/malaysia/entry-requirements"
+        }
+      ]
+    },
+    "Ghana": {
+      "checked": "2026-12-25",
+      "what": "visa rules for UK passports and the e-visa price",
+      "links": [
+        {
+          "name": "UK government: Ghana entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/ghana/entry-requirements"
+        },
+        {
+          "name": "Ghana Immigration Service: e-visa",
+          "url": "https://evisa.immigration.gov.gh/visa-requirements"
+        }
+      ]
+    },
+    "Madagascar": {
+      "checked": "2026-12-25",
+      "what": "visa rules and arrival fees",
+      "links": [
+        {
+          "name": "UK government: Madagascar entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/madagascar/entry-requirements"
+        },
+        {
+          "name": "French Foreign Ministry: Madagascar entry rules",
+          "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-entree-sejour"
+        }
+      ]
     }
   }
 }
