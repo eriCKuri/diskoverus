@@ -1,5 +1,5 @@
 'use strict';
-// More of the real city, placed from the satellite picture: KBC, Brilliant Tower, CHIC with its car park, MIC, 2000 Supermarket, the downtown bus stop, Four Points, and petrol stations.
+// More of the real city, placed from the satellite picture: KBC, Marvel Kigali, CHIC with its car park, MIC, 2000 Supermarket, the downtown bus stop, Four Points, and petrol stations.
 // Shapes and colours follow public photographs and are simplified.
 const T2={kh:([x,y])=>[1089+(x-684)*.61,-447+(y-440)*.61],kb:([x,y])=>[889+(x-684)*.305,-337.3+(y-440)*.305],br:([x,y])=>[1050.2+(x-684)*.305,-636+(y-440)*.305],dt:([x,y])=>[-2761+(x-684)*.61,-1410+(y-440)*.61]};
 const P2={
@@ -41,10 +41,10 @@ function buildTown2(scene,h){
     const k=P2.kbcIn,[ka]=seat(k);block(k,ka,y+23,F.office,flatC('#8d9294'),1);solid(k,y+23);
     side('KBC',7,2.4,p,11,y+fl*3-.9,'#1d5f8f',-.4);side('KIGALI BUSINESS CENTRE',15,1.3,p,3,y+fl*2-.2,'#22384a',.7,.5)}
   function put2(p,t){solid(p,t)}
-  // ---- Brilliant Tower: thirteen floors, white bands wrapping round blue glass, one corner sliced away
+  // ---- Marvel Kigali: thirteen floors, white bands wrapping round blue glass, one corner sliced away
   {const p=P2.bri,[a,y]=seat(p),f=gridF({w:12,h:3.9,wall:'#f1f2f1',r:1,c:4,sky:2,draw(g,W,Hh){const k=g.createLinearGradient(0,0,0,Hh);k.addColorStop(0,'#8ab4cc');k.addColorStop(1,'#3d6b86');g.fillStyle=k;g.fillRect(0,150,W,290);g.fillStyle='rgba(20,36,46,.55)';for(let i=0;i<8;i++)g.fillRect(i*64,150,3,290);g.fillStyle='#d6d9d9';g.fillRect(0,440,W,12)}}),lob=gridF({w:10,h:9,wall:'#dfe2e2',r:2,c:3,sky:1.8,draw(g,W,Hh){g.fillStyle='#355566';g.fillRect(0,40,W,Hh-60);g.fillStyle='#eef0ef';for(let i=0;i<4;i++)g.fillRect(i*W/3-7,0,14,Hh);g.fillRect(0,250,W,8)}});
     const top=y+9+3.9*12;block(p,a,y+9,lob,pale,.5);const q=insetP(p,.7);wall(q,y+9,top,f);solid(p,top);const o=[];for(let i=0;i<=12;i++){const r=insetP(p,-.15);wall(r,y+9+i*3.9-.35,y+9+i*3.9+.75,white)}cap(q,top+.6,pale);wall(q,top,top+1.6,white);const t=scale(p,.52);block(t,top,top+4.6,F.office,white,.4);
-    side('BRILLIANT TOWER',17,2,p,3,top-1.2,'#17496b',1.0);side('BRILLIANT TOWER',11,1.3,p,5,y+7,'#17496b',.6)}
+    side('MARVEL KIGALI',17,2,p,3,top-1.2,'#17496b',1.0);side('MARVEL KIGALI',11,1.3,p,5,y+7,'#17496b',.6)}
   // ---- CHIC: two wings round the car park, with Kigali Universe on the roof
   {const Y=[];for(const[k,ht]of[['chicA',23],['chicB',19],['chicC',19]]){const p=P2[k],[a,y]=seat(p);block(p,a,y+ht,F.chic,flatC('#7d8280'),1.3);solid(p,y+ht);Y.push(y+ht)}
     side('CHIC',12,4,P2.chicA,1,Y[0]-3.4,'#e02020');side('CHIC',10,3.4,P2.chicA,4,Y[0]-3.4,'#e02020');side('KIGALI UNIVERSE',20,2.6,P2.chicB,3,Y[1]-2,'#ffd23c',.6,.45);side('KIGALI UNIVERSE',20,2.6,P2.chicB,0,Y[1]-2,'#ffd23c',.6);
