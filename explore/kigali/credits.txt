@@ -8,6 +8,8 @@ People: adapted from Microsoft Rocketbox avatars, (c) Microsoft Corporation, MIT
 Sky light: Poly Haven, CC0. https://polyhaven.com
 3D engine: three.js, MIT License. https://threejs.org
 
+In Remera, Kimihurura and the town centre, open map data has gaps between buildings. We filled those gaps with typical houses, so not every small house matches a real one. Petrol stations stand close to their real places and are simplified.
+
 Landmarks were modelled by hand from public photographs and simplified. Company and hotel names mark real buildings and do not mean that those companies are involved.
 The race circuit follows the outline shown in the first public preview of the planned Bugesera circuit, and published details. Buildings, colours and heights are our own. It is not the final design and is not linked to Formula 1 or the FIA.
 Shop, hotel and bank names and positions come from OpenStreetMap. The name boards are ours and are not company logos.
@@ -26,6 +28,11 @@ Sports cars: our own design and model. No real make. The race engineer is invent
 
 Glass towers, white office tower, clay tiles, metal roof, volcanic stone, interlocking paving, red brick and grass: pictures Kuri generated with Gemini for this game, cut and given relief here.
 
-Radio music (Hills FM, Night Drive, Inanga, Pit Lane): original pieces composed and synthesised by computer for this game. Engine and city sounds: made in the browser, no recordings.
+Radio music (Pit Lane): an original piece composed and synthesised by computer for this game. Engine and city sounds: made in the browser, no recordings.
 Crowd, race asphalt, pit garage, tyre wall and apron slabs: pictures Kuri generated with Gemini. The people in the crowd are not real.
 Sport motorcycle, home and airport ground vehicles: our own models. The house is invented. The airport ground layout was checked by eye against satellite pictures; nothing was copied from them.
+
+Music in the game: Seven AM on the Hill, Midnight Boulevard and Where the Sun Goes to Rest, supplied by Kuri. The artwork on the living room wall comes from a picture Kuri supplied.
+
+The race car is our own model, built for this game to the measurements on Kuri's blueprint. Teams, drivers, sponsors and the tyre name are invented.
+Kandt House Museum, the Belgian Peacekeepers Memorial and Silver Hotel follow public photographs and are simplified. Other hotels and cafés show their name on a simple building close to their real address.

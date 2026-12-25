@@ -70,7 +70,7 @@ function buildTerrain(scene){
   const cv=document.createElement('canvas'),k=Q<2?.24:.38;cv.width=(C.W+C.E)*k;cv.height=2*C.H*k;const g=cv.getContext('2d');
   g.imageSmoothingEnabled=true;g.drawImage(landCanvas(),0,0,cv.width,cv.height);g.setTransform(k,0,0,k,C.W*k,C.H*k);
   for(let i=0;i<2600;i++){g.fillStyle=pick(['#76814a','#586e3c','#8d8a55','#4d6639','#97774f']);g.globalAlpha=.1;g.beginPath();g.ellipse(rnd()*(C.W+C.E)-C.W,(rnd()*2-1)*C.H,30+rnd()*120,20+rnd()*70,rnd()*3,0,7);g.fill()}
-  g.globalAlpha=.2;g.fillStyle='#85705a';for(const b of C.b){if(landAt(b[0],b[1])==10)continue;g.beginPath();g.arc(b[0],b[1],Math.max(b[2],b[3])*.6+5,0,7);g.fill()}
+  g.globalAlpha=.3;g.fillStyle='#8a6f57';for(const b of C.b){if(landAt(b[0],b[1])==10)continue;g.beginPath();g.arc(b[0],b[1],Math.max(b[2],b[3])*.6+5,0,7);g.fill()}
   g.globalAlpha=.5;g.strokeStyle='#a5623a';g.lineCap='round';for(const e of EDGES){const md=e.p[e.p.length>>1];g.strokeStyle=landAt(md[0],md[1])==10?'#96918a':'#84795a';g.lineWidth=e.k==2?20:11;g.beginPath();e.p.forEach(q=>g.lineTo(q[0],q[1]));g.stroke()}
   g.globalAlpha=1;
   const tx=new T.CanvasTexture(cv);tx.encoding=T.sRGBEncoding;tx.anisotropy=4;
@@ -105,10 +105,10 @@ const CELL=40,HASH=new Map(),hk=(i,j)=>i*4096+j;
 function hashAdd(o,x0,z0,x1,z1){for(let i=Math.floor(x0/CELL);i<=Math.floor(x1/CELL);i++)for(let j=Math.floor(z0/CELL);j<=Math.floor(z1/CELL);j++){const k=hk(i+500,j+500);HASH.has(k)?HASH.get(k).push(o):HASH.set(k,[o])}}
 const near=(x,z)=>HASH.get(hk(Math.floor(x/CELL)+500,Math.floor(z/CELL)+500))||[];
 function inPoly(p,x,z){let c=false;for(let i=0,j=p.length-1;i<p.length;j=i++)if((p[i][1]>z)!=(p[j][1]>z)&&x<(p[j][0]-p[i][0])*(z-p[i][1])/(p[j][1]-p[i][1])+p[i][0])c=!c;return c}
-function solidTop(x,z){let t=-1e9;for(const o of near(x,z)){if(o.cr||o.top<=t)continue;if(o.poly){if(inPoly(o.poly,x,z))t=o.top}else{const dx=x-o.x,dz=z-o.z,u=dx*o.c+dz*o.s,v=-dx*o.s+dz*o.c;if(Math.abs(u)<o.w&&Math.abs(v)<o.d)t=o.top}}return t}
+function solidTop(x,z){let t=-1e9;for(const o of near(x,z)){if(o.cr||o.top<=t||o.roof&&WORLD.inside)continue;if(o.poly){if(inPoly(o.poly,x,z))t=o.top}else{const dx=x-o.x,dz=z-o.z,u=dx*o.c+dz*o.s,v=-dx*o.s+dz*o.c;if(Math.abs(u)<o.w&&Math.abs(v)<o.d)t=o.top}}return t}
 let DOME={};
 function pushOut(x,z,r){      // circle against every nearby wall: returns [x,z,hit]
-  let hit=0;const seen=new Set();for(const [a,b] of[[0,0],[r,0],[-r,0],[0,r],[0,-r]])for(const o of near(x+a,z+b)){if(o.cr||seen.has(o))continue;seen.add(o);
+  let hit=0;const seen=new Set();for(const [a,b] of[[0,0],[r,0],[-r,0],[0,r],[0,-r]])for(const o of near(x+a,z+b)){if(o.cr||o.roof||seen.has(o))continue;seen.add(o);
     if(o.poly){const p=o.poly,ins=inPoly(p,x,z);let bd=1e9,bx,bz;for(let i=0,j=p.length-1;i<p.length;j=i++){const ex=p[i][0]-p[j][0],ez=p[i][1]-p[j][1],t=clamp(((x-p[j][0])*ex+(z-p[j][1])*ez)/(ex*ex+ez*ez||1),0,1),qx=p[j][0]+ex*t,qz=p[j][1]+ez*t,d=Math.hypot(x-qx,z-qz);if(d<bd){bd=d;bx=qx;bz=qz}}
       if(ins||bd<r){const s=ins?-1:1,d=bd||.001;x=bx+(x-bx)/d*r*s;z=bz+(z-bz)/d*r*s;hit=1}}
     else{const dx=x-o.x,dz=z-o.z;let u=dx*o.c+dz*o.s,v=-dx*o.s+dz*o.c;const cu=clamp(u,-o.w,o.w),cv=clamp(v,-o.d,o.d);let pu=u-cu,pv=v-cv,d=Math.hypot(pu,pv);

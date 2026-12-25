@@ -15,13 +15,13 @@ function buildVilla(scene,h){
   const slab=(u0,v0,u1,v1,y0,y1,m,top,hard=1)=>{const p=rect(u0,v0,u1,v1);wall(p,Y+y0,Y+y1,m);cap(p,Y+y1,top||m);if(y0>.2)cap(p,Y+y0,top||m);if(hard)solid(p,Y+y1)};
   const day=(g,Wd,Hh,n)=>{const k=g.createLinearGradient(0,0,0,Hh);k.addColorStop(0,'#3b5566');k.addColorStop(.55,'#22323c');k.addColorStop(1,'#1a2329');g.fillStyle=k;g.fillRect(0,0,Wd,Hh);g.fillStyle='rgba(226,214,188,.5)';for(let i=0;i<n;i++){g.fillRect(i*Wd/n+4,0,Wd/n*.16,Hh);g.fillRect((i+1)*Wd/n-4-Wd/n*.1,0,Wd/n*.1,Hh)}g.fillStyle='rgba(196,150,92,.4)';g.fillRect(Wd*.3,Hh*.62,Wd*.3,Hh*.2);g.fillStyle='#14181b';for(let i=0;i<=n;i++)g.fillRect(i*Wd/n-3,0,6,Hh);g.fillRect(0,0,Wd,7);g.fillRect(0,Hh-9,Wd,9)},glow=(g,Wd,Hh,n)=>{const k=g.createLinearGradient(0,0,0,Hh);k.addColorStop(0,'#ffcf8a');k.addColorStop(1,'#9c6a37');g.fillStyle=k;for(let i=0;i<n;i++)g.fillRect(i*Wd/n+4,8,Wd/n-8,Hh-16)},gl=(w,hh,n)=>facade(512,256,w,hh,(g,a,b)=>day(g,a,b,n),(g,a,b)=>glow(g,a,b,n),{glow:.8,sky:1.7});
   // ground floor set back behind glass, a white upper floor resting on it and on a stone wall
-  slab(-16,-12.6,4.4,-2.6,0,3.1,W,W);wall(q([-12.6,-2.52],[-5.2,-2.52]),Y+.12,Y+2.85,gl(7.4,2.73,4),1);wall(q([-2.7,-2.52],[3.9,-2.52]),Y+.12,Y+2.85,gl(6.6,2.73,3),1);
-  slab(-16.6,-12.6,-13.2,-1.2,0,6.9,st,flatC('#cfcac0'));slab(-13.4,-12.9,5.6,-.9,3.1,6.6,W,flatC('#d9d6cd'));
+  buildRoom(scene,h,{q,rect,Y,W,pl,ry});
+  slab(-16.6,-12.6,-13.3,-1.2,0,6.9,st,flatC('#cfcac0'));slab(-13.4,-12.9,5.6,-.9,3.1,6.6,W,flatC('#d9d6cd'),0);
   wall(q([-12,-.82],[-6.6,-.82]),Y+3.75,Y+6.1,gl(5.4,2.35,3),1);wall(q([.2,-.82],[4.8,-.82]),Y+3.75,Y+6.1,gl(4.6,2.35,3),1);wall(q([5.68,-2.4],[5.68,-7.4]),Y+3.75,Y+6.1,gl(5,2.35,3),1);
   {const o=[],b=(w,hh,d,c,u,y,v,rx=0,r=0,rz=0)=>o.push([box(w,hh,d),c,M4(u,y,v,rx,r,rz)]),WD=['#8a5a37','#7d5030','#93623d'];
     b(19.6,.16,12.7,'#efece4',-3.9,6.72,-6.9);b(19.9,.1,13,'#3a3d40',-3.9,6.84,-6.9);b(20,.1,1.6,'#e9e6de',-5.6,3.08,-1.9);
     for(let i=0;i<30;i++)b(.06,2.9,.12,WD[i%3],-6.35+i*.215,5,-.82);                    // timber screen upstairs
-    b(1.2,2.5,.07,'#5b3a24',-3.95,1.33,-2.5);b(.03,1.1,.05,'#c9a876',-3.5,1.35,-2.44);b(1.5,.1,1.1,'#d6d1c6',-3.95,.16,-2);for(const s of[-1,1])b(.08,2.6,.1,'#2a2d30',-3.95+s*.66,1.4,-2.5);
+    b(1.5,.1,1.1,'#d6d1c6',-3.95,.16,-2);
     // carport: slender posts, slatted timber roof, strip lights
     for(const[u,v]of[[6.1,-3.2],[17.3,-3.2],[6.1,-12.4],[17.3,-12.4],[11.7,-12.4]])b(.14,2.9,.14,'#2a2d30',u,1.5,v);for(const v of[-3.2,-7.8,-12.4])b(11.6,.22,.14,'#2a2d30',11.7,3.0,v);for(let i=0;i<44;i++)b(11.8,.05,.11,WD[i%3],11.7,3.16,-12.6+i*.222);b(12,.05,10,'#8d9396',11.7,3.24,-7.8);
     // garden: table, chairs, planters, steps in the grass, a tap and a tool cupboard
@@ -43,11 +43,11 @@ function buildVilla(scene,h){
 // ---------- the vehicles in the yard: walk up to one and take it
 function yardFill(){if(!VILLA.on)return;for(const[k,u,v,t,c]of BAYS){if(moto&&moto.kind==k&&!(moto.yard))continue;if(YARD.some(q=>q.kind==k))continue;const[x,z]=LQ(u,v),q=vehicle(k,x,z,LOT.a+t,c,true);q.yard=1;q.color=c;q.y=-1e9;place(q,1);YARD.push(q)}}
 function yardEmpty(){for(const q of YARD.splice(0))drop(q)}
-let yT=0;function yardTick(dt){if((yT-=dt)>0)return;yT=.6;const d=Math.hypot(P.x-LOT.x,P.z-LOT.z),want=VILLA.on&&!race&&!AIR&&P.z<TZ0&&d<130;if(want&&YARD.length<BAYS.length-1)yardFill();else if(!want&&YARD.length&&d>170)yardEmpty()}
+let yT=0;function yardTick(dt){roomTick(dt);riderTick(dt);if((yT-=dt)>0)return;yT=.6;const d=Math.hypot(P.x-LOT.x,P.z-LOT.z),want=VILLA.on&&!race&&!AIR&&P.z<TZ0&&d<130;if(want&&YARD.length<BAYS.length-1)yardFill();else if(!want&&YARD.length&&d>170)yardEmpty()}
 const yardNear=()=>{if(P.car||!YARD.length)return null;let b=null,bd=2.4;for(const v of YARD){const d=Math.hypot(v.x-P.x,v.z-P.z)-(v.K.two?-.2:v.K.r*.7);if(d<bd){bd=d;b=v}}return b};
 function yardTake(v){const old=moto,at=[v.x,v.z,v.a],i=YARD.indexOf(v);if(old.riders)return;drop(v);YARD.splice(i,1);const was=[old.kind,save.color];P.car=null;setRide(v.kind,v.color);Object.assign(moto,{x:at[0],z:at[1],a:at[2],v:0,lat:0,steer:0,yr:0,y:-1e9});place(moto,1);P.car=moto;gear();camFree=0;camYaw=moto.a;sfx.start();toast(v.K.two?'Helmet on. The gate is open.':'Seatbelt on. The gate is open.');yT=1.2}
 const inYard=(x,z)=>{const[u,v]=lotUV(x,z);return Math.abs(u)<18&&v>-14&&v<14};
-function atDoor(){if(P.car&&P.car!=moto)P.car=null;P.x=VILLA.door[0];P.z=VILLA.door[1];const k=LQ(16.6,9);Object.assign(moto,{x:k[0],z:k[1],a:LOT.a+Math.PI,v:0,lat:0,steer:0,y:-1e9});place(moto,1);P.car=null;gear();P.y=walkY(P.x,P.z);P.a=LOT.a+.55;camYaw=LOT.a+1.02;camPitch=.12;camFree=5;VILLA.t0=clock;yardEmpty();yardFill();camera(.01)}
+function atDoor(){if(P.car&&P.car!=moto)P.car=null;P.x=VILLA.start[0];P.z=VILLA.start[1];const k=LQ(16.6,9);Object.assign(moto,{x:k[0],z:k[1],a:LOT.a+Math.PI,v:0,lat:0,steer:0,y:-1e9});place(moto,1);P.car=null;gear();P.y=walkY(P.x,P.z);P.a=LOT.a-.12;camYaw=LOT.a-.12;camPitch=.1;camFree=5;WORLD.inside=true;VILLA.t0=clock;yardEmpty();yardFill();camera(.01)}
 // ---------- the start: you step out of the front door on foot
-function startHome(){$('title').hidden=true;const go=()=>{hour=8.2;const w=LQ(3.2,60);for(const c of cars.splice(0))drop(c);for(const p of peds.splice(0)){freeBody(p);people.splice(people.indexOf(p),1)}atDoor();for(let i=0;i<NCAR*.6;i++)spawnCar(1);for(let i=0;i<NPED;i++)spawnPed(1);banner('Good morning, Kigali','Walk to the parking and pick something to drive.',5);setTimeout(()=>toast(MOBILE?'Left thumb walks. Slide your right thumb to look around.':'W A S D to walk, Shift to run, drag the mouse to look around, E to get in.'),2600)};
+function startHome(){$('title').hidden=true;const go=()=>{hour=8.2;const w=LQ(3.2,60);for(const c of cars.splice(0))drop(c);for(const p of peds.splice(0)){freeBody(p);people.splice(people.indexOf(p),1)}atDoor();for(let i=0;i<NCAR*.6;i++)spawnCar(1);for(let i=0;i<NPED;i++)spawnPed(1);banner('Good morning, Kigali','Step outside and pick something to drive.',5);setTimeout(()=>toast(MOBILE?'Left thumb walks. Slide your right thumb to look around.':'W A S D to walk, Shift to run, drag the mouse to look around, E to get in.'),2600)};
   if(!P.body)play('explore',0,0,1);playing=true;paused=false;go()}

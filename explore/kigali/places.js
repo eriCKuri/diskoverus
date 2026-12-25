@@ -58,7 +58,7 @@ function buildPlaces(scene,h){
 // parked cars, one simple shared body
 // each parked car is one of the real car models up close, and a plain shape far away
 const FLEET=[['hatch',.40],['sedan',.34],['suv',.10],['pickup',.1],['bus',.06]];
-function buildParked(scene){
+function buildParked(scene){if(WORLD.motoP)WORLD.motoP();
   const L=(WORLD.parked||[]).filter(p=>solidTop(p[0],p[1])<-1e8).concat(WORLD.lift||[]),lots={},cells={},N=[70,90,140][Q],F1=[50,66,170][Q],F2=[190,330,900][Q],up=new T.Vector3(),q1=new T.Quaternion(),q2=new T.Quaternion(),yy=new T.Vector3(0,1,0);
   for(const p of L){let k=p[3];if(!k){let r=rnd();k='hatch';for(const[a,b]of FLEET)if((r-=b)<0){k=a;break}}const n0=k=='coach'||k=='coaster'?N/2:N,key=[k,Math.floor(p[0]/n0),Math.floor(p[1]/n0)].join();(lots[key]=lots[key]||[]).push(p);const ck=[k=='coach'?2:k=='coaster'?1:0,Math.floor(p[0]/n0),Math.floor(p[1]/n0)].join();(cells[ck]=cells[ck]||[]).push(p)}
   const mats={},far=bake([[box(1.76,.72,4.2),'#ffffff',M4(0,.72,0)],[box(1.5,.52,2.1),'#20272d',M4(0,1.32,-.2)],[box(1.42,.06,1.7),'#ffffff',M4(0,1.6,-.2)],[box(1.78,.4,.62),'#141517',M4(0,.3,1.3)],[box(1.78,.4,.62),'#141517',M4(0,.3,-1.3)]]),fbus=bake([[box(2.06,2.1,6.9),'#ffffff',M4(0,1.5,0)],[box(2.09,.72,6.3),'#1b2228',M4(0,1.98,0)],[box(1.86,.86,6.94),'#1b2228',M4(0,1.9,0)],[box(2.04,.5,.8),'#141517',M4(0,.36,2.3)],[box(2.04,.5,.8),'#141517',M4(0,.36,-2)]]),fcoach=fbus.clone().scale(1.2,1.22,1.42),fm=shiny({vertexColors:true,roughness:.35,metalness:.2}),pm=shiny({color:0xffffff,roughness:.28,metalness:.2});
