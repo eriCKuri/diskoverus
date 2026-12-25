@@ -1,7 +1,7 @@
 'use strict';
 // The driver's view: dashboard, leather wheel that turns, hands, mirrors, and two screens showing real speed, street and map.
 const CAB={g:null,on:0,t:0};
-const CABK={sport:[0,0,.0],gt:[0,.02,0],ev:[0,.06,0],race:0,hatch:[0,.10,0],sedan:[0,.05,0],suv:[0,.42,.1],pickup:[0,.42,.1],police:[0,.10,0],bus:[0,1.05,2.6]};
+const CABK={sport:[0,0,.0],gt:[0,.02,0],ev:[0,.06,0],muscle:[0,.06,0],hyper:[0,-.02,0],race:0,hatch:[0,.10,0],sedan:[0,.05,0],suv:[0,.42,.1],pickup:[0,.42,.1],police:[0,.10,0],bus:[0,1.05,2.6]};
 function cabTex(w,h,f){const c=cvs(w,h,f),t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.anisotropy=4;t.live=1;return[c,t]}
 function buildCab(){
   const G=CAB.g=new T.Group();G.visible=false;G.matrixAutoUpdate=false;scene.add(G);

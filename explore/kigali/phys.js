@@ -1,8 +1,8 @@
 'use strict';
 // Real crash physics. A hard hit turns a car into a rigid body: it has weight, a centre of gravity and inertia, tyres on springs, and hard points that strike
 // the ground, walls, trees and other cars. Every blow is an impulse, equal and opposite, so momentum passes from one car to the other. Bodywork crushes by the energy it takes in.
-const KG={car:1250,sport:1480,gt:1560,ev:1980,suv:1950,pickup:2000,bus:3100,police:1500,coaster:5600,truck:7200,coach:13500,race:800},CGH={race:.29,sport:.45,gt:.46,ev:.43,car:.54,police:.55,suv:.70,pickup:.70,bus:.95,coaster:1.05,truck:1.15,coach:1.35},
-  TOPH={race:.95,sport:1.16,gt:1.2,ev:1.24,car:1.46,police:1.5,suv:1.72,pickup:1.78,bus:2.2,coaster:2.65,truck:2.9,coach:3.3},kg=v=>KG[v.kind]||1300;
+const KG={car:1250,sport:1480,gt:1560,ev:1980,muscle:1620,hyper:1380,suv:1950,pickup:2000,bus:3100,police:1500,coaster:5600,truck:7200,coach:13500,race:800},CGH={race:.29,sport:.45,gt:.46,ev:.43,muscle:.49,hyper:.40,car:.54,police:.55,suv:.70,pickup:.70,bus:.95,coaster:1.05,truck:1.15,coach:1.35},
+  TOPH={race:.95,sport:1.16,gt:1.2,ev:1.24,muscle:1.26,hyper:1.1,car:1.46,police:1.5,suv:1.72,pickup:1.78,bus:2.2,coaster:2.65,truck:2.9,coach:3.3},kg=v=>KG[v.kind]||1300;
 const RB=[],PART=[];      // cars in a crash, and parts that came off
 const M3={d:(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],x:(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],m:(R,p)=>[R[0]*p[0]+R[1]*p[1]+R[2]*p[2],R[3]*p[0]+R[4]*p[1]+R[5]*p[2],R[6]*p[0]+R[7]*p[1]+R[8]*p[2]],mt:(R,p)=>[R[0]*p[0]+R[3]*p[1]+R[6]*p[2],R[1]*p[0]+R[4]*p[1]+R[7]*p[2],R[2]*p[0]+R[5]*p[1]+R[8]*p[2]]};
 function qR(q){const[x,y,z,w]=q;return[1-2*(y*y+z*z),2*(x*y-z*w),2*(x*z+y*w),2*(x*y+z*w),1-2*(x*x+z*z),2*(y*z-x*w),2*(x*z-y*w),2*(y*z+x*w),1-2*(x*x+y*y)]}

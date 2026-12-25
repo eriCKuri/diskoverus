@@ -1,0 +1,1177 @@
+{
+ "about": "One entry for each area. To add a new place anywhere in the world: 1. add its box to tools/explore-kigali/wild/dem.py, 2. run dem.py and build.py, 3. add an entry here. Every fact has a source (s) that points to the list at the bottom. 'est' marks a position or a look that is our estimate.",
+ "checked": "2026-12-25",
+ "areas": {
+  "nyungwe": {
+   "n": "Nyungwe",
+   "full": "Nyungwe National Park",
+   "where": "South-west Rwanda, 5 to 6 hours by road from Kigali",
+   "line": "Walk above the rainforest.",
+   "text": "One of Africa’s oldest mountain rainforests. The air is cool, the trees are huge, and there are 13 kinds of primates.",
+   "hour": 8.3,
+   "sky": 0.25,
+   "mist": 1,
+   "start": [
+    29.20055,
+    -2.47868
+   ],
+   "look": 2.5,
+   "places": [
+    {
+     "id": "uwinka",
+     "n": "Uwinka Visitor Centre",
+     "g": [
+      29.19989,
+      -2.47836
+     ],
+     "k": "base",
+     "t": "Where most Nyungwe walks begin: reception, a café and wooden decks among the trees, about 2,450 metres up. Open daily from 7:00 to 17:00.",
+     "s": [
+      "ny-day",
+      "ny-uw"
+     ]
+    },
+    {
+     "id": "canopy",
+     "n": "Canopy Walkway",
+     "m": [
+      -836,
+      -406
+     ],
+     "k": "see",
+     "t": "A hanging bridge about 160 metres long, in three parts, above a deep forest valley. It opened in 2010.",
+     "tip": "Hold both cables, walk slowly, and keep some space between you and the next person.",
+     "s": [
+      "ny-ag",
+      "ny-ea"
+     ],
+     "est": "Exact spot worked out from the mapped trail and the valley shape."
+    },
+    {
+     "id": "camp",
+     "n": "Uwinka Campsite",
+     "g": [
+      29.19986,
+      -2.47786
+     ],
+     "k": "stay",
+     "t": "Tents on raised platforms in the forest, with a campfire place. Tents can be rented; sleeping bags and mats are not included.",
+     "s": [
+      "ny-uw"
+     ]
+    },
+    {
+     "id": "umugote",
+     "n": "Umugote Trail",
+     "g": [
+      29.19916,
+      -2.4869
+     ],
+     "k": "walk",
+     "t": "A short trail with wide views over the ridges towards Burundi. The park rates it moderate: 3.6 km.",
+     "s": [
+      "ny-map",
+      "vr-hike"
+     ]
+    },
+    {
+     "id": "irebero",
+     "n": "Irebero Trail",
+     "g": [
+      29.19891,
+      -2.48513
+     ],
+     "k": "walk",
+     "t": "A 3.6 km loop around two high peaks. On clear days you can see Lake Kivu.",
+     "s": [
+      "ny-map",
+      "vr-hike"
+     ]
+    },
+    {
+     "id": "bigugu",
+     "n": "Bigugu Trailhead",
+     "g": [
+      29.23983,
+      -2.47356
+     ],
+     "k": "walk",
+     "t": "Start of the 13.2 km trail to the highest peak in the park. For fit walkers.",
+     "s": [
+      "ny-map",
+      "vr-hike"
+     ]
+    },
+    {
+     "id": "banda",
+     "n": "Banda Community Campsite",
+     "g": [
+      29.21473,
+      -2.45116
+     ],
+     "k": "stay",
+     "t": "On the edge of the forest, near Banda village. Ask in the village about crafts, dance and food.",
+     "s": [
+      "ny-uw"
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "canopy",
+     "n": "Canopy walk",
+     "type": "trail",
+     "from": "uwinka",
+     "via": [
+      "canopy"
+     ],
+     "price": "$40",
+     "time": "About 2 hours",
+     "lvl": "Easy down, steep back up",
+     "t": "Follow the Igishigishigi trail down through giant ferns, then cross the bridge above the trees.",
+     "s": [
+      "ny-price",
+      "ny-ea"
+     ],
+     "tips": [
+      "The trail is named after the tree ferns beside it.",
+      "Listen for turacos: a hoarse call, then a flash of red wings.",
+      "The way back is uphill. Take water."
+     ]
+    },
+    {
+     "id": "zip",
+     "n": "Zipline",
+     "type": "zip",
+     "from": "uwinka",
+     "price": "$100",
+     "time": "Three lines, 1,935 m in total",
+     "lvl": "For beginners too",
+     "t": "Fly over the forest from near Uwinka to a point close to the canopy bridge.",
+     "s": [
+      "ny-price",
+      "ny-day",
+      "ny-ag"
+     ],
+     "est": "The line's exact route is our estimate."
+    },
+    {
+     "id": "chimp",
+     "n": "Track chimpanzees",
+     "type": "meet",
+     "at": [
+      -1080,
+      -690
+     ],
+     "from": "uwinka",
+     "who": "chimp",
+     "num": 9,
+     "price": "$150",
+     "time": "Half a day, one hour with them",
+     "lvl": "Fit walkers, age 15 and up",
+     "t": "Follow your guide off the path to a family of chimps. They move fast, so be quiet and keep up.",
+     "s": [
+      "ny-price",
+      "ny-day"
+     ],
+     "tips": [
+      "Real groups live at Cyamudongo, Mayebe and Gisovu. We placed one here for the game.",
+      "At most eight visitors see each group in a day."
+     ]
+    },
+    {
+     "id": "colobus",
+     "n": "Find the colobus super troop",
+     "type": "meet",
+     "at": [
+      -300,
+      -420
+     ],
+     "from": "uwinka",
+     "who": "colobus",
+     "num": 26,
+     "price": "$40",
+     "time": "2 to 4 hours",
+     "lvl": "Moderate",
+     "t": "More than 400 black-and-white colobus monkeys live and travel together near Uwinka.",
+     "s": [
+      "ny-price",
+      "ny-day"
+     ]
+    },
+    {
+     "id": "night",
+     "n": "Night walk",
+     "type": "meet",
+     "at": [
+      -560,
+      -250
+     ],
+     "from": "uwinka",
+     "who": "bat",
+     "num": 14,
+     "hour": 19.6,
+     "price": "$40",
+     "time": "From 17:30, 2.5 to 3.5 hours",
+     "lvl": "Easy",
+     "t": "The forest after dark: bushbabies, tree hyraxes and a lot of sound.",
+     "s": [
+      "ny-price",
+      "ny-day"
+     ]
+    }
+   ],
+   "life": [
+    "colobus",
+    "chimp",
+    "turaco"
+   ],
+   "zip": [
+    [
+     -470,
+     -46
+    ],
+    [
+     -887,
+     -522
+    ],
+    [
+     -832,
+     260
+    ],
+    [
+     -1020,
+     -263
+    ]
+   ],
+   "bridge": [
+    [
+     -853,
+     -484
+    ],
+    [
+     -819,
+     -329
+    ]
+   ]
+  },
+  "akagera": {
+   "n": "Akagera",
+   "full": "Akagera National Park",
+   "where": "Eastern Rwanda, about 110 km from Kigali",
+   "line": "The Big Five, with lakes.",
+   "text": "Open savannah, acacia woods and a chain of lakes along the Tanzanian border. Lions came back in 2015 and rhinos in 2017, and today you can see the Big Five here.",
+   "hour": 7.4,
+   "sky": 0.05,
+   "mist": 0,
+   "start": [
+    30.70352,
+    -1.87905
+   ],
+   "look": 2.2,
+   "ride": "suv",
+   "places": [
+    {
+     "id": "gate",
+     "n": "South Gate and Welcome Centre",
+     "g": [
+      30.70345,
+      -1.87881
+     ],
+     "k": "base",
+     "t": "The main way in. Pay the park fee, meet a guide and have a coffee before you drive.",
+     "s": [
+      "ak-ap",
+      "ak-price"
+     ]
+    },
+    {
+     "id": "lodge",
+     "n": "Akagera Game Lodge",
+     "g": [
+      30.71476,
+      -1.87415
+     ],
+     "k": "stay",
+     "t": "A hotel on the ridge with a pool and a wide view over Lake Ihema.",
+     "s": [
+      "ak-info"
+     ]
+    },
+    {
+     "id": "ruzizi",
+     "n": "Ruzizi Tented Lodge",
+     "g": [
+      30.71707,
+      -1.90655
+     ],
+     "k": "stay",
+     "t": "Nine tents under the trees on the shore of Lake Ihema, joined by wooden walkways.",
+     "s": [
+      "ak-ex",
+      "ak-info"
+     ]
+    },
+    {
+     "id": "boat",
+     "n": "Lake Ihema boat landing",
+     "m": [
+      -2915,
+      1105
+     ],
+     "k": "base",
+     "t": "Boats leave from here to see hippos, crocodiles and thousands of water birds.",
+     "s": [
+      "ak-ap"
+     ],
+     "est": "The exact landing spot is our estimate."
+    },
+    {
+     "id": "shakani",
+     "n": "Lake Shakani campsite",
+     "g": [
+      30.74465,
+      -1.87169
+     ],
+     "k": "stay",
+     "t": "Camp and fish beside a small lake. Bring your own fishing gear, and never walk near the water after dark: hippos.",
+     "s": [
+      "ak-ap",
+      "ak-price"
+     ]
+    },
+    {
+     "id": "muyumbu",
+     "n": "Muyumbu campsite",
+     "g": [
+      30.72101,
+      -1.84979
+     ],
+     "k": "stay",
+     "t": "A fenced campsite high on the ridge, known for its sunrise over the lakes.",
+     "s": [
+      "ak-info"
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "drive",
+     "n": "Self-drive safari",
+     "type": "drive",
+     "from": "gate",
+     "see": [
+      [
+       "baboon",
+       12,
+       [
+        -4215,
+        -1880
+       ]
+      ],
+      [
+       "impala",
+       16,
+       [
+        -3950,
+        -960
+       ]
+      ],
+      [
+       "zebra",
+       13,
+       [
+        -3800,
+        -520
+       ]
+      ],
+      [
+       "buffalo",
+       16,
+       [
+        -3430,
+        -560
+       ]
+      ],
+      [
+       "giraffe",
+       6,
+       [
+        -3120,
+        -330
+       ]
+      ],
+      [
+       "rhino",
+       2,
+       [
+        -2820,
+        -60
+       ]
+      ],
+      [
+       "elephant",
+       7,
+       [
+        -2540,
+        240
+       ]
+      ],
+      [
+       "lioness",
+       4,
+       [
+        -2790,
+        560
+       ]
+      ],
+      [
+       "lion",
+       1,
+       [
+        -2772,
+        572
+       ]
+      ]
+     ],
+     "price": "$100 park entry",
+     "time": "Half a day or a full day",
+     "lvl": "Easy",
+     "t": "Take the 4x4 and find the Big Five yourself. Drive slowly, stay in the car, and give elephants the road.",
+     "s": [
+      "ak-price"
+     ],
+     "tips": [
+      "Most animals are out before 9:00 and after 16:00.",
+      "A guide costs $25 for half a day and $40 for a full day.",
+      "Animals move. Where we put them is only a guess."
+     ]
+    },
+    {
+     "id": "boat",
+     "n": "Boat trip on Lake Ihema",
+     "type": "boat",
+     "from": "boat",
+     "see": [
+      [
+       "hippo",
+       15,
+       [
+        -2620,
+        1420
+       ]
+      ],
+      [
+       "croc",
+       7,
+       [
+        -2480,
+        980
+       ]
+      ],
+      [
+       "crane",
+       9,
+       [
+        -2700,
+        860
+       ]
+      ],
+      [
+       "elephant",
+       4,
+       [
+        -2560,
+        640
+       ]
+      ],
+      [
+       "eagle",
+       3,
+       [
+        -2700,
+        1300
+       ]
+      ]
+     ],
+     "price": "$35, sunset $45",
+     "time": "1 hour",
+     "lvl": "Easy",
+     "t": "Glide along the reeds, past pods of hippos and resting crocodiles.",
+     "s": [
+      "ak-price",
+      "ak-ap"
+     ],
+     "tips": [
+      "Scheduled boats leave at 7:30, 9:00, 15:00 and 16:30.",
+      "Keep your hands inside the boat."
+     ]
+    },
+    {
+     "id": "night",
+     "n": "Night drive",
+     "type": "drive",
+     "from": "gate",
+     "hour": 19.3,
+     "see": [
+      [
+       "buffalo",
+       9,
+       [
+        -4010,
+        -900
+       ]
+      ],
+      [
+       "lioness",
+       5,
+       [
+        -3860,
+        -520
+       ]
+      ],
+      [
+       "lion",
+       1,
+       [
+        -3846,
+        -512
+       ]
+      ],
+      [
+       "elephant",
+       4,
+       [
+        -3200,
+        -250
+       ]
+      ],
+      [
+       "hippo",
+       3,
+       [
+        -2960,
+        820
+       ]
+      ]
+     ],
+     "price": "$40",
+     "time": "2.5 hours from 17:30",
+     "lvl": "Easy, with a park guide",
+     "t": "The park after dark. Hippos leave the water to eat grass, and lions wake up.",
+     "s": [
+      "ak-price"
+     ]
+    }
+   ],
+   "life": [
+    "impala",
+    "zebra",
+    "eagle",
+    "crane"
+   ]
+  },
+  "volcanoes": {
+   "n": "Volcanoes",
+   "full": "Volcanoes National Park",
+   "where": "North-west Rwanda, about 3 hours from Kigali",
+   "line": "Gorillas, craters and cloud forest.",
+   "text": "Five volcanoes stand along Rwanda’s northern border. Mountain gorillas live in the bamboo and mossy forest on their slopes.",
+   "hour": 7.8,
+   "sky": 0.35,
+   "mist": 0.7,
+   "start": [
+    29.5988,
+    -1.4329
+   ],
+   "look": -1.2,
+   "places": [
+    {
+     "id": "kinigi",
+     "n": "Park headquarters, Kinigi",
+     "g": [
+      29.59798,
+      -1.43269
+     ],
+     "k": "base",
+     "t": "Every trek starts here at 7:00: you check in, meet your guide and join your group.",
+     "s": [
+      "rdb-df"
+     ],
+     "est": "Placed at the mapped Kinigi guest house and campsite."
+    },
+    {
+     "id": "campus",
+     "n": "Ellen DeGeneres Campus",
+     "g": [
+      29.56364,
+      -1.43081
+     ],
+     "k": "see",
+     "t": "The home of the Dian Fossey Gorilla Fund since 2022, with an exhibition, forest garden and a copy of Fossey’s cabin. No booking needed; a $20 donation is suggested.",
+     "s": [
+      "vo-sin",
+      "vo-ex"
+     ]
+    },
+    {
+     "id": "bisate",
+     "n": "Bisate Lodge",
+     "g": [
+      29.52579,
+      -1.4441
+     ],
+     "k": "stay",
+     "t": "Thatched villas shaped like woven nests on the side of an old volcanic cone.",
+     "s": [
+      "osm"
+     ],
+     "est": "Simplified shape."
+    },
+    {
+     "id": "bisokestart",
+     "n": "Bisoke trailhead",
+     "g": [
+      29.5096,
+      -1.4594
+     ],
+     "k": "walk",
+     "t": "The path crosses farmland to the park’s stone wall, then climbs into the forest.",
+     "s": [
+      "osm"
+     ]
+    },
+    {
+     "id": "crater",
+     "n": "Bisoke crater lake",
+     "m": [
+      -3680,
+      -440
+     ],
+     "k": "see",
+     "t": "A round green lake inside the top of Mount Bisoke, 3,711 metres up. Clouds come and go within minutes.",
+     "s": [
+      "vo-nt",
+      "vr-hike"
+     ],
+     "w": [
+      -3462,
+      -345
+     ]
+    },
+    {
+     "id": "karisoke",
+     "n": "Karisoke and Dian Fossey’s grave",
+     "g": [
+      29.48462,
+      -1.47327
+     ],
+     "k": "see",
+     "quiet": 1,
+     "t": "Dian Fossey started her research camp here in 1967. She is buried beside gorillas she knew, among them Digit.",
+     "s": [
+      "vr-df",
+      "vo-dmc"
+     ]
+    },
+    {
+     "id": "karcamp",
+     "n": "Karisimbi night camp",
+     "g": [
+      29.46316,
+      -1.49434
+     ],
+     "k": "stay",
+     "t": "The climb to Karisimbi takes two days. Hikers sleep here, around 3,700 metres, before the top.",
+     "s": [
+      "vo-nt",
+      "osm"
+     ]
+    },
+    {
+     "id": "karisimbi",
+     "n": "Karisimbi summit",
+     "m": [
+      -7760,
+      4660
+     ],
+     "k": "see",
+     "t": "The highest point in Rwanda: 4,507 metres.",
+     "s": [
+      "vr-hike"
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "gorilla",
+     "n": "Meet a gorilla family",
+     "type": "meet",
+     "at": [
+      -1720,
+      -250
+     ],
+     "from": "bisokestart",
+     "who": "gorilla",
+     "num": 11,
+     "price": "$1,500",
+     "time": "1 hour with the family",
+     "lvl": "From easy to hard, age 15 and up",
+     "t": "Walk up through the bamboo with trackers. Then sit down, stay quiet and let the family carry on with its day.",
+     "s": [
+      "vo-ag"
+     ],
+     "tips": [
+      "Your permit pays for protection and helps nearby villages.",
+      "Keep the distance your guide shows you, and stay home if you have a cold: gorillas can catch it.",
+      "Don’t run and don’t stare at the silverback."
+     ],
+     "start": [
+      -1420,
+      -330
+     ]
+    },
+    {
+     "id": "bisoke",
+     "n": "Climb Mount Bisoke",
+     "type": "trail",
+     "from": "bisokestart",
+     "via": [
+      "crater"
+     ],
+     "price": "$75",
+     "time": "5 hours to a full day",
+     "lvl": "Hard and muddy",
+     "t": "From potato fields to bamboo, mossy trees and giant lobelias, up to the crater lake.",
+     "s": [
+      "vo-sin",
+      "vr-hike"
+     ],
+     "tips": [
+      "Hire a porter: it helps you and gives someone a day’s work.",
+      "High up, look for the giant lobelias, taller than a person."
+     ]
+    },
+    {
+     "id": "fossey",
+     "n": "Walk to Dian Fossey’s camp",
+     "type": "trail",
+     "from": "bisokestart",
+     "via": [
+      "karisoke"
+     ],
+     "price": "$75",
+     "time": "About 1.5 hours each way from the park edge",
+     "lvl": "Moderate",
+     "t": "The trail she used, up to the saddle between Bisoke and Karisimbi.",
+     "s": [
+      "vo-sin",
+      "rdb-df"
+     ]
+    },
+    {
+     "id": "golden",
+     "n": "Golden monkeys",
+     "type": "meet",
+     "at": [
+      2860,
+      -5850
+     ],
+     "from": "campus",
+     "who": "golden",
+     "num": 18,
+     "price": "$100",
+     "time": "2 to 4 hours",
+     "lvl": "Easy to moderate",
+     "t": "Bright, quick and always busy in the bamboo. They hardly notice you.",
+     "s": [
+      "vo-go"
+     ],
+     "start": [
+      3080,
+      -5560
+     ]
+    },
+    {
+     "id": "karisimbi",
+     "n": "Reach the top of Karisimbi",
+     "type": "trail",
+     "from": "karcamp",
+     "via": [
+      "karisimbi"
+     ],
+     "price": "Ask the park",
+     "time": "Two days",
+     "lvl": "Very hard, cold and high",
+     "t": "Start from the night camp and climb the last slopes to the highest point in Rwanda.",
+     "s": [
+      "vr-hike",
+      "vo-nt"
+     ]
+    }
+   ],
+   "life": [
+    "golden"
+   ],
+   "trails": [
+    [
+     2,
+     [
+      -6325,
+      3355
+     ],
+     [
+      -6480,
+      3560
+     ],
+     [
+      -6700,
+      3640
+     ],
+     [
+      -6860,
+      3850
+     ],
+     [
+      -7120,
+      3930
+     ],
+     [
+      -7280,
+      4130
+     ],
+     [
+      -7520,
+      4240
+     ],
+     [
+      -7690,
+      4440
+     ],
+     [
+      -7725,
+      4550
+     ],
+     [
+      -7760,
+      4660
+     ]
+    ],
+    [
+     2,
+     [
+      -3472,
+      -321
+     ],
+     [
+      -3462,
+      -345
+     ]
+    ]
+   ]
+  },
+  "kivu": {
+   "n": "Lake Kivu",
+   "full": "Lake Kivu at Karongi (Kibuye)",
+   "where": "Western Rwanda, about 3 hours from Kigali",
+   "line": "Islands, kayaks and singing fishermen.",
+   "text": "Deep blue water, green hills and a scatter of islands. Karongi, still called Kibuye by most people, is the calmest town on the lake.",
+   "hour": 16.6,
+   "sky": 0.1,
+   "mist": 0,
+   "start": [
+    29.33895,
+    -2.0669
+   ],
+   "look": -0.6,
+   "places": [
+    {
+     "id": "port",
+     "n": "Karongi boat landing",
+     "g": [
+      29.33892,
+      -2.06737
+     ],
+     "k": "base",
+     "t": "The ferry and the tour boats leave from here.",
+     "s": [
+      "osm"
+     ]
+    },
+    {
+     "id": "museum",
+     "n": "Museum of Environment",
+     "g": [
+      29.34777,
+      -2.0605
+     ],
+     "k": "see",
+     "t": "A museum about nature and energy, right by the lake.",
+     "s": [
+      "ki-pl",
+      "osm"
+     ]
+    },
+    {
+     "id": "cormoran",
+     "n": "Cormoran Lodge",
+     "g": [
+      29.34334,
+      -2.05205
+     ],
+     "k": "stay",
+     "t": "Wooden cabins on stilts, right above the water.",
+     "s": [
+      "ki-au"
+     ]
+    },
+    {
+     "id": "stjean",
+     "n": "Home St Jean",
+     "g": [
+      29.35708,
+      -2.06737
+     ],
+     "k": "stay",
+     "t": "A simple guest house on a hill, with one of the best views in town and good grilled fish.",
+     "s": [
+      "ki-ct"
+     ]
+    },
+    {
+     "id": "bethanie",
+     "n": "Centre Béthanie",
+     "g": [
+      29.33759,
+      -2.05935
+     ],
+     "k": "stay",
+     "t": "Rooms and a terrace on a quiet arm of the lake.",
+     "s": [
+      "osm"
+     ]
+    },
+    {
+     "id": "kings",
+     "n": "Kings Island viewpoint",
+     "g": [
+      29.3325,
+      -2.0473
+     ],
+     "k": "see",
+     "t": "A small headland with water on almost every side.",
+     "s": [
+      "osm"
+     ]
+    },
+    {
+     "id": "napoleon",
+     "n": "Napoleon Island",
+     "g": [
+      29.30837,
+      -2.01757
+     ],
+     "k": "see",
+     "t": "Its outline looks like Napoleon’s hat. The climb is short and steep, and thousands of fruit bats live in the trees.",
+     "s": [
+      "ki-nt",
+      "ki-wv"
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "napoleon",
+     "n": "Boat to Napoleon Island",
+     "type": "boat",
+     "boat": "tour",
+     "from": "port",
+     "goal": "napoleon",
+     "see": [
+      [
+       "bat",
+       40,
+       [
+        -3300,
+        -3350
+       ]
+      ],
+      [
+       "eagle",
+       2,
+       [
+        -900,
+        -1400
+       ]
+      ]
+     ],
+     "price": "Agree it with the boatman",
+     "time": "2 to 3 hours",
+     "lvl": "Easy, short steep climb",
+     "t": "Cross the bay by motorboat, land on the island and climb to the top.",
+     "s": [
+      "ki-nt",
+      "ki-wv"
+     ]
+    },
+    {
+     "id": "kayak",
+     "n": "Kayak at golden hour",
+     "type": "boat",
+     "boat": "kayak",
+     "from": "cormoran",
+     "goal": "kings",
+     "hour": 17.3,
+     "see": [
+      [
+       "crane",
+       5,
+       [
+        150,
+        -300
+       ]
+      ]
+     ],
+     "price": "Ask your lodge or a kayak company",
+     "time": "From 2 hours to 3 days",
+     "lvl": "Easy",
+     "t": "Paddle close to the hills while the sun goes down.",
+     "s": [
+      "vr-kayak"
+     ]
+    },
+    {
+     "id": "fishing",
+     "n": "Night with the fishermen",
+     "type": "boat",
+     "boat": "fishing",
+     "from": "port",
+     "hour": 18.35,
+     "see": [],
+     "goal": "kings",
+     "price": "Agree it with the crew",
+     "time": "Around sunset",
+     "lvl": "Easy",
+     "t": "Three boats tied together with long poles. The crews sing as they row out to catch sambaza, a tiny silver fish.",
+     "s": [
+      "vr-kayak",
+      "ki-co"
+     ]
+    }
+   ],
+   "life": [
+    "eagle"
+   ]
+  }
+ },
+ "sources": {
+  "osm": [
+   "OpenStreetMap contributors, Rwanda export",
+   "https://www.openstreetmap.org/copyright"
+  ],
+  "ny-day": [
+   "Nyungwe National Park, day visitors",
+   "https://visitnyungwe.org/day-visitors"
+  ],
+  "ny-uw": [
+   "Nyungwe National Park, Uwinka",
+   "https://visitnyungwe.org/uwinka-campsites-and-guesthouse"
+  ],
+  "ny-price": [
+   "Nyungwe prices 2025-2026",
+   "https://visitnyungwe.org/wp-content/uploads/sites/5/2025/07/Nyungwe-Pricing-Scheme-Rates-2025_2026.pdf"
+  ],
+  "ny-map": [
+   "Nyungwe trail map",
+   "https://visitnyungwe.org/wp-content/uploads/sites/5/2023/12/Nyungwe-Map-Final-0323.pdf"
+  ],
+  "ny-ag": [
+   "Africa Geographic, Nyungwe",
+   "https://africageographic.com/stories/nyungwe-national-park/"
+  ],
+  "ny-ea": [
+   "The EastAfrican, Nyungwe canopy walk",
+   "https://www.theeastafrican.co.ke/tea/magazine/living-the-high-life-in-nyungwe--1402494"
+  ],
+  "vr-hike": [
+   "Visit Rwanda, hiking",
+   "https://www.visitrwanda.com/interests/hiking/"
+  ],
+  "vr-df": [
+   "Visit Rwanda, Dian Fossey",
+   "https://visitrwanda.com/?p=900"
+  ],
+  "vr-kayak": [
+   "Visit Rwanda, kayaking",
+   "https://visitrwanda.com/?p=886"
+  ],
+  "ak-price": [
+   "Akagera prices 2025",
+   "https://www.africanparks.org/sites/default/files/Akagera%20NP%20Pricing%202025.pdf"
+  ],
+  "ak-ap": [
+   "African Parks, Akagera",
+   "https://www.africanparks.org/node/64"
+  ],
+  "ak-info": [
+   "Akagera visitor information",
+   "https://akagerasafari.com/akagera-tourism-information"
+  ],
+  "ak-ex": [
+   "Expert Africa, Ruzizi",
+   "https://expertafrica.com/rwanda/akagera-national-park/ruzizi-tented-lodge/in-detail"
+  ],
+  "rdb-df": [
+   "Rwanda Development Board, Dian Fossey tomb",
+   "https://visitrwandabookings.rdb.rw/rdbportal/dian-fossey-tomb"
+  ],
+  "vo-sin": [
+   "Singita, Volcanoes National Park guide",
+   "https://library.singita.com/download/public/assets/178524969056785.pdf"
+  ],
+  "vo-ex": [
+   "Expert Africa, Ellen DeGeneres Campus",
+   "https://www.expertafrica.com/rwanda/excursions/ellen-degeneres-campus"
+  ],
+  "vo-nt": [
+   "The New Times, what to do in Kinigi",
+   "https://www.newtimes.co.rw/article/19454/news/tourism/beyond-gorillas-what-else-can-tourists-enjoy-in-kinigi"
+  ],
+  "vo-ag": [
+   "Africa Geographic, Volcanoes National Park",
+   "https://travel-origin.africageographic.com/destinations/rwanda/volcanoes-national-park"
+  ],
+  "vo-dmc": [
+   "Africa DMC, Volcanoes National Park",
+   "https://africandmc.com/destinations/rwanda/volcanoes-national-park"
+  ],
+  "vo-go": [
+   "Go Backpacking, Volcanoes National Park",
+   "https://gobackpacking.com/volcanoes-national-park-rwanda/"
+  ],
+  "ki-nt": [
+   "The New Times, Karongi",
+   "https://www.newtimes.co.rw/article/3555/news/tourism/island-for-pregnant-girls-napoleons-hat-sambaza-and-all-about-karongi"
+  ],
+  "ki-wv": [
+   "Wikivoyage, Kibuye",
+   "https://en.wikivoyage.org/wiki/Kibuye"
+  ],
+  "ki-au": [
+   "Audley Travel, Cormoran Lodge",
+   "https://audleytravel.com/ca/rwanda/accommodation/cormoran-lodge"
+  ],
+  "ki-ct": [
+   "Culture Trip, Kibuye",
+   "https://theculturetrip.com/africa/rwanda/articles/explore-rwandas-tranquil-town-visitors-are-flocking-to-kibuye"
+  ],
+  "ki-pl": [
+   "Plizio, Karongi",
+   "https://www.plizio.com/en/rwanda/rw-04/karongi/"
+  ],
+  "ki-co": [
+   "Photo page, fishermen on Lake Kivu (Isma250, CC BY-SA 4.0)",
+   "https://commons.wikimedia.org/wiki/File:Fisher_men_in_lake_kivu,_RWANDA.jpg"
+  ]
+ }
+}

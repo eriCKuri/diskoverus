@@ -36,3 +36,10 @@ Music in the game: Seven AM on the Hill, Midnight Boulevard and Where the Sun Go
 
 The race car is our own model, built for this game to the measurements on Kuri's blueprint. Teams, drivers, sponsors and the tyre name are invented.
 Kandt House Museum, the Belgian Peacekeepers Memorial and Silver Hotel follow public photographs and are simplified. Other hotels and cafés show their name on a simple building close to their real address.
+
+Beyond Kigali (Nyungwe, Akagera, Volcanoes, Lake Kivu)
+Heights: Terrain Tiles on AWS (Mapzen/Tilezen), from open data including SRTM courtesy of the U.S. Geological Survey. registry.opendata.aws/terrain-tiles
+Trails, roads, wetlands, place names and roofs: (c) OpenStreetMap contributors, ODbL, from the Humanitarian OpenStreetMap Team export for Rwanda.
+Forest floor, grass, red soil and rock surfaces: Poly Haven (polyhaven.com), CC0. Brown Mud Leaves 01, Leafy Grass, Red Laterite Soil Stones, Rocky Terrain 02. Changed by us.
+Animals, plants, boats, lodges and the canopy walkway: our own models, simplified. Animal positions, the zipline route and parts of the Karisimbi trail are our estimates.
+Facts and prices: see the Sources list inside each area. The bird, insect, wind, engine and singing sounds are made in the browser, no recordings.
