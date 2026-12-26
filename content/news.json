@@ -1,6 +1,96 @@
 {
   "items": [
     {
+      "id": "south-africa-online-traveller-declaration",
+      "title": "South Africa wants an online declaration from every traveler",
+      "topic": "Entry rules",
+      "area": "South Africa",
+      "countries": [
+        "South Africa"
+      ],
+      "body": [
+        "Since 1 July 2026, everyone entering or leaving South Africa has to fill in an online traveler declaration first. That covers flights, land borders, ships and trains, and visitors as well as South Africans. Children and babies need one too, and a parent can do it for them.",
+        "You send it no more than 24 hours before you leave for South Africa, or before your last flight if you have a stopover. You won't be turned away just for missing it, because staff and machines at the border can help. If you're only changing planes and stay in the transit area, you don't need it."
+      ],
+      "tip": "Do it the day before you fly, on the tax service's own site: tools.sars.gov.za/sarsonlinequery/traveller. You need another one before you leave South Africa.",
+      "sources": [
+        {
+          "name": "South African Revenue Service, questions and answers (official)",
+          "author": "",
+          "published": "",
+          "url": "https://www.sars.gov.za/travellerdeclaration/faqs-for-the-required-online-traveller-declarations-from-1-july-2026/"
+        }
+      ],
+      "added": "2026-12-26",
+      "checked": "2026-12-26",
+      "history": []
+    },
+    {
+      "id": "british-airways-kilimanjaro-zanzibar-2027",
+      "title": "British Airways will fly from London to Kilimanjaro and Zanzibar",
+      "topic": "Flights",
+      "area": "Tanzania",
+      "countries": [
+        "Tanzania",
+        "United Kingdom"
+      ],
+      "body": [
+        "From 29 May to 31 October 2027, British Airways will fly three times a week from London Gatwick to Tanzania. The plane lands at Kilimanjaro first, then goes on to Zanzibar, and flies back to London from there.",
+        "That suits a classic trip: safari or the mountain first, then the beach. The airline announced return fares from £849, but prices move, so treat that as a starting point."
+      ],
+      "tip": "The way back to London is from Zanzibar, not from Kilimanjaro. Plan your safari first and your beach days last.",
+      "sources": [
+        {
+          "name": "British Airways (official)",
+          "author": "",
+          "published": "2026-09-17",
+          "url": "https://mediacentre.britishairways.com/news/17092026/one-country-two-extraordinary-escapes-british-airways-announces-new-tanzania-routes-and-network-update-for-summer-2027"
+        }
+      ],
+      "added": "2026-12-26",
+      "checked": "2026-12-26",
+      "history": []
+    },
+    {
+      "id": "afcon-2027-kenya-tanzania-uganda",
+      "title": "Africa's biggest football tournament comes to East Africa in June 2027",
+      "topic": "Events",
+      "area": "East Africa",
+      "countries": [
+        "Kenya",
+        "Tanzania",
+        "Uganda"
+      ],
+      "body": [
+        "Kenya, Tanzania and Uganda will host the Africa Cup of Nations together from 19 June to 17 July 2027. The host cities are Nairobi, Kampala, Hoima, Dar es Salaam, Arusha and Zanzibar.",
+        "June and July are also popular safari months, and Arusha is where many Serengeti trips start. I'd expect rooms and flights around those cities to fill up earlier than usual."
+      ],
+      "tip": "Going on safari in those weeks? Book your rooms and flights early, even if you don't care about football. For tickets, only trust links from CAF, the organizer.",
+      "sources": [
+        {
+          "name": "Confederation of African Football (official), for the dates",
+          "author": "",
+          "published": "2026-05-02",
+          "url": "https://www.cafonline.com/afcon/news/road-to-east-africa-caf-announces-kick-off-final-and-qualifiers-dates-for-the-totalenergies-caf-africa-cup-of-nations-pamoja-2027/"
+        },
+        {
+          "name": "Graphic Online, for the host cities",
+          "author": "",
+          "published": "2026-11-21",
+          "url": "https://www.graphic.com.gh/sports/sports-news/caf-names-six-cities-to-host-2027-africa-cup-of-nations.html"
+        },
+        {
+          "name": "HapaKenya",
+          "author": "Samson Nderi",
+          "published": "2026-12-15",
+          "url": "https://hapakenya.com/2026/12/15/kenya-tanzania-uganda-to-each-host-an-opening-ceremony-at-afcon-2027/"
+        }
+      ],
+      "added": "2026-12-26",
+      "checked": "2026-12-26",
+      "history": []
+    },
+    {
       "id": "egypt-visa-levy-january-2027",
       "title": "Egypt's visa could cost about $3 more from 1 January 2027",
       "topic": "Fees",

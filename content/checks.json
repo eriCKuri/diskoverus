@@ -302,6 +302,84 @@
           "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-entree-sejour"
         }
       ]
+    },
+    "Italy": {
+      "checked": "2026-12-26",
+      "what": "visa rules for UK passports",
+      "links": [
+        {
+          "name": "UK government: Italy entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/italy/entry-requirements"
+        }
+      ]
+    },
+    "Spain": {
+      "checked": "2026-12-26",
+      "what": "visa rules for UK passports",
+      "links": [
+        {
+          "name": "UK government: Spain entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/spain/entry-requirements"
+        }
+      ]
+    },
+    "Vietnam": {
+      "checked": "2026-12-26",
+      "what": "visa rules for UK passports",
+      "links": [
+        {
+          "name": "UK government: Vietnam entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/vietnam/entry-requirements"
+        }
+      ]
+    },
+    "Botswana": {
+      "checked": "2026-12-26",
+      "what": "visa rules for UK passports",
+      "links": [
+        {
+          "name": "UK government: Botswana entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/botswana/entry-requirements"
+        }
+      ]
+    },
+    "Senegal": {
+      "checked": "2026-12-26",
+      "what": "visa and yellow fever rules for UK passports",
+      "links": [
+        {
+          "name": "UK government: Senegal entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/senegal/entry-requirements"
+        }
+      ]
+    },
+    "Mauritius": {
+      "checked": "2026-12-26",
+      "what": "visa rules for UK and Canadian passports",
+      "links": [
+        {
+          "name": "UK government: Mauritius entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/mauritius/entry-requirements"
+        },
+        {
+          "name": "Government of Canada: Mauritius travel advice",
+          "url": "https://travel.gc.ca/destinations/mauritius.html"
+        }
+      ]
+    },
+    "Seychelles": {
+      "checked": "2026-12-26",
+      "what": "visa rules and travel authorization",
+      "links": [
+        {
+          "name": "UK government: Seychelles entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/seychelles/entry-requirements"
+        },
+        {
+          "name": "Seychelles Immigration: visitor's permit",
+          "url": "https://www.ics.gov.sc/permits/visitors-permit"
+        }
+      ]
     }
   }
 }
