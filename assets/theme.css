@@ -902,3 +902,9 @@ html[data-theme="light"] .du-cookie-note{background:rgba(255,255,255,.97) !impor
 html[data-theme="light"] .du-cookie-note a{color:#7d5a22 !important;}
 /* long web addresses wrap inside the card */
 .nw-card{overflow-wrap:anywhere;}
+
+/* ── Safari's Adaptive Dark Mode (iOS and macOS 27.3) ─────────────────────
+   Safari repaints light pages dark unless a page says it has its own light and dark design.
+   This, and <meta name="color-scheme"> at the top of every page, says so. Every new page needs that tag. */
+:root{color-scheme:light dark;}
+html body{color-scheme:light only;} /* browser-drawn buttons and fields keep the look they always had */
