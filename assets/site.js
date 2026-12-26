@@ -20,6 +20,11 @@
     });
   }
 
+  /* Going back to a page the browser kept in memory, or having the site open in two tabs: use the last choice there too */
+  function syncTheme(){ var t = currentTheme() === 'light' ? 'light' : 'dark'; if(document.documentElement.getAttribute('data-theme') !== t) applyTheme(t); }
+  window.addEventListener('pageshow', function(e){ if(e.persisted) syncTheme(); });
+  window.addEventListener('storage', function(e){ if(e.key === 'du_theme') syncTheme(); });
+
   /* ─────────── search: one small file, ranked ───────────
      content/search.json is made by build_light.py. Everything is ranked in the visitor's own browser,
      so nothing they type is sent anywhere. The chat (index.html) uses the same functions through window.DU. */
