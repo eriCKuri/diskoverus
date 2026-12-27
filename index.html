@@ -2407,7 +2407,7 @@ function escH(s){ return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;'
 /* Countries many governments warn against visiting. People can still look them
    up, but Trip Match, Ask Diskover and the homepage never suggest them.
    Review this list often. Last review: 23 December 2026. */
-const NO_SUGGEST = new Set(['Afghanistan','Belarus','Burkina Faso','Central African Republic','Chad','Democratic Republic of the Congo','Haiti','Iran','Iraq','Lebanon','Libya','Mali','Myanmar','Niger','North Korea','Pakistan','Palestine','Russia','Somalia','South Sudan','Sudan','Syria','Ukraine','Venezuela','Yemen']);
+const NO_SUGGEST = new Set(['Afghanistan','Belarus','Burkina Faso','Central African Republic','Chad','Democratic Republic of the Congo','Ethiopia','Haiti','Iran','Iraq','Lebanon','Libya','Mali','Myanmar','Niger','North Korea','Pakistan','Palestine','Russia','Somalia','South Sudan','Sudan','Syria','Ukraine','Venezuela','Yemen']);
 function noSuggest(c){ return NO_SUGGEST.has(c && c.name); }
 function norm(s){ return (s||'').toLowerCase().replace(/[^a-z ]/g,'').trim(); }
 function slugify(s){ return (s||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,''); }
@@ -5787,7 +5787,8 @@ function openFromLink(){
   if(m[1]==='trip') window.__openTrip(); else if(m[1]==='ask') window.__openAsk(v.slice(0, 300)); else window.__openTool(v);
 }
 window.addEventListener('hashchange', openFromLink);
-document.addEventListener('DOMContentLoaded', ()=>{ if(!/^#ask/.test(location.hash)) openFromLink(); else if(window.__placesReady) window.__placesReady.then(openFromLink); else setTimeout(openFromLink, 600); });
+document.addEventListener('DOMContentLoaded', ()=>{ if(!/^#ask/.test(location.hash)) openFromLink(); else Promise.race([loadFullPlaces(), new Promise(ok=>setTimeout(ok, 8000))]).then(openFromLink); /* answers and plans need the full guides, not the light list */
+});
 
 /* ---- Cookie / storage notice ---- */
 if(!localStorage.getItem('du_cookie_ok')){
