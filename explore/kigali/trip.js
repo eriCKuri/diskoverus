@@ -59,9 +59,10 @@ function openRewards(){
 
 // ---------- who is driving
 const WHO={w:{model:'wCasual',style:'braids',top:'#ff4f7b',bot:'#27303f',skin:'#6f4630',h:.98},m:{model:'mCasual',style:'short',top:'#2f7dc0',bot:'#27303f',skin:'#754c34',h:1.0},k:{model:'mKit',style:'short',top:'#2f7dc0',bot:'#27303f',skin:'#754c34',h:1.0},d:{model:'wKit',style:'braids',top:'#ff4f7b',bot:'#27303f',skin:'#6f4630',h:.98}};
+for(const k of DRIVERS2){const c=CAST[k];WHO[k]={model:isF(k)?'wCasual':'mCasual',style:isF(k)?'braids':'short',top:c[3],bot:c[4],skin:c[2],h:1,n:c[0]}}save.who=mapWho(save.who);const CFACE={Sofia:'sofia'};loadCast(save.who);
 function freeBody(p){if(p.body){p.body.p=null;p.body.m.visible=false;p.body=null}}
-function setWho(k){save.who=k;store();const b=P.body;if(!b)return;freeBody(b);Object.assign(b,WHO[k],{skirt:0});b.bag=0}
-const nm=s=>save.who=='m'||save.who=='k'?s.replace(/Keza/g,'Ganza').replace('sensible girl','sensible boy'):s;
+function setWho(k){k=mapWho(k);const old=save.who;save.who=k;store();const b=P.body;if(!b)return;const put=()=>{if(save.who!=k||!P.body)return;if(RIG[k])wear(P.body,k)};if(RIG[k])put();else{if(!RIG[b.model]||!RIG[b.model].cast){freeBody(b);Object.assign(b,WHO[k],{skirt:0});b.bag=0}loadCast(k).then(put)}if(old!=k)unloadCast(old)}
+const nm=s=>{const w=WHO[save.who];s=s.replace(/Keza/g,w&&w.n||'Keza');return isF(save.who)?s:s.replace('sensible girl','sensible boy')};
 FACE.Ganza=['#5f3d2b','#2f7dc0','short'];
 function bindTrip(){
   bindPass();

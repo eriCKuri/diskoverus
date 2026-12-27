@@ -2,6 +2,10 @@
 import re,hashlib
 V=lambda f:hashlib.sha1(open(f,'rb').read()).hexdigest()[:8]
 g=open('game.js').read();g=re.sub(r"city\.json\?v=\w+",'city.json?v='+V('city.json'),g);open('game.js','w').write(g)
+import glob
+h=hashlib.sha1()
+for f in sorted(glob.glob('cast/*')):h.update(open(f,'rb').read())
+c=open('cast.js').read();c=re.sub(r"CV='\w+'","CV='"+h.hexdigest()[:8]+"'",c);open('cast.js','w').write(c)
 for page in('index.html','parks.html'):
     h=open(page).read()
     for f in set(re.findall(r'<script src="([\w.]+\.js)',h)):h=re.sub(r'<script src="'+re.escape(f)+r'(\?v=\w+)?"',f'<script src="{f}?v={V(f)}"',h)
