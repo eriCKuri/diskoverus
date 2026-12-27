@@ -1,7 +1,7 @@
 'use strict';
 // People: rigged public-domain characters (Quaternius), recoloured and posed here. Cars: public-domain bodies (Kayque Rotondo).
 let ASSETS;const WIDE={mCasual:1,mSuit:1,mWhite:1,police:1};const un=(s,A)=>{const b=atob(s),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return new A(u.buffer)};
-const RIG={},POOL={};
+const RIG={},POOL={},BAGS=new T.Vector3(.9,1,.8);
 // One material a person: skin with a soft sheen and light passing through its edges, cloth that takes a colour, folds and pores raised from the picture itself.
 // The pictures all share one layout: body in the top left quarter, head and eyes in the top right, hair below.
 const SPLIT={value:new T.Vector2(.5,.5)};
@@ -10,16 +10,16 @@ function bodyMat(map,al,wide){const m=new T.MeshPhongMaterial({map,color:new T.C
     s.fragmentShader=s.fragmentShader.replace('#include <common>','#include <common>\nuniform vec4 uTint;uniform vec3 uSkin;uniform float uWide;float gSk,gEye,gHair;')
      .replace('#include <map_fragment>',`vec4 tx=mapTexelToLinear(texture2D(map,vUv));float hd=step(.5,vUv.x)*max(uWide,step(vUv.y,.5)),hr=(1.-uWide)*step(.5,vUv.y);
       float mx=max(tx.r,max(tx.g,tx.b)),mn=min(tx.r,min(tx.g,tx.b)),sat=(mx-mn)/(mx+.004),warm=step(tx.b,tx.g*.93)*step(tx.g,tx.r*.86);
-      float gr=tx.g/(tx.r+.002),br=tx.b/(tx.r+.002);gSk=clamp(warm*smoothstep(.30,.36,gr)*(1.-smoothstep(.53,.6,gr))*smoothstep(.115,.15,br)*(1.-smoothstep(.38,.46,br))*smoothstep(.04,.075,tx.r)*(1.-hr),0.,1.);{float L2=dot(tx.rgb,vec3(.4,.5,.1)),lk=smoothstep(.012,.035,L2)*step(tx.b,tx.r*.95)*hd;gSk=max(gSk,lk);}float eb=uWide>.5?step(.5,vUv.x)*step(vUv.x,.68)*step(.58,vUv.y):step(.5,vUv.x)*step(vUv.x,.68)*step(.31,vUv.y)*step(vUv.y,.5);gEye=hd*eb*step(tx.r,tx.g*3.2);gSk*=1.-hd*eb;gHair=hr;
-      float cloth=(1.-gSk)*(1.-hd)*(1.-hr),L=dot(tx.rgb,vec3(.3,.55,.15));tx.rgb=mix(tx.rgb,mix(tx.rgb,uTint.rgb*min(1.22,L*1.7+.03),uTint.a),cloth);tx.rgb*=mix(vec3(1.),uSkin,gSk);diffuseColor*=tx;`)
+      float gr=tx.g/(tx.r+.002),br=tx.b/(tx.r+.002);gSk=clamp(warm*smoothstep(.30,.36,gr)*(1.-smoothstep(.53,.6,gr))*smoothstep(.115,.15,br)*(1.-smoothstep(.38,.46,br))*smoothstep(.04,.075,tx.r)*(1.-hr),0.,1.);{float L2=dot(tx.rgb,vec3(.4,.5,.1)),lk=smoothstep(.012,.035,L2)*step(tx.b,tx.r*.95)*hd;gSk=max(gSk,lk);}float vy=uWide>.5?vUv.y*.5:vUv.y,eb=step(.5,vUv.x)*step(vUv.x,.69)*step(.315+(vUv.x-.5)*.62,vy)*step(vy,.5);gEye=hd*eb*step(tx.r,tx.g*3.2);gSk*=1.-hd*eb;gHair=hr;
+      float cloth=(1.-gSk)*(1.-hd)*(1.-hr),L=dot(tx.rgb,vec3(.3,.55,.15));tx.rgb=mix(tx.rgb,mix(tx.rgb,uTint.rgb*min(1.22,L*1.7+.03),uTint.a),cloth);tx.rgb*=mix(vec3(1.),uSkin,gSk);{float ir=length(vec2(vUv.x-.6316,vy-.4645));tx.rgb=mix(tx.rgb,vec3(.040,.017,.009)*(.5+2.2*dot(tx.rgb,vec3(.33))),smoothstep(.0145,.0115,ir)*hd*.88);}diffuseColor*=tx;`)
      .replace('#include <specularmap_fragment>','float specularStrength=1.;')
      .replace('#include <lights_phong_fragment>',`#include <lights_phong_fragment>
-      material.specularColor=vec3(mix(mix(.018,.06,gSk),.05,gHair)+gEye*.5);material.specularShininess=mix(mix(9.,24.,gSk),16.,gHair)+gEye*160.;`)
+      material.specularColor=vec3(mix(mix(.018,.026,gSk),.05,gHair)+gEye*.5);material.specularShininess=mix(mix(9.,24.,gSk),16.,gHair)+gEye*160.;`)
      .replace('#include <lights_fragment_end>',`#include <lights_fragment_end>
       float fr=pow(1.-clamp(dot(normal,geometry.viewDir),0.,1.),3.);reflectedLight.indirectDiffuse+=irradiance*(.035*fr+.05*gSk*fr);
       #if NUM_DIR_LIGHTS>0
       float nl=dot(normal,directionalLights[0].direction);reflectedLight.directDiffuse+=gSk*directionalLights[0].color*diffuseColor.rgb*vec3(.17,.06,.03)*smoothstep(-.35,.1,nl)*(1.-smoothstep(.1,.5,nl));
-      #endif`)};m.customProgramCacheKey=()=>'body2'+(wide?'w':'')+(al?'a':'');return m}
+      #endif`)};m.customProgramCacheKey=()=>'body3'+(wide?'w':'')+(al?'a':'');return m}
 const FTONE={"wSuit":[0.3495,0.1468,0.0582],"wDress":[0.1429,0.0612,0.0304],"wKit":[0.1427,0.0612,0.0302],"wCasual":[0.151,0.0652,0.0354],"wShirt":[0.0982,0.0426,0.0234],"wCoral":[0.0982,0.0426,0.0234],"wKnit":[0.1968,0.0866,0.0447],"wOchre":[0.1964,0.0863,0.0446],"mCasual":[0.1001,0.0432,0.0231],"mHood":[0.1488,0.0665,0.034],"mRust":[0.1484,0.0664,0.034],"mShirt":[0.1289,0.0557,0.0298],"mKit":[0.1285,0.0555,0.0296],"mSuit":[0.0821,0.0355,0.0189],"mWhite":[0.0722,0.0306,0.0176],"mKit2":[0.0728,0.0308,0.0178],"police":[0.1052,0.045,0.0251]};
 // a person keeps their own shade of skin and, for plain clothes, their own colour
 const CLOTH={wCasual:['#6f2f7d','#b3364f','#2f6f8f','#d8932a','#3d7a52',0],wSuit:['#20242c','#3a2430','#243247',0],wShirt:['#e8e2d4','#9cc3d6','#e7b9a8','#7fa58a',0],wKnit:['#4a2b22','#22403f','#6d2a35','#8a6a3a',0],mCasual:[0],mHood:['#2e3a44','#6b2f2c','#3f5a3a','#8b8f92',0],mShirt:['#a9c3da','#e6dfcf','#7d3f3a','#5b7a5f','#31405c',0],mSuit:['#1d2026','#2a3348','#4a4038',0],mWhite:['#efece4','#a8bfd2','#d9c08e','#54616e',0]};
@@ -72,7 +72,7 @@ function drawPeople(){
     const hd=poseBody(p,_a),r=RIG[p.model];_c.makeTranslation(0,.125,.022);const H2=new T.Matrix4().multiplyMatrices(hd,_c);H2.multiply(_b.makeScale(.93,.93,.98));
     if(p.helmet){H2.multiply(_b.makeScale(.95,.95,.95));put('helmet',H2,p.helmetC);H2.multiply(_b.makeScale(1.025,1.02,1.035));put('visor',H2,p.vis)}
     if(!p.base&&!fall){if(p.kit&&p.pose!='sit'){put('kit',p.body.b[0].matrixWorld,p.kit)}if(p.load){const t=new T.Matrix4().multiplyMatrices(p.body.b[5].matrixWorld,_c.makeTranslation(0,.27,.0));put('basket',t,p.load)}if(p.umb&&p.pose=='walk'&&!stopS){const e=p.body.b[9].matrixWorld.elements;put('umb',new T.Matrix4().compose(new T.Vector3(e[12],e[13]-.02,e[14]),new T.Quaternion().setFromAxisAngle(AY,p.a),_u1),p.umb)}else if((p.phone||p.selfie)&&!p.load&&p.pose=='walk'&&!stopS){put('phone',new T.Matrix4().multiplyMatrices(p.body.b[9].matrixWorld,_c.makeTranslation(0,-.06,.03)),col0)}}
-    if(p.bag){const t=new T.Matrix4().multiplyMatrices(p.body.b[2].matrixWorld,_c.makeTranslation(0,.12,-.02));put('bag',t,p.bagC)}
+    if(p.bag){const t=new T.Matrix4().multiplyMatrices(p.body.b[2].matrixWorld,_c.makeTranslation(0,.12,.012)).scale(BAGS);put('bag',t,p.bagC)}
     if(BLOB.p&&!p.base&&blobs<PMAX){_a.makeScale(.9,1,.9);_a.setPosition(p.x,p.y+.04,p.z);BLOB.p.setMatrixAt(blobs++,_a)}}
   if(BLOB.p){BLOB.p.count=blobs;BLOB.p.instanceMatrix.needsUpdate=true}
   for(const k in PARTS){const M=PARTS[k];M.count=n[k];M.instanceMatrix.needsUpdate=true;if(M.instanceColor)M.instanceColor.needsUpdate=true}

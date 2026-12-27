@@ -352,6 +352,27 @@
      "s": [
       "ak-info"
      ]
+    },
+    {
+     "id": "rhinolodge",
+     "n": "Akagera Rhino Lodge",
+     "g": [
+      30.68562,
+      -1.95542
+     ],
+     "k": "stay",
+     "t": "A small lodge on a hill at the edge of the park, looking over the lakes and wetlands.",
+     "s": [
+      "osm",
+      "rhino"
+     ],
+     "est": "The spot is from the map. The buildings are simplified, not a copy.",
+     "b": [
+      "c",
+      5,
+      "#b59a72",
+      "#6d5a3c"
+     ]
     }
    ],
    "do": [
@@ -700,6 +721,49 @@
      "s": [
       "vr-hike"
      ]
+    },
+    {
+     "id": "sabyinyo",
+     "n": "Sabyinyo Lodge",
+     "g": [
+      29.57028,
+      -1.41662
+     ],
+     "k": "stay",
+     "t": "The first community-owned lodge in Rwanda. The money helps the farmers who live around the park.",
+     "s": [
+      "osm",
+      "saby-w",
+      "saby-n"
+     ],
+     "est": "The spot is from the map. The buildings are simplified, not a copy.",
+     "b": [
+      "c",
+      8,
+      "#8c867b",
+      "#a9523a"
+     ]
+    },
+    {
+     "id": "mgview",
+     "n": "Mountain Gorilla View Lodge",
+     "g": [
+      29.55599,
+      -1.42818
+     ],
+     "k": "stay",
+     "t": "Cottages with fireplaces, close to the park headquarters. Intore dancers perform here in the evening.",
+     "s": [
+      "osm",
+      "mgv"
+     ],
+     "est": "The spot is from the map. The buildings are simplified, not a copy.",
+     "b": [
+      "c",
+      12,
+      "#9a7a5c",
+      "#7d4b36"
+     ]
     }
    ],
    "do": [
@@ -977,6 +1041,114 @@
       "ki-nt",
       "ki-wv"
      ]
+    },
+    {
+     "id": "moriah",
+     "n": "Moriah Hill Resort",
+     "g": [
+      29.33168,
+      -2.05956
+     ],
+     "k": "stay",
+     "t": "Eighteen rooms, and every one of them looks at the lake.",
+     "s": [
+      "osm",
+      "moriah"
+     ],
+     "est": "The spot is from the map. The buildings are simplified, not a copy.",
+     "b": [
+      "b",
+      3,
+      26,
+      "#e9e0cc",
+      "#a9523a"
+     ]
+    },
+    {
+     "id": "edenrock",
+     "n": "Golf Eden Rock Hotel",
+     "g": [
+      29.34766,
+      -2.06172
+     ],
+     "k": "stay",
+     "t": "A lakeside hotel with more than 30 rooms, many with their own balcony.",
+     "s": [
+      "osm",
+      "eden"
+     ],
+     "est": "The spot is from the map. The buildings are simplified, not a copy.",
+     "b": [
+      "b",
+      3,
+      34,
+      "#efe8da",
+      "#8d9498"
+     ]
+    },
+    {
+     "id": "macheo",
+     "n": "Kivu Macheo Eco Lodge",
+     "g": [
+      29.34966,
+      -2.05889
+     ],
+     "k": "stay",
+     "t": "Cottages in a garden above the lake, with a restaurant and a terrace.",
+     "s": [
+      "osm",
+      "macheo"
+     ],
+     "est": "The spot is from the map. The buildings are simplified, not a copy.",
+     "b": [
+      "c",
+      5,
+      "#a77c50",
+      "#6d4a30"
+     ]
+    },
+    {
+     "id": "rwiza",
+     "n": "Rwiza Village",
+     "g": [
+      29.32203,
+      -2.07536
+     ],
+     "k": "stay",
+     "t": "Seven quiet rooms outside town, known for the sunset over the lake.",
+     "s": [
+      "osm",
+      "rwiza"
+     ],
+     "est": "The spot is from the map. The buildings are simplified, not a copy.",
+     "b": [
+      "c",
+      6,
+      "#9a6f46",
+      "#5d4a34"
+     ]
+    },
+    {
+     "id": "reberokivu",
+     "n": "Rebero Kivu Resort",
+     "g": [
+      29.34789,
+      -2.05969
+     ],
+     "k": "stay",
+     "t": "Rooms with a balcony and a lake view, a short walk from the Museum of Environment.",
+     "s": [
+      "osm",
+      "rebero"
+     ],
+     "est": "The spot is from the map. The buildings are simplified, not a copy.",
+     "b": [
+      "b",
+      2,
+      24,
+      "#e3d2b2",
+      "#a9523a"
+     ]
     }
    ],
    "do": [
@@ -1172,6 +1344,42 @@
   "ki-co": [
    "Photo page, fishermen on Lake Kivu (Isma250, CC BY-SA 4.0)",
    "https://commons.wikimedia.org/wiki/File:Fisher_men_in_lake_kivu,_RWANDA.jpg"
+  ],
+  "saby-w": [
+   "Wilderness Sabyinyo, Volcanoes National Park",
+   "https://www.wildernessdestinations.com/africa/rwanda/volcanoes-national-park/sabyinyo-lodge"
+  ],
+  "saby-n": [
+   "Natural Habitat Adventures, Sabyinyo Silverback Lodge",
+   "https://nathab.com/accommodations/sabyinyo-silverback-lodge"
+  ],
+  "mgv": [
+   "Tribes, Mountain Gorilla View Lodge",
+   "https://www.tribes.co.uk/accommodation/mountain-gorilla-view-lodge/"
+  ],
+  "moriah": [
+   "Enchanting Travels, Moriah Hill Resort",
+   "https://www.enchantingtravels.com/hotels/lake-kivu-kibuye/moriah-hill-resort"
+  ],
+  "eden": [
+   "Achieve Global Safaris, Golf Eden Rock Hotel",
+   "https://www.achieveglobalsafaris.com/?p=15734"
+  ],
+  "macheo": [
+   "Booking.com, Kivu Macheo eco-lodge",
+   "https://bookitbutton.booking.com/hotel/rw/kivu-macheo-eco-lodge-kibuye.en-gb.html"
+  ],
+  "rwiza": [
+   "Trip.com, Rwiza Village",
+   "https://nz.trip.com/hotels/karongi-hotel-detail-22916341/rwiza-village"
+  ],
+  "rebero": [
+   "Booking.com, Rebero Kivu Resort",
+   "https://bookitbutton.booking.com/hotel/rw/rebero-kivu-resort.en-gb.html"
+  ],
+  "rhino": [
+   "Travelstart, Akagera Rhino Lodge",
+   "https://hotel.travelstart.com/go/akagera-rhino-lodge-akagera-village"
   ]
  }
 }
