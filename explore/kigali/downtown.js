@@ -2,10 +2,15 @@
 // Town after Kuri's photographs of December 2026: CHIC with the round footbridge of Kigali Universe, BPR tower, Four Points,
 // the roundabouts and the monument at Parliament. Also decides what kind of building stands where.
 const NEWT={chicC0:[-2763.5, -1448.8],bpr:[-2369.8,-503.6],bprF:1.738};
+const openAt=(x,z)=>(WORLD.open||[]).some(o=>Math.hypot(x-o[0],z-o[1])<o[2]);      // places that stay free of trees
 function tagTypical(){C.b.forEach((b,i)=>b.ty=i>=C.real)}      // ty: a filler house of ours, not on the map
 function prepDowntown(){
   {const q=C.lm.r3[0];(WORLD.clear=WORLD.clear||[]).push([...Array(40)].map((_,i)=>[q[0]+Math.cos(i*.15708)*58,q[1]+Math.sin(i*.15708)*58]))}
-  (C.park=C.park||[]).push(Object.assign([[3162.4,122.2],[3207.5,-16.0],[3220.9,-53.6],[3321.9,-187.0],[3296.7,-86.6],[3303.9,2.3],[3336.3,57.9],[3283.8,114.7],[3199.7,114.3]],{keep:1}));
+  (C.park=C.park||[]).push(...C.lots.map(p=>Object.assign(p,{keep:1})));for(const p of C.plaza.concat(C.lots))(WORLD.clear=WORLD.clear||[]).push(p);
+  // open space, no trees: the Convention Centre square with its ring road, and Kigali Heights
+  WORLD.open=[[C.lm.r3[0][0],C.lm.r3[0][1],92],[1026,-352,52],[1052,-292,52],[985,-330,60],[985,-400,45]];
+  // the block of market sheds south of CHIC is low, not a tower
+  C.poly=C.poly.filter(q=>!inPoly(q[1],-2812,-1372));
   C.water.push([1,[[-684.2,-45.5],[-681.3,40.0],[-828.3,118.1],[-900.0,10.0]]],[1,[[568.1,938.1],[592.2,1126.2],[556.1,1133.0],[537.6,925.2]]],[1,[[567.0,1867.5],[552.4,1909.5],[423.7,1950.5],[439.8,1897.0]]]);
   for(const w of C.water.slice(-3))WORLD.clear.push(w[1]);
   const near=(b,k)=>{const r=Math.max(b[2],b[3])/2;for(let i=0;i<12;i++){const a=i*.5236;for(const o of[6,12,17])if(roadAt(b[0]+Math.cos(a)*(r+o),b[1]+Math.sin(a)*(r+o))==k)return true}return false},core=b=>b[0]>-3150&&b[0]<-2050&&b[1]>-1750&&b[1]<-330;
@@ -50,7 +55,7 @@ function buildDowntown(scene,h){
     {const p=P2.chicC,c=cen(p),n2=out(p,3),r=Math.atan2(n2[0],n2[1]),t=mesh(new T.PlaneGeometry(30,15).rotateX(-Math.PI/2),new T.MeshLambertMaterial({map:tex(cvs(512,256,g=>{for(let i=0;i<8;i++){g.fillStyle=i%2?'#2f8f45':'#37a04f';g.fillRect(i*64,0,64,256)}g.strokeStyle='#f4f6f2';g.lineWidth=4;g.strokeRect(10,10,492,236);g.beginPath();g.moveTo(256,10);g.lineTo(256,246);g.arc(256,128,38,0,7);g.stroke()}),0)}),c[0],top.chicC+.14,c[1],r);t.castShadow=false;const o=[];for(const z of[-7.7,7.7])for(let i=0;i<=10;i++)o.push([box(.06,4,.06),'#39434a',M4(-15+i*3,2,z)]);for(const z of[-7.7,7.7])for(const yy of[1.4,2.7,4])o.push([box(30,.05,.05),'#39434a',M4(0,yy,z)]);add(o,c[0],c[1],top.chicC,r,two)}
     side('CHIC',10,3.2,P2.chicA,1,top.chicA-2,'#e02020',.5,.3);side('CHIC',9,3,P2.chicC,3,top.chicC-2,'#e02020')
     // the paved yard round the ring, with cars on it
-    {const y=[[-2779.5,-1483.0],[-2751.5,-1463.2],[-2737.5,-1408.6],[-2748.3,-1390.8],[-2761.8,-1401.4],[-2774.5,-1417.7],[-2788.9,-1430.0],[-2813.2,-1436.9],[-2814.0,-1441.7],[-2778.1,-1460.1]];clear(y);uv(drape(y,.11,brick,4),2.4);const L=WORLD.parked=WORLD.parked||[];for(const[p,q,n]of[[[-2811.3, -1438.7],[-2782.6, -1450.7],8],[[-2739.7, -1394.4],[-2721.8, -1406.7],6]]){const r=Math.atan2(q[0]-p[0],q[1]-p[1])+Math.PI/2;for(let i=0;i<n;i++){const x=lerp(p[0],q[0],i/(n-1)),z=lerp(p[1],q[1],i/(n-1));if(!roadAt(x,z)&&solidTop(x,z)<-1e8)L.push([x,z,r+(i%2?Math.PI:0)])}}}
+    {const y=[[-2817.3,-1440.5],[-2818,-1439.5],[-2817.3,-1438.6],[-2803.1,-1435.9],[-2795,-1433.2],[-2787.4,-1429.5],[-2780.6,-1425.1],[-2770.3,-1415.7],[-2750,-1391.4],[-2747.9,-1391.4],[-2737.6,-1408.4],[-2748.8,-1452.5],[-2752.9,-1459.7],[-2751.9,-1463.3],[-2778,-1481.9],[-2779.4,-1481],[-2778.1,-1460.1]];clear(y);uv(drape(y,.11,brick,4),2.4);const L=WORLD.parked=WORLD.parked||[];for(const[p,q,n]of[[[-2811.3, -1438.7],[-2782.6, -1450.7],8],[[-2739.7, -1394.4],[-2721.8, -1406.7],6]]){const r=Math.atan2(q[0]-p[0],q[1]-p[1])+Math.PI/2;for(let i=0;i<n;i++){const x=lerp(p[0],q[0],i/(n-1)),z=lerp(p[1],q[1],i/(n-1));if(!roadAt(x,z)&&solidTop(x,z)<-1e8)L.push([x,z,r+(i%2?Math.PI:0)])}}}
     // ---------- the round footbridge
     // Seen from above: it starts beside the street corner in the south, bends north, joins the ring on its east side,
     // goes once and a quarter round against the clock and leaves in the north-west along the wall of CHIC.
@@ -113,6 +118,10 @@ function buildDowntown(scene,h){
   {const p=[[684.3,-204.6],[738.7,-279.7],[793.5,-246.3],[738.9,-172.5]],M=(a,b,t)=>[lerp(a[0],b[0],t),lerp(a[1],b[1],t)];clear(scale(p,1.5));drape(scale(p,1.34),.1,overM('#a5573d'),4);drape(scale(p,1.04),.34,overM('#5d8737',{polygonOffsetFactor:-3}),4);const w=overM('#f2f3ee',{polygonOffsetFactor:-5});const seg=(a,b)=>sweep([0,.25,.5,.75,1].map(t=>M(a,b,t)),[[-.1,.42],[.1,.42]],w);for(let i=0;i<4;i++)seg(p[i],p[(i+1)%4]);seg(M(p[0],p[1],.5),M(p[3],p[2],.5));const c=cen(p);sweep(circ(c[0],c[1],8,32),[[-.1,.42],[.1,.42]],w,true)}
   // paving all round Amahoro Stadium
   {const c=L.stadC[0],O=(k,n=60)=>[...Array(n)].map((_,i)=>{const a=i/n*6.28319,u=Math.cos(a),v=Math.sin(a),f=.05;const x=Math.sign(u)*Math.pow(Math.abs(u),.8)*(109+k),z=Math.sign(v)*Math.pow(Math.abs(v),.8)*(144+k);return[c[0]+x*Math.cos(f)+z*Math.sin(f),c[1]-x*Math.sin(f)+z*Math.cos(f)]});clear(O(20));uv(drape(O(19),.09,mapMat(TEX.paver,-1,{color:col('#e3d6bf')}),6),2.4)}
+  // pale stone squares round the stadium and the arena
+  for(const p of C.plaza)uv(drape(p,.09,mapMat(TEX.paver,-1,{color:col('#e3d6bf')}),6),2.4);
+  // the earth car park opposite CHIC, cars and trucks in loose rows
+  {const p=[[-2926.9,-1399.0],[-2881.2,-1423.5],[-2869.1,-1431.8],[-2865.5,-1447.3],[-2878.0,-1462.5],[-2894.4,-1469.7],[-2958.5,-1453.7],[-2992.7,-1437.8],[-2983.9,-1406.9],[-2965.3,-1384.5]];clear(p);const em=overM('#b98d61',{polygonOffsetFactor:-1});speckle(em,.4,.5);drape(p,.09,em,6);const L=WORLD.parked=WORLD.parked||[];for(const[A,B,n]of [[[-2920.9,-1437.3],[-2895.7,-1450.1],10],[[-2908.2,-1449.9],[-2899.0,-1454.5],4],[[-2928.2,-1407.2],[-2884.9,-1430.3],16],[[-2958.8,-1390.2],[-2946.2,-1396.2],5]]){const r=Math.atan2(B[0]-A[0],B[1]-A[1])+Math.PI/2;for(let i=0;i<n;i++){if(rnd()<.15)continue;const x=lerp(A[0],B[0],i/(n-1)),z=lerp(A[1],B[1],i/(n-1));if(!roadAt(x,z))L.push([x,z,r+(rnd()-.5)*.12])}}}
   // shade trees between the buildings in town
   {let n=0;for(let i=0;i<4200&&n<[120,240,420][Q];i++){const x=-3000+rnd()*900,z=-1650+rnd()*1300;if(roadAt(x,z)||Math.hypot(x+2763,z+1449)<60||(C.park||[]).some(q=>inPoly(q,x,z))||(WORLD.clear||[]).some(q=>inPoly(q,x,z)))continue;tree(x,z,[5,0,4,6,3][i%5],.8+rnd()*.5);n++}}
   // Kiyovu is green: tall trees between the villas

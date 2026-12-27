@@ -21,7 +21,7 @@ const LIGHTLINE=()=>{if(!WORLD.lineM){WORLD.lineM=new T.MeshLambertMaterial({col
 
 function buildKCC(scene,h){
   const{mesh,add,flag,solid,ring,lat,L,cen,scale,smooth,flatC,wall,cap,block,sign,seat,put,F}=h,K=(u,v)=>[1055.7+(u-559)*.6404,11.06+(v-431.5)*.6404],G=Q>0?1:.55;
-  const tree=(x,z,k,s)=>{if(roadAt(x,z)||solidTop(x,z)>-1e8)return;(WORLD.trees=WORLD.trees||[]).push([x,z,k,s]);if(k<4||k==7)prop(x,z,.25,0)};
+  const tree=(x,z,k,s)=>{if(openAt(x,z)||roadAt(x,z)||solidTop(x,z)>-1e8)return;(WORLD.trees=WORLD.trees||[]).push([x,z,k,s]);if(k<4||k==7)prop(x,z,.25,0)};
   const lawn=overM('#5d8737',{polygonOffsetFactor:-1});speckle(lawn,.55,.7);const path=overM('#d3c6b0'),pave=mapMat(TEX.paver,-2),white=flatC('#eceae4');
   const line=LIGHTLINE();
   // ---- terrace, long white hall and entrance

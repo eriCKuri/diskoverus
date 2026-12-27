@@ -30,7 +30,7 @@ function gorilla(s,ry,ox,oy,oz,baby){       // a mountain gorilla standing on it
 function buildCentre(scene,h){
   const{mesh,add,flag,solid,ring,lat,letters,L,cen,scale,smooth,flatC,wall,cap,block,sign,seat,put,F}=h,A=AREA1,two=new T.MeshLambertMaterial({vertexColors:true,side:T.DoubleSide});
   const lawn=overM('#5d8737',{polygonOffsetFactor:-1});speckle(lawn,.55,.7);const brick=mapMat(TEX.paver,-3),hedge=flatM('#3f6f2c');speckle(hedge,.6,1.2);const pv=o=>{const u=o.geometry.attributes.uv;for(let i=0;i<u.array.length;i++)u.array[i]/=2.4;return o};
-  const tree=(x,z,k,s)=>{if(roadAt(x,z)||solidTop(x,z)>-1e8)return;(WORLD.trees=WORLD.trees||[]).push([x,z,k,s]);if(k<4||k==7)prop(x,z,.25,0)},clear=p=>(WORLD.clear=WORLD.clear||[]).push(p),kerbT=mapMat(TEX.kerb);
+  const tree=(x,z,k,s)=>{if(openAt(x,z)||roadAt(x,z)||solidTop(x,z)>-1e8)return;(WORLD.trees=WORLD.trees||[]).push([x,z,k,s]);if(k<4||k==7)prop(x,z,.25,0)},clear=p=>(WORLD.clear=WORLD.clear||[]).push(p),kerbT=mapMat(TEX.kerb);
   const circ=(x,z,r,n=40)=>[...Array(n+1)].map((_,i)=>[x+Math.cos(i/n*6.28319)*r,z+Math.sin(i/n*6.28319)*r]),strip=(a,b,w)=>{const dx=b[0]-a[0],dz=b[1]-a[1],l=Math.hypot(dx,dz),X=-dz/l*w/2,Z=dx/l*w/2;return[[a[0]+X,a[1]+Z],[b[0]+X,b[1]+Z],[b[0]-X,b[1]-Z],[a[0]-X,a[1]-Z]]};
   const kerbs=(l,c)=>{const m=[];for(let i=1;i<l.length;i++){const a=l[i-1],b=l[i],dx=b[0]-a[0],dz=b[1]-a[1],d=Math.hypot(dx,dz);m.push([box(d+.02,.26,.26),i%2?'#efece2':'#232324',M4((a[0]+b[0])/2,H((a[0]+b[0])/2,(a[1]+b[1])/2)+(c||.2),(a[1]+b[1])/2,0,-Math.atan2(dz,dx))])}mesh(bake(m),two,0,0,0).castShadow=false};
 
