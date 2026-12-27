@@ -27,7 +27,6 @@ def footer(root, dests, home):
         <h4>About</h4>
         {about}
         <a href="{root}blog.html">Journal</a>
-        <a href="{root}experiences.html">Traveler stories</a>
         <a href="mailto:contact@diskoverus.com">Contact us</a>
       </nav>
       <div class="sf-col sf-follow">

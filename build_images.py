@@ -16,6 +16,7 @@ def sizes_for(before, tag):
 
 def tune(html):
     def one(m):
+        if 'pc-thumb' in m.group(0): return m.group(0)      # sized by build_layout.py
         tag, before = m.group(0), html[max(0, m.start() - 400):m.start()]
         main = 'pc-hero-inner' in before[-60:] or 'post-img' in tag
         if main:

@@ -59,7 +59,15 @@
     }
     // collapsible groups
     document.querySelectorAll('.pc-group-head').forEach(function(head){
-      head.addEventListener('click', function(){ head.closest('.pc-group').classList.toggle('closed'); });
+      if(head.querySelector('.pc-caret')) head.addEventListener('click', function(){ head.closest('.pc-group').classList.toggle('closed'); });
+    });
+    // films play in place, and nothing is loaded from the YouTube player before the tap
+    document.querySelectorAll('.pc-film').forEach(function(b){
+      b.addEventListener('click', function(){
+        var d=document.createElement('div'); d.className='pc-film pc-playing';
+        d.innerHTML='<iframe title="'+esc(b.getAttribute('aria-label')||'Film')+'" src="https://www.youtube-nocookie.com/embed/'+encodeURIComponent(b.dataset.yt)+'?autoplay=1&playsinline=1" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>';
+        b.replaceWith(d); d.scrollIntoView({block:'nearest', inline:'center', behavior:'smooth'});
+      });
     });
     // FAQ accordion
     document.querySelectorAll('.pc-faq-q').forEach(function(q){

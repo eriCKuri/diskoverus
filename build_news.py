@@ -25,9 +25,9 @@ def card(n):
         if not (im.get('credit') and im.get('licence')): raise SystemExit('Image without credit and licence: ' + n['id'])
         pic = '<figure><img src="%s" alt="%s" loading="lazy"><figcaption>Photo: <a href="%s" target="_blank" rel="noopener">%s</a>, %s</figcaption></figure>' % tuple(e(im.get(k)) for k in ('src', 'alt', 'url', 'credit', 'licence'))
     hist = ''.join('<li><b>Updated %s:</b> %s</li>' % (e(day(h['date'])), e(h['note'])) for h in n.get('history', []))
-    return ('<article class="nw-card" id="%s" data-area="%s">%s<p class="nw-meta">%s · %s</p><h2>%s</h2>%s<p class="nw-tip"><b>What to do:</b> %s</p>%s'
-            '<div class="nw-src"><b>Source</b><ul>%s</ul><p>Added %s · Last checked %s</p></div></article>') % (
-        e(n['id']), e(n['area']), pic, e(n['area']), e(n['topic']), e(n['title']), ''.join('<p>%s</p>' % e(p) for p in n['body']), e(n['tip']),
+    return ('<article class="nw-card" id="%s" data-area="%s">%s<p class="nw-meta">%s · %s</p><h2>%s</h2><p class="nw-tip"><b>What to do:</b> %s</p>'
+            '<details class="nw-more"><summary>Read the details</summary>%s%s<div class="nw-src"><b>Source</b><ul>%s</ul><p>Added %s · Last checked %s</p></div></details></article>') % (
+        e(n['id']), e(n['area']), pic, e(n['area']), e(n['topic']), e(n['title']), e(n['tip']), ''.join('<p>%s</p>' % e(p) for p in n['body']),
         '<ul class="nw-hist">%s</ul>' % hist if hist else '', ''.join(map(source, n['sources'])), e(day(n['added'])), e(day(n['checked'])))
 
 def main():
@@ -43,7 +43,7 @@ def main():
     shell = open('news.html', encoding='utf-8').read()
     areas = list(dict.fromkeys(n['area'] for n in items))
     chips = '<button class="nw-chip on" data-a="">All</button>' + ''.join('<button class="nw-chip" data-a="%s">%s</button>' % (e(a), e(a)) for a in areas)
-    new = '<!--news-->\n<div class="nw-chips">%s</div>\n%s\n<!--/news-->' % (chips, '\n'.join(map(card, items)))
+    new = '<!--news-->\n<div class="nw-chips">%s</div>\n<div class="nw-list">%s</div>\n<!--/news-->' % (chips, '\n'.join(map(card, items)))
     shell = re.sub(r'<!--news-->.*?<!--/news-->', lambda m: new, shell, flags=re.S)
     open('news.html', 'w', encoding='utf-8').write(shell)
     checks = json.load(open('content/checks.json', encoding='utf-8'))['countries']
@@ -54,14 +54,15 @@ def main():
         s = re.sub(r'<!--pnews-->.*?<!--/pnews-->\s*', '', s, flags=re.S)
         mine = [n for n in items if place in n['countries']][:3]
         ck = checks.get(place)
-        if mine or ck:
-            box = '<!--pnews--><div class="pc-news"><b>%s</b>' % ('Latest updates' if mine else 'Page status')
+        s = re.sub(r'<!--pchk-->.*?<!--/pchk-->', '<!--pchk--><!--/pchk-->', s, flags=re.S)
+        if ck:                                              # when I last checked: lower down, under Good to know
+            s = s.replace('<!--pchk-->', '<!--pchk--><p class="pc-checked">I last checked the %s on %s.%s</p>' % (e(ck['what']), e(day(ck['checked'])),
+                ''.join(' <a href="%s" target="_blank" rel="noopener">%s</a>' % (e(l['url']), e(l['name'])) for l in ck.get('links', []))), 1)
+        if mine:
+            box = '<!--pnews--><div class="pc-news"><b>Latest updates</b>'
             box += ''.join('<a href="../news.html#%s">%s <span>Checked %s →</span></a>' % (e(n['id']), e(n['title']), e(day(n['checked']))) for n in mine)
-            if ck:
-                box += '<p class="pc-checked">I last checked the %s on %s.%s</p>' % (e(ck['what']), e(day(ck['checked'])),
-                    ''.join(' <a href="%s" target="_blank" rel="noopener">%s</a>' % (e(l['url']), e(l['name'])) for l in ck.get('links', [])))
             box += '</div><!--/pnews-->\n  '
-            s = s.replace('<div class="pc-snap">', box + '<div class="pc-snap">', 1)
+            s = s.replace('<!--eyes-first-->', box + '<!--eyes-first-->', 1)
         if s != o: open(f, 'w', encoding='utf-8').write(s)
     sm = open('sitemap.xml', encoding='utf-8').read()
     sm = re.sub(r'\s*<url><loc>https://diskoverus.com/news</loc>.*?</url>', '', sm, flags=re.S)
