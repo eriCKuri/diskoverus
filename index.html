@@ -5675,7 +5675,13 @@ function drawMap(topology){
     const geo = topojson.feature(topology, topology.objects.countries);
     countryFeatures = geo.features.filter(f=>f.properties && f.properties.name);
     projection.fitExtent([[12,12],[width-12,height-12]], geo);
+    /* the map file shortens some names ("Dem. Rep. Congo"): keep that for the label, use our own name everywhere else */
+    const ownName = new Map();
+    TARGET_COUNTRIES.forEach(t=>[t.name].concat(t.aliases||[]).forEach(a=>ownName.set(norm(a), t)));
     countryFeatures.forEach(f=>{
+      const s = f.properties.name, t = ownName.get(norm(s));
+      f.short = s;
+      if(t && !CURATED[norm(s)]) f.properties.name = [t.name].concat(t.aliases||[]).find(a=>CURATED[norm(a)]) || t.name;
       f.continent = classifyContinent(d3.geoCentroid(f));
       f.__norm = norm(f.properties.name);
     });
@@ -5731,7 +5737,7 @@ function drawMap(topology){
     countryFeatures.forEach(f=>{
       const c = path.centroid(f);
       const a = path.area(f);
-      if(isFinite(c[0]) && isFinite(c[1]) && a >= AREA_LABEL_MIN) makeLabelAtXY(gLabels, c[0], c[1], f.properties.name, 'country-label');
+      if(isFinite(c[0]) && isFinite(c[1]) && a >= AREA_LABEL_MIN) makeLabelAtXY(gLabels, c[0], c[1], f.short, 'country-label');
     });
     /* marker labels (always faintly visible, since these nations are easy to miss) */
     fallbackMarkers.forEach(t=>{
@@ -5739,7 +5745,7 @@ function drawMap(topology){
       makeLabelAtXY(gLabels, cx, cy, t.name, 'marker-label');
     });
 
-    searchable = countryFeatures.map(f=>({name:f.properties.name, norm:f.__norm, select:()=>selectCountry(f)}))
+    searchable = countryFeatures.map(f=>({name:f.properties.name, norm:f.__norm+' '+norm(f.short), select:()=>selectCountry(f)}))
       .concat(fallbackMarkers.map(t=>({
         name:t.name,
         norm: [t.name].concat(t.aliases||[]).map(norm).join(' '),
