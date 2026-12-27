@@ -232,6 +232,10 @@
         {
           "name": "Mexico's official gazette: 2027 fees",
           "url": "https://dof.gob.mx/nota_detalle_popup.php?codigo=5803759"
+        },
+        {
+          "name": "CDC: Mexico health advice",
+          "url": "https://cdc.gov/yellow-book/hcp/americas-caribbean/mexico.html"
         }
       ]
     },
@@ -378,6 +382,80 @@
         {
           "name": "Seychelles Immigration: visitor's permit",
           "url": "https://www.ics.gov.sc/permits/visitors-permit"
+        }
+      ]
+    },
+    "Greece": {
+      "checked": "2026-12-27",
+      "what": "visa rules for UK passports",
+      "links": [
+        {
+          "name": "UK government: Greece entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/greece/entry-requirements"
+        }
+      ]
+    },
+    "Tunisia": {
+      "checked": "2026-12-27",
+      "what": "visa rules for UK passports",
+      "links": [
+        {
+          "name": "UK government: Tunisia entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/tunisia/entry-requirements"
+        }
+      ]
+    },
+    "Zimbabwe": {
+      "checked": "2026-12-27",
+      "what": "visa rules for UK passports and the KAZA Univisa price",
+      "links": [
+        {
+          "name": "UK government: Zimbabwe entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe/entry-requirements"
+        }
+      ]
+    },
+    "Ethiopia": {
+      "checked": "2026-12-27",
+      "what": "visa rules for UK passports and the safety advice",
+      "links": [
+        {
+          "name": "UK government: Ethiopia entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/ethiopia/entry-requirements"
+        },
+        {
+          "name": "UK government: Ethiopia regional risks",
+          "url": "https://www.gov.uk/foreign-travel-advice/ethiopia/regional-risks"
+        }
+      ]
+    },
+    "Cabo Verde": {
+      "checked": "2026-12-27",
+      "what": "entry rules for UK passports and the airport fee",
+      "links": [
+        {
+          "name": "UK government: Cabo Verde entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/cape-verde/entry-requirements"
+        }
+      ]
+    },
+    "Congo": {
+      "checked": "2026-12-27",
+      "what": "visa and yellow fever rules for UK passports",
+      "links": [
+        {
+          "name": "UK government: Congo entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/congo/entry-requirements"
+        }
+      ]
+    },
+    "United Kingdom": {
+      "checked": "2026-12-27",
+      "what": "ETA rules and price",
+      "links": [
+        {
+          "name": "UK government: ETA",
+          "url": "https://www.gov.uk/eta"
         }
       ]
     }

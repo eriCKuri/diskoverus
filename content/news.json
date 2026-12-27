@@ -1,6 +1,111 @@
 {
   "items": [
     {
+      "id": "china-visa-free-extended-2028",
+      "title": "China keeps visa-free entry for 49 countries until the end of 2028",
+      "topic": "Visas",
+      "area": "China",
+      "countries": [
+        "China"
+      ],
+      "body": [
+        "China's visa-free entry for 49 countries was due to stop at the end of 2026. On 1 December the government extended it to 31 December 2028. You can stay up to 30 days, for a holiday, family, business or a stopover.",
+        "The list includes the UK, Canada, Australia, New Zealand, Japan and most of Europe. The US isn't on it, so American travelers still need a visa for a normal trip."
+      ],
+      "tip": "Check that your passport is on the list before you book. If you need a visa, look at your Chinese embassy's website: its lower visa fees were also extended, to the end of 2027.",
+      "sources": [
+        {
+          "name": "State Council of China (official)",
+          "author": "Xinhua",
+          "published": "2026-12-01",
+          "url": "https://english.www.gov.cn/news/202612/01/content_WS6b0e995bc6d00ca5f9a0eaf2.html"
+        },
+        {
+          "name": "China Entry Ready, for the country list and the 30 days",
+          "author": "",
+          "published": "",
+          "url": "https://chinaentryready.com/china-visa-free-2027-after-december-31"
+        },
+        {
+          "name": "VisasNews, for the visa fees",
+          "author": "",
+          "published": "2026-12-18",
+          "url": "https://visasnews.com/en/china-extends-reduced-visa-fees-and-fingerprint-waiver-through-2027/"
+        }
+      ],
+      "added": "2026-12-27",
+      "checked": "2026-12-27",
+      "history": []
+    },
+    {
+      "id": "south-korea-paper-arrival-card",
+      "title": "South Korea is back to paper arrival cards until about 6 January",
+      "topic": "Entry rules",
+      "area": "South Korea",
+      "countries": [
+        "South Korea"
+      ],
+      "body": [
+        "South Korea's online arrival card has been switched off for maintenance since 14 December 2026. It should be back on 6 January 2027, but the official notice says that date can change.",
+        "Until then you fill in a paper card, on the plane or when you land. If you have a valid K-ETA, you don't need an arrival card at all."
+      ],
+      "tip": "Pack a pen, and keep the address of your first stay in Korea handy. The card asks for it.",
+      "sources": [
+        {
+          "name": "VisasNews, with the official notice",
+          "author": "",
+          "published": "2026-12-15",
+          "url": "https://visasnews.com/en/south-korea-suspends-e-arrival-card-until-january-6-2027/"
+        },
+        {
+          "name": "Focus Taiwan (Central News Agency)",
+          "author": "Yu Hsiao-han and Wu Kuan-hsien",
+          "published": "2026-12-15",
+          "url": "https://focustaiwan.tw/society/202612150010"
+        }
+      ],
+      "added": "2026-12-27",
+      "checked": "2026-12-27",
+      "history": []
+    },
+    {
+      "id": "cabo-verde-airport-fee-2026",
+      "title": "Cabo Verde's entry fee went up, and paying late costs about double",
+      "topic": "Fees",
+      "area": "Cabo Verde",
+      "countries": [
+        "Cabo Verde"
+      ],
+      "body": [
+        "You can visit Cabo Verde for up to 30 days without a visa, but you have to register online and pay an airport security fee. Since 12 November 2026 it costs 4,400 escudos (about €40), up from 3,400.",
+        "Do it at least 5 days before you arrive. Since 1 July 2026, people who show up without it pay about double at the border. Children aged one and under don't need the form."
+      ],
+      "tip": "On a package holiday? Ask your tour operator first, because the fee may already be in your price. You still have to register. If you do it yourself, use the official site, ease.gov.cv.",
+      "sources": [
+        {
+          "name": "UK government: Cape Verde entry rules",
+          "author": "",
+          "published": "",
+          "url": "https://www.gov.uk/foreign-travel-advice/cape-verde/entry-requirements"
+        },
+        {
+          "name": "ITIJ, for the new price",
+          "author": "ITIJ Editorial Team",
+          "published": "2026-11-27",
+          "url": "https://www.itij.com/latest/news/cape-verde-raises-mandatory-visitor-registration-fee-29"
+        },
+        {
+          "name": "TUI, for the price and package holidays",
+          "author": "",
+          "published": "",
+          "url": "https://www.tui.co.uk/destinations/faq/search-book-and-amending-your-holiday/travel-requirements/how-do-i-registerpay-for-my-cape-verde-airport-tax"
+        }
+      ],
+      "added": "2026-12-27",
+      "checked": "2026-12-27",
+      "history": []
+    },
+    {
       "id": "south-africa-online-traveller-declaration",
       "title": "South Africa wants an online declaration from every traveler",
       "topic": "Entry rules",
@@ -541,7 +646,7 @@
         }
       ],
       "added": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-27",
       "history": []
     },
     {
@@ -554,7 +659,7 @@
       ],
       "body": [
         "Citizens of 34 countries, most of them in Europe plus Australia and New Zealand, can visit Mongolia for up to 30 days without a visa. The current rule runs only until 1 January 2027.",
-        "It was extended at the last minute a year ago, on 31 December 2025. I found no new extension when I checked on 23 December 2026."
+        "It was extended at the last minute a year ago, on 31 December 2025. I found no new extension when I checked on 27 December 2026."
       ],
       "tip": "Going in 2027? Ask a Mongolian embassy before you book, or plan for an e-visa.",
       "sources": [
@@ -563,11 +668,22 @@
           "author": "VisasNews",
           "published": "2025-12-31",
           "url": "https://visasnews.com/en/mongolia-extends-visa-exemption-policy-for-34-countries-by-one-year/"
+        },
+        {
+          "name": "VisasNews, on rules ending with 2026",
+          "author": "",
+          "published": "2026-11-20",
+          "url": "https://visasnews.com/en/china-mongolia-south-korea-visa-exemptions-set-to-expire-at-the-end-of-2026/"
         }
       ],
       "added": "2026-12-23",
-      "checked": "2026-12-23",
-      "history": []
+      "checked": "2026-12-27",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "note": "Checked again: still no extension announced for 2027."
+        }
+      ]
     },
     {
       "id": "congo-visa-free-africans-2027",
@@ -579,7 +695,7 @@
       ],
       "body": [
         "The Republic of the Congo says citizens of every African country will be able to enter without a visa from 1 January 2027. The president repeated the date on 28 November 2026. This is Congo-Brazzaville, not the Democratic Republic of the Congo.",
-        "It isn't fully free of paperwork. The draft law approved in October still asks for an online travel authorization (ETA) before you travel. I couldn't confirm that the law has passed, what the ETA costs, or when it opens."
+        "It isn't fully free of paperwork. The draft law approved by the government in October still asks for an online travel authorization (ETA) before you travel. The ETA and e-visa forms are now online, but I couldn't confirm that the law has passed, that applications are being processed, or what the ETA costs."
       ],
       "tip": "Don't book for early January on this news alone. Ask a Congolese embassy what they accept that week.",
       "sources": [
@@ -594,11 +710,22 @@
           "author": "",
           "published": "2026-05-26",
           "url": "https://www.africanews.com/2026/05/26/congo-throws-open-its-borders-to-africa/"
+        },
+        {
+          "name": "VisasNews, on the ETA and e-visa forms",
+          "author": "",
+          "published": "2026-12-09",
+          "url": "https://visasnews.com/en/congo-ramps-up-preparations-for-its-e-visa-and-eta/"
         }
       ],
       "added": "2026-12-23",
-      "checked": "2026-12-23",
-      "history": []
+      "checked": "2026-12-27",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "note": "The ETA and e-visa forms are online. Still no confirmation that the law has passed."
+        }
+      ]
     },
     {
       "id": "egypt-total-eclipse-august-2027",

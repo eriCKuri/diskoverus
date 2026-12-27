@@ -4461,7 +4461,7 @@
           "low": 20,
           "high": 55
         },
-        "travelSmart": "Tap water is safe to drink. 15–20% at restaurants is standard."
+        "travelSmart": "Don't drink the tap water; stick to bottled or purified water. 15–20% at restaurants is standard."
       },
       "faq": [
         {
@@ -10292,7 +10292,7 @@
       ],
       "snapshot": {
         "budget": "$$$",
-        "visa": "Since 25 February 2026, most visa-exempt visitors, including US, EU, Canadian, and Australian passport holders, need a UK Electronic Travel Authorisation (ETA) before travel, applied for online in advance.",
+        "visa": "Most visitors who don't need a visa, including US, EU, Canadian, and Australian passport holders, need a UK Electronic Travel Authorisation (ETA) before travel. It costs £20 per person, babies and children included, and you apply online. Irish citizens don't need one.",
         "currency": "Pound sterling (GBP)",
         "languages": "English (Welsh, Scots Gaelic, Irish spoken regionally)",
         "tripLength": "7-12 days",
@@ -10332,7 +10332,7 @@
       "faq": [
         {
           "q": "Do I need a visa or ETA for the UK?",
-          "a": "As of February 2026, most travelers who previously entered visa-free, including US, EU, Canadian, and Australian citizens, must apply online for a UK Electronic Travel Authorisation before departure. It's inexpensive and usually processed within a few days, but skip it and you can be denied boarding."
+          "a": "Most travelers who can visit without a visa, including US, EU, Canadian, and Australian citizens, must apply online for a UK Electronic Travel Authorisation (ETA) before departure. It costs £20 per person, babies and children included, and covers visits of up to 6 months. Irish citizens don't need one. Apply on GOV.UK: other websites may charge more."
         },
         {
           "q": "Is London worth more than a couple of days?",
@@ -12327,7 +12327,7 @@
       ],
       "snapshot": {
         "budget": "$",
-        "visa": "Citizens of 50 countries, including the UK, Canada, Australia, and most of Europe as of February 2026, can enter visa-free for up to 30 days. US citizens aren't on that list but can use China's 240-hour visa-free transit policy in eligible cities without a full tourist visa.",
+        "visa": "Citizens of 49 countries, including the UK, Canada, Australia, and most of Europe, can enter visa-free for up to 30 days until 31 December 2028. US citizens aren't on that list but can use China's 240-hour visa-free transit policy in eligible cities without a full tourist visa.",
         "currency": "Chinese yuan / renminbi (CNY)",
         "languages": "Mandarin Chinese (English limited outside major cities)",
         "tripLength": "10-14 days",
@@ -12367,7 +12367,7 @@
       "faq": [
         {
           "q": "Do I need a visa for China?",
-          "a": "As of February 2026, citizens of 50 countries including the UK, Canada, Australia, and most of the EU can enter visa-free for up to 30 days. US citizens still need a visa for a standard tourist trip, though a 240-hour visa-free transit policy covers short stopovers in eligible cities."
+          "a": "Citizens of 49 countries, including the UK, Canada, Australia, and most of the EU, can enter visa-free for up to 30 days until 31 December 2028. US citizens still need a visa for a standard tourist trip, though a 240-hour visa-free transit policy covers short stopovers in eligible cities."
         },
         {
           "q": "Do I need a VPN in China?",
@@ -18460,7 +18460,7 @@
       ],
       "snapshot": {
         "budget": "$",
-        "visa": "Visa-free for up to 30 days for citizens of 34 countries, including most of Europe and Australia, but only until the end of 2026: no extension found as of 23 December 2026. US and Canadian citizens are covered by separate visa-free arrangements.",
+        "visa": "Visa-free for up to 30 days for citizens of 34 countries, including most of Europe and Australia, but only until the end of 2026: no extension found as of 27 December 2026. US and Canadian citizens are covered by separate visa-free arrangements.",
         "currency": "Mongolian tögrög (MNT)",
         "languages": "Mongolian (Khalkha)",
         "tripLength": "10-14 days",
@@ -18500,7 +18500,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Mongolia?",
-          "a": "It's about to change. The 30-day visa-free entry for 34 countries, including most of Europe and Australia, runs out at the end of 2026, and I found no extension as of 23 December 2026. US and Canadian citizens are covered by separate visa-free arrangements. Check with a Mongolian embassy before booking a 2027 trip."
+          "a": "It's about to change. The 30-day visa-free entry for 34 countries, including most of Europe and Australia, runs out at the end of 2026, and I found no extension as of 27 December 2026. US and Canadian citizens are covered by separate visa-free arrangements. Check with a Mongolian embassy before booking a 2027 trip."
         },
         {
           "q": "Is a guide necessary to travel Mongolia's countryside?",
@@ -28672,7 +28672,7 @@
       ],
       "snapshot": {
         "budget": "$",
-        "visa": "E-visa required for most nationalities including US, UK, EU, Canadian, and Australian passport holders, applied for online before arrival and typically approved within a few days.",
+        "visa": "E-visa required for most nationalities including US, UK, EU, Canadian, and Australian passport holders. Apply online before you travel, on the official site evisa.gov.et. The single-entry tourist visa lasts 30 days.",
         "currency": "Ethiopian birr (ETB)",
         "languages": "Amharic (official); Oromo, Tigrinya, and dozens of other languages widely spoken",
         "tripLength": "10-14 days",
@@ -28724,7 +28724,7 @@
         },
         {
           "q": "Is Ethiopia safe for tourists?",
-          "a": "The main historic and safari circuits see regular safe tourism, though it's worth checking current advisories closely given regional instability in some border areas before finalizing an itinerary."
+          "a": "Not everywhere, so check before you book. In its advice updated on 23 December 2026, the UK government warns against all travel to the whole Amhara region, which is home to Lalibela, Gondar and the Simien Mountains, and to Tigray. It also warns against all but essential travel to other areas, including much of Afar. Read the current advice for every stop on your route. Traveling against it can also cancel your travel insurance."
         },
         {
           "q": "Is Ethiopian food very different from other African cuisines?",
@@ -34107,7 +34107,7 @@
       ],
       "snapshot": {
         "budget": "$",
-        "visa": "E-visa or visa on arrival available for most nationalities including US, UK, EU, Canadian, and Australian passport holders; the KAZA Univisa (around $50) covers both Zimbabwe and Zambia with unlimited crossings for 30 days.",
+        "visa": "E-visa or visa on arrival, usually for 30 days, available for most nationalities including US, UK, EU, Canadian, and Australian passport holders; the KAZA Univisa ($50) covers both Zimbabwe and Zambia, plus day trips into Botswana, for 30 days.",
         "currency": "US dollar (USD) widely used alongside the Zimbabwe Gold (ZiG)",
         "languages": "English, Shona, and Ndebele (among 16 official languages)",
         "tripLength": "8-10 days",
@@ -38988,7 +38988,7 @@
       ],
       "snapshot": {
         "budget": "$$",
-        "visa": "Visa waiver (EASE) available online for most nationalities including US, UK, EU, Canadian, and Australian passport holders, allowing stays up to 30 days.",
+        "visa": "No visa for stays up to 30 days for most nationalities including US, UK, EU, Canadian, and Australian passport holders, but you need to register online (EASE) and pay the airport security fee at least 5 days before you arrive. It costs 4,400 escudos (about €40).",
         "currency": "Cabo Verdean escudo (CVE), pegged to the euro",
         "languages": "Portuguese (official); Cabo Verdean Kriolu widely spoken",
         "tripLength": "8-10 days",
@@ -39028,7 +39028,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Cabo Verde?",
-          "a": "Most nationalities, including US, UK, EU, Canadian, and Australian citizens, can get an online visa waiver (EASE) allowing stays up to 30 days."
+          "a": "Most nationalities, including US, UK, EU, Canadian, and Australian citizens, can stay up to 30 days without a visa. You do need to register online (EASE) and pay the airport security fee at least 5 days before you arrive. It costs 4,400 escudos (about €40), and about double if you leave it until the border. Some package holidays already include it."
         },
         {
           "q": "Which islands should I prioritize?",
@@ -46395,7 +46395,7 @@
       ],
       "snapshot": {
         "budget": "$$",
-        "visa": "E-visa required for most nationalities including US, UK, EU, Canadian, and Australian passport holders, applied for online in advance.",
+        "visa": "Visa required before you travel for most nationalities, including US, UK, EU, Canadian, and Australian passport holders. Arrange it with a Congolese embassy. An e-visa form is online, but I couldn't confirm that applications are being processed yet.",
         "currency": "Central African CFA franc (XAF)",
         "languages": "French (official); Lingala and Kikongo widely spoken",
         "tripLength": "9-11 days",
@@ -46435,7 +46435,7 @@
       "faq": [
         {
           "q": "Do I need a visa for the Republic of Congo?",
-          "a": "Most nationalities, including US, UK, EU, Canadian, and Australian citizens, need an e-visa applied for online in advance."
+          "a": "Most nationalities, including US, UK, EU, Canadian, and Australian citizens, need a visa before they travel. Arrange it with a Congolese embassy. An e-visa form is online, but I couldn't confirm that applications are being processed yet. You also need a yellow fever vaccination certificate to get in."
         },
         {
           "q": "Is this the same as the Democratic Republic of Congo?",
