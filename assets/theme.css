@@ -1025,3 +1025,15 @@ html .pc-nearby-card img:not(.pc-nearby-map){object-fit:cover;}
 .credits ul{padding-left:18px; margin:0 0 10px;} .credits li{font-size:13.5px; line-height:1.6; overflow-wrap:anywhere;}
 .pc-hero-inner img{object-position:50% 32%}
 @media(min-width:900px){.pc-v2 .pc-hero-inner,.pc-hero .pc-hero-inner{height:auto;aspect-ratio:2.35/1;max-height:min(56vh,460px)}.pc-hero-inner img{height:100%}}
+
+/* ---- An official safety warning, always before the plan ---- */
+.du-warn{border:1px solid #d98a3d; border-left-width:4px; border-radius:14px; padding:14px 16px; margin:16px 0; background:rgba(217,138,61,.1); text-align:left; max-width:680px; box-sizing:border-box; white-space:normal;}
+.du-warn b{display:block; font:600 15px/1.4 Inter,sans-serif; letter-spacing:0; color:#f0b06a; margin:0 0 4px;}
+.du-warn p{font-size:15px; line-height:1.55; color:#f6f1e7; margin:0 0 8px;}
+.du-warn a{color:#f6f1e7; font-size:14px; font-weight:600; text-decoration:underline; display:inline-block; padding:6px 0;}
+.du-warn span{display:block; font-size:12.5px; line-height:1.5; color:#cfc6b4;}
+.du-warn-tag{display:inline-block; font:600 11px/1.5 Inter,sans-serif; font-style:normal; color:#f0b06a; border:1px solid #d98a3d; border-radius:20px; padding:1px 8px; margin-left:8px; vertical-align:middle; white-space:nowrap;}
+html[data-theme="light"] .du-warn{background:#fff4e6;}
+html[data-theme="light"] .du-warn b, html[data-theme="light"] .du-warn-tag{color:#8a4a0c;}
+html[data-theme="light"] .du-warn p, html[data-theme="light"] .du-warn a{color:#221c13;}
+html[data-theme="light"] .du-warn span{color:#5c5342;}

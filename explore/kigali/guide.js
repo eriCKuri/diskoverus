@@ -56,12 +56,12 @@ function autoInput(dt){       // steer along the guidance line, slow for bends a
 }
 
 // ---------- arriving, touring, the guide itself
-const leave=()=>{if(flyS)land();card=null;$('card').hidden=true};
-function showCard(s,big){card=s;$('cn').textContent=s.n;$('ca').textContent=s.a;$('ct').textContent=s.t;$('ck').textContent=s.tip;$('card').hidden=false;$('cg').href=gmap(s);$('next').textContent=tour&&seenSpots.size<SPOTS.length?'Next stop':'Next place'}
+const leave=()=>{if(flyS)land();if(BADGE)BADGE.hide();card=null;$('card').hidden=true};
+function showCard(s,big){if(BADGE)BADGE.hide();card=s;$('cn').textContent=s.n;$('ca').textContent=s.a;$('ct').textContent=s.t;$('ck').textContent=s.tip;$('card').hidden=false;$('cg').href=gmap(s);$('next').textContent=tour&&seenSpots.size<SPOTS.length?'Next stop':'Next place'}
 function exploreTick(dt){
   let n=null,bd=1e9;for(const s of SPOTS){const d=Math.min(Math.hypot(s.sx-P.x,s.sz-P.z),Math.hypot(s.x-P.x,s.z-P.z)*.62);if(d<bd){bd=d;n=s}}
-  hush=n.quiet&&bd<170;if(trip){if(bd<45)passHit(n.n);if(bd<45&&!seenSpots.has(n.n)){seenSpots.add(n.n);save.seen=[...seenSpots];store();toast(`Passing ${n.n}. ${seenSpots.size} of ${SPOTS.length} places seen`)}}else if(bd<38&&card!=n&&n.left!==true){if(!seenSpots.has(n)&&!seenSpots.has(n.n)){seenSpots.add(n.n);save.seen=[...seenSpots];store();if(!n.quiet)sfx.win();toast(`${seenSpots.size} of ${SPOTS.length} places visited`)}n.left=true;if(!QS.on)showCard(n);passHit(n.n)}
-  for(const s of SPOTS)if(s.left&&Math.hypot(s.sx-P.x,s.sz-P.z)>95&&Math.hypot(s.x-P.x,s.z-P.z)>150){s.left=false;if(card==s)leave()}
+  hush=n.quiet&&bd<170;if(trip){if(bd<45)passHit(n.n);if(bd<45&&!seenSpots.has(n.n)){seenSpots.add(n.n);save.seen=[...seenSpots];store();tip(`Passing ${n.n}. ${seenSpots.size} of ${SPOTS.length} places seen`)}}else if(bd<38&&card!=n&&n.left!==true){if(!seenSpots.has(n)&&!seenSpots.has(n.n)){seenSpots.add(n.n);save.seen=[...seenSpots];store();if(!n.quiet)sfx.win();tip(`${seenSpots.size} of ${SPOTS.length} places visited`)}n.left=true;if(!QS.on)poi(n);passHit(n.n)}
+  for(const s of SPOTS)if(s.left&&Math.hypot(s.sx-P.x,s.sz-P.z)>95&&Math.hypot(s.x-P.x,s.z-P.z)>150){s.left=false;if(card==s)leave();if(BADGE&&BADGE.at==s)BADGE.hide()}
   const t=target;if(t&&t.spot&&Math.hypot(t.x-P.x,t.z-P.z)<12&&(!P.car||Math.abs(P.car.v)<3)){setTarget(null);const w=tour;auto=false;$('auto').setAttribute('aria-pressed',false);if(w){tour=true;tourT=11}}
   if(tour&&!target){tourT-=dt;if(tourT<0)nextStop()}
   let a='',ad=1100;for(const[m,o,l]of PLACES){const[x,z]=geo2(o,l),d=Math.hypot(x-P.x,z-P.z);if(d<ad){ad=d;a=m}}area=a;
@@ -72,7 +72,7 @@ function jump(s){leave();tour=false;setAuto(false);setTarget(null);s.left=false;
 function nextStop(){if(flyS)land();let b=null,bd=1e9;for(const s of SPOTS){if(seenSpots.has(s.n)||s==card)continue;const d=Math.hypot(s.sx-P.x,s.sz-P.z);if(d<bd){bd=d;b=s}}if(!b){b=pick(SPOTS.filter(s=>s!=card));}const t=tour;headTo(b,true);tour=t;tourT=11;
   if(P.car&&gps&&gps.length>9){let d=0,i=gps.length-1;while(i>1&&d<620){d+=Math.hypot(gps[i][0]-gps[i-1][0],gps[i][1]-gps[i-1][1]);i--}let rest=0;for(let k=1;k<=i;k++)rest+=Math.hypot(gps[k][0]-gps[k-1][0],gps[k][1]-gps[k-1][1]);
     if(rest>500){const q=gps[i],n=gps[i+1],v=P.car;for(const c of cars.splice(0))drop(c);for(const p of peds.splice(0))people.splice(people.indexOf(p),1);Object.assign(v,{x:q[0],z:q[1],a:Math.atan2(n[0]-q[0],n[1]-q[1]),v:6,lat:0});place(v,1);P.x=v.x;P.z=v.z;P.y=v.y;P.a=camYaw=v.a;for(let k=0;k<NCAR*.6;k++)spawnCar(1);for(let k=0;k<NPED;k++)spawnPed(1);gps=route(P.x,P.z,b.sx,b.sz);toast('Skipping ahead to '+b.a)}}}
-function startTour(){closeGuide();tour=true;nextStop();tour=true;toast('Sit back. Touch the controls any time to take over.')}
+function startTour(){closeGuide();tour=true;nextStop();tour=true;tip('Sit back. Touch the controls any time to take over.')}
 function openGuide(tab='places'){if(!playing||dlg)return;paused=true;$('guide').hidden=false;drawGuide(tab)}
 function closeGuide(){$('guide').hidden=true;paused=false}
 function drawGuide(tab){
@@ -90,4 +90,4 @@ function bindGuide(){bindControls();
   const q=$('qual');q.value=String(Q);q.onchange=()=>{save.q=+q.value;store();toast('Reloading with new graphics');setTimeout(()=>location.reload(),500)};
   $('full').hidden=!document.documentElement.requestFullscreen;$('full').onclick=()=>{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>toast('Full screen isn’t available here'))};
 }
-function setMode(m){mode=m;trip=null;leave();tour=false;setAuto(false);setTarget(null);way=null;start=null;$('hud').classList.toggle('exp',m=='explore');$('modeb').textContent=m=='explore'?'Play the story':'Explore freely';if(m=='explore'){endChase();while(fares.length)people.splice(people.indexOf(fares.pop().p),1);toast('Explore freely. Open the guide for places to see.')}else{if(save.ride=='bike')setRide('moto',save.color);toast(save.story<TALES.length?'Follow the pink marker to start the next chapter':'You’ve finished the story. Pick up passengers all day long.')}}
+function setMode(m){mode=m;trip=null;leave();tour=false;setAuto(false);setTarget(null);way=null;start=null;$('hud').classList.toggle('exp',m=='explore');$('modeb').textContent=m=='explore'?'Play the story':'Explore freely';if(m=='explore'){endChase();while(fares.length)people.splice(people.indexOf(fares.pop().p),1);tip('Explore freely. Open the guide for places to see.')}else{if(save.ride=='bike')setRide('moto',save.color);toast(save.story<TALES.length?'Follow the pink marker to start the next chapter':'You’ve finished the story. Pick up passengers all day long.')}}

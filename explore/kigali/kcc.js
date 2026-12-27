@@ -21,7 +21,7 @@ const LIGHTLINE=()=>{if(!WORLD.lineM){WORLD.lineM=new T.MeshLambertMaterial({col
 
 function buildKCC(scene,h){
   const{mesh,add,flag,solid,ring,lat,L,cen,scale,smooth,flatC,wall,cap,block,sign,seat,put,F}=h,K=(u,v)=>[1055.7+(u-559)*.6404,11.06+(v-431.5)*.6404],G=Q>0?1:.55;
-  const tree=(x,z,k,s)=>{if(roadAt(x,z)||solidTop(x,z)>-1e8)return;(WORLD.trees=WORLD.trees||[]).push([x,z,k,s]);if(k<4||k==7)prop(x,z,.25,0)};
+  const tree=(x,z,k,s)=>{if(openAt(x,z)||roadAt(x,z)||solidTop(x,z)>-1e8)return;(WORLD.trees=WORLD.trees||[]).push([x,z,k,s]);if(k<4||k==7)prop(x,z,.25,0)};
   const lawn=overM('#5d8737',{polygonOffsetFactor:-1});speckle(lawn,.55,.7);const path=overM('#d3c6b0'),pave=mapMat(TEX.paver,-2),white=flatC('#eceae4');
   const line=LIGHTLINE();
   // ---- terrace, long white hall and entrance
@@ -99,20 +99,14 @@ function buildKCC(scene,h){
   for(const[q,hh,c]of[[[[825,373],[887,386],[880,417],[817,404]],6.5,'#e8e4da'],[[[430,514],[556,588],[545,608],[418,532]],5,'#d9d3c6'],[[[411,575],[424,562],[438,574],[424,588]],4,'#e3d9c8']]){const b=q.map(k=>K(...k)),[a0,a1]=seat(b);block(b,a0,a1+hh,F.white,flatC(c),.6);put(b,a1+hh)}
   add([[box(5,.3,5),'#d8d3c6',M4(0,.15,0)]],...K(824,466));WORLD.handAt=K(820,452);
 
-  // ---- the round garden: two ring paths, three broad walks, pool of light in the middle
-  {const[x,z]=L.r3[0],y=H(x,z),C1=(r,n=72)=>[...Array(n+1)].map((_,i)=>[x+Math.cos(i/n*6.28319)*r,z+Math.sin(i/n*6.28319)*r]);drape(C1(55.5).slice(0,-1),.34,lawn,5);const brick=mapMat(TEX.paver,-3,{color:col('#f0b99a')});
-    sweep(C1(44),[[-2.1,.4],[2.1,.4]],brick,true);sweep(C1(28.5),[[-1.3,.4],[1.3,.4]],brick,true);sweep(C1(55.6),[[-.3,.1],[-.28,.62],[.1,.62],[.12,.3]],flatM('#ece9e0'),true);sweep(C1(52.6),[[-.9,.35],[-.8,1.15],[.8,1.15],[.9,.35]],hedge,true);sweep(C1(17.8),[[-.7,.35],[-.65,1],[.65,1],[.7,.35]],hedge,true);
-    for(const m of scene.children.slice(-8))if(m.material==brick){const u=m.geometry.attributes.uv;for(let i=0;i<u.array.length;i++)u.array[i]/=1.7}
-    const b0=Math.atan2(K(525,146)[1]-z,K(525,146)[0]-x);for(const k of[0,2.05,4.2]){const a=b0+k,l=lineC([[x+Math.cos(a)*14.4,z+Math.sin(a)*14.4],[x+Math.cos(a)*55,z+Math.sin(a)*55]],3);const o=sweep(l,[[-3.4,.46],[3.4,.46]],brick),u=o.geometry.attributes.uv;for(let i=0;i<u.array.length;i++)u.array[i]/=1.7;for(const s of[-1,1])sweep(l,[[s*3.4-.16,.4],[s*3.4-.16,.66],[s*3.4+.16,.66],[s*3.4+.16,.4]],line)}
-    for(const k of[1.02,3.12,5.24]){const a=b0+k,o=sweep(lineC([[x+Math.cos(a)*15,z+Math.sin(a)*15],[x+Math.cos(a)*51,z+Math.sin(a)*51]],3),[[-1.2,.41],[1.2,.41]],brick),u=o.geometry.attributes.uv;for(let i=0;i<u.array.length;i++)u.array[i]/=1.7}
-    const water=new T.MeshPhongMaterial({color:col('#2c86b6'),emissive:col('#1a34ff'),emissiveIntensity:0,shininess:120,specular:0xaaccdd});WORLD.glowers.push([water,1.5]);const wm=(r0,r1,yy)=>{const o=mesh(new T.RingGeometry(r0,r1,64).rotateX(-Math.PI/2),water,x,y+yy,z);o.castShadow=false};add([[lat([[0,.2],[15.2,.2],[15.2,.75],[14.6,.95],[13.4,.95],[13.3,.6],[0,.6]],64),'#d8cfbe'],[lat([[9.6,.6],[9.6,1.35],[9.1,1.45],[8.8,1.45],[8.8,1]],64),'#e3dccd'],[lat([[0,1.3],[5.2,1.3],[5.2,1.9],[4.9,2],[0,2]],48),'#e9e2d3']],x,z,y+.2);wm(9.6,13.4,1.02);wm(5.2,8.8,1.42);sweep(C1(14.9),[[-.12,1.05],[.12,1.05]],line,true);
-    // woven globe, lit from inside
-    const wv=tex(cvs(256,128,g=>{g.fillStyle='#1c3d8a';g.fillRect(0,0,256,128);const c=['#f2c23a','#e9593a','#3aa35a','#f4f1e6','#3f8fd0'];for(let j=0;j<10;j++)for(let i=0;i<24;i++){g.fillStyle=c[(i+j*2)%5];g.beginPath();g.moveTo(i*10.7+5,j*13);g.lineTo(i*10.7+10,j*13+6.5);g.lineTo(i*10.7+5,j*13+13);g.lineTo(i*10.7,j*13+6.5);g.fill()}})),gm=new T.MeshLambertMaterial({map:wv,emissive:0xffffff,emissiveMap:wv,emissiveIntensity:0});WORLD.glowers.push([gm,1.1]);mesh(new T.SphereGeometry(4.4,28,18,0,6.28319,0,1.75),gm,x,y+2.6,z);
-    const jets=[];for(let i=0;i<20;i++){const a=i*.31416;jets.push([tube([[Math.cos(a)*12.6,.8,Math.sin(a)*12.6],[Math.cos(a)*11,3.2,Math.sin(a)*11],[Math.cos(a)*9.4,1.5,Math.sin(a)*9.4]],.07,8,4),'#e4f4fa'])}add(jets,x,z,y+.2);
-    // blue lamp globes on the grass, palms round the edge
-    const gb=new T.MeshLambertMaterial({color:col('#dfe9f2'),emissive:col('#2b4dff'),emissiveIntensity:0});WORLD.glowers.push([gb,1.8]);const bl=[];for(let i=0;i<13;i++){const a=i*2.399+.3,r=20+((i*7)%11)*2.6;if(Math.abs(r-28.5)<2.4||Math.abs(r-44)<3)continue;const X=x+Math.cos(a)*r,Z=z+Math.sin(a)*r;bl.push([ball(.55,X,H(X,Z)+1,Z,1,1,1,10),'#ffffff'])}const bmesh=new T.Mesh(bake(bl),gb);scene.add(bmesh);
-    for(let i=0;i<26;i++){const a=i/26*6.28319;let ok=1;for(const k of[0,2.05,4.2])if(Math.abs(Math.sin((a-b0-k)/2))<.05)ok=0;if(ok)(WORLD.trees=WORLD.trees||[]).push([x+Math.cos(a)*49.6,z+Math.sin(a)*49.6,7,.62])}for(let i=0;i<9;i++){const a=i*.7+.35;(WORLD.trees).push([x+Math.cos(a)*36,z+Math.sin(a)*36,i%3?3:0,.8])}for(let i=0;i<22;i++){const a=i*.2856;(WORLD.trees).push([x+Math.cos(a)*21.5,z+Math.sin(a)*21.5,5,.5])}
-    put(ring(15,15,28)(x,z),y+1)}
+  // ---- the public square that replaced the old roundabout: rings of stone and brick, a dark walk across, low jets of water
+  {const[x,z]=L.r3[0],y=H(x,z),C1=(r,n=72)=>[...Array(n+1)].map((_,i)=>[x+Math.cos(i/n*6.28319)*r,z+Math.sin(i/n*6.28319)*r]),fin=(o,k)=>{const u=o.geometry.attributes.uv;for(let i=0;i<u.array.length;i++)u.array[i]/=k},sq=mapMat(TEX.paver,-3,{color:col('#e9dfcf')}),br=mapMat(TEX.paver,-4,{color:col('#c99a7c')}),dk=mapMat(TEX.paver,-5,{color:col('#8f8b86')});
+    fin(drape(C1(57).slice(0,-1),.34,sq,4),1.7);for(const[r,w]of[[52,1.4],[44.5,1.1],[37,1.4],[30,1],[23,1.2],[16,.9]])fin(sweep(C1(r),[[-w,.39],[w,.39]],br,true),1.7);sweep(C1(57.2),[[-.3,.1],[-.28,.52],[.1,.52],[.12,.3]],flatM('#ece9e0'),true);
+    // three wide arcs of steps to sit on
+    for(const[r,a0,a1]of[[33.5,.5,1.7],[40.5,.55,1.65],[33.5,3.6,4.8],[40.5,3.65,4.75]])sweep([...Array(25)].map((_,i)=>{const a=lerp(a0,a1,i/24);return[x+Math.cos(a)*r,z+Math.sin(a)*r]}),[[-.45,.3],[-.45,.8],[.45,.8],[.45,.3]],flatM('#d8cdba'));
+    const wa=[[947.8,-257.8],[1026.2,-194.9]],dx=wa[1][0]-wa[0][0],dz=wa[1][1]-wa[0][1],l=Math.hypot(dx,dz),ux=dx/l,uz=dz/l,wl=lineC([[x-ux*56,z-uz*56],[x,z],[x+ux*56,z+uz*56]],3);fin(sweep(wl,[[-3.6,.43],[3.6,.43]],dk),1.7);
+    const water=new T.MeshPhongMaterial({color:col('#4f9dbd'),emissive:col('#1a34ff'),emissiveIntensity:0,shininess:120,specular:0xaaccdd});WORLD.glowers.push([water,1.2]);const J=[];for(let i=-6;i<=6;i++){const u=i*3.1;const p=[x+ux*u,z+uz*u];mesh(new T.CircleGeometry(.9,20).rotateX(-Math.PI/2),water,p[0],H(...p)+.47,p[1]).castShadow=false;const hh=1.1+.9*Math.cos(i*.45);J.push([cylAB([p[0],H(...p)+.4,p[1]],[p[0],H(...p)+.4+hh,p[1]],.07,.02,5),'#ffffff'])}const jm=new T.Mesh(bake(J),new T.MeshBasicMaterial({color:0xe9f7ff,transparent:true,opacity:.6,depthWrite:false}));scene.add(jm);
+    const gb=new T.MeshLambertMaterial({color:col('#fff3d6'),emissive:col('#ffd89a'),emissiveIntensity:0});WORLD.glowers.push([gb,2.2]);const bl=[],po=[];for(let i=0;i<14;i++){const a=i/14*6.28319+.2,X=x+Math.cos(a)*48.3,Z=z+Math.sin(a)*48.3,h0=H(X,Z);po.push([cylAB([X,h0,Z],[X,h0+4.4,Z],.07,.05,6),'#30363a']);bl.push([ball(.24,X,h0+4.5,Z,1,.7,1,8),'#ffffff']);prop(X,Z,.15,0)}scene.add(new T.Mesh(bake(bl),gb));mesh(bake(po),flatM('#ffffff',{vertexColors:true}),0,0,0)}
   buildGate(h,{T0,ax,p,D,W,K,line,tree});
 }
 // the way in: white arch over the drop-off, wavy timber canopy, glass restaurant with flat roofs, flags

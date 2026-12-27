@@ -92,7 +92,7 @@
   function loadSearch(){
     return loading || (loading = fetch(PRE+'content/search.json').then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(d){
       var df = {}, vocab = {};
-      DB = {c:d.c.map(function(c, i){ return {i:i, name:c[0], slug:c[1], region:c[2], capital:c[3], skip:!!c[4], low:c[5], high:c[6], stars:c[7], img:c[8]||'', p:plain(c[0])}; }), j:d.j, p:d.p, f:d.f||[], byName:{}, names:[], df:df, vocab:vocab};
+      DB = {c:d.c.map(function(c, i){ return {i:i, name:c[0], slug:c[1], region:c[2], capital:c[3], skip:c[4]===2, warn:!!c[4], low:c[5], high:c[6], stars:c[7], img:c[8]||'', p:plain(c[0])}; }), j:d.j, p:d.p, f:d.f||[], byName:{}, names:[], df:df, vocab:vocab};
       DB.c.forEach(function(c){ DB.byName[c.name] = c; DB.names.push([c.p, c]); var cap = plain(c.capital); if(cap && cap.length > 3 && !STOP[cap]){ DB.names.push([cap, c, 1]); CITY[cap] = 1; } });
       Object.keys(ALIAS).forEach(function(a){ var c = DB.byName[ALIAS[a]]; if(c) DB.names.push([a, c, 1]); });
       DB.names.sort(function(a, b){ return b[0].length - a[0].length; });
@@ -356,7 +356,7 @@
   function shot(k){ return k ? '<img class="ss-shot" src="'+esc(pic(k, 100))+'" alt="" loading="lazy" decoding="async" onerror="this.remove()">' : ''; }
   function item(u, ic, t, s, k){ return '<a class="ss-item" href="'+esc(u)+'">'+(k ? shot(k) : icon(ic))+'<span class="ss-txt"><b>'+esc(t)+'</b><span>'+esc(s||'')+'</span></span></a>'; }
   function cUrl(c){ return c.slug ? PRE+'places/'+c.slug+'.html' : PRE+'index.html'; }
-  function actRow(a){ return '<div class="ss-act"><a class="ss-item" href="'+cUrl(a.c)+'#do-'+slugify(a.t)+'">'+shot(a.img)+'<span class="ss-txt"><b>'+esc(a.t)+'</b><span>'+esc(a.c.name)+(a.price ? ' · '+a.price : '')+'</span></span></a><button type="button" class="ss-add" data-add="'+a.i+'"></button></div>'; }
+  function actRow(a){ return '<div class="ss-act"><a class="ss-item" href="'+cUrl(a.c)+'#do-'+slugify(a.t)+'">'+shot(a.img)+'<span class="ss-txt"><b>'+esc(a.t)+'</b><span>'+esc(a.c.name)+(a.c.warn ? ' · <i class="du-warn-tag">Safety warning</i>' : '')+(a.price ? ' · '+a.price : '')+'</span></span></a><button type="button" class="ss-add" data-add="'+a.i+'"></button></div>'; }
   function paint(){
     results.querySelectorAll('.ss-add').forEach(function(b){ var a = DB.a[+b.dataset.add], on = inTrip(a); b.classList.toggle('on', on); b.textContent = on ? 'Added' : 'Add'; b.setAttribute('aria-pressed', on); b.setAttribute('aria-label', (on ? 'Remove ' : 'Add ')+a.t+(on ? ' from' : ' to')+' My Trip'); });
     var n = tripGet().length; tripBar.hidden = !n; tripBar.querySelector('span').textContent = n+(n === 1 ? ' stop' : ' stops')+' in My Trip';
@@ -381,7 +381,7 @@
     }
     var gap = noGuide(q); if(gap){ results.innerHTML = '<p class="ss-note">I don’t have a guide for '+esc(gap)+' yet. You can still add your own stops there in My Trip.</p><div class="ss-group">Ideas</div>'+chips(IDEAS); results.scrollTop = 0; paint(); return; }
     var r = search(q);
-    var pl = r.places.length ? '<div class="ss-group">'+(r.named ? 'Places' : 'Good countries for this')+'</div>'+r.places.map(function(c){ return item(cUrl(c), PIN, c.name, c.region+(c.low ? ' · $'+c.low+'–$'+c.high+' a day' : ''), c.img); }).join('') : '';
+    var pl = r.places.length ? '<div class="ss-group">'+(r.named ? 'Places' : 'Good countries for this')+'</div>'+r.places.map(function(c){ return item(cUrl(c), PIN, c.name, c.region+(c.warn ? ' · Safety warning, read it first' : c.low ? ' · $'+c.low+'–$'+c.high+' a day' : ''), c.img); }).join('') : '';
     var ac = r.acts.length ? '<div class="ss-group">Things to do'+(r.u.countries.length === 1 ? ' in '+esc(r.u.countries[0].name) : '')+'</div>'+r.acts.slice(0, shown).map(actRow).join('')+(r.acts.length > shown ? '<div class="ss-cta quiet"><button type="button" data-more="1">Show more</button></div>' : '') : '';
     if(r.u.fixed && !new RegExp('\\b'+r.u.fixed, 'i').test(q)) html += '<p class="ss-note">Showing results for “'+esc(r.u.fixed)+'”.</p>';
     html += r.named ? pl+ac : ac+pl;

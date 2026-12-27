@@ -40,11 +40,11 @@ function beginTrip(A,B,h){
 function startPlan(){const A=TP[plan.a],B=TP[plan.b],h=plan.h===undefined?9.5:plan.h;$('plan').hidden=true;$('hud').classList.remove('dim');paused=false;if(!P.body){play('explore',()=>beginTrip(A,B,h))}else{openGarage(()=>beginTrip(A,B,h))}}
 function retry(){if(lastPlan=='race'){$('done').hidden=true;$('pause').hidden=true;$('hud').classList.remove('dim');paused=false;return startRace()}if(!lastPlan)return toast('Plan a trip first');$('done').hidden=true;$('pause').hidden=true;$('hud').classList.remove('dim');paused=false;beginTrip(...lastPlan)}
 function addStars(n,why){if(!n)return;const o=save.stars;save.stars+=n;store();sfx.win();const u=UNLOCK.find(u=>o<u[0]&&save.stars>=u[0]);$('stars').classList.add('pop');setTimeout(()=>$('stars').classList.remove('pop'),600);if(why)toast(u?`Unlocked: ${u[3]}`:why);return u}
-function brokeClean(){if(cleanRun>250)toast(`Clean streak over at ${km(cleanRun)}`);cleanRun=0;mult=1}
+function brokeClean(){if(cleanRun>250)tip(`Clean streak over at ${km(cleanRun)}`);cleanRun=0;mult=1}
 function driveTick(dt){        // points and streaks, for driving yourself only
   const v=P.car;if(!v||paused||dlg||race){if(v&&race)v.nosT=v.nosT===undefined?1:v.nosT;return}const sp=Math.abs(v.v);v.nosT=v.nosT===undefined?1:v.nosT;
   if(trip){trip.t+=dt;trip.top=Math.max(trip.top,sp*3.6);if(auto)trip.auto=true}
-  if(!auto&&sp>1.5&&roadAt(v.x,v.z)){const m=sp*dt,o=cleanRun;cleanRun+=m;save.st.km+=m/1000;save.pts+=m*.1*mult*(P.over?.3:1);save.st.clean=Math.max(save.st.clean,cleanRun/1000);const M=Math.min(5,1+Math.floor(cleanRun/500));if(M>mult){mult=M;toast(`Clean driving: points ×${M}`);sfx.pop()}if(Math.floor(cleanRun/1000)>Math.floor(o/1000)){addStars(1,`${Math.floor(cleanRun/1000)} km without a crash or fine. +1 star`)}}
+  if(!auto&&sp>1.5&&roadAt(v.x,v.z)){const m=sp*dt,o=cleanRun;cleanRun+=m;save.st.km+=m/1000;save.pts+=m*.1*mult*(P.over?.3:1);save.st.clean=Math.max(save.st.clean,cleanRun/1000);const M=Math.min(5,1+Math.floor(cleanRun/500));if(M>mult){mult=M;tip(`Clean driving: points ×${M}`);sfx.pop()}if(Math.floor(cleanRun/1000)>Math.floor(o/1000)){addStars(1,`${Math.floor(cleanRun/1000)} km without a crash or fine. +1 star`)}}
   if(trip&&!trip.over&&Math.hypot(trip.B.x-v.x,trip.B.z-v.z)<17&&sp<5)finish()}
 function finish(){
   const t=trip;t.over=1;const s=1+(t.crash?0:1)+(t.fine?0:1),n=t.auto?0:s*(t.daily?2:1),k=bestKey(t.A,t.B),b=save.best[k],nb=!t.auto&&(!b||s>b.s||s==b.s&&t.t<b.t);
