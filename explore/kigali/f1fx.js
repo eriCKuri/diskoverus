@@ -4,7 +4,7 @@ const FX1={sp:null,n:0,list:[]};
 function sparkInit(){const N=[60,120,220][Q],g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(new Float32Array(N*6),3));g.setAttribute('color',new T.BufferAttribute(new Float32Array(N*6),3));const m=new T.LineSegments(g,new T.LineBasicMaterial({vertexColors:true,transparent:true,blending:T.AdditiveBlending,depthWrite:false,fog:false}));m.frustumCulled=false;m.renderOrder=9;scene.add(m);FX1.sp=m;for(let i=0;i<N;i++)FX1.list.push({l:0})}
 function spark(x,y,z,vx,vy,vz){const s=FX1.list[FX1.n=(FX1.n+1)%FX1.list.length];Object.assign(s,{x,y,z,vx,vy,vz,l:.35+Math.random()*.5,L:.8})}
 function sparkTick(dt){const m=FX1.sp;if(!m)return;const p=m.geometry.attributes.position,c=m.geometry.attributes.color;let any=0;FX1.list.forEach((s,i)=>{if(s.l<=0){if(p.array[i*6+1]!=-999){for(const k of[1,4])p.array[i*6+k]=-999;any=1}return}any=1;s.l-=dt;s.vy-=9.8*dt;s.x+=s.vx*dt;s.y+=s.vy*dt;s.z+=s.vz*dt;const g=HT(s.x,s.z)+.3;if(s.y<g){s.y=g;s.vy=Math.abs(s.vy)*.35}p.array.set([s.x,s.y,s.z,s.x-s.vx*.022,s.y-s.vy*.022,s.z-s.vz*.022],i*6);const k=Math.max(0,s.l/s.L);c.array.set([2.2*k,1.25*k*k+.2*k,.45*k*k,1.1*k,.4*k*k,.08*k],i*6)});m.visible=!!any;if(any){p.needsUpdate=c.needsUpdate=true}}
-function f1fxTick(dt){
+function f1fxTick(dt){f1Live(dt);
   flapTick(dt);swTick(dt);{const o=!!(race&&view==2&&P.car&&P.car.kind=='race'&&!P.car.rb);if(o!=SW.on){SW.on=o;$('hud').classList.toggle('eyes',o)}}
   if(!race||race.st!='go'||!P.car){if(FX1.sp)FX1.sp.visible=false;const b=$('towb');if(b)b.hidden=true;return}
   if(!FX1.sp)sparkInit();const R=race,v=P.car,av=Math.abs(v.v),s=Math.sin(v.a),c=Math.cos(v.a),L=TRK.len;sparkTick(dt);
@@ -30,7 +30,7 @@ const inDrs=s=>drsZones().some(([a,b])=>s>=a&&s<=b||s+TRK.len>=a&&s+TRK.len<=b);
 function drsPress(v){const R=race;if(!R||R.st!='go')return;if(v.drs){v.drs=0;sfx.noise(.08,500,.3);return}if(v.drsOk){v.drs=1;sfx.noise(.16,1500,.4);navigator.vibrate&&navigator.vibrate(12)}else toast(inDrs(R.s)?'DRS opens within one second of the car ahead':'DRS works on the long straights')}
 function drsTick(v,I,dt){const R=race;if(!R||R.st!='go'||v.pit){v.drs=0;v.drsOk=0;return}
   const z=inDrs(((R.prog%TRK.len)+TRK.len)%TRK.len);let near=R.mode!='gp';if(!near)for(const r of rivals){const g=r.prog-R.prog;if(g>2&&g<Math.max(18,v.v)*1.05)near=true}
-  if(z&&!v.drsZ)v.drsN=near;if(z&&near)v.drsN=true;v.drsZ=z;v.drsOk=z&&v.drsN&&!(WET.uW.value>.5);if(!v.drsOk||I.y<-.1||I.hand){if(v.drs)sfx.noise(.08,500,.3);v.drs=0}if((keys.ShiftLeft||keys.KeyN)&&!v.drsK&&v.drsOk)drsPress(v);v.drsK=keys.ShiftLeft||keys.KeyN;
+  if(z&&!v.drsZ)v.drsN=near;if(z&&near)v.drsN=true;v.drsZ=z;v.drsOk=z&&v.drsN&&!(WET.uW.value>.5);if(!v.drsOk||I.y<-.1||I.hand){if(v.drs)sfx.noise(.08,500,.3);v.drs=0}if((keys.Space||keys.KeyN)&&!v.drsK)drsPress(v);v.drsK=keys.Space||keys.KeyN;
   const b=$('nos'),m=v.drs?'on':v.drsOk?'go':'no';if(b.dataset.m!=m){b.dataset.m=m;b.style.setProperty('--n',m=='no'?0:1);if(m=='go'){sfx.tone(1180,.07,'square',.05)}}}
 // flaps move on every car near you
 function flapTick(dt){const all=race&&P.car&&P.car.kind=='race'?[P.car,...rivals]:[];for(const c of all){const f=c.g&&c.g.flap;if(!f)continue;const want=c===P.car?c.drs?1:0:c.tw2&&inDrs(((c.prog%TRK.len)+TRK.len)%TRK.len)?1:0;c.fl=(c.fl||0)+(want-(c.fl||0))*Math.min(1,dt*14);f.rotation.x=c.fl*.52;f.updateMatrix();}}
