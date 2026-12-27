@@ -42,7 +42,7 @@
     return { name, x: side * wx(width, camber), y: R, z: (front ? 1 : -1) * SIZE.wheelbase / 2, front, width, camber };
   }), TUNE = {
     body: { mass: 798, inertia: 1100, frontWeight: 0.45, drag: 104e-5, maxSpeed: 94, accel: 16.5, powerPerKg: 700, brake: 23.5, lock: 0.42 },
-    grip: { base: 26.5, perSpeed: 65e-4, slipPeak: 0.1, shape: 1.6, rear: 1.07, kerb: 0.95 },
+    grip: { base: 26.5, perSpeed: 65e-4, slipPeak: 0.1, shape: 1.6, rear: 1.07, kerb: 0.88 },
     gears: [98, 136, 172, 208, 245, 283, 318, 354],
     rpm: { idle: 4e3, max: 12500 },
     ers: { store: 4e6, deploy: 12e4, harvest: 12e4 },
@@ -165,8 +165,8 @@
     }
     /** Longest free arm, up to `want`, before the camera would pass through a barrier. */
     static springArm(w, x, z, dx, dz, want) {
-      let C = CAMERA.chase, free = C.minArm;
-      for (let d = C.minArm; d <= want + 1e-6; d = d + 0.29 > want && d < want ? want : d + 0.29) {
+      let C = CAMERA.chase, free = 0.1;
+      for (let d = 0.1; d <= want + 1e-6; d = d + 0.29 > want && d < want ? want : d + 0.29) {
         let q = w.nearest(x - dx * d, z - dz * d);
         if (Math.abs(q.o) > w.halfWidth(q.s, q.o < 0 ? -1 : 1) - C.wallGap) break;
         free = d;
@@ -188,8 +188,8 @@
       this.yaw += wrap(c.a - this.yaw) * (1 - Math.exp(-dt * (3.4 + c.speed * 0.1)));
       let sx = Math.sin(this.yaw), cz = Math.cos(this.yaw), ax = c.x - Math.sin(c.a) * half, az = c.z - Math.cos(c.a) * half, free = _CameraRig.springArm(w, ax, az, sx, cz, C.back);
       this.arm = free < this.arm ? free : this.arm + (free - this.arm) * (1 - Math.exp(-dt * 4));
-      let x = ax - sx * this.arm, z = az - cz * this.arm, el = -c.pitch, y = Math.max(c.y + C.up - Math.tan(el) * (this.arm + half), w.groundAt(x, z) + 0.75), t = Math.tan(el + C.tilt * RAD);
-      return { p: [x, y + shake * 0.5, z], look: [x + sx * 10, y + t * 10, z + cz * 10], up: [0, 1, 0], near: 0.3, fov: (scr.portrait ? 72 : C.fov) + Math.min(7, c.speed * 0.08) };
+      let x = ax - sx * this.arm, z = az - cz * this.arm, el = -c.pitch, y = Math.max(c.y + C.up - Math.tan(el) * (this.arm + half), w.groundAt(x, z) + 0.75), t = Math.tan(el + C.tilt * RAD), tight = clamp2((C.minArm + 0.7 - this.arm) / (C.minArm + 0.7), 0, 1), up = y + tight * 1.9, m = (a, b) => a + (b - a) * tight;
+      return { p: [x, up + shake * 0.5, z], look: [m(x + sx * 10, c.x + sx * 0.6), m(y + t * 10, c.y + 0.4), m(z + cz * 10, c.z + cz * 0.6)], up: [0, 1, 0], near: 0.3, fov: (scr.portrait ? 72 : C.fov) + Math.min(7, c.speed * 0.08) };
     }
     tv(c, w, scr) {
       let T2 = CAMERA.tv, n = Math.round((c.s + 45) / T2.every);

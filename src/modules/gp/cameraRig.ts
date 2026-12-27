@@ -17,8 +17,8 @@ export class CameraRig {
   cut(): void { this.mode = null; }
   /** Longest free arm, up to `want`, before the camera would pass through a barrier. */
   static springArm(w: WorldContract, x: number, z: number, dx: number, dz: number, want: number): number {
-    const C = CAMERA.chase; let free: number = C.minArm;
-    for (let d: number = C.minArm; d <= want + 1e-6; d = d + 0.29 > want && d < want ? want : d + 0.29) { const q = w.nearest(x - dx * d, z - dz * d); if (Math.abs(q.o) > w.halfWidth(q.s, q.o < 0 ? -1 : 1) - C.wallGap) break; free = d; }
+    const C = CAMERA.chase; let free = 0.1;
+    for (let d = 0.1; d <= want + 1e-6; d = d + 0.29 > want && d < want ? want : d + 0.29) { const q = w.nearest(x - dx * d, z - dz * d); if (Math.abs(q.o) > w.halfWidth(q.s, q.o < 0 ? -1 : 1) - C.wallGap) break; free = d; }
     return free;
   }
   update(mode: Mode, c: CarPose, w: WorldContract, scr: Screen, dt: number, look = 0, shake = 0): Shot & { cut: boolean } {
@@ -41,7 +41,9 @@ export class CameraRig {
     const sx = Math.sin(this.yaw), cz = Math.cos(this.yaw), ax = c.x - Math.sin(c.a) * half, az = c.z - Math.cos(c.a) * half, free = CameraRig.springArm(w, ax, az, sx, cz, C.back);
     this.arm = free < this.arm ? free : this.arm + (free - this.arm) * (1 - Math.exp(-dt * 4));                                   // in at once, out gently
     const x = ax - sx * this.arm, z = az - cz * this.arm, el = -c.pitch, y = Math.max(c.y + C.up - Math.tan(el) * (this.arm + half), w.groundAt(x, z) + 0.75), t = Math.tan(el + C.tilt * RAD);
-    return { p: [x, y + shake * 0.5, z], look: [x + sx * 10, y + t * 10, z + cz * 10], up: [0, 1, 0], near: 0.3, fov: (scr.portrait ? 72 : C.fov) + Math.min(7, c.speed * 0.08) };
+    // tail against a wall: no room behind, so rise above the car and look down on it instead of going through the barrier
+    const tight = clamp((C.minArm + 0.7 - this.arm) / (C.minArm + 0.7), 0, 1), up = y + tight * 1.9, m = (a: number, b: number): number => a + (b - a) * tight;
+    return { p: [x, up + shake * 0.5, z], look: [m(x + sx * 10, c.x + sx * 0.6), m(y + t * 10, c.y + 0.4), m(z + cz * 10, c.z + cz * 0.6)], up: [0, 1, 0], near: 0.3, fov: (scr.portrait ? 72 : C.fov) + Math.min(7, c.speed * 0.08) };
   }
   private tv(c: CarPose, w: WorldContract, scr: Screen): Shot {
     const T = CAMERA.tv, n = Math.round((c.s + 45) / T.every); this.stand = n; const s = ((n * T.every) % w.lapLength + w.lapLength) % w.lapLength, side = (w.curvature(s) > 0 ? -1 : 1) as 1 | -1;

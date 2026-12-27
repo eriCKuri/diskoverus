@@ -31,7 +31,7 @@ export const WHEELS: readonly WheelPivot[] = ([['FL', 1, true], ['FR', -1, true]
 /** Game values, tuned to drive well against the rivals. These are NOT from a rule book. */
 export const TUNE = {
   body: { mass: 798, inertia: 1100, frontWeight: 0.45, drag: 0.00104, maxSpeed: 94, accel: 16.5, powerPerKg: 700, brake: 23.5, lock: 0.42 },
-  grip: { base: 26.5, perSpeed: 0.0065, slipPeak: 0.10, shape: 1.6, rear: 1.07, kerb: 0.95 },
+  grip: { base: 26.5, perSpeed: 0.0065, slipPeak: 0.10, shape: 1.6, rear: 1.07, kerb: 0.88 },
   gears: [98, 136, 172, 208, 245, 283, 318, 354],
   rpm: { idle: 4000, max: 12500 },
   ers: { store: 4e6, deploy: 120e3, harvest: 120e3 },
