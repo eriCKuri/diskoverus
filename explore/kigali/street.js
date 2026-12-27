@@ -38,8 +38,8 @@ function buildRoads(scene){
   const RC=700,cells={},mk=()=>({p:[],u:[],i:[]}),L=['A','C','R','S','D','P','K','Y','W','G','B'],cellAt=(x,z)=>{const k=Math.floor(x/RC)+','+Math.floor(z/RC);return cells[k]=cells[k]||Object.fromEntries(L.map(l=>[l,mk()]))};
   RG=2;rgw=Math.ceil((C.W+C.E)/RG);rgh=Math.ceil(2*C.H/RG);rgrid=new Uint8Array(rgw*rgh);
   const paintG=(e,r0,r1,val,lo,hi)=>{for(let s=lo;s<=hi;s+=1.3){const q=at(e,s);for(let o=r0;o<=r1;o+=1.3)for(const g of r0?[-1,1]:[1]){const O=r0?o*g:o-r1/2,i=(q[0]-q[3]*O+C.W)/RG|0,j=(q[1]+q[2]*O+C.H)/RG|0;if(i>=0&&j>=0&&i<rgw&&j<rgh){const k=j*rgw+i,c=rgrid[k];if(val==2||!c||(val==1&&(c==3||c==5))||val==5&&c==3)rgrid[k]=val}}}};
-  EDGES.forEach((e,i)=>{e.n=C.edges[i][4];const jt=C.jt[i];e.j=jt?[2,3,4,5].map(k=>jt[k]||[0,e.len]):[[0,e.len],[0,e.len],[0,e.len],[0,e.len]];e.t0=jt?jt[0]:0;e.t1=jt?jt[1]:e.len;e.zeb=[];e.lim=e.ped?0:e.k==2?60:40;
-    if(e.k==2){const mid=at(e,e.len/2);for(const g of[[30.0938,-1.9553],[30.1150,-1.9541],[30.1263,-1.9498],[30.0593,-1.9445],[30.06,-1.9313],[30.0599,-1.9634]]){const p=geo2(...g);if(Math.hypot(mid[0]-p[0],mid[1]-p[1])<620)e.lim=40}
+  EDGES.forEach((e,i)=>{e.n=C.edges[i][4];const jt=C.jt[i];e.j=jt?[2,3,4,5].map(k=>jt[k]||[0,e.len]):[[0,e.len],[0,e.len],[0,e.len],[0,e.len]];e.t0=jt?jt[0]:0;e.t1=jt?jt[1]:e.len;e.zeb=[];e.lim=e.ped?0:60;
+    if(e.k==2){
       if(e.t1-e.t0>46&&!e.ow){if(DEG[e.a]>2)e.zeb.push(e.t0+2.5);if(DEG[e.b]>2)e.zeb.push(e.t1-2.5);for(let s=e.t0+190;s<e.t1-90;s+=230)e.zeb.push(s)}}});
   for(const e of EDGES)if(e.k==2)paintG(e,5.7+e.x,8.7+e.x,3,e.t0,e.t1);for(const e of EDGES)if(e.ped)paintG(e,0,12,3,0,e.len);for(const e of EDGES)if(e.k==1&&!e.ped)paintG(e,0,e.asp?7.4:5.8,e.s=='R'?5:1,0,e.len);for(const e of EDGES)if(e.k==2)paintG(e,0,e.ow?9.6:10.8+2*e.x,2,0,e.len);
   for(const e of EDGES)for(let a=0;a<e.len;a+=RC*.5){const b=Math.min(e.len,a+RC*.5),m=at(e,(a+b)/2),c=cellAt(m[0],m[1]),lo=Math.max(a,e.t0),hi=Math.min(b,e.t1),iv=(k,g,f)=>{const l=e.j[k+(g>0?1:0)];for(let i=0;i<l.length;i+=2){const x=Math.max(a,l[i]),y=Math.min(b,l[i+1]);if(y-x>.4)f(x,y)}};
