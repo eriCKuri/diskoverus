@@ -37,7 +37,7 @@ def footer(root, dests, home):
     {dests}
     <div class="footer-bottom">
       <p>© 2026 Diskover Us · plan less, wander more.</p>
-      <p><a href="{root}privacy.html">Privacy</a><a href="{root}terms.html">Terms</a><a href="#" data-to-top>Back to top ↑</a></p>
+      <p><a href="{root}privacy.html">Privacy</a><a href="{root}terms.html">Terms</a><a href="{root}credits.html">Photo credits</a><a href="#" data-to-top>Back to top ↑</a></p>
     </div>
   </footer>'''
 

@@ -2190,7 +2190,7 @@
     </div>
     <div class="footer-bottom">
       <p>© 2026 Diskover Us · plan less, wander more.</p>
-      <p><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="#" data-to-top>Back to top ↑</a></p>
+      <p><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="credits.html">Photo credits</a><a href="#" data-to-top>Back to top ↑</a></p>
     </div>
   </footer>
 
@@ -2416,81 +2416,51 @@ const CURATED_LIST = [
   {name:'Costa Rica', region:'Central America', trend:"Rainforest canopy meets volcanic coastline.",
    blurb:"Rainforest canopy, volcanic coastline, and a national obsession with slowing down.",
    activities:[
-     {t:"Zipline through Monteverde's cloud forest", d:"Cables strung between platforms above a forest that's genuinely in the clouds most mornings.", cat:'adventure', dur:'half'},
-     {t:"Watch sea turtles nest at Tortuguero", d:"A guided night walk along a dark beach as green turtles come ashore to lay their eggs.", cat:'nature', dur:'evening'},
      {t:'Surf a beginner break at Santa Teresa', d:'Warm water, gentle swell, and a laid-back surf town to match.', cat:'adventure', dur:'half'},
-     {t:'Soak in volcanic hot springs near Arenal', d:'Naturally heated pools with a smoking volcano as the backdrop.', cat:'nature', dur:'half'}
    ]},
   {name:'Peru', region:'South America', trend:"Ruins above the clouds.",
    blurb:"High-altitude ruins, a coastline of ceviche stalls, and mountains that don't do things by half.",
    activities:[
      {t:'Trek an alternate route to Machu Picchu', d:'Quieter trails than the classic Inca Trail, same reveal at the end.', cat:'adventure', dur:'multi'},
-     {t:'Sample ceviche at a Lima market', d:'Fresh catch, lime, chili, eaten standing up at a counter that locals actually use.', cat:'food', dur:'half'},
-     {t:'Float across Lake Titicaca to the Uros islands', d:'Man-made reed islands where families still live much as their grandparents did.', cat:'culture', dur:'full'},
-     {t:'Sandboard the dunes at Huacachina', d:'A desert oasis town ringed by dunes tall enough to make your stomach drop.', cat:'adventure', dur:'half'}
    ]},
   {name:'Iceland', region:'Northern Europe', trend:"Fire, ice, and northern lights.",
    blurb:"Glaciers, geothermal steam, and skies that put on a show most nights of the year.",
    activities:[
      {t:'Chase the northern lights outside Reykjavik', d:'Drive twenty minutes from the city lights and look up on a clear, cold night.', cat:'nature', dur:'evening'},
-     {t:'Snorkel between two continents at Silfra', d:'A glacial fissure where you can touch the North American and Eurasian plates at once.', cat:'adventure', dur:'half'},
-     {t:'Soak in the Blue Lagoon', d:'Milky blue geothermal water, steam rising into cold air.', cat:'nature', dur:'half'},
-     {t:'Drive the south coast waterfalls', d:'Seljalandsfoss, Skogafoss, and black sand beaches, all in one loop.', cat:'nature', dur:'full'}
    ]},
   {name:'Norway', region:'Northern Europe', trend:"Fjords, rails, and a sun that won't set.",
    blurb:"Fjords carved by ice, wooden wharves, and a sun that barely sets in summer.",
    activities:[
-     {t:'Kayak the Geirangerfjord', d:'Paddle beneath waterfalls dropping straight into the water from cliffs above.', cat:'adventure', dur:'full'},
-     {t:'Ride the Flam railway through the mountains', d:'One of the steepest standard-gauge rail lines in the world, purpose-built for the view.', cat:'nature', dur:'half'},
      {t:'Chase the midnight sun above the Arctic Circle', d:'Head north in summer and watch the sun simply refuse to set.', cat:'nature', dur:'full'},
-     {t:"Wander Bergen's Bryggen wharf", d:'Crooked timber warehouses from the old Hanseatic trading days.', cat:'culture', dur:'half'}
    ]},
   {name:'Portugal', region:'Southern Europe', trend:"Big waves, bigger cellars.",
    blurb:"Tiled facades, port wine cellars, and some of the biggest waves the Atlantic can throw.",
    activities:[
-     {t:'Surf the big waves at Nazare', d:'Home to some of the largest rider-recorded waves on Earth; watch from the clifftop if surfing feels ambitious.', cat:'adventure', dur:'half'},
-     {t:"Ride tram 28 through Lisbon's hills", d:'A rattling old streetcar that climbs the steepest parts of the city.', cat:'culture', dur:'half'},
-     {t:"Taste port wine in Porto's cellars", d:'Cross the river to Vila Nova de Gaia and work through a flight of tawny and ruby.', cat:'food', dur:'half'},
-     {t:'Explore the sea caves of the Algarve by kayak', d:'Golden limestone arches and hidden coves you can only reach from the water.', cat:'nature', dur:'half'}
    ]},
   {name:'Italy', region:'Southern Europe', trend:"History stacked under slow evenings.",
    blurb:"Layers of history stacked under a coastline built for slow evenings.",
    activities:[
      {t:"Get lost in Rome's Trastevere after dark", d:'Cobbled lanes, trattorias with three tables, and no map needed.', cat:'culture', dur:'evening'},
-     {t:'Hike the Cinque Terre coastal trail', d:'Five cliffside villages connected by a path with the Mediterranean the whole way.', cat:'nature', dur:'full'},
      {t:'Take a pasta-making class in Bologna', d:'Flour, eggs, and a nonna correcting your technique in real time.', cat:'food', dur:'half'},
      {t:"Watch the sunset from Florence's Piazzale Michelangelo", d:'The whole city and its dome laid out below you.', cat:'culture', dur:'evening'}
    ]},
   {name:'Greece', region:'Southern Europe', trend:"Whitewashed cliffs, bluer water.",
    blurb:"Whitewashed islands, ancient stone, and water the color you assumed was photoshopped.",
    activities:[
-     {t:'Watch the sunset in Oia, Santorini', d:'Crowded, yes, but the caldera light show earns the reputation.', cat:'culture', dur:'evening'},
-     {t:'Sail the wine-dark sea between the Cyclades', d:'Island-hop by boat, swimming stops included.', cat:'adventure', dur:'full'},
-     {t:'Hike to the Meteora monasteries', d:'Stone monasteries perched on sandstone pillars that seem to defy the terrain.', cat:'culture', dur:'half'},
-     {t:'Swim in a hidden cove on Milos', d:'Fewer crowds than the famous islands, arguably better water.', cat:'nature', dur:'half'}
    ]},
   {name:'Morocco', region:'North Africa', trend:"Souks by day, dunes by dusk.",
    blurb:"Souks that smell of spice and leather, and a desert that starts closer than you'd think.",
    activities:[
      {t:'Get lost in the souks of Marrakech medina', d:'Follow your nose past spice mountains, dye pits, and lantern stalls.', cat:'culture', dur:'half'},
-     {t:'Ride camels into the Sahara at sunset', d:'Erg Chebbi dunes turning gold, then a night in a desert camp.', cat:'adventure', dur:'evening'},
-     {t:'Hike the Atlas Mountains through Berber villages', d:'Terraced valleys and mudbrick villages a world away from the coast.', cat:'nature', dur:'full'},
-     {t:'Sip mint tea on a Chefchaouen rooftop', d:'The blue city, best appreciated slowly from above.', cat:'food', dur:'half'}
    ]},
   {name:'Egypt', region:'North Africa', trend:"Five thousand years, one river.",
    blurb:"Five thousand years of history along a river that made all of it possible.",
    activities:[
-     {t:'Watch sunrise over the Giza pyramids', d:'Beat the tour buses and have the plateau nearly to yourself.', cat:'culture', dur:'morning'},
-     {t:'Sail the Nile on a felucca', d:'A traditional wooden sailboat, no engine, just wind and current.', cat:'nature', dur:'half'},
      {t:'Dive the reefs off Dahab', d:'The Blue Hole and calm Red Sea waters make this a diver favorite.', cat:'adventure', dur:'full'},
-     {t:"Wander Luxor's Valley of the Kings", d:'Painted tombs cut deep into the desert hillside.', cat:'culture', dur:'half'}
    ]},
   {name:'Kenya', region:'East Africa', trend:"The migration, up close.",
    blurb:"Open savanna, a migration measured in millions, and a hospitality that runs deep.",
    activities:[
-     {t:'Track the Great Migration in the Maasai Mara', d:'Wildebeest and zebra crossing crocodile-filled rivers, herd by the thousand.', cat:'nature', dur:'full'},
-     {t:'Learn from a Maasai village elder', d:'An honest conversation about a way of life that predates the safari industry.', cat:'culture', dur:'half'},
-     {t:'Camp under the stars in Amboseli', d:'Elephants at dawn with Kilimanjaro rising behind them.', cat:'nature', dur:'full'},
      {t:"Bike through Hell's Gate canyon", d:'One of the few parks where you can cycle among zebra and giraffe.', cat:'adventure', dur:'half'}
    ]},
   {name:'Japan', region:'East Asia', trend:"Neon nights, quiet shrines.",
@@ -2504,137 +2474,81 @@ const CURATED_LIST = [
   {name:'Thailand', region:'Southeast Asia', trend:"Street food and island time.",
    blurb:"Street food economics, limestone islands, and a warmth that isn't just the climate.",
    activities:[
-     {t:'Cook a curry from scratch in Chiang Mai', d:'A morning market run followed by a hands-on class with a local family.', cat:'food', dur:'half'},
      {t:'Island-hop by longtail boat in Krabi', d:'Limestone karsts rising straight out of turquoise water.', cat:'adventure', dur:'full'},
-     {t:'Offer alms to monks at sunrise', d:'A quiet, centuries-old ritual you can take part in respectfully as a guest.', cat:'culture', dur:'morning'},
      {t:"Explore Bangkok's floating markets", d:'Boats stacked with fruit and noodles, paddled right up to you.', cat:'food', dur:'half'}
    ]},
   {name:'Vietnam', region:'Southeast Asia', trend:"A coastline of karsts and noodle stalls.",
    blurb:"A north-to-south spine of mountains, coastline, and some of the best street food anywhere.",
    activities:[
-     {t:'Cruise the limestone karsts of Halong Bay', d:'Overnight boat through a seascape that looks faked until you see it.', cat:'nature', dur:'full'},
-     {t:'Ride a motorbike through the Hai Van Pass', d:'Coastal switchbacks between Hue and Danang, one of the great rides.', cat:'adventure', dur:'half'},
-     {t:'Eat pho from a plastic-stool street stall in Hanoi', d:'Better than any restaurant version, and a fraction of the price.', cat:'food', dur:'half'},
      {t:'Drift the Mekong Delta by sampan', d:'Narrow canals, floating markets, and stilted houses along the water.', cat:'nature', dur:'half'}
    ]},
   {name:'New Zealand', region:'Oceania', trend:"Every landscape, two islands.",
    blurb:"Two islands, every landscape, and an outdoor culture built entirely around using it.",
    activities:[
-     {t:'Bungee where it began, in Queenstown', d:'The original commercial bungee site, if you want the origin story.', cat:'adventure', dur:'half'},
      {t:'Kayak the Abel Tasman coastline', d:'Golden beaches and clear water along one of the country\u2019s best coastal tracks.', cat:'adventure', dur:'full'},
      {t:'Walk among glowworms in Waitomo Caves', d:'An underground ceiling lit entirely by bioluminescent larvae.', cat:'nature', dur:'half'},
-     {t:'Learn a haka with a local Maori guide', d:'History and performance taught properly, not as a photo op.', cat:'culture', dur:'half'}
    ]},
   {name:'Spain', region:'Southern Europe', trend:"Tapas, flamenco, a coastline that never quite ends.",
    blurb:"Sun-baked plazas, Moorish palaces, and a food culture built around eating late and eating well.",
    activities:[
-     {t:'Watch flamenco in a Seville tablao', d:'A small candlelit room, a guitarist, and a dancer close enough to feel the stomp.', cat:'culture', dur:'evening'},
-     {t:'Eat pintxos bar to bar in San Sebastian', d:'Order by pointing, keep the toothpicks, settle up at the end.', cat:'food', dur:'evening'},
-     {t:"Hike the Camino's final stretch into Santiago", d:'Even the last day alone gives you the pilgrim feeling, cathedral bells included.', cat:'adventure', dur:'full'},
-     {t:'Wander the Alhambra at sunset in Granada', d:'Moorish architecture with the Sierra Nevada turning pink behind it.', cat:'culture', dur:'half'}
    ]},
   {name:'France', region:'Western Europe', trend:"Cafes, coastlines, centuries of craft.",
    blurb:"Village markets, Alpine trails, and a culture that takes both food and leisure seriously.",
    activities:[
-     {t:'Bike the Loire Valley chateaux route', d:'Flat roads, riverside towns, and a castle roughly every twenty kilometers.', cat:'adventure', dur:'full'},
      {t:'Picnic below the Eiffel Tower at golden hour', d:'Cheese, bread, wine, and a view that never quite gets old.', cat:'culture', dur:'evening'},
-     {t:'Hike a hut-to-hut route in the French Alps', d:'Chamonix as a base, glaciers overhead, cheese and wine at each refuge.', cat:'adventure', dur:'multi'},
-     {t:'Take a cooking class in a Lyon bouchon', d:"France's food capital, taught by people who've done it for decades.", cat:'food', dur:'half'}
    ]},
   {name:'Croatia', region:'Southern Europe', trend:"Walled cities, island time, unreal blue water.",
    blurb:"Medieval old towns dropped straight onto a coastline built for slow boat days.",
    activities:[
-     {t:'Walk the city walls of Dubrovnik at sunrise', d:'Beat the cruise crowds and get the Adriatic to yourself.', cat:'culture', dur:'morning'},
-     {t:'Island-hop the Dalmatian coast by ferry', d:'Hvar, Korcula, and a dozen smaller islands in between.', cat:'adventure', dur:'full'},
-     {t:'Swim the Blue Cave on Bisevo', d:'Sunlight through an underwater opening turns the whole cave electric blue.', cat:'nature', dur:'half'},
-     {t:'Sample olive oil and wine on the Peljesac peninsula', d:"Family-run vineyards along one of Croatia's oldest wine roads.", cat:'food', dur:'half'}
    ]},
   {name:'Switzerland', region:'Western Europe', trend:"Peaks, trains, precision at every turn.",
    blurb:"Alpine lakes, cable cars, and a rail system built to show off the scenery.",
    activities:[
-     {t:'Ride the Glacier Express across the Alps', d:'Eight hours of mountain passes, viaducts, and villages from a panoramic window.', cat:'nature', dur:'full'},
-     {t:'Hike the Five Lakes trail near Zermatt', d:'The Matterhorn reflected in five alpine lakes along one ridge walk.', cat:'adventure', dur:'half'},
      {t:'Swim in Lake Lucerne after a mountain hike', d:'Cold, clear water with the Alps rising straight out of it.', cat:'nature', dur:'half'},
-     {t:'Eat fondue in a Gruyeres mountain hut', d:'The cheese town itself, best visited hungry and unhurried.', cat:'food', dur:'evening'}
    ]},
   {name:'South Africa', region:'Southern Africa', trend:"Coastline, wine country, and the Big Five.",
    blurb:"Two oceans, a wine valley, and some of the best wildlife viewing on the continent.",
    activities:[
-     {t:'Track the Big Five in Kruger National Park', d:"Lion, leopard, rhino, elephant, and buffalo, often in a single day's drive.", cat:'nature', dur:'full'},
-     {t:'Hike Table Mountain via Platteklip Gorge', d:'A steep, direct route with Cape Town spreading out below the whole way.', cat:'adventure', dur:'half'},
-     {t:'Taste wine along the Stellenbosch route', d:'Some of the oldest vineyards in the southern hemisphere, an hour from Cape Town.', cat:'food', dur:'half'},
-     {t:'Cage dive with great whites in Gansbaai', d:'Not for everyone, but few wildlife encounters come close.', cat:'adventure', dur:'half'}
    ]},
   {name:'Tanzania', region:'East Africa', trend:"Kilimanjaro, the Serengeti, and Zanzibar's beaches.",
    blurb:"A single trip that can move from savanna to summit to white sand in a week.",
    activities:[
-     {t:'Watch the wildebeest cross the Serengeti', d:"The same migration as Kenya's Mara, seen from the other side of the border.", cat:'nature', dur:'full'},
-     {t:'Climb Kilimanjaro via the Machame route', d:'No technical climbing needed, just altitude, patience, and good boots.', cat:'adventure', dur:'multi'},
      {t:'Snorkel the reefs off Zanzibar', d:'Warm, clear water and a slower pace after the parks.', cat:'adventure', dur:'half'},
-     {t:"Wander Stone Town's spice markets", d:'Centuries of Swahili, Arab, and Indian trade layered into one old town.', cat:'culture', dur:'half'}
    ]},
   {name:'India', region:'South Asia', trend:"Color, chaos, centuries of history.",
    blurb:"A country too large for one trip, but even a slice of it rearranges how you see travel.",
    activities:[
-     {t:'Watch sunrise over the Taj Mahal in Agra', d:'Arrive at the gate before opening; the marble changes color as the light shifts.', cat:'culture', dur:'morning'},
-     {t:'Ride a houseboat through the Kerala backwaters', d:'Palm-lined canals, slow water, and meals cooked on board.', cat:'nature', dur:'full'},
-     {t:'Explore the ghats of Varanasi at dawn', d:"Boats on the Ganges, cremation fires, and one of the world's oldest living cities.", cat:'culture', dur:'morning'},
-     {t:'Eat your way through a Delhi food tour', d:"Street stalls that have been perfecting one dish for generations.", cat:'food', dur:'half'}
    ]},
   {name:'Indonesia', region:'Southeast Asia', trend:"Rice terraces, temples, a thousand islands.",
    blurb:"Volcanic peaks, terraced rice paddies, and a spiritual pace of life on Bali.",
    activities:[
-     {t:'Watch sunrise at Mount Batur', d:'A pre-dawn hike rewarded with a volcano-framed sunrise over Bali.', cat:'adventure', dur:'morning'},
-     {t:'Walk the Tegallalang rice terraces', d:'Bright green paddies stepping down the hillside, best early before the tour buses.', cat:'nature', dur:'half'},
-     {t:'Surf beginner breaks at Canggu', d:'Warm water, forgiving waves, and beach bars for the recovery.', cat:'adventure', dur:'half'},
-     {t:'Visit a sunset temple ceremony at Uluwatu', d:'Clifftop temple, ocean views, and a traditional Kecak fire dance.', cat:'culture', dur:'evening'}
    ]},
   {name:'Sri Lanka', region:'South Asia', trend:"Tea hills, ancient ruins, elephants on the road.",
    blurb:"A small island that packs beaches, jungle, and hill country into a single loop.",
    activities:[
-     {t:'Ride the train through the tea hills to Ella', d:'One of the most scenic rail routes anywhere, no upgrade needed for the view.', cat:'nature', dur:'half'},
-     {t:'Climb Sigiriya rock fortress at sunrise', d:'Ancient frescoes and a summit view over the jungle canopy.', cat:'culture', dur:'morning'},
      {t:'Spot elephants in Udawalawe National Park', d:'One of the more reliable places in Asia to see wild elephants up close.', cat:'nature', dur:'half'},
      {t:'Learn to cook Sri Lankan curry in Galle', d:'A coastal fort town, and a cooking class heavy on coconut and spice.', cat:'food', dur:'half'}
    ]},
   {name:'Jordan', region:'Middle East', trend:"Ancient stone, desert silence, floating in salt.",
    blurb:"A rose-red city carved into rock and a desert landscape that feels otherworldly.",
    activities:[
-     {t:'Walk into Petra through the Siq at dawn', d:'The Treasury reveals itself slowly through a narrow rock canyon.', cat:'culture', dur:'morning'},
-     {t:'Camp under the stars in Wadi Rum', d:'Red desert, Bedouin hospitality, and skies with almost no light pollution.', cat:'adventure', dur:'evening'},
-     {t:'Float in the Dead Sea', d:"So much salt you can't help but float, mud included.", cat:'nature', dur:'half'},
-     {t:'Dive the coral reefs of Aqaba', d:"The Red Sea's calm, clear water and an easy add-on to a desert trip.", cat:'adventure', dur:'half'}
    ]},
   {name:'Australia', region:'Oceania', trend:"Reef, outback, a coastline built for road trips.",
    blurb:"A continent-sized country where the drive between stops is half the trip.",
    activities:[
-     {t:'Snorkel the Great Barrier Reef', d:'Still one of the best reef systems on Earth, even after the bleaching headlines.', cat:'nature', dur:'full'},
-     {t:'Watch sunset over Uluru', d:'The rock changes color as the sun drops, best seen from a quiet distance.', cat:'culture', dur:'evening'},
-     {t:'Surf at Bondi then walk the coastal path to Coogee', d:'A classic Sydney morning, ocean pools included.', cat:'adventure', dur:'half'},
-     {t:'Road trip the Great Ocean Road', d:'Limestone stacks, coastal cliffs, and small towns worth the detour.', cat:'nature', dur:'full'}
    ]},
   {name:'Argentina', region:'South America', trend:"Steak, tango, glaciers at the edge of the map.",
    blurb:"A country that stretches from subtropical north to Patagonian ice, with Buenos Aires holding it all together.",
    activities:[
-     {t:'Watch tango in a San Telmo milonga', d:"Locals dancing, not a tourist show, in one of Buenos Aires' oldest neighborhoods.", cat:'culture', dur:'evening'},
-     {t:'Trek to the base of Mount Fitz Roy', d:'A demanding day hike near El Chalten, glacier views included.', cat:'adventure', dur:'full'},
-     {t:'Watch ice calve off the Perito Moreno Glacier', d:'A glacier still advancing, with viewing platforms close enough to hear it crack.', cat:'nature', dur:'half'},
-     {t:'Eat a proper asado in the Argentine countryside', d:'Slow-grilled beef, red wine, and no rush to finish.', cat:'food', dur:'evening'}
    ]},
   {name:'Chile', region:'South America', trend:"Desert, volcanoes, the end of the world.",
    blurb:"A country so long it holds desert, vineyards, lakes, and glaciers all in one line.",
    activities:[
-     {t:"Watch the sunset over the Atacama's Valle de la Luna", d:'Salt flats and rock formations that genuinely look lunar.', cat:'nature', dur:'evening'},
-     {t:'Hike the towers in Torres del Paine', d:"Patagonia's signature trek, granite spires at the finish.", cat:'adventure', dur:'multi'},
-     {t:'Stargaze in the Atacama Desert', d:'Some of the clearest, darkest skies anywhere, with observatories to match.', cat:'nature', dur:'evening'},
-     {t:'Taste wine in the Colchagua Valley', d:"Chile's best reds, an easy day trip from Santiago.", cat:'food', dur:'half'}
    ]},
   {name:'Mexico', region:'North America', trend:"Ruins, street food, coastlines on both sides.",
    blurb:"Ancient pyramids, colonial cities, and a food scene that rewards wandering off the resort strip.",
    activities:[
      {t:'Climb the pyramids at Chichen Itza early', d:'Arrive at opening to beat both the heat and the crowds.', cat:'culture', dur:'morning'},
-     {t:'Snorkel a cenote in the Yucatan', d:'Freshwater sinkholes with visibility that makes the light shafts visible underwater.', cat:'nature', dur:'half'},
-     {t:'Eat tacos al pastor from a Mexico City trompo stand', d:'Pineapple-topped, spit-roasted, and best eaten standing on the sidewalk.', cat:'food', dur:'evening'},
      {t:'Wander the colorful streets of Guanajuato', d:'A hillside colonial city built around alleys too narrow for cars.', cat:'culture', dur:'half'}
    ]}
 ];
@@ -2642,23 +2556,9 @@ const CURATED = {};
 CURATED_LIST.forEach(c=>{ CURATED[norm(c.name)] = c; });
 const AVAILABLE_NAMES = CURATED_LIST.map(c=>c.name);
 const TRENDING_NAMES = ['Japan','Iceland','Greece','Kenya','Peru','Thailand'];
-/* Small curated set of verified real photos for homepage cards. Countries not
-   listed here simply render without a thumbnail — nothing breaks. */
-const CARD_IMG = {
-  'Japan': 'https://images.unsplash.com/photo-1749642892861-0ab4bfcf42b0?auto=format&fit=crop&w=600&q=60',
-  'Iceland': 'https://images.unsplash.com/photo-1513786704796-b35842f0dca6?auto=format&fit=crop&w=600&q=60',
-  'Greece': 'https://images.unsplash.com/photo-1547141749-e5222f8b8646?auto=format&fit=crop&w=600&q=60',
-  'Thailand': 'https://images.unsplash.com/photo-1762950297550-1d8d7cce12ae?auto=format&fit=crop&w=600&q=60',
-  'Costa Rica': 'https://images.unsplash.com/photo-1725470273987-b388e0237fc4?auto=format&fit=crop&w=600&q=60',
-  'South Africa': 'https://images.unsplash.com/photo-1744604030401-b24c5975a574?auto=format&fit=crop&w=600&q=60',
-  'Tanzania': 'https://images.unsplash.com/photo-1757006910253-54c768b0b8cb?auto=format&fit=crop&w=600&q=60',
-  'Norway': 'https://images.unsplash.com/photo-1707550283340-6f47c3343a13?auto=format&fit=crop&w=600&q=60',
-  'Morocco': 'https://images.unsplash.com/photo-1499175250637-ada91806a602?auto=format&fit=crop&w=600&q=60',
-  'Egypt': 'https://images.unsplash.com/photo-1761688200139-fa6c455528b9?auto=format&fit=crop&w=600&q=60',
-  'Vietnam': 'https://images.unsplash.com/photo-1761127138372-cad230082b19?auto=format&fit=crop&w=600&q=60',
-  'Kenya': 'https://images.unsplash.com/photo-1745526180300-443ef46e6a73?auto=format&fit=crop&w=600&q=60',
-  'Peru': 'https://images.unsplash.com/photo-1765031039993-11b3730d5a94?auto=format&fit=crop&w=600&q=60'
-};
+/* Country photos come from content/places.json (heroImage), so one change there updates every page. */
+const CARD_IMG = {};
+CURATED_LIST.forEach(c=>{ if(c.heroImage) CARD_IMG[c.name] = c.heroImage; });
 
 /* ---- Self-serve content feed -------------------------------------------
    Paste your published Google Sheet feed URL below (see the opensheet.elk.sh
@@ -2729,7 +2629,7 @@ async function loadAdminPlaces(file){
       if(c.region) cur.region=c.region;
       if(c.blurb) cur.blurb=c.blurb;
       if(c.uniqueness) cur.uniqueness=c.uniqueness;
-      if(c.heroImage) cur.heroImage=c.heroImage;
+      ['heroImage','heroPlace','heroCredit','heroLicence','heroSource'].forEach(k=>{ if(c[k]) cur[k]=c[k]; });
       if(c.snapshot) cur.snapshot=c.snapshot;
       if(Array.isArray(c.faq) && c.faq.length) cur.faq=c.faq;
       if(Array.isArray(c.seasons) && c.seasons.length) cur.seasons=c.seasons;
@@ -2741,6 +2641,10 @@ async function loadAdminPlaces(file){
         if(ex){ if(obj.d) ex.d=obj.d; if(obj.cat) ex.cat=obj.cat; if(obj.dur) ex.dur=obj.dur; ex.img=obj.img; ex.credit=obj.credit; if(obj.theme) ex.theme=obj.theme; if(obj.when) ex.when=obj.when; }
         else cur.activities.push(obj);
       });
+      if(full){ /* the shared list always comes first */
+        const order=new Map((c.activities||[]).map((a,i)=>[norm((a.title||'').trim()),i]));
+        cur.activities.sort((a,b)=>(order.has(norm(a.t))?order.get(norm(a.t)):999)-(order.has(norm(b.t))?order.get(norm(b.t)):999));
+      }
     });
     if(panel.classList.contains('show')){
       const cur=CURATED[norm(document.getElementById('panelName').textContent)];
@@ -3075,7 +2979,7 @@ function renderItemRow(c, a, opts){
 function renderCuratedPanel(c){
   const heroImg = document.getElementById('panelHeroImg');
   if(c.heroImage){
-    heroImg.innerHTML = `<img src="${duImg(c.heroImage, panel.clientWidth||400)}" alt="" fetchpriority="high">`;
+    heroImg.innerHTML = `<img src="${duImg(c.heroImage, panel.clientWidth||400)}" alt="${escH(c.heroPlace||'')}" fetchpriority="high">${c.heroCredit?`<a class="panel-credit" href="${escH(c.heroSource||c.heroImage)}" target="_blank" rel="noopener">Photo: ${escH(c.heroCredit)}${c.heroLicence?', '+escH(c.heroLicence):''}</a>`:''}`;
     heroImg.classList.add('show');
   } else {
     heroImg.innerHTML = '';
@@ -3757,6 +3661,9 @@ document.getElementById('matchLength').addEventListener('change', renderMatch);
   function faqBlock(f){ return f ? `<p>${f.a}</p>` : ''; }
   /* One country, one topic: say the answer first. */
   const TOPICS = [
+    {re:/\b(?:photos?|pictures?|pics?|images?|films?|videos?|vlogs?|look like|looks like)\b/, make:(c,q)=>{
+      const f = chatFilms(q, c), p = (c.activities||[]).filter(a=>a.img).slice(0,5);
+      return (f?`<p>I filmed this in ${c.name}:</p>`+f:/\b(?:films?|videos?|vlogs?)\b/.test(q)?`<p>I haven't filmed in ${c.name} yet.${p.length?' Here is what it looks like:':''}</p>`:'')+(p.length?(f?'<p>And some photos:</p>':/films?|videos?|vlogs?/.test(q)?'':`<p>Here's a look at ${c.name}:</p>`)+activityBlock(p):''); }},
     {re:/\bvisas?\b|\bentry requirements?\b|\bpassport\b|\bk-?eta\b|\besta\b/, make:c=>{
       const f = faqFind(c,/visa|k-eta/i);
       return `<p>${f ? f.a : c.snapshot.visa}</p><p class="chat-smart">Visa rules change, so confirm with the embassy before you book.</p>`; }},
@@ -3787,10 +3694,14 @@ document.getElementById('matchLength').addEventListener('change', renderMatch);
       return h+`<p class="chat-smart">These are estimates, not live prices.</p>`; }}
   ];
   const CAT_THEMES = {
-    Wildlife:/wildlife|nature/i, Beaches:/coast|water/i, Food:/food/i, Adventure:/adventure/i, Culture:/culture|history/i
+    Wildlife:/wildlife|nature/i, Beaches:/beach|coast|water/i, Food:/food/i, Adventure:/adventure/i, Culture:/culture|history/i
   };
+  const chatCredit = k=>`<a class="chat-credit" href="${escH(k.url)}" target="_blank" rel="noopener">Photo: ${escH(k.by)}${k.lic?', '+escH(k.lic):''}</a>`;
+  /* The country's own photo on top of its answers. Same photo as on its page: it comes from content/places.json */
+  const chatHero = c=>c.heroImage ? `<div class="chat-hero"><img src="${duImg(c.heroImage,330)}" alt="${escH(c.heroPlace||c.name)}" onerror="this.parentNode.remove()">${c.heroPlace?`<i>${escH(c.heroPlace)}</i>`:''}</div>${c.heroCredit?chatCredit({by:c.heroCredit, lic:c.heroLicence||'', url:c.heroSource||c.heroImage}):''}` : '';
+  const chatFilms = (q, c)=>{ const f = window.DU && DU.films ? DU.films(q, c?[c.name]:[]) : []; return f.length ? `<div class="chat-activities">${f.map(x=>`<a class="chat-activity has-pic" href="places/${slugify(x[1])}.html#film-${x[2]}"><img src="https://i.ytimg.com/vi/${x[2]}/mqdefault.jpg" alt=""><div><b>${escH(x[0])}</b><span>Filmed by me in ${escH(x[1])}. Tap to watch.</span></div></a>`).join('')}</div>` : ''; };
   function activityBlock(list){
-    return `<div class="chat-activities">${list.map(a=>`<div class="chat-activity"><b>${a.t}</b>${a.d?`<span>${a.d}</span>`:''}</div>`).join('')}</div>`;
+    return `<div class="chat-activities">${list.map(a=>`<div class="chat-activity${a.img?' has-pic':''}">${a.img?`<img src="${duImg(a.img,120)}" alt="" loading="lazy" onerror="this.remove()">`:''}<div><b>${a.t}</b>${a.d?`<span>${a.d}</span>`:''}${a.credit&&a.img?chatCredit(a.credit):''}</div></div>`).join('')}</div>`;
   }
   function topicAnswer(c, q){
     for(const t of TOPICS){ if(t.re.test(q)){ const h = t.make(c,q); if(h) return h; } }
@@ -3814,7 +3725,7 @@ document.getElementById('matchLength').addEventListener('change', renderMatch);
     </div>`;
   }
   function sayCountry(c, inner){
-    addMsg(`<div class="chat-profile"><b class="chat-profile-name">${c.name}</b>${inner}</div>`+countryActions(c), 'bot');
+    addMsg(`<div class="chat-profile">${/<img/.test(inner)?'':chatHero(c)}<b class="chat-profile-name">${c.name}</b>${inner}</div>`+countryActions(c), 'bot');
     bindProfileActions(chatMessages.lastElementChild, c);
   }
   function sayIdeas(html, ideas){
@@ -4056,8 +3967,8 @@ document.getElementById('matchLength').addEventListener('change', renderMatch);
     const ratings = (c.snapshot && c.snapshot.ratings) || [];
     const top = ratings.slice().sort((a,b)=>b.stars-a.stars).slice(0,3);
     const db = c.snapshot && c.snapshot.dailyBudget;
-    const acts = (c.activities||[]).filter(a=>a.t).slice(0,4);
-    let html = `<b class="chat-profile-name">${c.name}${c.region?` <span class="chat-region">— ${c.region}</span>`:''}</b>`;
+    const acts = (c.activities||[]).filter(a=>a.t).slice(0,10).sort((a,b)=>(b.img?1:0)-(a.img?1:0)).slice(0,4);
+    let html = chatHero(c)+`<b class="chat-profile-name">${c.name}${c.region?` <span class="chat-region">— ${c.region}</span>`:''}</b>`;
     if(c.blurb) html += `<p>${c.blurb}</p>`;
     if(top.length) html += `<div class="chat-tags">${top.map(r=>`<span class="chat-tag">${starGlyphs(r.stars)} ${r.category}</span>`).join('')}</div>`;
     if(db && typeof db.low==='number' && typeof db.high==='number') html += `<div class="chat-budget">Typical daily budget: <b>$${db.low}–$${db.high}/day</b></div>`;
@@ -4079,7 +3990,7 @@ document.getElementById('matchLength').addEventListener('change', renderMatch);
     if(feeQA) confirmBits.push('entry-fee prices');
     if(confirmBits.length) html += `<div class="chat-smart">Confirm ${confirmBits.join(' and ')} before you travel: they can change, and this site's figures are estimates, not live prices.</div>`;
     if(acts.length){
-      html += `<div class="chat-activities">${acts.map(a=>`<div class="chat-activity"><b>${a.t}</b>${a.d?`<span>${a.d}</span>`:''}</div>`).join('')}</div>`;
+      html += activityBlock(acts);
     } else {
       html += `<p>We don't have specific activities logged for ${c.name} yet, but the full guide has what we do have.</p>`;
     }
@@ -4234,7 +4145,7 @@ ${dayHtml}
       if(keepBtn.dataset.done){ window.__openTrip(); return; }
       const from = itinerary.reduce((m, x)=>Math.max(m, x.day||1), 0), have = new Set(itinerary.map(x=>x.countryId+'|'+x.title));
       plan.forEach((acts, i)=>acts.forEach(a=>{ if(have.has(norm(c.name)+'|'+a.t)) return;
-        itinerary.push({countryId:norm(c.name), countryName:c.name, title:a.t, dur:a.dur||'half', cat:a.cat||'', desc:a.d||'', day:from+i+1, time:'', timeEnd:'', place:'', img:'', multiPart:a.multiPart||0, multiTotal:a.multiTotal||0}); }));
+        itinerary.push({countryId:norm(c.name), countryName:c.name, title:a.t, dur:a.dur||'half', cat:a.cat||'', desc:a.d||'', day:from+i+1, time:'', timeEnd:'', place:'', img:a.img||'', multiPart:a.multiPart||0, multiTotal:a.multiTotal||0}); }));
       renderItinerary(); keepBtn.dataset.done = '1'; keepBtn.textContent = 'Open My Trip';
     });
     const dlBtn = msg.querySelector('[data-download-itinerary]');
@@ -4262,7 +4173,7 @@ ${dayHtml}
   }
   function ownTitle(t){ t = t.replace(/^(?:please |and |then |also |i'?d |i'?m |i |we'?d |we |want to |want |wanna |would |like to |love to |like |love |some |need to |going to |add )+/i,'').trim() || t; return t[0].toUpperCase()+t.slice(1); }
   /* Not sure? Show a few real options with an Add button instead of guessing. */
-  function pickRow(a, day){ return `<div class="wish"><span class="wish-t"><b>${escH(a.t)}</b><small>${escH(a.c.name)}${a.price?' · '+escH(a.price):''}</small></span><button type="button" data-bound="1" class="wish-add" data-pick="${a.i}" data-day="${day||0}" aria-label="Add ${escH(a.t)}">Add</button></div>`; }
+  function pickRow(a, day){ return `<div class="wish">${a.img?`<img class="ss-shot" src="${window.DU.pic(a.img,100)}" alt="" loading="lazy" onerror="this.remove()">`:''}<span class="wish-t"><b>${escH(a.t)}</b><small>${escH(a.c.name)}${a.price?' · '+escH(a.price):''}</small></span><button type="button" data-bound="1" class="wish-add" data-pick="${a.i}" data-day="${day||0}" aria-label="Add ${escH(a.t)}">Add</button></div>`; }
   function wirePicks(msg){
     msg.querySelectorAll('[data-pick]').forEach(b=>b.addEventListener('click', ()=>{
       const a = window.DU.db().a[+b.dataset.pick], T = window.DU.trip, on = T.has(a);
@@ -4426,7 +4337,7 @@ ${dayHtml}
       sayCountry(mentioned, (b ? `<p>${d} days in ${mentioned.name} comes to about <b>$${(b.low*d).toLocaleString('en-US')}–$${(b.high*d).toLocaleString('en-US')}</b> per person, flights not included.</p>` : '')+topicAnswer(mentioned, q)); return;
     }
     if(mentioned && detectItineraryIntent(q)){
-      if(noSuggest(mentioned)){ sayCountry(mentioned, TOPICS[1].make(mentioned)+`<p>I'd rather not plan a trip there right now.</p>`); return; }
+      if(noSuggest(mentioned)){ sayCountry(mentioned, TOPICS.find(t=>t.re.test('safe')).make(mentioned)+`<p>I'd rather not plan a trip there right now.</p>`); return; }
       const asked = q.match(/(\d+)\s*-?\s*days?/);
       if(asked && +asked[1]>21) addMsg(`I can plan up to 21 days at a time, so here's a 21-day version.`, 'bot');
       const go = ()=>renderChatItinerary(mentioned, detectDayCount(q) || 7, window.DU && window.DU.db() ? window.DU.understand(raw).spots : []);
@@ -4448,6 +4359,13 @@ ${dayHtml}
       const t = topicAnswer(mentioned, q);
       if(t) sayCountry(mentioned, t); else renderCountryProfile(mentioned.name);
       return;
+    }
+    if(/\b(?:who|whose|credits?)\b.*\b(?:photos?|pictures?|images?|photographers?)\b|\b(?:photos?|pictures?|images?) credits?\b|\bphotographers?\b/.test(q)){
+      addMsg(`<div class="chat-profile"><p>The gallery and the films are mine. For places I haven't reached yet, I use photos by other people who chose to share them, and their name is next to each photo.</p></div><div class="chat-suggest"><a class="chat-link-btn" href="credits.html">See every photographer →</a><a class="chat-link-btn" href="gallery.html">Open my gallery →</a></div>`, 'bot'); return;
+    }
+    if(/\b(?:films?|videos?|vlogs?)\b/.test(q) && window.DU && !detectItineraryIntent(q)){
+      if(!DU.db()){ DU.load().then(()=>ask(raw, true), ()=>addMsg('That did not load. Check your connection and try again.', 'bot')); return; }
+      const f = chatFilms(q); if(f){ addMsg(`<div class="chat-profile"><p>Here are my films:</p>${f}</div><div class="chat-suggest"><a class="chat-link-btn" href="gallery.html">Open the gallery →</a></div>`, 'bot'); return; }
     }
     if(detectItineraryIntent(q) && !regionOf(q) && !wordCategory(q) && !detectBudget(q)){
       sayIdeas("Happy to. Which country, and how many days?", ['Plan 5 days in Rwanda','Plan 7 days in Japan','Plan 10 days in Morocco']); return;
@@ -5256,7 +5174,7 @@ function itinDayHtml(plan, countryName, cost){
           ${a.d?`<p class="itin-tl-desc">${a.d}</p>`:''}
           ${fee && fee.note?`<p class="itin-tl-fee">${escH(fee.note)}</p>`:''}
         </div>
-        ${icon?`<div class="itin-tl-icon">${icon}</div>`:''}
+        ${a.img?`<div class="itin-tl-pic"><img src="${duImg(a.img,120)}" alt="" loading="lazy" onerror="this.remove()">${icon?`<div class="itin-tl-icon">${icon}</div>`:''}</div>`:icon?`<div class="itin-tl-icon">${icon}</div>`:''}
       </div>`;
     }).join('');
     return label+`<div class="itin-tl-day">${rows}</div>`;

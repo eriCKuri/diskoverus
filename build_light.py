@@ -30,6 +30,14 @@ def cover_order(items):
     return [{k: v for k, v in x.items() if k != '_v'} for x in out]
 
 
+def short(u):
+    """Photo address made short, so the search file stays small. assets/site.js turns it back into a full one."""
+    m = re.match(r'https://upload\.wikimedia\.org/wikipedia/commons/thumb/(\w/\w\w/[^/]+)/\d+px-(.+)$', u or '')
+    if m: return m[1] if m[2] == m[1].split('/')[-1] else m[1] + '|' + m[2]
+    m = re.match(r'https://images\.unsplash\.com/(photo-[\w-]+)', u or '')
+    return m[1] if m else (u or '')
+
+
 def search_file(countries, posts, gallery):
     """Short lists instead of names for every field, so the file is small enough for a phone."""
     page = open('index.html', encoding='utf-8').read()
@@ -47,20 +55,21 @@ def search_file(countries, posts, gallery):
         best = sum(r.get('stars', 0) for r in snap.get('ratings') or [])
         s = slug(c['name'])
         C.append([c['name'], s if os.path.exists('places/%s.html' % s) else '', c.get('region') or '', (snap.get('practical') or {}).get('capital') or '',
-                  1 if c['name'] in skip else 0, b.get('low') or 0, b.get('high') or 0, best])
+                  1 if c['name'] in skip else 0, b.get('low') or 0, b.get('high') or 0, best, short(c.get('heroImage'))])
         for a in c.get('activities') or []:
             if not (a.get('title') or '').strip(): continue
             t = a.get('theme') or ''
             if t not in themes: themes.append(t)
-            A.append([n, a['title'], a.get('description') or '', themes.index(t), a.get('duration') or 'half', a.get('category') or '', prices.get((c['name'], a['title']), '')])
+            A.append([n, a['title'], a.get('description') or '', themes.index(t), a.get('duration') or 'half', a.get('category') or '', prices.get((c['name'], a['title']), ''), short(a.get('image'))])
     J = [[p['title'], p.get('excerpt') or '', p['slug'], ' '.join(p.get('countries') or []), p.get('postDate') or ''] for p in posts if p.get('title') and p.get('slug')]
-    P = [[g.get('place') or g.get('country') or 'Photo', g.get('country') or '', g.get('caption') or ''] for g in gallery]
-    json.dump({'c': C, 'a': A, 'th': themes, 'j': J, 'p': P}, open('content/search.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    P = [[g.get('place') or g.get('country') or 'Photo', g.get('country') or '', g.get('caption') or '', os.path.splitext(os.path.basename(((g.get('images') or [g.get('image')])[0]) or ''))[0]] for g in gallery]
+    F = [[v['title'].strip(' |'), v['country'], re.search(r'(?:youtu\.be/|v=|shorts/|embed/)([\w-]{11})', v['youtube'])[1]] for v in json.load(open('content/videos.json', encoding='utf-8'))['items'] if v.get('youtube')]
+    json.dump({'c': C, 'a': A, 'th': themes, 'j': J, 'p': P, 'f': F}, open('content/search.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 
 
 def main():
     d = json.load(open('content/places.json', encoding='utf-8'))
-    keep = ('name', 'region', 'blurb', 'heroImage', 'snapshot')
+    keep = ('name', 'region', 'blurb', 'heroImage', 'heroPlace', 'heroCredit', 'heroLicence', 'heroSource', 'snapshot')
     os.makedirs('assets/thumbs', exist_ok=True)
     g = json.load(open('content/gallery.json', encoding='utf-8'))['items']
     b = json.load(open('content/blog.json', encoding='utf-8'))['posts']

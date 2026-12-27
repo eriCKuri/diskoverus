@@ -1006,3 +1006,22 @@ html .pc-v2 .pc-add.added, html[data-theme="light"] .pc-v2 .pc-add.added{backgro
 }
 @media (min-width:1000px){ .pc-items:has(> :nth-child(4):last-child){grid-template-columns:repeat(4,1fr);} .has-pics .pc-items:has(> :nth-child(4):last-child) :is(.pc-thumb,.pc-ic){aspect-ratio:4/3;} }
 .pc-v2 .pc-price{margin-left:0; margin-right:4px;}
+
+/* ═════════ Photos everywhere, from one list (content/places.json) ═════════ */
+.pc-mini{position:absolute; left:12px; top:12px; width:34px; height:34px !important; aspect-ratio:auto !important; border-radius:50%; background:rgba(0,0,0,.62) !important; color:#f6f1e7 !important; min-height:0 !important;}
+.pc-mini::before{width:18px !important; height:18px !important;}
+.pc-ic.pc-mini, .pc-mini{display:flex; align-items:center; justify-content:center;} .pc-mini::before{content:""; background:currentColor; -webkit-mask:var(--i) center/contain no-repeat; mask:var(--i) center/contain no-repeat;}
+.pc-hero-inner .pc-hero-place{position:absolute; left:16px; bottom:13px; z-index:1; color:#fff; font:500 15px Inter,sans-serif; text-shadow:0 1px 6px rgba(0,0,0,.6);}
+.pc-hero-credit{display:block; margin:6px 2px 0; font-size:11.5px; color:var(--text-meta); text-decoration:none; text-align:right;} .pc-hero-credit:hover{text-decoration:underline;}
+html .pc-nearby-card img:not(.pc-nearby-map){object-fit:cover;}
+.ss-shot{width:56px; height:44px; border-radius:9px; object-fit:cover; flex:none; background:rgba(201,168,118,.12);}
+.chat-hero{position:relative; margin:-2px 0 6px; border-radius:12px; overflow:hidden; height:132px; background:rgba(201,168,118,.12);} .chat-hero img{width:100%; height:100%; object-fit:cover; display:block;}
+.chat-hero i{position:absolute; left:10px; bottom:8px; font-style:normal; font-size:12px; font-weight:600; color:#fff; text-shadow:0 1px 5px rgba(0,0,0,.8);}
+.chat-credit{display:block; font-size:10.5px; line-height:1.4; color:var(--text-dim) !important; text-decoration:none; margin:3px 0 4px; overflow-wrap:anywhere;} .chat-credit:hover{text-decoration:underline;}
+.chat-activity.has-pic{display:flex; gap:10px; align-items:flex-start; text-decoration:none; color:inherit;} .chat-activity.has-pic > img{width:72px; height:60px; border-radius:8px; object-fit:cover; flex:none;} .chat-activity.has-pic > div{min-width:0;}
+.itin-tl-pic{position:relative; width:64px; height:54px; flex:none; align-self:flex-start;} .itin-tl-pic > img{width:100%; height:100%; border-radius:9px; object-fit:cover; display:block;} .itin-tl-pic .itin-tl-icon{position:absolute; right:-5px; bottom:-5px; width:22px; height:22px; background:#141414; margin:0;} .itin-tl-pic .itin-tl-icon svg{width:12px; height:12px;} .itin-tl-pic .itin-tl-icon img{width:12px; height:12px;}
+.panel-credit{position:absolute; right:10px; bottom:7px; z-index:2; font-size:10.5px; color:rgba(255,255,255,.86); text-decoration:none; text-shadow:0 1px 4px rgba(0,0,0,.8);}
+.credits details{border-top:1px solid var(--line);} .credits summary{cursor:pointer; min-height:46px; display:flex; align-items:center; justify-content:space-between; font-family:Fraunces,serif; font-size:17px;} .credits summary em{font:500 12px "IBM Plex Mono",monospace; color:var(--text-dim);}
+.credits ul{padding-left:18px; margin:0 0 10px;} .credits li{font-size:13.5px; line-height:1.6; overflow-wrap:anywhere;}
+.pc-hero-inner img{object-position:50% 32%}
+@media(min-width:900px){.pc-v2 .pc-hero-inner,.pc-hero .pc-hero-inner{height:auto;aspect-ratio:2.35/1;max-height:min(56vh,460px)}.pc-hero-inner img{height:100%}}

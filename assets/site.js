@@ -92,12 +92,12 @@
   function loadSearch(){
     return loading || (loading = fetch(PRE+'content/search.json').then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(d){
       var df = {}, vocab = {};
-      DB = {c:d.c.map(function(c, i){ return {i:i, name:c[0], slug:c[1], region:c[2], capital:c[3], skip:!!c[4], low:c[5], high:c[6], stars:c[7], p:plain(c[0])}; }), j:d.j, p:d.p, byName:{}, names:[], df:df, vocab:vocab};
+      DB = {c:d.c.map(function(c, i){ return {i:i, name:c[0], slug:c[1], region:c[2], capital:c[3], skip:!!c[4], low:c[5], high:c[6], stars:c[7], img:c[8]||'', p:plain(c[0])}; }), j:d.j, p:d.p, f:d.f||[], byName:{}, names:[], df:df, vocab:vocab};
       DB.c.forEach(function(c){ DB.byName[c.name] = c; DB.names.push([c.p, c]); var cap = plain(c.capital); if(cap && cap.length > 3 && !STOP[cap]){ DB.names.push([cap, c, 1]); CITY[cap] = 1; } });
       Object.keys(ALIAS).forEach(function(a){ var c = DB.byName[ALIAS[a]]; if(c) DB.names.push([a, c, 1]); });
       DB.names.sort(function(a, b){ return b[0].length - a[0].length; });
       DB.a = d.a.map(function(a, i){
-        var o = {i:i, c:DB.c[a[0]], t:a[1], d:a[2], th:d.th[a[3]]||'', dur:a[4], cat:a[5], price:a[6]||''};
+        var o = {i:i, c:DB.c[a[0]], t:a[1], d:a[2], th:d.th[a[3]]||'', dur:a[4], cat:a[5], price:a[6]||'', img:a[7]||''};
         o.at = (d.at = d.at || {})[a[0]] = ((d.at[a[0]]) || 0) + 1; o.pt = plain(o.t); o.pd = plain(o.d);
         o.T = {}; o.D = {}; o.H = {};
         o.pt.split(' ').forEach(function(w){ o.T[stem(w)] = 1; }); o.pd.split(' ').forEach(function(w){ o.D[stem(w)] = 1; }); plain(o.th).split(' ').forEach(function(w){ o.H[stem(w)] = 1; });
@@ -106,6 +106,13 @@
       });
       return DB;
     }).catch(function(e){ loading = null; throw e; }));
+  }
+  /* Short photo address from search.json back to a full one (see short() in build_light.py) */
+  function pic(k, w){
+    if(!k) return '';
+    if(k.indexOf('photo-') === 0) return 'https://images.unsplash.com/'+k+'?auto=format&fit=crop&w='+(w > 120 ? 640 : 200)+'&q=55';
+    if(/^https?:|^\/|^(?:\.\.\/)?assets\//.test(k)) return k;
+    var x = k.split('|'); return 'https://upload.wikimedia.org/wikipedia/commons/thumb/'+x[0]+'/'+(w > 330 ? 500 : w > 120 ? 330 : 120)+'px-'+(x[1] || x[0].split('/').pop());
   }
   function near(a, b, max){                       // spelling distance, stops early
     if(Math.abs(a.length-b.length) > max) return 9;
@@ -325,6 +332,11 @@
       if(b.href){ remember(input.value.trim()); if(b.href.split('#')[0] === location.href.split('#')[0]) close(); }
     });
   }
+  /* Kuri's own films: by country, by words in the title, or by asking for a film or video */
+  function filmsFor(q, cs){
+    var p = plain(q), ask = /\b(films?|videos?|vlogs?|youtube|cinematic|watch)\b/.test(p), ws = p.split(' ').filter(function(w){ return w.length > 3 && !STOP[w]; });
+    return DB.f.filter(function(f){ var t = ' '+plain(f[0])+' '; return ask ? (!cs.length || cs.some(function(c){ return c.name === f[1]; })) : (cs.some(function(c){ return c.name === f[1]; }) && plain(f[1]) === p) || ws.some(function(w){ return plain(f[1]).indexOf(w) < 0 && t.indexOf(' '+w+' ') > -1; }); }).slice(0, 3);
+  }
   function remember(q){ if(q.length < 3) return; try{ var r = JSON.parse(localStorage.getItem('du_recent')||'[]').filter(function(x){ return x.toLowerCase() !== q.toLowerCase(); }); r.unshift(q.slice(0, 60)); localStorage.setItem('du_recent', JSON.stringify(r.slice(0, 4))); }catch(e){} }
   function move(d){
     var els = results.querySelectorAll('.ss-item'); if(!els.length) return;
@@ -341,9 +353,10 @@
   function close(){ if(!panel || !panel.classList.contains('show')) return; if(talking) talking.abort(); scrim.classList.remove('show'); panel.classList.remove('show'); document.documentElement.classList.remove('du-finding'); input.blur(); if(back && back.focus && back.offsetParent) back.focus({preventScroll:true}); }
   function icon(p){ return '<span class="ss-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'+p+'</svg></span>'; }
   var PIN = '<path d="M12 21s-7-7.2-7-12a7 7 0 0 1 14 0c0 4.8-7 12-7 12Z"/><circle cx="12" cy="9" r="2.4"/>', PAGE = '<path d="M6 3h9l4 4v14H6ZM9 11h7M9 15h7"/>', CAM = '<path d="M4 8h3l1.5-2h7L17 8h3v11H4Z"/><circle cx="12" cy="13" r="3.4"/>', TALK = '<path d="M4 5h16v11H9l-5 4Z"/>';
-  function item(u, ic, t, s){ return '<a class="ss-item" href="'+esc(u)+'">'+icon(ic)+'<span class="ss-txt"><b>'+esc(t)+'</b><span>'+esc(s||'')+'</span></span></a>'; }
+  function shot(k){ return k ? '<img class="ss-shot" src="'+esc(pic(k, 100))+'" alt="" loading="lazy" decoding="async" onerror="this.remove()">' : ''; }
+  function item(u, ic, t, s, k){ return '<a class="ss-item" href="'+esc(u)+'">'+(k ? shot(k) : icon(ic))+'<span class="ss-txt"><b>'+esc(t)+'</b><span>'+esc(s||'')+'</span></span></a>'; }
   function cUrl(c){ return c.slug ? PRE+'places/'+c.slug+'.html' : PRE+'index.html'; }
-  function actRow(a){ return '<div class="ss-act"><a class="ss-item" href="'+cUrl(a.c)+'#do-'+slugify(a.t)+'"><span class="ss-txt"><b>'+esc(a.t)+'</b><span>'+esc(a.c.name)+(a.price ? ' · '+a.price : '')+'</span></span></a><button type="button" class="ss-add" data-add="'+a.i+'"></button></div>'; }
+  function actRow(a){ return '<div class="ss-act"><a class="ss-item" href="'+cUrl(a.c)+'#do-'+slugify(a.t)+'">'+shot(a.img)+'<span class="ss-txt"><b>'+esc(a.t)+'</b><span>'+esc(a.c.name)+(a.price ? ' · '+a.price : '')+'</span></span></a><button type="button" class="ss-add" data-add="'+a.i+'"></button></div>'; }
   function paint(){
     results.querySelectorAll('.ss-add').forEach(function(b){ var a = DB.a[+b.dataset.add], on = inTrip(a); b.classList.toggle('on', on); b.textContent = on ? 'Added' : 'Add'; b.setAttribute('aria-pressed', on); b.setAttribute('aria-label', (on ? 'Remove ' : 'Add ')+a.t+(on ? ' from' : ' to')+' My Trip'); });
     var n = tripGet().length; tripBar.hidden = !n; tripBar.querySelector('span').textContent = n+(n === 1 ? ' stop' : ' stops')+' in My Trip';
@@ -368,12 +381,13 @@
     }
     var gap = noGuide(q); if(gap){ results.innerHTML = '<p class="ss-note">I don’t have a guide for '+esc(gap)+' yet. You can still add your own stops there in My Trip.</p><div class="ss-group">Ideas</div>'+chips(IDEAS); results.scrollTop = 0; paint(); return; }
     var r = search(q);
-    var pl = r.places.length ? '<div class="ss-group">'+(r.named ? 'Places' : 'Good countries for this')+'</div>'+r.places.map(function(c){ return item(cUrl(c), PIN, c.name, c.region+(c.low ? ' · $'+c.low+'–$'+c.high+' a day' : '')); }).join('') : '';
+    var pl = r.places.length ? '<div class="ss-group">'+(r.named ? 'Places' : 'Good countries for this')+'</div>'+r.places.map(function(c){ return item(cUrl(c), PIN, c.name, c.region+(c.low ? ' · $'+c.low+'–$'+c.high+' a day' : ''), c.img); }).join('') : '';
     var ac = r.acts.length ? '<div class="ss-group">Things to do'+(r.u.countries.length === 1 ? ' in '+esc(r.u.countries[0].name) : '')+'</div>'+r.acts.slice(0, shown).map(actRow).join('')+(r.acts.length > shown ? '<div class="ss-cta quiet"><button type="button" data-more="1">Show more</button></div>' : '') : '';
     if(r.u.fixed && !new RegExp('\\b'+r.u.fixed, 'i').test(q)) html += '<p class="ss-note">Showing results for “'+esc(r.u.fixed)+'”.</p>';
     html += r.named ? pl+ac : ac+pl;
     if(r.journal.length) html += '<div class="ss-group">Journal</div>'+r.journal.map(function(j){ return item(PRE+'journal/'+j[2]+'.html', PAGE, j[0], j[1]); }).join('');
-    if(r.photos.length) html += '<div class="ss-group">Photos</div>'+r.photos.map(function(g){ return item(PRE+'gallery.html', CAM, g[0], g[1]); }).join('');
+    var films = filmsFor(q, r.u.countries); if(films.length) html += '<div class="ss-group">Films by Kuri</div>'+films.map(function(f){ var c = DB.byName[f[1]]; return item((c ? cUrl(c) : PRE+'gallery.html')+'#film-'+f[2], CAM, f[0], f[1], 'https://i.ytimg.com/vi/'+f[2]+'/mqdefault.jpg'); }).join('');
+    if(r.photos.length) html += '<div class="ss-group">Photos</div>'+r.photos.map(function(g){ return item(PRE+'gallery.html', CAM, g[0], g[1], g[3] ? PRE+'assets/thumbs/'+g[3]+'-400.webp' : ''); }).join('');
     if(!html) html = '<p class="ss-note">I didn’t find “'+esc(q)+'”. What is it closest to?</p>'+chips(['Beaches','Safari','Hiking','Street food','Temples','Snow']);
     html += '<div class="ss-group">Have a question?</div><button type="button" class="ss-item ss-askrow" data-ask="'+esc(q)+'">'+icon(TALK)+'<span class="ss-txt"><b>Ask Diskover</b><span>“'+esc(q)+'”</span></span></button>';
     results.innerHTML = html; if(shown === 8) results.scrollTop = 0; paint();
@@ -408,6 +422,7 @@
   }
   /* Coming from search: show the activity itself, not the top of a long page */
   function jumpToActivity(){
+    var fm = /^#film-([\w-]{11})$/.exec(location.hash), fb = fm && document.querySelector('.pc-film[data-yt="'+fm[1]+'"]'); if(fb){ setTimeout(function(){ fb.scrollIntoView({block:'center', inline:'center'}); }, 200); return; }
     var m = /^#do-(.+)$/.exec(location.hash); if(!m) return;
     [].some.call(document.querySelectorAll('[data-title]'), function(el){ if(slugify(el.dataset.title) !== m[1]) return false;
       var g = el.closest('.pc-group'); if(g) g.classList.remove('closed');
@@ -418,7 +433,7 @@
     document.querySelectorAll('[data-find]').forEach(function(b){ b.addEventListener('click', function(){ open(b.dataset.find || undefined); }); });
     document.querySelectorAll('[data-askfor]').forEach(function(b){ b.addEventListener('click', function(){ openAsk(b.dataset.askfor); }); });
   }
-  window.DU = {noGuide:noGuide, load:loadSearch, search:search, wishes:wishes, understand:function(q){ return understand(q); }, tidy:tidy, best:function(q, max){ var u = understand(q), one = {}, h = scoreActs(u, false).filter(function(x){ return x.cover >= .6 && (!max || (x.a.c.low+x.a.c.high)/2 <= max) && (!x.a.c.skip || u.countries.length); }); return {u:u, acts:h.filter(function(x){ var k = x.a.c.i; if(u.countries.length) return true; if(one[k]) return false; return one[k] = 1; }).map(function(x){ return x.a; })}; }, find:open, trip:{get:tripGet, set:tripSet, add:tripAdd, del:tripDel, has:inTrip, key:tkey, waiting:applyWaiting}, voice:voice, toast:toast, db:function(){ return DB; }};
+  window.DU = {pic:pic, films:function(q, names){ return DB ? filmsFor(q, (names||[]).map(function(n){ return DB.byName[n]; }).filter(Boolean)) : []; }, noGuide:noGuide, load:loadSearch, search:search, wishes:wishes, understand:function(q){ return understand(q); }, tidy:tidy, best:function(q, max){ var u = understand(q), one = {}, h = scoreActs(u, false).filter(function(x){ return x.cover >= .6 && (!max || (x.a.c.low+x.a.c.high)/2 <= max) && (!x.a.c.skip || u.countries.length); }); return {u:u, acts:h.filter(function(x){ var k = x.a.c.i; if(u.countries.length) return true; if(one[k]) return false; return one[k] = 1; }).map(function(x){ return x.a; })}; }, find:open, trip:{get:tripGet, set:tripSet, add:tripAdd, del:tripDel, has:inTrip, key:tkey, waiting:applyWaiting}, voice:voice, toast:toast, db:function(){ return DB; }};
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup); else setup();
 
   /* ─────────── one menu button on phones, instead of a second row of links ─────────── */

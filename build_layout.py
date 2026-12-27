@@ -2,7 +2,10 @@
 Order on every page: picture, name, key facts, Kuri's own films and photos (if any), things to do as
 picture cards, when to go, good to know, questions. Reading text sits lower down or behind a tap.
 - No main photo yet? The page shows the country's own outline (assets/shapes, made by tools/make_shapes.js).
-- Films come from content/videos.json, photos from content/gallery.json, matched by country name."""
+- Films come from content/videos.json, photos from content/gallery.json, matched by country name.
+ONE SOURCE FOR PHOTOS: content/places.json. Each activity has image, imageCredit, imageLicence, imageSource and each
+country heroImage, heroCredit, heroLicence, heroSource, heroPlace. Change a photo there, run build_site.py, and it changes on the country
+page, homepage, map, search, chat, trips, nearby cards and the credits page (build_credits.py)."""
 import glob, html, json, os, re
 
 e = lambda s: html.escape(str(s or ''), quote=True)
@@ -62,6 +65,40 @@ def picture(m):
     return t
 
 
+def bare(t):
+    return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', t))).strip()
+
+
+def credit(who, lic, url, cls='pc-credit'):
+    return '<a class="%s" href="%s" target="_blank" rel="noopener">Photo: %s%s</a>' % (cls, e(url), e(who), ', ' + e(lic) if lic else '')
+
+
+def sync_photo(a, acts):
+    """Puts the photo and credit from places.json on one activity card (or takes an old one off)."""
+    x = acts.get(html.unescape(re.search(r'data-title="([^"]*)"', a)[1]))
+    if not x: return a
+    im = (x.get('image') or '').strip()
+    a = re.sub(r'<a class="pc-credit".*?</a>', '', a, flags=re.S)
+    cat = x.get('category') if x.get('category') in ('culture', 'nature', 'food', 'adventure') else 'adventure'
+    a = re.sub(r'<img [^>]*class="pc-thumb"[^>]*>|<img class="pc-thumb"[^>]*>|<span class="pc-(?:ic|dot|mini)[^>]*></span>', '', a)
+    a = a.replace(' has-thumb', '')
+    if im:
+        lead = '<img class="pc-thumb" decoding="async" src="%s" alt="%s" loading="lazy"><span class="pc-mini pc-ic-%s" aria-hidden="true"></span>' % (e(im), e(x['title']), cat)
+        a = a.replace('class="pc-card', 'class="pc-card has-thumb', 1)
+        if x.get('imageCredit'): a = re.sub(r'(</div>)(<button class="pc-add")', lambda m: credit(x['imageCredit'], x.get('imageLicence'), x.get('imageSource') or im) + m[1] + m[2], a, count=1)
+    else: lead = '<span class="pc-ic pc-ic-%s" aria-hidden="true"></span>' % cat
+    return re.sub(r'(<article [^>]*>)', lambda m: m[1] + lead, a, count=1)
+
+
+def hero(c, slug):
+    im = (c.get('heroImage') or '').strip()
+    if not im: return shape(slug, c['name'])
+    place = c.get('heroPlace') or ''
+    cap = (credit(c['heroCredit'], c.get('heroLicence'), c.get('heroSource') or im, 'pc-hero-credit') if c.get('heroCredit') else '')
+    return '<div class="pc-hero"><div class="pc-hero-inner"><img src="%s" alt="%s" loading="lazy">%s</div>%s</div>' % (
+        e(im), e(place + ', ' + c['name'] if place else c['name'] + ' landscape'), '<b class="pc-hero-place">%s</b>' % e(place) if place else '', cap)
+
+
 def group(m):
     g = re.sub(r'<article class="pc-card.*?</article>', card, m[0], flags=re.S)
     g = g.replace('pc-group closed', 'pc-group').replace('<span class="pc-caret">▾</span><h3>', '<h3>')
@@ -92,7 +129,7 @@ def mine(place, films, shots):
         e(place), 'Filmed and photographed by me, Kuri. Tap a film to play it.' if v else 'Photographed by me, Kuri.', out))
 
 
-def page(f, films, shots, skip):
+def page(f, films, shots, skip, D):
     s = o = open(f, encoding='utf-8').read()
     slug = os.path.basename(f)[:-5]
     place = html.unescape(re.search(r'data-place="([^"]*)"', s)[1])
@@ -112,23 +149,28 @@ def page(f, films, shots, skip):
         s = s.replace('<a href="../experiences.html">Destinations</a>', '<a href="../index.html">Destinations</a>')
         s = s.replace('"name": "Destinations", "item": "https://diskoverus.com/experiences"', '"name": "Destinations", "item": "https://diskoverus.com/"')
         s = s.replace('<a class="map-cta" href="../index.html">', '<a class="map-cta pc-plan" href="../index.html#ask=%s">Plan my trip</a> <a class="map-cta" href="../index.html">' % e('Plan%205%20days%20in%20' + re.sub(' ', '%20', place)), 1)
-    if 'class="pc-hero"' not in s or 'pc-hero-map' in s:
-        s = re.sub(r'<div class="pc-hero pc-hero-map">.*?</svg></div></div>', '', s, flags=re.S)
-        if 'class="pc-hero"' not in s: s = s.replace('<section class="place-hero">', shape(slug, place) + '<section class="place-hero">', 1)
+    c = D[place]; acts = {x['title']: x for x in c['activities']}
+    s = re.sub(r'<article class="pc-card.*?</article>', lambda m: sync_photo(m[0], acts), s, flags=re.S)
+    i = s.index('<section class="place-hero">'); j = s.find('<div class="pc-hero')
+    s = s[:j if j > -1 else i] + hero(c, slug) + s[i:]
     s = re.sub(r'<!--pmine-->.*?<!--/pmine-->', lambda m: mine(place, films, shots) or '<!--pmine--><!--/pmine-->', s, flags=re.S)
     s = re.sub(r'<section class="pc-group.*?</section>', group, s, flags=re.S)
     s = re.sub(r'<img [^>]*class="pc-thumb"[^>]*>', picture, s)
-    s = re.sub(r'(<a class="pc-nearby-card" href="([\w-]+)\.html">)<span class="pc-nearby-noimg"></span>', r'\1<img class="pc-nearby-map" src="../assets/shapes/\2.svg" alt="" loading="lazy" decoding="async">', s)
+    def near(m):
+        o = D.get(html.unescape(bare(m[3]))); im = o and (o.get('heroImage') or '').strip()
+        return m[1] + ('<img decoding="async" src="%s" alt="%s" loading="lazy">' % (e(im), e(o['name'])) if im else '<img class="pc-nearby-map" src="../assets/shapes/%s.svg" alt="" loading="lazy" decoding="async">' % m[2]) + m[3]
+    s = re.sub(r'(<a class="pc-nearby-card" href="([\w-]+)\.html">)(?:<img [^>]*>|<span class="pc-nearby-noimg"></span>)?(<span class="pc-nearby-name">[^<]*</span>)', near, s)
     if place in skip: s = re.sub(r'<a class="map-cta pc-plan".*?</a> ', '', s)      # no push to plan a trip where many governments warn against going
     if s != o: open(f, 'w', encoding='utf-8').write(s); return 1
     return 0
 
 
 def main():
+    D = {c['name']: c for c in json.load(open('content/places.json', encoding='utf-8'))['countries']}
     films = json.load(open('content/videos.json', encoding='utf-8'))['items']
     shots = json.load(open('content/gallery.json', encoding='utf-8'))['items']
     skip = set(re.findall(r"'([^']+)'", re.search(r'NO_SUGGEST = new Set\(\[(.*?)\]\)', open('index.html', encoding='utf-8').read(), re.S)[1]))
-    print('layout updated on %d country pages' % sum(page(f, films, shots, skip) for f in sorted(glob.glob('places/*.html'))))
+    print('layout updated on %d country pages' % sum(page(f, films, shots, skip, D) for f in sorted(glob.glob('places/*.html'))))
 
 
 if __name__ == '__main__':
