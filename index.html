@@ -2407,8 +2407,12 @@ function escH(s){ return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;'
 /* Countries many governments warn against visiting. People can still look them
    up, but Trip Match, Ask Diskover and the homepage never suggest them.
    Review this list often. Last review: 23 December 2026. */
-const NO_SUGGEST = new Set(['Afghanistan','Belarus','Burkina Faso','Central African Republic','Chad','Democratic Republic of the Congo','Ethiopia','Haiti','Iran','Iraq','Lebanon','Libya','Mali','Myanmar','Niger','North Korea','Pakistan','Palestine','Russia','Somalia','South Sudan','Sudan','Syria','Ukraine','Venezuela','Yemen']);
-function noSuggest(c){ return NO_SUGGEST.has(c && c.name); }
+/* Safety warnings: written here by build_light.py from content/warnings.json. Every country stays open; the warning comes first. */
+const WARN = /*warn*/{"Afghanistan":{"whole":true,"text":"The UK government warns against all travel to Afghanistan.","source":"UK government","url":"https://www.gov.uk/foreign-travel-advice/afghanistan","updated":"2026-07-30","checked":"2026-12-02"},"Belarus":{"whole":true,"text":"The UK government warns against all travel to Belarus. It points to a serious risk of arrest for anyone the authorities see as an opponent, and to the war in neighboring Ukraine.","source":"UK government","url":"https://www.gov.uk/foreign-travel-advice/belarus","updated":"2026-12-01","checked":"2026-12-25"},"Burkina Faso":{"whole":true,"text":"The UK government warns against all travel to Burkina Faso because of terrorist attacks, kidnapping and an unstable political situation.","source":"UK government","url":"https://www.gov.uk/foreign-travel-advice/burkina-faso","updated":"2026-10-26","checked":"2026-12-13"},"Central African Republic":{"whole":true,"text":"The UK government warns against all travel outside the capital, and against all but essential travel to Bangui.","source":"UK government","url":"https://www.gov.uk/foreign-travel-advice/central-african-republic","updated":"2026-12-03","checked":"2026-12-08"},"Chad":{"whole":true,"text":"The UK government warns against all but essential travel to the whole country, including the capital, and against all travel near the borders, around Lake Chad and in Tibesti. That includes the Ennedi region, one of the main sights.","source":"UK government","url":"https://www.gov.uk/foreign-travel-advice/chad","updated":"2026-12-14","checked":"2026-12-26"},"Democratic Republic of the Congo":{"whole":false,"text":"The UK government warns against all travel to parts of the country, including North Kivu (home to Virunga and Goma), South Kivu, Ituri and Haut-Uélé. Armed groups hold Goma and Bukavu, and there is an Ebola outbreak. A few areas in and around Kinshasa have a warning too.","source":"UK government","url":"https://www.gov.uk/foreign-travel-advice/democratic-republic-of-congo","updated":"2026-10-08","checked":"2026-12-25"},"Ethiopia":{"whole":false,"text":"The UK government warns against all travel to parts of the country, including all of Amhara (Lalibela, Gondar and the Simien Mountains), Tigray and Gambela, because of fighting. Many other areas are for essential travel only, including the rest of Afar (the Danakil). Check every stop on your route.","source":"UK government","url":"https://www.gov.uk/foreign-travel-advice/ethiopia","updated":"2026-12-23","checked":"2026-12-26"},"Haiti":{"whole":true,"text":"The UK government warns against all travel to Haiti because of the volatile security situation.","source":"UK government","url":"https://www.gov.uk/foreign-travel-advice/haiti","updated":"2025-12-10","checked":"2026-12-18"},"Iran":{"whole":true,"text":"The UK government warns against all travel to Iran. British and British-Iranian people face a serious risk of arrest, and tension in the region can rise suddenly.","source":"UK government","url":"https://www.gov.uk/foreign-travel-advice/iran","updated":"2026-11-18","checked":"2026-12-25"},"Iraq":{"whole":true,"text":"The UK government warns against all travel to large parts of Iraq, and against all but essential travel to the rest, including most of Baghdad and the Kurdistan Region.","source":"UK government","url":"https://www.gov.uk/foreign-travel-advice/iraq","updated":"2026-12-22","checked":"2026-12-26"},"Lebanon":{"whole":false,"text":"The UK government warns against all travel to parts of the country, including the south, Beirut’s southern suburbs and areas near the Syrian border, because of conflict. Other areas, including Baalbek and the road to Beirut airport, are for essential travel only.","source":"UK government","url":"https://www.gov.uk/foreign-travel-advice/lebanon","updated":"2026-12-15","checked":"2026-12-26"},"Libya":{"whole":true,"text":"The UK government warns against all travel to most of Libya, and against all but essential travel to Tripoli, Misrata, Benghazi and the coast around Al-Bayda and Derna.","source":"UK government","url":"https://www.gov.uk/foreign-travel-advice/libya","updated":"2026-07-21","checked":"2026-12-26"},"Mali":{"whole":true,"text":"The UK government warns against all travel to Mali because of unpredictable security, kidnapping and blockades on main roads.","source":"UK government","url":"https://www.gov.uk/foreign-travel-advice/mali","updated":"2026-07-10","checked":"2026-12-23"},"Myanmar":{"whole":false,"text":"The UK government warns against all travel to many states and regions, including Rakhine, Kachin and northern Shan, because of an increasingly volatile conflict. Mandalay Region and southern and eastern Shan (Inle Lake) are for essential travel only.","source":"UK government","url":"https://www.gov.uk/foreign-travel-advice/myanmar","updated":"2026-08-04","checked":"2026-12-25"},"Niger":{"whole":true,"text":"The UK government warns against all travel to Niger. Kidnappings of foreigners have risen this year, and there is a risk of terrorist attacks everywhere, including the capital.","source":"UK government","url":"https://www.gov.uk/foreign-travel-advice/niger","updated":"2026-10-23","checked":"2026-12-09"},"North Korea":{"whole":true,"text":"The UK government warns against all but essential travel to North Korea. Tension is high, and its embassy there is closed.","source":"UK government","url":"https://www.gov.uk/foreign-travel-advice/north-korea","updated":"2025-12-10","checked":"2026-12-23"},"Pakistan":{"whole":false,"text":"The UK government warns against all travel to parts of the country, including Balochistan, Peshawar, Swat, the Kalash valley, parts of the Karakoram Highway and areas near the Afghan border. Azad Kashmir and northern Sindh are among the areas for essential travel only.","source":"UK government","url":"https://www.gov.uk/foreign-travel-advice/pakistan","updated":"2026-12-23","checked":"2026-12-27"},"Palestine":{"whole":false,"text":"The UK government warns against all travel to Gaza and to Jenin, Tulkarm and Tubas in the West Bank, and against all but essential travel to much of the rest. Bethlehem, Jericho, East Jerusalem and Ramallah city are outside the warning.","source":"UK government","url":"https://www.gov.uk/foreign-travel-advice/palestine","updated":"2026-12-01","checked":"2026-12-21"},"Russia":{"whole":true,"text":"The UK government warns against all travel to Russia because of the war in Ukraine: drone attacks, few flights out and little help if something goes wrong.","source":"UK government","url":"https://www.gov.uk/foreign-travel-advice/russia","updated":"2026-12-01","checked":"2026-12-25"},"Somalia":{"whole":true,"text":"The UK government warns against all travel to most of Somalia because of terrorism and violence, and against all but essential travel to Awdal, Maroodijeh and Sahil in Somaliland.","source":"UK government","url":"https://www.gov.uk/foreign-travel-advice/somalia","updated":"2026-06-04","checked":"2026-12-19"},"South Sudan":{"whole":true,"text":"The UK government warns against all travel to South Sudan because of armed violence and crime.","source":"UK government","url":"https://www.gov.uk/foreign-travel-advice/south-sudan","updated":"2026-08-25","checked":"2026-12-20"},"Sudan":{"whole":true,"text":"The UK government warns against all travel to Sudan because of the war.","source":"UK government","url":"https://www.gov.uk/foreign-travel-advice/sudan","updated":"2026-05-11","checked":"2026-12-25"},"Syria":{"whole":true,"text":"The UK government warns against all travel to Syria because of unpredictable security and the threat of terrorist attacks.","source":"UK government","url":"https://www.gov.uk/foreign-travel-advice/syria","updated":"2026-11-18","checked":"2026-12-26"},"Ukraine":{"whole":true,"text":"The UK government warns against all travel to most of Ukraine because of the war, with frequent missile and drone attacks. A few western regions, including Lviv, are for essential travel only.","source":"UK government","url":"https://www.gov.uk/foreign-travel-advice/ukraine","updated":"2026-12-03","checked":"2026-12-26"},"Venezuela":{"whole":true,"text":"The UK government warns against all travel to areas near the borders, Amazonas and parts of Bolívar and Delta Amacuro, and against all but essential travel to the rest of the country.","source":"UK government","url":"https://www.gov.uk/foreign-travel-advice/venezuela","updated":"2026-11-18","checked":"2026-12-26"},"Yemen":{"whole":true,"text":"The UK government warns against all travel to Yemen, including Socotra Island, because of unpredictable security.","source":"UK government","url":"https://www.gov.uk/foreign-travel-advice/yemen","updated":"2026-12-10","checked":"2026-12-26"}}/*end*/;
+function noSuggest(c){ const w = c && WARN[c.name]; return !!(w && w.whole); }   /* never our own pick, always available when asked for */
+function warnDay(d){ return new Date(d+'T12:00:00').toLocaleDateString('en-GB', {day:'numeric', month:'long', year:'numeric'}); }
+function warnHtml(name){ const w = WARN[name]; return w ? `<div class="du-warn" role="note"><b>Before you plan${name ? ': '+name : ''}</b><p>${w.text}</p><a href="${w.url}" target="_blank" rel="noopener">Read the full advice</a><span>${w.source}, updated ${warnDay(w.updated)}. I checked it on ${warnDay(w.checked)}.</span></div>` : ''; }
+function warnTag(name){ return WARN[name] ? '<i class="du-warn-tag">Safety warning</i>' : ''; }
 function norm(s){ return (s||'').toLowerCase().replace(/[^a-z ]/g,'').trim(); }
 function slugify(s){ return (s||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,''); }
 
@@ -2990,6 +2994,7 @@ function renderCuratedPanel(c){
   document.getElementById('panelBlurb').textContent = c.blurb;
   const wrap = document.getElementById('panelActivities');
   wrap.innerHTML = '';
+  wrap.insertAdjacentHTML('beforeend', warnHtml(c.name));
   const upd = document.createElement('div'); wrap.appendChild(upd);
   Promise.all([window.__newsP, window.__checksP]).then(([news, checks])=>{
     if(!upd.isConnected) return;
@@ -3302,7 +3307,7 @@ function tripLenBucket(str){
 function matchResultHtml(c, meta){
   const blurb=(c.blurb||''); const short = blurb.length>110 ? blurb.slice(0,110).trim()+'…' : blurb;
   return `<div class="match-result" data-name="${(c.name||'').replace(/"/g,'&quot;')}" tabindex="0" role="button">
-    <h4>${c.name}</h4><p>${short}</p>${meta?`<div class="match-meta">${meta}</div>`:''}
+    <h4>${c.name}${warnTag(c.name)}</h4><p>${short}</p>${meta?`<div class="match-meta">${meta}</div>`:''}
   </div>`;
 }
 const BUDGET_SLIDER_MAX = 500;
@@ -3668,7 +3673,8 @@ document.getElementById('matchLength').addEventListener('change', renderMatch);
       const f = faqFind(c,/visa|k-eta/i);
       return `<p>${f ? f.a : c.snapshot.visa}</p><p class="chat-smart">Visa rules change, so confirm with the embassy before you book.</p>`; }},
     {re:/\b(?:safe|safety|dangerous|danger|crime|risky)\b/, make:c=>{
-      const f = faqFind(c,/safe|danger|right now/i);
+      const f = WARN[c.name] ? null : faqFind(c,/safe|danger|right now/i);
+      if(WARN[c.name]) return `<p class="chat-smart">Things can change quickly, so read it again just before you go. Ask your insurer if you're covered: going against official advice can cancel your insurance.</p>`;
       return (f ? faqBlock(f) : `<p>I don't have a safety note for ${c.name}.</p>`)+`<p class="chat-smart">Things can change quickly. Check your government's travel advice before you go.</p>`; }},
     {re:/\b(?:when|best time|best month|season|seasons|weather|climate|rain|rainy|rainfall|temperature|hot(?! spring)|cold)\b/, make:c=>{
       const s = (c.seasons||[]).filter(x=>x.label);
@@ -3721,11 +3727,11 @@ document.getElementById('matchLength').addEventListener('change', renderMatch);
     return `<div class="chat-suggest">
       <a class="chat-link-btn" href="places/${slugify(c.name)}.html">Open full guide →</a>
       <button type="button" data-show-map="1">Show on map</button>
-      ${noSuggest(c)?'':'<button type="button" data-plan-itinerary="1">Plan a 7-day itinerary</button>'}
+      <button type="button" data-plan-itinerary="1">Plan a 7-day itinerary</button>
     </div>`;
   }
   function sayCountry(c, inner){
-    addMsg(`<div class="chat-profile">${/<img/.test(inner)?'':chatHero(c)}<b class="chat-profile-name">${c.name}</b>${inner}</div>`+countryActions(c), 'bot');
+    addMsg(`<div class="chat-profile">${/<img/.test(inner)?'':chatHero(c)}<b class="chat-profile-name">${c.name}</b>${warnHtml(c.name)}${inner}</div>`+countryActions(c), 'bot');
     bindProfileActions(chatMessages.lastElementChild, c);
   }
   function sayIdeas(html, ideas){
@@ -3953,7 +3959,7 @@ document.getElementById('matchLength').addEventListener('change', renderMatch);
   }
   function resultCardHtml(c){
     const m = moneyLine(c);
-    return `<button type="button" class="chat-result-card" data-name="${(c.name||'').replace(/"/g,'&quot;')}"><b>${c.name}</b><span>${c.region||''}${m?' · '+m:''}</span></button>`;
+    return `<button type="button" class="chat-result-card" data-name="${(c.name||'').replace(/"/g,'&quot;')}"><b>${c.name}${warnTag(c.name)}</b><span>${c.region||''}${m?' · '+m:''}</span></button>`;
   }
   function bindResultCards(msg){
     msg.querySelectorAll('.chat-result-card').forEach(el=>{
@@ -4007,7 +4013,7 @@ document.getElementById('matchLength').addEventListener('change', renderMatch);
   function renderCountryProfile(name){
     const c = CURATED[norm(name)];
     if(!c){ addMsg(`I couldn't find "${name}" in our destination data.`, 'bot'); return; }
-    let html = `<div class="chat-profile">${noSuggest(c)?`<p><b>Check your government's travel advice first.</b> Many governments warn against travel here right now.</p>`:''}${countryProfileHtml(c)}</div>`+countryActions(c);
+    let html = `<div class="chat-profile">${warnHtml(c.name)}${countryProfileHtml(c)}</div>`+countryActions(c);
     addMsg(html, 'bot');
     const msg = chatMessages.lastElementChild;
     bindProfileActions(msg, c);
@@ -4129,7 +4135,7 @@ ${dayHtml}
   }
   function renderChatItinerary(c, days, spots){
     const plan = chatBuildItinerary(c, days, spots);
-    let html = `<div class="chat-profile">${chatItineraryHtml(c, days, plan)}</div>`;
+    let html = `<div class="chat-profile">${warnHtml(c.name)}${chatItineraryHtml(c, days, plan)}</div>`;
     html += `<div class="chat-suggest chat-cta">
       <button type="button" data-keep-itinerary="1">Add to My Trip</button>
       <button type="button" data-download-itinerary="1">Download itinerary</button>
@@ -4337,7 +4343,6 @@ ${dayHtml}
       sayCountry(mentioned, (b ? `<p>${d} days in ${mentioned.name} comes to about <b>$${(b.low*d).toLocaleString('en-US')}–$${(b.high*d).toLocaleString('en-US')}</b> per person, flights not included.</p>` : '')+topicAnswer(mentioned, q)); return;
     }
     if(mentioned && detectItineraryIntent(q)){
-      if(noSuggest(mentioned)){ sayCountry(mentioned, TOPICS.find(t=>t.re.test('safe')).make(mentioned)+`<p>I'd rather not plan a trip there right now.</p>`); return; }
       const asked = q.match(/(\d+)\s*-?\s*days?/);
       if(asked && +asked[1]>21) addMsg(`I can plan up to 21 days at a time, so here's a 21-day version.`, 'bot');
       const go = ()=>renderChatItinerary(mentioned, detectDayCount(q) || 7, window.DU && window.DU.db() ? window.DU.understand(raw).spots : []);
@@ -4354,7 +4359,7 @@ ${dayHtml}
       }
     }
     /* "take me to Japan for a week": a place and a number of days is a plan */
-    if(mentioned && !noSuggest(mentioned) && /\b\d+ days?\b/.test(q) && !/\b(?:visa|cost|price|weather|safe|expensive|how|passport|need)\b/.test(q)){ renderChatItinerary(mentioned, detectDayCount(q) || 7); return; }
+    if(mentioned && /\b\d+ days?\b/.test(q) && !/\b(?:visa|cost|price|weather|safe|expensive|how|passport|need)\b/.test(q)){ renderChatItinerary(mentioned, detectDayCount(q) || 7); return; }
     if(mentioned){
       const t = topicAnswer(mentioned, q);
       if(t) sayCountry(mentioned, t); else renderCountryProfile(mentioned.name);
@@ -4498,7 +4503,7 @@ function renderItinerary(){
   const byDay = {};
   itinerary.forEach((it,i)=>{ const d=it.day||1; (byDay[d] = byDay[d]||[]).push(i); });
   const days = Object.keys(byDay).map(Number).sort((a,b)=>a-b);
-  body.innerHTML = days.map(d=>`
+  body.innerHTML = [...new Set(itinerary.map(it=>it.countryName))].map(warnHtml).join('')+days.map(d=>`
     <div class="drawer-group">
       <h4>Day ${d}</h4>
       ${byDay[d].map(idx=>{
@@ -4773,7 +4778,7 @@ function trendPanelHtml(c, opts, isFirst){
   const display = c.name;
   const bg = c.heroImage || CARD_IMG[display] || '';
   const icon = categoryIcon(trendTopCategory(c));
-  const badgeTxt = opts.badge || 'Trending';
+  const badgeTxt = (opts.badge || 'Trending')+(WARN[c.name] ? ' · Safety warning' : '');
   const factTxt = opts.fact || '';
   const descTxt = (opts.desc || c.blurb || '').trim();
   return `<a class="trend-panel${isFirst?' active':''}" href="places/${slugify(display)}.html">${bg?`<img class="trend-panel-bg" src="${duImg(bg, innerWidth<700 ? 330 : 640)}" alt="" loading="lazy" decoding="async">`:''}<span class="trend-panel-shade"></span><span class="trend-panel-badge">${badgeTxt}</span><span class="trend-panel-icon">${icon}</span><span class="trend-panel-info"><b>${display}</b>${factTxt?`<span class="trend-panel-fact">${factTxt}</span>`:''}${descTxt?`<span class="trend-panel-blurb">${descTxt}</span>`:''}<span class="trend-panel-cta">Explore →</span></span></a>`;
@@ -6024,6 +6029,7 @@ async function buildTripPages(items, title){
   const head = `<div class="hero"><img class="bg" src="${hero}">${brand('#fff')}<h1 style="${heading.length > 16 ? 'font-size:36px;line-height:42px' : ''}">${escH(heading)}</h1><p class="sub">${escH(items.intro || plural(n, 'day') + ', ' + plural(items.length, 'stop') + ', planned on Diskover Us')}</p></div>
     <div class="facts">${facts.map((f, i)=>`<div style="width:${facts.length < 4 ? '190px' : ['90px','70px','170px','360px'][i]}"><span>${f[0]}</span><b>${escH(f[1])}</b></div>`).join('')}</div>`;
   const paid = [0, 0], blocks = [];                    // each: html, and whether it must stay with the next one
+  names.filter(x=>WARN[x]).forEach(x=>blocks.push({h:`<div class="box"><h2>Before you go: ${escH(x)}</h2><p class="note">${WARN[x].text} ${WARN[x].source}, updated ${warnDay(WARN[x].updated)}. Read it again before you book: ${WARN[x].url.replace('https://www.','')}</p></div>`}));
   let i = 0;
   days.forEach(d=>{
     const times = posterComputeStopTimes(byDay[d]);

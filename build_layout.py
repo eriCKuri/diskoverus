@@ -6,7 +6,7 @@ picture cards, when to go, good to know, questions. Reading text sits lower down
 ONE SOURCE FOR PHOTOS: content/places.json. Each activity has image, imageCredit, imageLicence, imageSource and each
 country heroImage, heroCredit, heroLicence, heroSource, heroPlace. Change a photo there, run build_site.py, and it changes on the country
 page, homepage, map, search, chat, trips, nearby cards and the credits page (build_credits.py)."""
-import glob, html, json, os, re
+import urllib.parse, glob, html, json, os, re
 
 e = lambda s: html.escape(str(s or ''), quote=True)
 DUR = {'half': 'Half day', 'full': 'Full day', 'multi': 'Several days', 'evening': 'Evening', 'morning': 'Morning'}
@@ -129,7 +129,7 @@ def mine(place, films, shots):
         e(place), 'Filmed and photographed by me, Kuri. Tap a film to play it.' if v else 'Photographed by me, Kuri.', out))
 
 
-def page(f, films, shots, skip, D):
+def page(f, films, shots, warn, D):
     s = o = open(f, encoding='utf-8').read()
     slug = os.path.basename(f)[:-5]
     place = html.unescape(re.search(r'data-place="([^"]*)"', s)[1])
@@ -160,17 +160,25 @@ def page(f, films, shots, skip, D):
         o = D.get(html.unescape(bare(m[3]))); im = o and (o.get('heroImage') or '').strip()
         return m[1] + ('<img decoding="async" src="%s" alt="%s" loading="lazy">' % (e(im), e(o['name'])) if im else '<img class="pc-nearby-map" src="../assets/shapes/%s.svg" alt="" loading="lazy" decoding="async">' % m[2]) + m[3]
     s = re.sub(r'(<a class="pc-nearby-card" href="([\w-]+)\.html">)(?:<img [^>]*>|<span class="pc-nearby-noimg"></span>)?(<span class="pc-nearby-name">[^<]*</span>)', near, s)
-    if place in skip: s = re.sub(r'<a class="map-cta pc-plan".*?</a> ', '', s)      # no push to plan a trip where many governments warn against going
+    # every country can be planned; an official warning comes first (content/warnings.json)
+    s = re.sub(r'<!--warn-->.*?<!--/warn-->\s*', '', s, flags=re.S)
+    if 'pc-plan' not in s: s = s.replace('<a class="map-cta" href="../index.html">', '<a class="map-cta pc-plan" href="../index.html#ask=%s">Plan my trip</a> <a class="map-cta" href="../index.html">' % urllib.parse.quote('Plan 5 days in ' + place), 1)
+    w = warn.get(place)
+    if w: s = s.replace('<a class="map-cta pc-plan"', '<!--warn--><div class="du-warn" role="note"><b>Before you plan</b><p>%s</p><a href="%s" target="_blank" rel="noopener">Read the full advice</a><span>%s, updated %s. I checked it on %s.</span></div><!--/warn-->\n    <a class="map-cta pc-plan"' % (e(w['text']), e(w['url']), e(w['source']), day(w['updated']), day(w['checked'])), 1)
     if s != o: open(f, 'w', encoding='utf-8').write(s); return 1
     return 0
+
+
+def day(d):
+    y, m, n = map(int, d.split('-')); return '%d %s %d' % (n, 'January February March April May June July August September October November December'.split()[m - 1], y)
 
 
 def main():
     D = {c['name']: c for c in json.load(open('content/places.json', encoding='utf-8'))['countries']}
     films = json.load(open('content/videos.json', encoding='utf-8'))['items']
     shots = json.load(open('content/gallery.json', encoding='utf-8'))['items']
-    skip = set(re.findall(r"'([^']+)'", re.search(r'NO_SUGGEST = new Set\(\[(.*?)\]\)', open('index.html', encoding='utf-8').read(), re.S)[1]))
-    print('layout updated on %d country pages' % sum(page(f, films, shots, skip, D) for f in sorted(glob.glob('places/*.html'))))
+    warn = json.load(open('content/warnings.json', encoding='utf-8'))['countries']
+    print('layout updated on %d country pages' % sum(page(f, films, shots, warn, D) for f in sorted(glob.glob('places/*.html'))))
 
 
 if __name__ == '__main__':

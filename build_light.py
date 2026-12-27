@@ -40,8 +40,8 @@ def short(u):
 
 def search_file(countries, posts, gallery):
     """Short lists instead of names for every field, so the file is small enough for a phone."""
-    page = open('index.html', encoding='utf-8').read()
-    skip = set(re.findall(r"'([^']+)'", re.search(r'NO_SUGGEST = new Set\(\[(.*?)\]\)', page).group(1)))
+    warn = json.load(open('content/warnings.json', encoding='utf-8'))['countries']
+    assert not set(warn) - {c['name'] for c in countries}, 'unknown country in warnings.json'
     slug = lambda s: re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
     prices = {}
     for r in json.load(open('content/sample-itineraries.json', encoding='utf-8'))['items']:
@@ -55,7 +55,7 @@ def search_file(countries, posts, gallery):
         best = sum(r.get('stars', 0) for r in snap.get('ratings') or [])
         s = slug(c['name'])
         C.append([c['name'], s if os.path.exists('places/%s.html' % s) else '', c.get('region') or '', (snap.get('practical') or {}).get('capital') or '',
-                  1 if c['name'] in skip else 0, b.get('low') or 0, b.get('high') or 0, best, short(c.get('heroImage'))])
+                  (2 if warn[c['name']]['whole'] else 1) if c['name'] in warn else 0, b.get('low') or 0, b.get('high') or 0, best, short(c.get('heroImage'))])
         for a in c.get('activities') or []:
             if not (a.get('title') or '').strip(): continue
             t = a.get('theme') or ''
@@ -90,6 +90,8 @@ def main():
     page = open('index.html', encoding='utf-8').read()
     photos = json.dumps(cover_order(g), ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
     new_page = re.sub(r'(id="coverPhotos">).*?(</script>)', lambda m: m[1] + photos + m[2], page, count=1, flags=re.S)
+    warn = json.dumps(json.load(open('content/warnings.json', encoding='utf-8'))['countries'], ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
+    new_page = re.sub(r'/\*warn\*/.*?/\*end\*/', lambda m: '/*warn*/' + warn + '/*end*/', new_page, count=1, flags=re.S)
     if new_page != page: open('index.html', 'w', encoding='utf-8').write(new_page)
     print('home.json %d KB, search.json %d KB, %d new small photos' % (os.path.getsize('content/home.json') // 1024, os.path.getsize('content/search.json') // 1024, new))
 
