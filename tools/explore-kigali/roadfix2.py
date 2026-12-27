@@ -46,7 +46,7 @@ for e in E:
 print('corners rounded',n,'points',sum(len(e[3]) for e in E))
 for a,b,p in Z['loop']:E.append([a,b,1,p,-1,0,3])
 from shapely.geometry import Polygon,Point
-C['lots']=Z['lots'];C['plaza']=Z['plaza'];A=[Polygon(p) for p in C['lots']+C['plaza']];keep=[];r=0
+C['lm'].update(Z['lm']);C['lots']=Z['lots'];C['plaza']=Z['plaza'];A=[Polygon(p) for p in C['lots']+C['plaza']];keep=[];r=0
 for i,b in enumerate(C['b']):
     if any(a.buffer(2).contains(Point(b[0],b[1])) for a in A):continue
     keep.append(b);r+=i<C['real']

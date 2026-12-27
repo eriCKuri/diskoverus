@@ -124,6 +124,8 @@ function buildDowntown(scene,h){
   {const p=[[-2926.9,-1399.0],[-2881.2,-1423.5],[-2869.1,-1431.8],[-2865.5,-1447.3],[-2878.0,-1462.5],[-2894.4,-1469.7],[-2958.5,-1453.7],[-2992.7,-1437.8],[-2983.9,-1406.9],[-2965.3,-1384.5]];clear(p);const em=overM('#b98d61',{polygonOffsetFactor:-1});speckle(em,.4,.5);drape(p,.09,em,6);const L=WORLD.parked=WORLD.parked||[];for(const[A,B,n]of [[[-2920.9,-1437.3],[-2895.7,-1450.1],10],[[-2908.2,-1449.9],[-2899.0,-1454.5],4],[[-2928.2,-1407.2],[-2884.9,-1430.3],16],[[-2958.8,-1390.2],[-2946.2,-1396.2],5]]){const r=Math.atan2(B[0]-A[0],B[1]-A[1])+Math.PI/2;for(let i=0;i<n;i++){if(rnd()<.15)continue;const x=lerp(A[0],B[0],i/(n-1)),z=lerp(A[1],B[1],i/(n-1));if(!roadAt(x,z))L.push([x,z,r+(rnd()-.5)*.12])}}}
   // shade trees between the buildings in town
   {let n=0;for(let i=0;i<4200&&n<[120,240,420][Q];i++){const x=-3000+rnd()*900,z=-1650+rnd()*1300;if(roadAt(x,z)||Math.hypot(x+2763,z+1449)<60||(C.park||[]).some(q=>inPoly(q,x,z))||(WORLD.clear||[]).some(q=>inPoly(q,x,z)))continue;tree(x,z,[5,0,4,6,3][i%5],.8+rnd()*.5);n++}}
+  // the garden of Mille Collines, as on Kuri's map: trees all round the hotel
+  {const L2=C.lots[C.lots.length-1];for(let i=0,n=0;i<900&&n<[26,44,62][Q];i++){const x=-2470+rnd()*170,z=-1040+rnd()*160;if(roadAt(x,z)||roadAt(x+4,z)||roadAt(x-4,z)||solidTop(x,z)>-1e8||inPoly(L2,x,z)||(C.park||[]).some(q=>inPoly(q,x,z))||(WORLD.clear||[]).some(q=>inPoly(q,x,z)||inPoly(q,x+3,z+3)||inPoly(q,x-3,z-3)))continue;tree(x,z,[0,5,0,6,3][i%5],.9+rnd()*.5);n++}}
   // Kiyovu is green: tall trees between the villas
   {let n=0;for(let i=0;i<2600&&n<[160,300,520][Q];i++){const x=-2380+rnd()*760,z=-900+rnd()*1050;const l=landAt(x,z);if(l!=12&&l!=6&&l!=11)continue;tree(x,z,[5,0,6,5,1][i%5],1.05+rnd()*.55);n++}}
 }

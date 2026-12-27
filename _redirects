@@ -11,6 +11,7 @@
 /READ-ME-FIRST.txt /404.html 404!
 /config.yml /404.html 404!
 /tools/* /404.html 404!
+/src/* /404.html 404!
 
 # 3D city: only Kigali for now
 /explore /explore/kigali/ 302
