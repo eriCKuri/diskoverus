@@ -26,7 +26,8 @@ for n,a in adj.items():
     if r and (len(a)>1):ND[n]=Point(N[n]).buffer(r,16)
 polys=[p for p in P if not p.is_empty]+list(ND.values());R=unary_union(polys);parts=list(R.geoms) if hasattr(R,'geoms') else [R];print('road surface',round(R.area/1e6,2),'km2',len(parts),'pieces')
 # corners: close the notch between two streets with a curve
-J=[n for n,a in adj.items() if len([i for i in a if ws[i]])>2];JT=STRtree([Point(N[n]) for n in J]);cor=[];keep=[]
+J=[n for n,a in adj.items() if len([i for i in a if ws[i]])>2];JT=STRtree([Point(N[n]) for n in J]);cor=[];keep=[];PT=STRtree(polys);KG={}
+def local(g):return unary_union([polys[k] for k in PT.query(g.buffer(1.5))])
 for r,mn in((6.5,1),(3.6,0)):
     for p in parts if r==6.5 else parts:
         cl=p.buffer(r,12).buffer(-r,12).difference(p.buffer(.02))
@@ -35,10 +36,11 @@ for r,mn in((6.5,1),(3.6,0)):
             c=g.centroid;k=JT.query_nearest(c)[0]
             main=any(E[i][2]==2 for i in adj[J[k]])
             if c.distance(Point(N[J[k]]))>(24 if main else 13) or len(g.interiors):continue
-            if any(g.intersects(q) and g.intersection(q).area>.2 for q in keep):continue
-            g=g.buffer(.02);keep.append(g)
+            ck=(int(c.x//40),int(c.y//40))
+            if any(g.intersects(q) and g.intersection(q).area>.2 for a in(-1,0,1) for b in(-1,0,1) for q in KG.get((ck[0]+a,ck[1]+b),())):continue
+            g=g.buffer(.02);keep.append(g);KG.setdefault(ck,[]).append(g);lp=local(g)
             # split outline: the curve is the part that does not touch the road
-            q=np.array(g.exterior.coords)[:-1];d=np.array([p.distance(Point(t)) for t in q]);far=d>.07
+            q=np.array(g.exterior.coords)[:-1];d=np.array([lp.distance(Point(t)) for t in q]);far=d>.07
             if far.sum()<2:continue
             s=next((i for i in range(len(q)) if far[i] and not far[i-1]),None)
             if s is None:continue

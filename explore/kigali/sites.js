@@ -96,6 +96,7 @@ function buildSites(scene,h){
     // stone walls stepping down the bank to the road
     const st=flatM('#8d8577');speckle(st,1.6,1.1);for(let r=0;r<2;r++){const l=[];for(let a=-6;a<=118;a+=3){const k=q(a,81+r*9);if(![1,2,3,5].includes(roadAt(...k))&&solidTop(...k)<-1e8)l.push(k);else if(l.length>4){sweep(l.splice(0),[[-.45,0],[-.4,2.3],[.3,2.3],[.35,0]],st)}else l.length=0}if(l.length>4)sweep(l,[[-.45,0],[-.4,2.3],[.3,2.3],[.35,0]],st)}for(let i=0;i<50;i++){const k=q(rnd()*118,84+rnd()*14);tree(k[0],k[1],i%5?6:5,.7)}{const l=[];for(let a=-6;a<=118;a+=3)l.push(q(a,78.4));sweep(l.filter(k=>!roadAt(...k)),[[-.12,0],[-.12,1.9],[.12,1.9],[.12,0]],flatM('#f1efe8'))}}
 
+  buildDowntown(scene,{...h,uv,lawn,line,tree,letters3,letters,fence});
   buildMemorial(scene,{...h,uv,lawn,line,tree,letters3,letters,fence});
   buildVilla(scene,{...h,uv,line,tree});buildKanombe(scene,{...h,uv,lawn,line,two,letters3,tree,fence});
 }
