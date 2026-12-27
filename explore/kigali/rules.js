@@ -17,7 +17,7 @@ function rules(dt){
 let lastN='';
 function hudRoad(){const v=P.car,r=P.nr;$('dash').hidden=!v;if(v){const k=Math.round(Math.abs(v.v)*3.6);$('speed').textContent=k;$('gear').textContent=v.kind=='bike'?'':v.v<-.4?'R':k<1?'N':Math.min(7,1+Math.floor(k/(v.K.max*3.6/6.4)));$('lim').textContent=P.lim||'';$('dash').classList.toggle('over',!!P.over);{const g=v.K.max/6.4,q=Math.abs(v.v)%g/g;$('dash').style.setProperty('--rv',(k<1?.08:.18+.82*q).toFixed(2))}$('pv').textContent='Permit '+permit}
   const n=r&&r.d<14&&r.e.n>=0?C.names[r.e.n]:'';if(n!=lastN){lastN=n;$('street').textContent=n;$('street').hidden=!n}}
-const VIEWS=['Behind','High','Driver’s eyes','On board','Driver close-up'],nView=()=>P.car&&P.car.kind=='race'?5:3;function setView(i){view=i%nView();camD=7;toast('View: '+(AIR?['Behind','Far','From the front seat'][view]:VIEWS[view]))}
+const VIEWS=['Behind','High','Driver’s eyes','On board','Driver close-up'],nView=()=>3;function setView(i){view=i%nView();camD=7;toast('View: '+(AIR?['Behind','Far','From the front seat'][view]:VIEWS[view]))}
 
 // ---------- steering: thumb stick, two buttons, a wheel, or tilting the device
 const MODES=[['stick','Thumb stick'],['buttons','Buttons'],['wheel','Wheel'],['tilt','Tilt']];if(window.claude)MODES.pop();let tiltOn=false,tiltSeen=0;

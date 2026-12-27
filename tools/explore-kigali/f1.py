@@ -10,7 +10,10 @@ A=lambda *a:np.array(a,float)
 hexc=lambda h:np.array([int(h[i:i+2],16)/255 for i in(1,3,5)])
 smin=lambda a,b,k:np.minimum(a,b)-np.maximum(k-np.abs(a-b),0)**2/(4*k)
 smax=lambda a,b,k:np.maximum(a,b)+np.maximum(k-np.abs(a-b),0)**2/(4*k)
-WH=[(.825,.36,1.80,.305),(.775,.36,-1.80,.405)]
+# Kuri's sheet, in metres. y=0 is the road; the sheet measures heights from the underside of the car, which rides GC above the road.
+GC=.030;SPEC=dict(wheelbase=3.400,length=5.630,width=1.900,height=.950,front_wing=1.950,floor=1.400,rear_wing=1.230,rear_wing_top=.910,front_overhang=1.225,rear_overhang=1.005,clearance=GC,tyre_f=.305,tyre_r=.405,tyre_d=.720)
+CAMB=(.040,.018)      # front and rear camber, in radians: must match racecar.js
+WH=[(.950-.1525-.36*np.sin(CAMB[0]),.36,1.70,.305),(.950-.2025-.36*np.sin(CAMB[1]),.36,-1.70,.405)]
 class F1:
     def __init__(s,h=.0095,lite=0):
         s.h=h;s.lite=lite;s.o=A(-.04,-.01,-2.55);n=[int(1.0/h),int(1.08/h),int(5.45/h)];s.ax=[(s.o[i]+np.arange(n[i])*h).astype(np.float32) for i in range(3)];s.B=np.full(n,9,np.float32);s.parts=[];s.dep={}
@@ -107,19 +110,19 @@ def body(s,tris):
     # tub and nose
     N=s.loft([[2.735,0,.075,.185,.235,2.6],[2.68,0,.118,.172,.262,3.0],[2.55,0,.136,.168,.300,3.4],[2.3,0,.140,.185,.372,3.6],[1.95,0,.150,.21,.455,3.7],[1.6,0,.172,.215,.522,3.6],[1.2,0,.205,.2,.585,3.8],[.8,0,.25,.16,.632,3.8],[.4,0,.30,.13,.658,3.6],[0,0,.325,.12,.665,3.4],[-.5,0,.32,.12,.66,3.0],[-.62,0,.31,.12,.65,3]],.03)
     # padded sides of the cockpit
-    rim=s.loft([[.42,.20,.075,.56,.655,2.4],[.1,.245,.082,.56,.70,2.4],[-.2,.245,.095,.56,.745,2.4],[-.5,.20,.14,.55,.80,2.3],[-.7,.14,.16,.5,.80,2.2]],.03);B=smin(N,rim,.05)
+    rim=s.loft([[.50,.235,.07,.54,.652,2.4],[.1,.285,.066,.56,.70,2.4],[-.2,.270,.085,.56,.745,2.4],[-.5,.20,.14,.55,.80,2.3],[-.7,.14,.16,.5,.80,2.2]],.03);B=smin(N,rim,.05)
     # engine cover: a narrow spine over a broad shoulder
-    sp=s.loft([[-.36,0,.118,.70,.985,2.3],[-.46,0,.135,.60,1.0,2.4],[-.70,0,.15,.5,.99,2.3],[-1.0,0,.135,.4,.945,2.1],[-1.4,0,.102,.33,.815,2.0],[-1.8,0,.075,.3,.655,2.0],[-2.15,0,.05,.3,.53,2.0],[-2.36,0,.038,.33,.45,2.0]],.02);B=smin(B,sp,.10)
+    sp=s.loft([[-.36,0,.118,.70,.968,2.3],[-.46,0,.135,.60,.978,2.4],[-.70,0,.15,.5,.970,2.3],[-1.0,0,.135,.4,.935,2.1],[-1.4,0,.102,.33,.815,2.0],[-1.8,0,.075,.3,.655,2.0],[-2.15,0,.05,.3,.53,2.0],[-2.36,0,.038,.33,.45,2.0]],.02);B=smin(B,sp,.10)
     sh=s.loft([[-.35,0,.32,.12,.64,2.8],[-.7,0,.32,.12,.64,2.5],[-1.05,0,.27,.13,.585,2.3],[-1.45,0,.19,.15,.50,2.2],[-1.85,0,.115,.17,.42,2.2],[-2.2,0,.07,.2,.37,2.2]],.03);B=smin(B,sh,.09)
     # sidepods: high square mouth, cut away below, sliding down to the tail
-    pod=s.loft([[.66,.50,.255,.40,.625,3.6],[.50,.495,.27,.365,.635,3.4],[.25,.48,.285,.30,.632,3.0],[-.1,.45,.295,.245,.61,2.7],[-.45,.40,.30,.20,.565,2.5],[-.8,.335,.29,.165,.505,2.4],[-1.15,.26,.255,.145,.435,2.3],[-1.5,.175,.205,.14,.37,2.3],[-1.85,.10,.13,.15,.32,2.2],[-2.05,.06,.09,.17,.30,2.2]],.035);B=smin(B,pod,.085)
+    pod=s.loft([[.66,.455,.235,.41,.622,3.8],[.50,.445,.245,.375,.632,3.5],[.25,.435,.254,.315,.628,3.0],[-.1,.41,.268,.255,.605,2.7],[-.45,.37,.275,.205,.558,2.5],[-.8,.315,.270,.165,.498,2.4],[-1.15,.26,.255,.145,.435,2.3],[-1.5,.175,.205,.14,.37,2.3],[-1.85,.10,.13,.15,.32,2.2],[-2.05,.06,.09,.17,.30,2.2]],.035);B=smin(B,pod,.085)
     # a channel between pod and cover so light rolls over it
     g=s.loft([[-.15,.30,.05,.60,.70,2],[-.5,.275,.075,.555,.70,2],[-.9,.225,.075,.49,.65,2],[-1.4,.16,.06,.41,.55,2],[-1.7,.12,.045,.37,.47,2]],.05);B=smax(B,-g,.06)
     s.full=B.copy()
     # mouths, cockpit, air box
-    m=s.loft([[1.0,.515,.215,.455,.60,4],[.62,.515,.215,.455,.60,4],[.45,.50,.20,.45,.585,3.6],[.30,.47,.15,.44,.55,3]],.01);B=smax(B,-m,.010)
-    ck=s.loft([[.56,0,.13,.55,.9,2.6],[.44,0,.185,.5,.9,3],[.1,0,.215,.38,.9,3.2],[-.25,0,.20,.38,.95,3.2],[-.40,0,.16,.45,.95,3]],.02);B=smax(B,-ck,.018)
-    ab=s.loft([[-.2,0,.092,.795,.965,2.3],[-.45,0,.088,.80,.96,2.3],[-.60,0,.05,.83,.93,2.2]],.01);B=smax(B,-ab,.008)
+    m=s.loft([[1.0,.470,.197,.452,.600,4],[.62,.470,.197,.452,.600,4],[.45,.455,.18,.45,.585,3.6],[.30,.43,.135,.44,.55,3]],.01);B=smax(B,-m,.010)
+    ck=s.loft([[.605,0,.150,.50,.95,2.8],[.50,0,.215,.40,.95,3],[.30,0,.2625,.33,.95,3.2],[.0,0,.2625,.33,.95,3.2],[-.15,0,.215,.38,.95,3.2],[-.245,0,.16,.45,.95,3]],.02);B=smax(B,-ck,.016);fw=s.loft([[1.35,0,.15,.28,.47,3],[.80,0,.21,.25,.555,3],[.50,0,.245,.25,.60,3],[.30,0,.25,.30,.60,3]],.02);B=smax(B,-fw,.012)
+    ab=s.loft([[-.2,0,.094,.790,.951,2.3],[-.45,0,.088,.80,.945,2.3],[-.60,0,.05,.83,.93,2.2]],.01);B=smax(B,-ab,.008)
     # exhaust hole
     ex=s.loft([[-2.6,0,.026,.375,.43,2],[-2.2,0,.026,.375,.43,2]],.004);B=smax(B,-ex,.004)
     s.F=gaussian_filter(B,.7);v,f,_,_=marching_cubes(s.F,0,spacing=(s.h,)*3);v=v+s.o;f=f[v[f][:,:,0].mean(1)>-1e-3];v2,f2=fs.simplify(v.astype(np.float32),f.astype(np.int32),target_reduction=1-tris/2/len(f),agg=3);v2=v2.astype(float);v2[:,0]=np.where(v2[:,0]<.012,0,v2[:,0]);u,j=np.unique(f2,return_inverse=True);v2=v2[u];f2=j.reshape(-1,3)
@@ -132,10 +135,14 @@ def body(s,tris):
             if kind=='side':uv=uvside(p[:,2],p[:,1],sg>0)
             if kind=='top':uv=uvtop(p[:,0],p[:,2])
             s.add(p,n[u]*[sg,1,1],j.reshape(-1,3),k=0 if kind=='low' else 1,uv=uv);s.dep[len(s.parts)-1]=np.clip((-s.at(v2[u],s.full)-.002)/.024,0,1)
-ZM=PC([-2.565,-2.10,-1.65,-1.30,-.70,.62,1.50,1.75,2.05,2.83],[-2.610,-2.215,-1.80,-1.435,-.745,.655,1.55,1.80,2.125,3.025])
-def fit(s):          # stretch to the drawing: 5630 long, 3600 between the axles, 2000 wide
+def fit(s,ref=None):   # the rough model is drawn round axles at 1.75 and -1.65; this puts every part exactly where the sheet wants it
+    ref=ref or s
+    if not hasattr(ref,'zm'):
+        Z=np.concatenate([p[1][:,2] for p in ref.parts]);X=np.concatenate([np.abs(p[1][:,0]) for p in ref.parts]);a,b=Z.min(),Z.max()
+        if ref is not s:0
+        ref.zm=PC([a,-2.10,-1.65,-1.30,.60,1.20,1.75,2.05,b],[-1.70-SPEC['rear_overhang'],-1.70-(2.10-1.65)*SPEC['rear_overhang']/(-1.65-a),-1.70,-1.35,.55,1.15,1.70,1.70+.30*SPEC['front_overhang']/(b-1.75),1.70+SPEC['front_overhang']]);fw=X[Z>2.03].max();ref.fx=(SPEC['front_wing']/2-.30)/(fw-.30)
     for p in s.parts:
-        P=p[1];z=P[:,2].copy();x=np.abs(P[:,0]);sg=np.sign(P[:,0]);fw=np.clip((z-2.03)/.05,0,1)*np.clip((x-.25)/.5,0,1);P[:,0]+=sg*(fw*(x*.018-.004)+(1-fw)*np.clip((x-.5)/.1,0,1)*np.clip((z-1.35)/.1,0,1)*.022);P[:,2]=ZM(z)
+        P=p[1];z=P[:,2].copy();x=np.abs(P[:,0]);m=(z>2.03)&(x>.30);P[m,0]=np.sign(P[m,0])*(.30+(x[m]-.30)*ref.fx);P[:,2]=ref.zm(z)
 def make(lite=0):
     s=F1(.0125 if lite else .0095,lite);D='#121417';C2='#1a1d20';body(s,5200 if lite else 30000);L=lite
     P=lambda k:dict(k=k);K=lambda c=D:dict(c=c,l='dark');q3=lambda *p:np.array(p,float)
@@ -157,9 +164,9 @@ def make(lite=0):
     if not L:
         s.tube([(.155,.375,2.12),(.225,.38,2.08),(.225,.38,2.02)],[(.03,.012),(.03,.018),(.03,.018)],10,both=True,**P(3));s.box((.225,.385,2.03),(.07,.05,.14),.012,both=True,**P(3))
         s.plate([[2.60,.135],[2.44,.165],[2.05,.20],[1.70,.205],[1.72,.185],[2.1,.165],[2.5,.105]],lambda z,y:.125+0*z,.010,both=True,**P(3));s.box((0,.150,2.1),(.27,.008,.75),.003,(.07,0,0),**P(3))
-        s.plate([[.84,.12],[.82,.47],[.78,.52],[.58,.52],[.55,.47],[.60,.12]],lambda z,y:.765+.02*np.sin((z-.55)*8),.010,both=True,**K(C2));s.tube([(.765,.505,.68),(.68,.50,.66),(.60,.47,.66)],[(.06,.006)],8,both=True,**K(C2))
-        for z in(1.02,.90):s.plate([[z,.12],[z-.01,.40],[z-.05,.43],[z-.12,.42],[z-.14,.12]],lambda Z,y,z=z:.60+(1.02-z)*.55+.05*(z-Z),.007,both=True,**K(C2))
-        for i in range(6):s.box((.70,.118,-.72-i*.075),(.12,.010,.018),.003,(0,.75,0),both=True,**K('#4a5056'))
+        s.plate([[.84,.12],[.82,.47],[.78,.52],[.58,.52],[.55,.47],[.60,.12]],lambda z,y:.676+.012*np.sin((z-.55)*8),.010,both=True,**K(C2));s.tube([(.680,.505,.68),(.62,.50,.66),(.55,.47,.66)],[(.06,.006)],8,both=True,**K(C2))
+        for z in(1.02,.90):s.plate([[z,.12],[z-.01,.40],[z-.05,.43],[z-.12,.42],[z-.14,.12]],lambda Z,y,z=z:.55+(1.02-z)*.50+.05*(z-Z),.007,both=True,**K(C2))
+        for i in range(6):s.box((.610,.118,-.72-i*.075),(.12,.010,.018),.003,(0,.75,0),both=True,**K('#4a5056'))
         s.tube([(0,.455,-2.0),(0,.465,-2.2),(0,.470,-2.40)],.050,20,**K('#6d6258'));s.tube([(0,.470,-2.37),(0,.470,-2.405)],.043,20,**K('#050505'))
     # suspension arms: thin and wing shaped
     ar=lambda a,b,w=.030,h=.0095:s.tube([a,b],(w,h),10,up=(0,1,0),both=True,cap=False,**K('#15171a'))
@@ -174,16 +181,16 @@ def make(lite=0):
         for y in(.16,.24):s.box((.60,y,1.70),(.075,.006,.24),.002,both=True,**K(C2))
         t=np.linspace(.5,2.0,14);G=np.array([[(x,.36+np.sin(a)*r,1.75-np.cos(a)*r) for a in t] for x,r in((.632,.402),(.655,.410),(.678,.402))]);s.grid(G,both=True,flip=True,**K(C2));s.grid(G*1.0,both=True,**K(C2))
     # floor: raised sculpted edge, fences, little wings, plank and diffuser
-    fl=[(1.20,.10,.10),(1.05,.30,.115),(.95,.52,.13),(.80,.70,.135),(.4,.775,.112),(-.3,.785,.10),(-.9,.775,.10),(-1.22,.70,.105),(-1.38,.52,.115),(-1.9,.50,.20),(-2.30,.50,.33)]
+    fl=[(1.20,.10,.10),(1.05,.30,.115),(.95,.50,.13),(.80,.62,.135),(.4,.687,.112),(-.3,.699,.10),(-.9,.692,.10),(-1.22,.64,.105),(-1.38,.52,.115),(-1.9,.50,.20),(-2.30,.50,.33)]
     zz=np.linspace(1.20,-2.30,12 if L else 64);fa=np.array(sorted(fl));wx=PC(fa[:,0],fa[:,1])(zz);yy=PC(fa[:,0],fa[:,2])(zz);uu=np.linspace(0,1,3 if L else 14)
     top=np.array([[(w*u,y+.018*max(0,(u-.86)/.14)**1.5-.03*(1-u)*(z<-1.3),z) for u in uu] for z,w,y in zip(zz,wx,yy)]);s.grid(top,flip=False,both=True,**K('#14171a'));b=top.copy();b[...,1]-=.016;s.grid(b,flip=True,both=True,**K('#0c0d0f'))
     e=np.stack([top[:,-1],b[:,-1]],1);s.grid(e,both=True,**K('#23272b'));s.grid(e,flip=True,both=True,**K('#23272b'))
-    s.box((0,.062,-.15),(.32,.02,2.6),.006,**K('#4b3a2b'))
-    for x,z,h in(((.36,1.02,.36),(.47,.98,.33),(.58,.92,.29),(.68,.84,.24)) if not L else((.47,.98,.33),)):
+    s.box((0,GC+.025,-.15),(.32,.05,2.6),.006,**K('#4b3a2b'))
+    for x,z,h in(((.29,1.02,.36),(.38,.98,.33),(.47,.92,.29),(.55,.84,.24)) if not L else((.38,.98,.33),)):
         s.plate([[z,.10],[z-.01,h*.8],[z-.05,h],[z-.24,h*.80],[z-.30,.11]],lambda Z,y,x=x,z=z:x+.10*np.clip((z-Z)/.3,0,1)**1.5+.03*np.clip((y-.15)/.2,0,1),.007,both=True,**K(C2))
-    s.plate([[.58,.13],[.52,.205],[-.35,.205],[-.95,.185],[-1.02,.12],[-.3,.115]],lambda z,y:.79+.02*np.clip((y-.12)/.08,0,1),.008,both=True,**K(C2))
+    s.plate([[.58,.13],[.52,.205],[-.35,.205],[-.95,.185],[-1.02,.12],[-.3,.115]],lambda z,y:.680+.014*np.clip((y-.12)/.08,0,1),.008,both=True,**K(C2))
     if not L:
-        for z in np.linspace(.42,-.85,6):s.box((.755,.135,z),(.07,.05,.006),.002,both=True,**K(C2))
+        for z in np.linspace(.42,-.85,6):s.box((.650,.135,z),(.07,.05,.006),.002,both=True,**K(C2))
         for i in range(5):s.plate([[-1.55,.09],[-2.28,.12],[-2.30,.31-.0*i],[-1.95,.20],[-1.55,.105]],.09+i*.095,.006,both=True,flat=True,**K(C2))
     # rear crash box, light, beam wings
     s.tube([(0,.335,-2.05),(0,.34,-2.36),(0,.345,-2.52)],[(.07,.06),(.055,.05),(.045,.045)],14,**K('#1a1d20'));s.box((0,.335,-2.53),(.095,.135,.022),.008,**K('#0b0c0d'));
@@ -191,32 +198,33 @@ def make(lite=0):
     else:
         for i in range(5):
             for j in(-1,0,1):s.box((j*.026,.288+i*.0235,-2.543),(.018,.016,.006),.004,c='#ff2414',l='light')
-    s.blade(.49,lambda k:.15,lambda k:.44+.05*k*k,lambda k:-2.12,lambda k:.32,.08,.08,**K(C2));s.blade(.49,lambda k:.12,lambda k:.505+.05*k*k,lambda k:-2.23,lambda k:.58,.08,.08,**K(C2))
+    s.blade(.552,lambda k:.15,lambda k:.44+.05*k*k,lambda k:-2.12,lambda k:.32,.08,.08,**K(C2));s.blade(.552,lambda k:.12,lambda k:.505+.05*k*k,lambda k:-2.23,lambda k:.58,.08,.08,**K(C2))
     # rear wing: main plane with a gentle bow, end plates that turn under, two posts
     r0=len(s.parts)
-    s.blade(.512,lambda k:.275,lambda k:.775+.030*k**3,lambda k:-2.10,lambda k:.12+.05*k,.075,.09,**P(3))
-    FY,FZ=.836,-2.335;F=F1(.5,lite);F.lite=L;F.blade(.505,lambda k:.20,lambda k:FY+.016*k**3,lambda k:FZ,lambda k:.62,.07,.07,both=True,k=1,uvf=lambda G:np.where((np.arange(len(G))%(7 if lite else 15)>=(4 if lite else 8))[:,None],cell((.49-G[:,0])/.98,(1.0-G[:,1])/.15,1416,1040,632,150),-1))
-    ex=lambda z,y:.519-.05*np.clip((.66-y)/.18,0,1)**2;s.plate([[-2.05,.70],[-2.03,.88],[-2.06,.925],[-2.38,.93],[-2.40,.885],[-2.55,.875],[-2.565,.86],[-2.47,.56],[-2.42,.50],[-2.24,.47],[-2.13,.56]],ex,.012,both=True,uvf=lambda U,g:cell((-2.05-U[:,0])/.53 if g>0 else (U[:,0]+2.58)/.53,(1.0-U[:,1])/.53,1416,1210+0,0,0)*0+cell((-2.05-U[:,0])/.53 if g>0 else (U[:,0]+2.58)/.53,(1.0-U[:,1])/.53,1744,1200,304,304),**P(4))
-    for x in(.075,):s.tube([(x,.48,-2.13),(x,.66,-2.055),(x,.80,-2.085),(x,.84,-2.18)],[(.008,.045),(.008,.038),(.008,.034),(.008,.03)],8,up=(0,0,1),both=True,**K('#15181b'))
+    s.blade(.602,lambda k:.275,lambda k:.762+.030*k**3,lambda k:-2.10,lambda k:.12+.05*k,.075,.09,**P(3))
+    FY,FZ=.800,-2.335;F=F1(.5,lite);F.lite=L;F.blade(.596,lambda k:.20,lambda k:FY+.016*k**3,lambda k:FZ,lambda k:.62,.07,.07,both=True,k=1,uvf=lambda G:np.where((np.arange(len(G))%(7 if lite else 15)>=(4 if lite else 8))[:,None],cell((.58-G[:,0])/1.16,(FY+.135-G[:,1])/.15,1416,1040,632,150),-1))
+    ex=lambda z,y:.609-.05*np.clip((.66-y)/.18,0,1)**2;s.plate([[-2.05,.70],[-2.03,.885],[-2.06,.930],[-2.30,.939],[-2.40,.937],[-2.54,.925],[-2.565,.890],[-2.47,.56],[-2.42,.50],[-2.24,.47],[-2.13,.56]],ex,.012,both=True,uvf=lambda U,g:cell((-2.05-U[:,0])/.53 if g>0 else (U[:,0]+2.58)/.53,(1.0-U[:,1])/.53,1416,1210+0,0,0)*0+cell((-2.05-U[:,0])/.53 if g>0 else (U[:,0]+2.58)/.53,(1.0-U[:,1])/.53,1744,1200,304,304),**P(4))
+    for x in(.075,):s.tube([(x,.48,-2.13),(x,.66,-2.055),(x,.785,-2.085),(x,.815,-2.18)],[(.008,.045),(.008,.038),(.008,.034),(.008,.03)],8,up=(0,0,1),both=True,**K('#15181b'))
     if not L:
         for q in s.parts[r0:]:q[0]='rwing' if q[0]=='paint' else q[0]
-    s.tube([(0,.835,-2.16),(0,.90,-2.27),(0,.915,-2.38)],[(.016,.014)],10,**K('#24282c'));s.box((.519,.77,-2.52),(.012,.17,.014),.004,both=True,c='#ff2414',l='light')
+    s.tube([(0,.815,-2.16),(0,.880,-2.27),(0,.900,-2.36)],[(.016,.014)],10,**K('#24282c'));s.box((.609,.77,-2.52),(.012,.17,.014),.004,both=True,c='#ff2414',l='light')
     # halo: titanium hoop, thin front leg, its little fairing
-    s.tube([(.315,.70,-.56),(.33,.80,-.40),(.32,.885,-.12),(.27,.925,.10),(.16,.945,.27),(0,.95,.335),(-.16,.945,.27),(-.27,.925,.10),(-.32,.885,-.12),(-.33,.80,-.40),(-.315,.70,-.56)],[(.030,.026)],14,**P(6))
-    s.tube([(0,.945,.34),(0,.87,.41),(0,.75,.51),(0,.635,.62)],[(.012,.034),(.011,.042),(.012,.05),(.016,.075)],12,up=(0,0,1),**P(6))
-    if not L:s.tube([(.27,.957,.10),(.16,.977,.275),(0,.982,.343),(-.16,.977,.275),(-.27,.957,.10)],[(.022,.004)],8,**P(3))
+    H=[(.262,.60,-.70),(.281,.72,-.55),(.279,.80,-.42),(.275,.882,-.16),(.247,.932,.08),(.150,.951,.265),(0,.956,.335)];s.tube(H+[(-a,b,c) for a,b,c in H[-2::-1]],[(.030,.024)],18,**P(6))
+    s.tube([(0,.950,.340),(0,.885,.405),(0,.79,.485),(0,.70,.575),(0,.632,.70)],[(.025,.030),(.019,.036),(.0165,.040),(.019,.050),(.025,.085)],16,up=(0,0,1),**P(6))
+    if not L:
+        s.tube([(.085,.952,.318),(.030,.937,.345),(0,.905,.385)],[(.012,.022),(.018,.020),(.012,.018)],10,both=True,**P(6));s.box((0,.905,.352),(.030,.040,.010),.004,**K('#050606'))
     # fin, roll hoop camera, antennas, mirrors
     s.plate([[-.86,.955],[-1.02,.965],[-1.20,.955],[-1.90,.735],[-1.93,.70],[-1.94,.54],[-1.6,.62],[-1.2,.80]],0.,.010,uvf=lambda U,g:np.stack([uvside(U[:,0],U[:,1],g>0)[:,0],uvside(U[:,0],U[:,1],g>0)[:,1]],1),**P(1))
-    s.box((0,1.045,-.56),(.24,.034,.075),.014,k=5) if 0 else s.box((0,1.045,-.56),(.24,.034,.075),.014,**K('#d7e021'));s.tube([(.09,.93,-.50),(.20,.945,-.53),(.27,.955,-.58)],[(.008,.045),(.007,.035),(.005,.018)],8,up=(0,0,1),both=True,**P(3));s.tube([(0,.99,-.60),(0,1.04,-.565)],[(.012,.03)],8,up=(0,0,1),**K())
+    s.box((0,.948,-.66),(.36,.030,.072),.012,**K('#d7e021'));s.box((.171,.948,-.622),(.022,.022,.006),.003,both=True,**K('#050606'))
     if not L:
         for x,z in((0,1.42),(.05,1.06)):s.tube([(x,.55,z),(x,.70,z-.015)],.0035,6,**K('#2b2f33'))
         s.tube([(0,.70,1.405),(0,.70,1.45)],.0045,6,**K('#8d9498'))
-    mir=[(.50,.70,.50)] ;s.tube([(.515,.715,.52),(.60,.725,.50),(.69,.715,.48)],[(.045,.022),(.055,.033),(.045,.025)],14,up=(0,1,0),both=True,**P(2));s.tube([(.47,.62,.42),(.555,.70,.50)],[(.018,.005)],8,both=True,**K());s.tube([(.70,.625,.38),(.665,.70,.47)],[(.018,.005)],8,both=True,**K())
-    if not L:s.box((.605,.722,.448),(.15,.044,.006),.002,both=True,**K('#8ea4b2'))
+    s.box((.750,.700,.845),(.150,.050,.075),.018,both=True,**P(2));s.tube([(.26,.628,.80),(.42,.672,.835),(.58,.694,.848),(.69,.700,.850)],[(.030,.0065)],10,both=True,**K('#15171a'));s.tube([(.640,.590,.66),(.700,.650,.77),(.715,.690,.835)],[(.022,.006)],10,both=True,**K('#15171a'))
+    if not L:s.box((.750,.700,.8065),(.138,.040,.004),.001,both=True,**K('#0a0c0e'))
     # cooling slots on the pods
     if not L:
         for i in range(7):
-            z=-.02-i*.105;x=.50-i*.022;y=np.interp(z,[-.8,-.45,-.1,.25],[.485,.548,.600,.627]);s.box((x,y+.006,z),(.20-i*.006,.007,.030),.003,(.55,0,-.10-i*.025),both=True,**K('#08090a'))
+            z=-.02-i*.105;x=.455-i*.018;y=np.interp(z,[-.8,-.45,-.1,.25],[.478,.541,.595,.623]);s.box((x,y+.006,z),(.20-i*.006,.007,.030),.003,(.55,0,-.10-i*.025),both=True,**K('#08090a'))
     # driver
     S=[(-.255,.055,.80,.865,2.2),(-.225,.095,.765,.895,2.2),(-.17,.118,.738,.915,2.2),(-.10,.127,.722,.922,2.2),(-.03,.122,.712,.913,2.3),(.02,.108,.708,.892,2.4),(.055,.085,.712,.855,2.5),(.078,.05,.722,.80,2.4)]
     def ov(R,n,m,**kw):
@@ -226,7 +234,7 @@ def make(lite=0):
         for i in range(n):
             for j in range(m-1):a=i*m+j;b=((i+1)%n)*m+j;I+=[[a,b,a+1],[a+1,b,b+1]]
         f0=len(s.parts);s.add(np.vstack([G.reshape(-1,3),G[:,0].mean(0)[None],G[:,-1].mean(0)[None]]),np.vstack([M.reshape(-1,3),[[0,0,-1],[0,0,1]]]),I+[[n*m,i*m,((i+1)%n)*m] for i in range(n)]+[[n*m+1,i*m+m-1,((i+1)%n)*m+m-1] for i in range(n)],**kw)
-    ov(S,12 if L else 40,7 if L else 26,**P(7))
+    h0=len(s.parts);ov(S,12 if L else 40,7 if L else 26,**P(7))
     if not L:
         t=np.linspace(-1.95,1.95,40);V=[]
         for y,dz in((.795,.0),(.815,.004),(.84,.002),(.862,-.006)):
@@ -234,16 +242,26 @@ def make(lite=0):
         s.grid(np.array(V),**K('#05070a'));s.grid(np.array(V),flip=True,**K('#05070a'))
         s.tube([(.128,.868,-.07),(.09,.873,.035),(0,.875,.075),(-.09,.873,.035),(-.128,.868,-.07)],[(.004,.006)],8,**P(2));s.box((0,.735,.066),(.075,.022,.018),.006,**K('#0c0e10'))
         for x in(.03,-.03):s.box((x,.755,.074),(.03,.008,.01),.003,**K('#0c0e10'))
-    ov([(-.40,.20,.45,.66,2.8),(-.22,.215,.45,.695,2.7),(-.08,.21,.45,.68,2.7),(.04,.16,.45,.62,2.6)],10 if L else 26,5 if L else 14,**P(8));ov([(-.25,.115,.62,.735,2.4),(-.12,.12,.62,.73,2.4),(-.01,.10,.62,.71,2.4)],8 if L else 18,4 if L else 8,**K('#14171a'))
-    s.tube([(.165,.62,-.14),(.205,.585,.05),(.185,.60,.19),(.145,.635,.31)],[(.05,.05),(.046,.046),(.04,.04),(.034,.034)],14,both=True,**P(8))
     if not L:
-        s.tube([(.15,.632,.295),(.135,.648,.345),(.128,.652,.375)],[(.041,.040),(.038,.038),(.026,.03)],12,both=True,**K('#17191c'))
-        for i in range(4):s.tube([(.142,.625+i*.017,.355),(.128,.627+i*.017,.392),(.104,.626+i*.017,.378)],.0105,8,both=True,**K('#17191c'))
-        s.tube([(.135,.665,.33),(.118,.692,.352),(.10,.696,.362)],.0115,8,both=True,**K('#17191c'))
+        for q in s.parts[h0:]:q[0]='helm' if q[0]=='paint' else 'helmd'   # hidden while you look out through the visor
+    ov([(-.40,.20,.45,.66,2.8),(-.22,.215,.45,.695,2.7),(-.08,.21,.45,.68,2.7),(.04,.16,.45,.62,2.6)],10 if L else 26,5 if L else 14,**P(8));ov([(-.25,.115,.62,.735,2.4),(-.12,.12,.62,.73,2.4),(-.01,.10,.62,.71,2.4)],8 if L else 18,4 if L else 8,**K('#14171a'))
+    if not L:s.parts[-1][0]='helmd'
+    s.tube([(.165,.625,-.16),(.205,.585,-.02),(.218,.525,.13)],[(.056,.056),(.050,.050),(.043,.043)],16,both=True,**P(8))
+    n0=len(s.parts);s.tube([(.218,.525,.115),(.214,.522,.20),(.186,.520,.33),(.158,.520,.435)],[(.044,.044),(.045,.046),(.039,.040),(.033,.034)],18,both=True,**P(8))
+    if not L:
+        s.parts[n0][0]='armP';s.parts[n0+2][0]='armP';s.parts[n0+4][0]='armP';s.parts[n0+1][0]=s.parts[n0+3][0]=s.parts[n0+5][0]='armN';n1=len(s.parts);g=P(10)
+        # cuff, back of the hand, four fingers round the grip, thumb on the face
+        s.tube([(.164,.520,.405),(.152,.521,.445),(.146,.523,.475)],[(.043,.041),(.041,.040),(.036,.036)],18,both=True,**g)
+        s.tube([(.148,.523,.470),(.146,.526,.505),(.145,.530,.535),(.142,.533,.560)],[(.034,.040),(.031,.046),(.027,.046),(.020,.041)],18,both=True,**g)
+        for i in range(4):
+            y=.572-i*.0245;f=.92 if i in(0,3) else 1;s.tube([(.152,y,.548),(.158,y+.002,.582),(.146,y+.003,.606),(.120,y+.003,.606),(.106,y+.002,.592)],[(.0125*f,.0118*f),(.0125*f,.0118*f),(.0118*f,.0112*f),(.0112*f,.0106*f),(.0095*f,.009*f)],10,both=True,**g)
+        s.tube([(.138,.560,.520),(.124,.583,.535),(.107,.594,.540),(.098,.596,.541)],[(.0165,.015),(.0140,.0128),(.0120,.0112),(.010,.0095)],12,both=True,**g)
+        for q in s.parts[n1:]:q[0]='glove'
         for x in(.07,):s.tube([(x,.735,-.02),(x*.9,.66,.055),(x*.7,.58,.10)],[(.021,.004)],8,both=True,**K('#d9dbd6'))
-        s.box((0,.585,.50),(.30,.02,.16),.008,(.25,0,0),**K('#0c0e10'))
+        s.tube([(.100,.39,.02),(.112,.395,.22),(.108,.392,.44),(.090,.36,.70)],[(.078,.066),(.072,.062),(.064,.055),(.052,.048)],16,both=True,**P(8))
+        s.tube([(0,.52,.585),(0,.50,.70),(0,.46,.95)],[(.032,.032),(.019,.019)],12,**K('#1c1f22'))
     ov([(-.42,.17,.60,.86,3),(-.33,.175,.6,.84,3),(-.27,.14,.62,.80,3)],8 if L else 20,3 if L else 8,**K('#1a1c1f'))
-    fit(s);fit(F);s.flap=F;s.fp=(FY,float(ZM(FZ)));return s
+    fit(s);fit(F,s);s.flap=F;s.fp=(FY,float(s.zm(FZ)));return s
 def ao(s,flap=True,n=56):
     V=[];I=[];k=0
     for p in s.parts:V.append(p[1]);I.append(p[3]+k);k+=len(p[1])
@@ -262,12 +280,18 @@ def pack(s):
         P=np.vstack([p[1] for p in parts]);N=np.vstack([p[2] for p in parts]);K=np.concatenate([p[4] for p in parts]);U=np.vstack([p[6] for p in parts]);a=np.concatenate([p[7] for p in parts]);I=[];k=0
         for p in parts:I.append(p[3]+k);k+=len(p[1])
         I=np.vstack(I);q={'p':b((P*4000).round().clip(-32767,32767).astype(np.int16)),'n':b((N*127).round().clip(-127,127).astype(np.int8)),'i':b(I.astype(np.uint16 if len(P)<65536 else np.uint32)),'w':int(len(P)>=65536)};a=np.clip(a,0,1)
-        if name in('paint','flap','fwing','rwing'):q['a']=b((a*255).astype(np.uint8));q['k']=b(K.astype(np.uint8));q['d']=b(np.concatenate([(dd*255).astype(np.uint8) if dd is not None else np.zeros(len(p[1]),np.uint8) for p,dd in zip(parts,dep or [None]*len(parts))]));q['u']=b((np.where(U<0,1.02,U)*30000).round().astype(np.uint16))
+        if name in('paint','flap','fwing','rwing','glove','armP','armN','helm'):q['a']=b((a*255).astype(np.uint8));q['k']=b(K.astype(np.uint8));q['d']=b(np.concatenate([(dd*255).astype(np.uint8) if dd is not None else np.zeros(len(p[1]),np.uint8) for p,dd in zip(parts,dep or [None]*len(parts))]));q['u']=b((np.where(U<0,1.02,U)*30000).round().astype(np.uint16))
         else:q['c']=b((np.vstack([np.repeat(hexc(p[5])[None],len(p[1]),0) for p in parts])*(1 if name=='light' else a[:,None])*255).round().astype(np.uint8))
         o[name]=q;print(name,len(P),'v',len(I),'t')
-    for l in('paint','dark','light','fwing','rwing'):grp([p for p in s.parts if p[0]==l],l,[s.dep.get(i) for i,p in enumerate(s.parts) if p[0]==l])
+    for l in('paint','dark','light','fwing','rwing','glove','armP','armN','helm','helmd'):grp([p for p in s.parts if p[0]==l],l,[s.dep.get(i) for i,p in enumerate(s.parts) if p[0]==l])
     [p.__setitem__(1,p[1]-A(0,*s.fp)) for p in s.flap.parts];grp(s.flap.parts,'flap');o['f']=s.fp;return o
+def measure(s):
+    P=np.vstack([p[1] for p in s.parts+s.flap.parts]);W=[]
+    for (x,y,z,w),cb in zip(WH,CAMB):
+        c=np.array([(sx*w/2,.36*np.cos(a),.36*np.sin(a)) for sx in(-1,1) for a in np.linspace(0,6.2832,181)]);X=c[:,0]*np.cos(cb)-c[:,1]*np.sin(cb)*1;W.append((np.max(x+X),z))
+    bm=np.vstack([p[1] for p in s.parts if p[0]=='dark']);mid=(np.abs(P[:,2])<1.2);rw=P[P[:,2]<-2.0];r=lambda v:round(float(v)*1000)
+    return dict(length=r(np.ptp(P[:,2])),front_overhang=r(P[:,2].max()-WH[0][2]),rear_overhang=r(WH[1][2]-P[:,2].min()),wheelbase=r(WH[0][2]-WH[1][2]),front_wing=r(2*np.abs(P[P[:,2]>2.0][:,0]).max()),width=r(2*max(w for w,_ in W)),height=r(P[:,1].max()-GC),rear_wing=r(2*np.abs(rw[:,0]).max()),rear_wing_top=r(rw[:,1].max()-GC),floor=r(2*np.abs(P[(P[:,1]<.22)&(P[:,2]>-1.1)&(P[:,2]<.75)][:,0]).max()),clearance=r(P[:,1].min()))
 if __name__=='__main__':
     out={}
-    for n,l in(('hi',0),('lo',1)):s=make(l);ao(s,n=24 if l else 56);out[n]=pack(s)
-    json.dump(out,open('/home/claude/game/f1.json','w'),separators=(',',':'))
+    for n,l in(('hi',0),('lo',1)):s=make(l);D=measure(s);print(n,D);[print('  OFF',k,D[k],SPEC[k]*1000) for k in D if abs(D[k]-SPEC[k]*1000)>4];ao(s,n=24 if l else 56);out[n]=pack(s)
+    json.dump(out,open(sys.argv[1] if len(sys.argv)>1 else 'f1.json','w'),separators=(',',':'))

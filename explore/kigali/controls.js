@@ -1,6 +1,6 @@
 'use strict';
 // Touch controls: sized for the device, then moved and resized however the player likes. Layouts are kept per orientation.
-const CTL={wheel:['L',0,0,148,148],sl:['L',0,8,84,84],sr:['L',94,8,84,84],gas:['R',0,0,74,136],brake:['R',84,0,96,72],hand:['R',100,86,60,60],nos:['R',6,148,62,62],horn:['L',0,162,50,50],auto:['L',60,162,50,50],off:['L',120,162,50,50]};
+const CTL={wheel:['L',0,0,148,148],sl:['L',0,8,84,84],sr:['L',94,8,84,84],gas:['R',0,0,74,136],brake:['R',84,0,96,72],hand:['R',100,86,60,60],nos:['R',6,148,62,62],horn:['L',0,162,50,50],auto:['L',60,162,50,50],off:['L',120,162,50,50],ersb:['R',78,148,62,62],gdn:['L',0,162,58,48],gup:['L',66,162,58,48]};
 let arr=null;
 const ctlKey=()=>innerWidth>innerHeight?'l':'p',ctlSave=()=>{const c=save.ctl=save.ctl||{size:1};return c[ctlKey()]=c[ctlKey()]||{}};
 const inset=n=>parseFloat(getComputedStyle(document.documentElement).getPropertyValue(n))||0;
