@@ -38,7 +38,7 @@ class A:
         s.cut(ell(s.P,c,r),k)
         if both:s.cut(ell(s.P,(-c[0],c[1],c[2]),r),k)
     def done(s,tris,paint,eyes=(),extra=(),fur=None):
-        F=gaussian_filter(s.D,.6);v,f,_,_=marching_cubes(F,0,spacing=(s.h,)*3);
+        F=gaussian_filter(s.D,.6);v,f,_,_=marching_cubes(np.pad(F,1,constant_values=1.),0,spacing=(s.h,)*3);v=v-s.h;
         if len(f)>tris:v,f=fs.simplify(v.astype(np.float32),f.astype(np.int32),target_reduction=1-tris/len(f),agg=3)
         v=v.astype(float);at=lambda G,p:map_coordinates(G,[p[:,i]/s.h for i in range(3)],order=1,mode='nearest');n=np.stack([at(F,v+np.eye(3)[i]*s.h)-at(F,v-np.eye(3)[i]*s.h) for i in range(3)],1);n/=np.linalg.norm(n,axis=1,keepdims=True)+1e-9
         fn=np.cross(v[f[:,1]]-v[f[:,0]],v[f[:,2]]-v[f[:,0]]);bad=(fn*n[f].sum(1)).sum(1)<0;f=f.copy();f[bad]=f[bad][:,[0,2,1]]
@@ -65,14 +65,14 @@ class A:
             for j in range(8):q=i*9+j;ix+=[[q,q+1,q+9],[q+1,q+10,q+9]]
         u=np.array(u);P=np.array(c)+u*r*np.array(sq);P0,n0,c0,p0,f0=s.V;s.V=[np.vstack([P0,P]),np.vstack([n0,u]),np.vstack([c0,np.repeat(hx(col)[None],len(P),0)]),np.r_[p0,np.full(len(P),part)],np.vstack([f0,np.array(ix)+len(P0)])]
     def leafear(s):        # great ears, a leaf of their own so the skin behind never stretches
-        N,M=14,26
+        N,M=12,40;O=np.array([(1.62,2.98),(1.45,3.28),(1.10,3.42),(.68,3.36),(.32,3.10),(.17,2.72),(.27,2.32),(.52,2.02),(.82,1.74),(1.06,1.50),(1.22,1.62),(1.36,1.98),(1.52,2.36),(1.62,2.68)]);C0=np.array([1.02,2.62]);m=len(O);U=np.arange(M)/M*m;K=U.astype(int);t=(U-K)[:,None];p0,p1,p2,p3=(O[(K+q)%m] for q in(-1,0,1,2));O=.5*(2*p1+(p2-p0)*t+(2*p0-5*p1+4*p2-p3)*t*t+(3*p1-p0-3*p2+p3)*t**3)
         for sg in(1,-1):
             P=[];n=[];ix=[]
             for i in range(N+1):
-                r=np.sin(np.pi*i/N/1.0*.5*1) if 0 else i/N
+                r=i/N
                 for j in range(M):
-                    a=2*np.pi*j/M;ca,sa=np.cos(a),np.sin(a);R=.60+.14*max(0,sa)+.16*max(0,-sa)*max(0,.6+.4*ca)-.10*max(0,ca);z=.86+R*ca*.92*r;y=2.50+R*sa*1.12*r-.10*r*r
-                    for side in(1,-1):P.append((sg*(.66+.10*(1.44-z)+.05*np.sin(y*4+z*3)*r+side*.028*np.sqrt(max(0,1-r**4))),y,z));n.append((sg*side,.1*sa,.15*ca))
+                    z,y=C0+(O[j]-C0)*r;x=.40+.27*(1-np.clip((z-1.15)/.47,0,1)**2)+.05*np.clip(1.15-z,0,1)+(.035*np.sin(y*4.2+z*3)+.03*np.sin(j/M*31.4)*r)*r-.10*np.clip(2.1-y,0,1)
+                    for side in(1,-1):P.append((sg*(x+side*.024*np.sqrt(max(0,1-r**4))),y,z));n.append((sg*side,.1*(y-C0[1]),.15*(z-C0[0])))
             idx=lambda i,j,k:(i*M+j%M)*2+k
             for i in range(N):
                 for j in range(M):
@@ -104,7 +104,7 @@ def elephant():
     s.ball(5,(0,2.72,1.52),(.52,.60,.56),.28);s.ball(5,(0,3.0,1.45),(.40,.32,.40),.2);s.limb(5,[(0,2.45,1.9,.34),(0,2.05,2.15,.24)],.16);s.limb(6,[(0,2.05,2.15,.24),(0,1.45,2.27,.185),(0,.85,2.27,.135),(0,.42,2.36,.10),(0,.30,2.52,.085)],.09)
     s.limb(0,[(0,2.35,-1.78,.07),(0,1.6,-2.02,.045),(0,1.05,-2.0,.03)],.05)
     def p(P,n,pt):c=mix(np.repeat(hx('#6f6860')[None],len(P),0),hx('#7d7166')[None],vn(P,1.6));c=c*(.82+.30*vn(P*[1,3.5,1],7))[:,None]*(.86+.22*vn(P,3))[:,None];return mix(c,hx('#8a6a4c')[None],ss(1.1,.0,P[:,1])*.45)
-    s.done(9000,p,[(.405,2.74,1.86,.036,'#3a2210',(.95,0,.3))],[((sg*(x0+d*.8),.10,z0+.24-abs(d)*.5),.050,'#b3a48c',pt,(1,1.1,.5)) for sg in(1,-1) for x0,z0,pt in((.47,.64,1 if sg>0 else 2),(.47,-1.13,3 if sg>0 else 4)) for d in(-.13,0,.13)],fur=lambda P,n,pt:np.where((P[:,1]<1.2)&(P[:,2]<-1.9),.09,0));s.leafear();s.cone([(.24,2.12,2.02,.075),(.29,1.82,2.25,.066),(.31,1.68,2.52,.048),(.29,1.70,2.76,.012)],'#e9e0c8',5);return s,dict(h=[1.75,1.75],z=[.62,-1.1],neck=[2.5,1.2],tail=[2.3,2.05])
+    s.done(9000,p,[(.405,2.74,1.86,.036,'#3a2210',(.95,0,.3))],[((sg*(x0+d*.8),.10,z0+.24-abs(d)*.5),.050,'#b3a48c',pt,(1,1.1,.5)) for sg in(1,-1) for x0,z0,pt in((.47,.64,1 if sg>0 else 2),(.47,-1.13,3 if sg>0 else 4)) for d in(-.13,0,.13)],fur=lambda P,n,pt:np.where((P[:,1]<1.2)&(P[:,2]<-1.9),.09,0));s.leafear();s.cone([(.24,2.16,1.98,.070),(.27,1.96,2.12,.068),(.295,1.80,2.29,.062),(.31,1.70,2.48,.053),(.31,1.66,2.66,.040),(.295,1.68,2.82,.024),(.28,1.73,2.92,.006)],'#e6dabb',5,12);return s,dict(h=[1.75,1.75],z=[.62,-1.1],neck=[2.5,1.2],tail=[2.3,2.05])
 @beast
 def giraffe():
     s=A([(-.55,-.05,-1.5),(.55,4.9,1.9)],.036);s.ball(0,(0,2.45,-.25),(.40,.46,.85),.12);s.ball(0,(0,2.62,.42),(.36,.52,.46),.2);s.ball(0,(0,2.28,-.72),(.36,.42,.45),.2)
@@ -243,7 +243,7 @@ def bird(kind):
         if kind=='eagle':c=np.repeat(hx('#2b1d15')[None],len(P),0);c=mix(c,hx('#f1eee6')[None],(pt==5)*1.+(pt==0)*ss(.08,.16,P[:,2])+(P[:,2]<-.20)*(pt==0));c=mix(c,hx('#6d3a1f')[None],w*ss(.45,.1,ax)*.8);return mix(c,hx('#d9a92e')[None],(pt==5)*(P[:,2]>.285)*1.)
         if kind=='bat':return mix(np.repeat(hx('#1c1613')[None],len(P),0),hx('#c9a35a')[None],(~w)*.75)
         c=np.repeat(hx('#1f4e8c')[None],len(P),0);c=mix(c,hx('#2f8a57')[None],(pt==0)*(P[:,2]>-.02)*1.+(pt==5)*1.);c=mix(c,hx('#b3202a')[None],w*ss(.12,.2,ax));c=mix(c,hx('#d9472b')[None],(pt==5)*(P[:,1]>.385));return mix(c,hx('#e9d9a0')[None],(pt==5)*(P[:,2]>.125)*1.)
-    s.done(2600,p,{'crane':[(.034,1.02,.312,.0085,'#c9d4dc')],'eagle':[(.052,.585,.255,.0105,'#3a2008')],'bat':[(.024,.52,.150,.007)],'turaco':[(.030,.372,.118,.0062,'#7a1010')]}[kind]);
+    s.done(2600,p,{'crane':[(.034,1.02,.312,.0085,'#c9d4dc')],'eagle':[(.052,.585,.255,.0105,'#3a2008')],'bat':[(.024,.52,.150,.007)],'turaco':[(.030,.372,.118,.0062,'#7a1010')]}[kind],[((sg*.026,1.008,.283),.017,'#f3efe6',5,(.7,1.2,.8)) for sg in(1,-1)]+[((0,.955,.300),.016,'#b3202a',5,(.7,1.3,.7))] if kind=='crane' else ());
     if kind=='crane':
         rs=np.random.RandomState(1)
         for i in range(12):a=i/12*6.28;s.cone([(0,1.045,.265,.004),(np.cos(a)*.05,1.09,.25+np.sin(a)*.05,.003),(np.cos(a)*.09,1.115,.24+np.sin(a)*.08,.001)],'#e0b04a',5,4,False)
