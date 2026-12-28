@@ -1,0 +1,24 @@
+# The race car Kuri picked (CC BY upload "2026 Redbull RB22" by Dave Love): only the bare shape is kept. No pictures, names, numbers or logos leave this script.
+# python3 f1shape.py -> explore/kigali/cars3d/du26.glb ; the game paints it (f1paint.js)
+import os,json,struct,base64,numpy as np
+exec(open('/home/claude/w/look.py').read().split("F=sys.argv")[0])
+OUT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../explore/kigali/cars3d/du26.glb')
+SKIP='decals|number_3|cinture|LCD'
+# material here -> name, colour (linear), roughness, metal, share of triangles kept
+MAP=[('redbull_paint','FRONT_NOSE_DU',[1,1,1],.3,.1,.62),('sidewall','Rubber_tyre',[.012,.012,.013],.82,0,.7),('wheel_hub','Rim',[.022,.024,.027],.45,.5,.4),('discs','Disc',[.1,.1,.1],.5,.6,1),('rear_light','Light_parts',[.02,.02,.022],.5,.2,1),('mirror|glass','Mirror_face',[.35,.4,.45],.08,.9,1),
+('redbull_color','Camera_yellow',[.62,.72,.02],.4,0,1),('chrome','Metal',[.25,.25,.26],.35,.8,.3),('steeringwheel','Wheel_grip',[.02,.02,.022],.6,0,.16),('clearled|kers','Led',[.05,.3,.5],.4,0,.5),('detail|generics|black_s','Carbon_b',[.017,.018,.020],.5,.2,.4),('carbon','Carbon_a',[.013,.014,.016],.42,.25,.32)]
+JS='''async([skip,map])=>{await S.ready;m.updateMatrixWorld(true);const G={},sk=new RegExp(skip,'i');m.traverse(q=>{if(!q.isMesh||sk.test(q.material.name))return;const k=map.findIndex(r=>new RegExp(r[0],'i').test(q.material.name));if(k<0){console.warn('left out',q.material.name);return}const g=q.geometry,p=g.attributes.position,n=g.attributes.normal,N=new T.Matrix3().getNormalMatrix(q.matrixWorld),v=new T.Vector3(),o=G[k]=G[k]||{p:[],n:[],i:[]},b=o.p.length/3;for(let i=0;i<p.count;i++){v.fromBufferAttribute(p,i).applyMatrix4(q.matrixWorld);o.p.push(v.x,v.y,v.z);v.fromBufferAttribute(n,i).applyMatrix3(N).normalize();o.n.push(v.x,v.y,v.z)}const f=q.matrixWorld.determinant()<0,I=g.index.array;for(let i=0;i<I.length;i+=3)o.i.push(I[i]+b,I[i+(f?2:1)]+b,I[i+(f?1:2)]+b)});
+ const O={};for(const k in G){const o=G[k],key=new Map(),r=[],P=[],Nn=[];for(let i=0;i<o.p.length;i+=3){const s=[0,1,2].map(a=>o.p[i+a].toFixed(4)).join()+'|'+[0,1,2].map(a=>o.n[i+a].toFixed(1)).join();let j=key.get(s);if(j===undefined){j=P.length/3;key.set(s,j);P.push(o.p[i],o.p[i+1],o.p[i+2]);Nn.push(o.n[i],o.n[i+1],o.n[i+2])}r.push(j)}let I=new Uint32Array(o.i.map(i=>r[i]));const goal=Math.floor(I.length/3*map[k][5])*3;if(goal<I.length)I=S.simplify(I,new Float32Array(P),3,goal,.004,[])[0];const mp=new Map(),a=[],b=[],c=[];for(const i of I){let j=mp.get(i);if(j===undefined){j=a.length/3;mp.set(i,j);a.push(P[i*3],P[i*3+1],P[i*3+2]);b.push(Nn[i*3],Nn[i*3+1],Nn[i*3+2])}c.push(j)}O[k]=[a,b,c]}return O}'''
+with sync_playwright() as p:
+    b=p.chromium.launch(args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']);g=b.new_page();g.set_default_timeout(280000);g.on('console',lambda m:print(m.text) if m.type=='warning' and 'left' in m.text else 0);g.goto(f'http://127.0.0.1:{S.server_port}/look.html')
+    g.add_script_tag(type='module',content="import{MeshoptSimplifier as s}from './meshopt_simplifier.js';window.S=s;window.okS=1");g.wait_for_function('window.okS');g.evaluate('f=>go(f)','repo/2026_redbull_rb22 2.glb');R=g.evaluate(JS,[SKIP,MAP]);b.close()
+J=dict(asset=dict(version='2.0',copyright='Shape: "2026 Redbull RB22" by Dave Love, CC BY 4.0, changed by Diskover Us: pictures, names and logos removed'),scene=0,scenes=[dict(nodes=[])],nodes=[],meshes=[],materials=[],accessors=[],bufferViews=[]);B=b'';tot=0
+def acc(a,ct,ty,tg,mm=False):
+    global B
+    J['bufferViews'].append(dict(buffer=0,byteOffset=len(B),byteLength=a.nbytes,target=tg));d=dict(bufferView=len(J['bufferViews'])-1,componentType=ct,count=len(a) if ty!='SCALAR' else a.size,type=ty)
+    if mm:d['min']=a.min(0).tolist();d['max']=a.max(0).tolist()
+    J['accessors'].append(d);B+=a.tobytes();B+=b'\0'*(-len(B)%4);return len(J['accessors'])-1
+for k,(P,N,I) in R.items():
+    _,n,c,ro,me,_s=MAP[int(k)];P=np.array(P,np.float32).reshape(-1,3);N=np.array(N,np.float32).reshape(-1,3);I=np.array(I,np.uint32);tot+=len(I)//3;print(n,len(I)//3)
+    J['materials'].append(dict(name=n,doubleSided=n!='FRONT_NOSE_DU',pbrMetallicRoughness=dict(baseColorFactor=c+[1],roughnessFactor=ro,metallicFactor=me)));J['meshes'].append(dict(name=n,primitives=[dict(attributes=dict(POSITION=acc(P,5126,'VEC3',34962,1),NORMAL=acc(N,5126,'VEC3',34962)),indices=acc(I,5125,'SCALAR',34963),material=len(J['materials'])-1)]));J['nodes'].append(dict(name=n,mesh=len(J['meshes'])-1));J['scenes'][0]['nodes'].append(len(J['nodes'])-1)
+J['buffers']=[dict(byteLength=len(B))];j=json.dumps(J,separators=(',',':')).encode();j+=b' '*(-len(j)%4);open(OUT,'wb').write(struct.pack('<4sII',b'glTF',2,28+len(j)+len(B))+struct.pack('<I4s',len(j),b'JSON')+j+struct.pack('<I4s',len(B),b'BIN\0')+B);print(tot,'triangles',os.path.getsize(OUT)//1024,'KB')

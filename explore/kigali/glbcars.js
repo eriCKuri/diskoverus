@@ -7,7 +7,7 @@ const GLB_LIVE=/(^|\.)diskoverus\.com$/.test(location.hostname);
 // len: real length in metres. yaw: turn so the nose points forward. wheels: front and rear [side, along, radius, width], as part of the length.
 // paint: material the garage colours change. spin: only these parts may turn with the wheels. skip: things in the file that aren't car. free: licence cleared for the public site.
 const GLB_CARS={
-  f1:{file:'f1_car_2026_nc-v1.glb',len:5.43,wheels:[[.153,.282,.0645,.060],[.146,-.344,.0645,.076]],paint:/^FRONT_NOSE/,fine:/Rubber|^Body388_|^Body392_/,zones:[[2.07,9,-1,9],[-9,-2.05,.45,9]],free:1},
+  f1:{url:'cars3d/du26.glb?v=1',file:'du26.glb',len:5.43,wheels:[[.1475,.2706,.0658,.060],[.1395,-.3594,.0658,.076]],paint:/^FRONT_NOSE/,fine:/Rubber|FRONT_NOSE/,zones:[[2.09,9,-1,9],[-9,-2.12,.5,9]],free:1},
   sf90:{file:'2020_ferrari_sf90_stradale.glb',len:4.71,wheels:[[.181,.240,.075,.064],[.174,-.324,.076,.075]],paint:/ROSSO/,spin:/Wheel1A|_Disk_|_Hub_/i,free:1,like:'gt',n:'SF90 Stradale',d:'Hybrid supercar, 2020',k:{r:1,len:2.3,acc:10.4,pow:350,drag:.00058,wb:2.65,st:.6,max:88},kg:1570},
   // taken from the game Need for Speed No Limits (its logo is on the number plate): never on the public site
   m3:{file:'bmw_m3_g80_L0.glb',len:4.79,wheels:[[.167,.322,.071,.060],[.164,-.275,.0715,.062]],paint:/^paint_shader/,spin:/^wheel_|rotor/i,free:0,like:'gt',n:'M3 G80',d:'Sports saloon',k:{r:.98,len:2.34,acc:8.8,pow:235,drag:.00066,wb:2.86,st:.6,max:76},kg:1730},

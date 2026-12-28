@@ -26,7 +26,7 @@ BUS.on(e=>{if(e.type=='emote'&&e.source=='player'&&!P.car)goal('wave',1)});
 const TT={met:null,eat:0,roof:0,drops:null,hi:0,s:0,off:0};
 function todayTick(dt){if(!playing||paused||mode!='explore')return;if(TDY.d!=today())newDay();
   if(!TT.hi&&!WK.on&&!dlg&&!race&&!AIR&&(TT.off+=dt)>14){TT.hi=1;const l=TDY.g.filter(k=>!TDY.ok[k]);if(l.length)toast(`Today: ${TGOAL[l[0]].t.charAt(0).toLowerCase()+TGOAL[l[0]].t.slice(1)}. See all three in the guide`)}
-  const v=P.car;if(v&&!auto&&!race&&!AIR&&P.z<TZ0){const d=Math.abs(v.v)*dt;if(d>0){goal('clean',d);if(/^(moto|sbike|bike)$/.test(v.kind))goal('ride',d);if(WORLD.night.value>.5)goal('night',d)}}
+  const v=P.car;if(v&&!auto&&!race&&!AIR&&P.z<TZ0){const d=Math.abs(v.v)*dt;if(d>0){goal('clean',d);if(/^(moto|k_moto|sbike|bike)$/.test(v.kind))goal('ride',d);if(WORLD.night.value>.5)goal('night',d)}}
   if((TT.s-=dt)>0)return;TT.s=.5;const V=save.vis||{},m=Object.keys(V.met||{}).length,dr=V.drops||0;if(TT.met!==null&&m>TT.met)goal('folk',m-TT.met);TT.met=m;if(TT.drops!==null&&dr>TT.drops)goal('shop',dr-TT.drops);TT.drops=dr;
   if(P.eat&&!TT.eat)goal('food',1);TT.eat=P.eat?1:0;const rf=VIS&&VIS.k=='roof'?1:0;if(rf&&!TT.roof)goal('tower',1);TT.roof=rf}
 // ---------- photos

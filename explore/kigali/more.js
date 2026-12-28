@@ -1,0 +1,61 @@
+'use strict';
+// Kuri's own uploads, made light by tools/explore-kigali/more3d.py: two helicopters, food and a coffee corner, a lounge and a dining table,
+// what the police carry, six kinds of tree and real grass. Each set is fetched once, when it is wanted.
+const M3D={},M3V={air:'air3d.json?v=a34c9355',town:'town3d.json?v=2f064498',tree:'tree3d.json?v=25d0921e'};
+function m3(n){return M3D[n]=M3D[n]||(async()=>{const r=await fetch(M3V[n]);if(!r.ok)throw Error(r.status);const D=await r.json(),i=new Image();await new Promise((ok,no)=>{i.onload=ok;i.onerror=no;i.src=D.pic});const t=new T.Texture(i);t.encoding=T.sRGBEncoding;t.flipY=false;t.anisotropy=Q?4:1;t.needsUpdate=true;
+  const o={map:t,g:{},at:{},m:new T.MeshLambertMaterial({map:t,vertexColors:true,side:T.DoubleSide})};if(n=='air')o.m.color.setRGB(1.7,1.75,1.8);for(const k in D.it)o.g[k]=D.it[k].map((d,j)=>{if(d.at)o.at[k]=d.at;return m3geo(d)});M3D[n].o=o;return o})().catch(e=>{console.warn('[more] '+n,e);M3D[n]=null;throw e})}
+const M3L=[...Array(256)].map((_,i)=>{const v=i/255;return v<=.04045?v/12.92:Math.pow((v+.055)/1.055,2.4)});
+function m3geo(d){const p=un(d.p,Int16Array),n=un(d.n,Int8Array),u=un(d.u,Uint16Array),c=un(d.c,Uint8Array),g=new T.BufferGeometry(),F=T.BufferAttribute;g.setAttribute('position',new F(Float32Array.from(p,v=>v*d.s),3));g.setAttribute('normal',new F(Float32Array.from(n,v=>v/127),3));g.setAttribute('uv',new F(Float32Array.from(u,v=>v/65535),2));g.setAttribute('color',new F(Float32Array.from(c,v=>M3L[v]),3));g.setIndex(new F(un(d.i,Uint16Array),1));return g}
+
+// ---------- helicopters: on their pads until you climb in; they stay where you land them
+Object.assign(AK,{bird:{hov:1,heli:1,vm:62,cam:13.5,h:3,rot:4.3,eye:[0,1.55,3.5],n:'Light helicopter'},apache:{hov:1,heli:1,vm:80,cam:25,h:5,rot:7.4,eye:[0,2.9,7.2],n:'Big helicopter'}});AK.drone.hov=1;
+function heliG(kind){const S=M3D.air.o,g=new T.Group(),[b,r]=S.g[kind],body=new T.Mesh(b,S.m),h=new T.Group(),rot=new T.Mesh(r,S.m),d=new T.Mesh(new T.CircleGeometry(AK[kind].rot,40).rotateX(-Math.PI/2),new T.MeshBasicMaterial({color:0x22272a,transparent:true,opacity:0,side:T.DoubleSide,depthWrite:false}));body.castShadow=rot.castShadow=Q>0;h.position.set(...S.at[kind]);h.add(rot,d);g.add(body,h);g.heli={h,rot,d,w:0};scene.add(g);return g}
+const heliY=(x,z)=>{const t=solidTop(x,z);return Math.max(airH(x,z)+.16,t>-1e8?t+.1:-1e9)};
+let hlT=0;
+function heliTick(dt){if((hlT-=dt)>0)return;hlT=.6;for(const p of WORLD.pads||[]){const near=Math.hypot(p.x-cam.position.x,p.z-cam.position.z)<[700,1100,1800][Q]&&playing&&P.z<TZ0;if(near&&!M3D.air)m3('air').catch(()=>0);if(near&&!p.g&&M3D.air&&M3D.air.o){p.g=heliG(p.kind);p.y=heliY(p.x,p.z);p.g.position.set(p.x,p.y,p.z);p.g.rotation.y=p.a}if(p.g)p.g.visible=near&&!(AIR&&AIR.pad==p)}}
+function padSet(p,x,z,a){p.x=x;p.z=z;p.a=a;p.y=heliY(x,z);if(p.g){p.g.position.set(x,p.y,z);p.g.rotation.set(0,a,0)}}
+function heliSpin(G,dt,on){const h=G.heli;h.w+=((on?1:0)-h.w)*Math.min(1,dt*.9);h.rot.rotation.y+=dt*(2+h.w*24)*Math.min(1,h.w*4);h.rot.visible=h.w<.93;h.d.material.opacity=clamp((h.w-.35)*.32,0,.2)}
+
+// ---------- trees: 3D near you, a flat picture of the same tree further away
+const TK=[['pine',.24,.9],['locust',.42,.95],['fruit',.68,.95],['cypress',.78,.85],['bush',.9,.95],['thicket',1,.95]];
+function treePics(S){const n=TK.length,W=192,Hh=384,rt=new T.WebGLRenderTarget(W*n,Hh),sc=new T.Scene(),c=new T.OrthographicCamera(-1,1,1,0,.1,100),o0=ren.getRenderTarget(),cc=ren.getClearColor(new T.Color()).clone(),ca=ren.getClearAlpha(),ac=ren.autoClear;rt.texture.encoding=T.LinearEncoding;const B=TK.map(([k])=>{const g=S.g[k][0];g.computeBoundingBox();const b=g.boundingBox;return[Math.max(-b.min.x,b.max.x,-b.min.z,b.max.z),b.max.y]});
+  const m=new T.MeshBasicMaterial({map:S.map,vertexColors:true,alphaTest:.35,side:T.DoubleSide});ren.setRenderTarget(rt);ren.setClearColor(0x3c5a26,0);ren.autoClear=false;ren.clear();const sh=ren.shadowMap.enabled;ren.shadowMap.enabled=false;const enc=ren.outputEncoding,tm=ren.toneMapping;ren.outputEncoding=T.LinearEncoding;ren.toneMapping=T.NoToneMapping;
+  TK.forEach(([k],i)=>{const q=new T.Mesh(S.g[k][0],m);sc.add(q);c.left=-B[i][0];c.right=B[i][0];c.top=B[i][1];c.bottom=0;c.position.set(0,0,50);c.updateProjectionMatrix();rt.viewport.set(i*W,0,W,Hh);ren.setRenderTarget(rt);ren.render(sc,c);sc.remove(q)});
+  ren.setRenderTarget(o0);ren.setClearColor(cc,ca);ren.autoClear=ac;ren.shadowMap.enabled=sh;ren.outputEncoding=enc;ren.toneMapping=tm;
+  const geo=B.map(([r,h],i)=>{const P=[],U=[],N=[],I=[];for(const[x,z]of[[1,0],[0,1]]){const k=P.length/3;P.push(-x*r,0,-z*r,x*r,0,z*r,x*r,h,z*r,-x*r,h,-z*r);const a=(i+.01)/n,b=(i+.99)/n;U.push(a,.003,b,.003,b,.997,a,.997);N.push(0,.6,0,0,.6,0,0,1,0,0,1,0);I.push(k,k+1,k+2,k,k+2,k+3)}const g=new T.BufferGeometry(),F=T.Float32BufferAttribute;g.setAttribute('position',new F(P,3));g.setAttribute('uv',new F(U,2));g.setAttribute('normal',new F(N,3));g.setIndex(I);return g});
+  return{geo,m:new T.MeshLambertMaterial({map:rt.texture,alphaTest:.45,side:T.DoubleSide,color:0xd8d8d8})}}
+function treeMat(S,wind){const m=new T.MeshLambertMaterial({map:S.map,vertexColors:true,alphaTest:wind?.5:.4,side:T.DoubleSide,color:wind?0xffffff:0xe2e2e2});m.onBeforeCompile=q=>{q.uniforms.wt=WORLD.time;q.vertexShader='uniform float wt;\n'+q.vertexShader.replace('#include <begin_vertex>',`vec3 transformed=vec3(position);float wv=sin(wt*${wind?'1.8':'1.1'}+instanceMatrix[3][0]+position.x*.7);transformed.x+=wv*${wind?'.09*position.y':'.0035*position.y'};`);q.fragmentShader=q.fragmentShader.replace(/gl_FrontFacing/g,'true')};m.customProgramCacheKey=()=>'m3t'+(wind?1:0);return m}
+function treeSpots(){let s=20261228;const R=()=>(s=(s*16807)%2147483647)/2147483647,L=[],max=[500,1500,3000][Q],ok=WORLD.treeOK;if(!ok)return L;for(let i=0;i<max*4&&L.length<max;i++){const e=EDGES[R()*EDGES.length|0],q=at(e,R()*e.len),o=(7+Math.pow(R(),1.5)*60)*(R()<.5?-1:1),x=q[0]-q[3]*o,z=q[1]+q[2]*o;if(!ok(x,z)||near(x,z).some(p=>p.cr&&!p.dead&&Math.hypot(p.x-x,p.z-z)<p.cr+2.2))continue;const r=R();let k=TK.findIndex(t=>r<t[1]);if((k==0||k==1)&&[[4,0],[-4,0],[0,4],[0,-4]].some(([a,b])=>solidTop(x+a,z+b)>-1e8))k=4;L.push([x,z,R()*6.28,(.72+R()*.5)*TK[k][2],k])}return L}
+async function growTrees(){const S=await m3('tree'),L=treeSpots(),F=treePics(S),M=treeMat(S),N=140,D=[34,62,130][Q],D2=[240,480,1100][Q],c={};for(const p of L){if(p[4]<4)prop(p[0],p[1],.26,0);const k=[Math.floor(p[0]/N),Math.floor(p[1]/N),p[4]].join();(c[k]=c[k]||[]).push(p)}
+  for(const k in c){const l=c[k],i=l[0][4],x=(Math.floor(l[0][0]/N)+.5)*N,z=(Math.floor(l[0][1]/N)+.5)*N,s=new T.Sphere(new T.Vector3(x,H(x,z)+5,z),N*.74),a=new T.InstancedMesh(S.g[TK[i][0]][0],M,l.length),b=new T.InstancedMesh(F.geo[i],F.m,l.length);l.forEach((p,n)=>{const m=M4(p[0],H(p[0],p[1])-.06,p[1],0,p[2],0,p[3],p[3],p[3]);a.setMatrixAt(n,m);b.setMatrixAt(n,m)});a.frustumCulled=b.frustumCulled=false;a.castShadow=Q>0;a.visible=b.visible=false;scene.add(a,b);WORLD.chunks.push({g:a,s,far:D},{g:b,s,far:D2,near:D})}
+  WORLD.trees3=L;growGrass(S)}
+// grass: five of the nine tufts, tinted to the hillside, in place of the drawn ones
+let TF=null;const TFK=['grass0','grass1','grass5','grass6','grass8'];
+function growGrass(S){if(!TUFT)return;const M=treeMat(S,1),n=Math.ceil(TUFT.instanceMatrix.count/TFK.length)+4;TF=TFK.map(k=>{const g=S.g[k][0].clone();g.computeBoundingBox();const b=g.boundingBox,h=.42/b.max.y;g.translate(-(b.min.x+b.max.x)/2,0,-(b.min.z+b.max.z)/2);g.scale(Math.min(1.5,h),Math.min(1.35,h),Math.min(1.5,h));const N=g.attributes.normal;for(let i=0;i<N.count;i++)N.setXYZ(i,0,1,0);const m=new T.InstancedMesh(g,M,n);m.setColorAt(0,col('#fff'));m.count=0;m.frustumCulled=false;scene.add(m);return m});tufX=1e9;TUFT.material.visible=false}
+const _t3m=new T.Matrix4(),_t3c=new T.Color();
+function tuftSplit(n){for(const m of TF)m.count=0;for(let i=0;i<n;i++){const m=TF[i%TF.length];if(m.count>=m.instanceMatrix.count)continue;TUFT.getMatrixAt(i,_t3m);m.setMatrixAt(m.count,_t3m);TUFT.getColorAt(i,_t3c);_t3c.r*=1.12;_t3c.b*=.9;m.setColorAt(m.count++,_t3c)}for(const m of TF){m.instanceMatrix.needsUpdate=true;m.instanceColor.needsUpdate=true}}
+
+// ---------- food racks at the market and the supermarkets, coffee on the café tables, and what police on foot carry
+const RACKS=[];let KIT3=null,kiT=0;
+function inst3(S,k,n){const I=new T.InstancedMesh(S.g[k][0],S.m,n);I.count=0;I.frustumCulled=false;I.castShadow=Q>0;scene.add(I);return I}
+async function openTown(){const S=await m3('town');for(const d of DOORS)if(d.id=='shop')for(const s of[-1,1]){const x=d.x+Math.cos(d.a)*2.75*s-Math.sin(d.a)*.28,z=d.z-Math.sin(d.a)*2.75*s-Math.cos(d.a)*.28;if(solidTop(x,z)<-1e8&&roadAt(x,z)!=2)RACKS.push([x,z,d.a])}
+  for(const r of RACKS)prop(r[0],r[1],.7,0);KIT3={S,rack:inst3(S,'rack',14),cup:inst3(S,'coffee',12),stm:inst3(S,'stm',8),hera:inst3(S,'hera',4),g34:inst3(S,'g34',12)};KIT3.cup.castShadow=false;
+  // the dining table with its six chairs takes the place of the plain one at home
+  if(ROOM.add&&ROOM.din){const m=roomMat({map:S.map,vertexColors:true,side:T.DoubleSide}),q=ROOM.add(S.g.dine[0].clone().translate(-9,.045,-7.2),m);ROOM.din.visible=false;ROOM.din.scale.set(0,0,0);ROOM.din.updateMatrix()}
+  for(const k in RM)if(RM[k].fit)RM[k].fit(S)}
+function kitTick(dt){if(!KIT3)return;const K=KIT3,off=AIR&&AIR.y-airH(AIR.x,AIR.z)>60||race||P.z>TZ0||VIS;
+  if((kiT-=dt)<0){kiT=.7;const cx=cam.position.x,cz=cam.position.z,put=(I,L,far,f)=>{const l=off?[]:L.map(s=>[Math.hypot(s[0]-cx,s[1]-cz),s]).filter(a=>a[0]<far).sort((a,b)=>a[0]-b[0]).slice(0,I.instanceMatrix.count);l.forEach(([,s],i)=>I.setMatrixAt(i,f(s)));I.count=l.length;I.visible=l.length>0;I.instanceMatrix.needsUpdate=true};
+    put(K.rack,RACKS,[45,80,150][Q],s=>M4(s[0],walkY(s[0],s[1]),s[1],0,s[2]));
+    put(K.cup,WORLD.eat||[],[8,14,26][Q],s=>{const a=s[4]||0,y=s[3]===undefined?H(s[0],s[1])+LIFT[roadAt(s[0],s[1])]:s[3],u=.24,v=-.24;return M4(s[0]+Math.cos(a)*u+Math.sin(a)*v,y+.762,s[1]-Math.sin(a)*u+Math.cos(a)*v,0,a+s[0]%3)})}
+  for(const k of['stm','hera','g34'])K[k].count=0;if(!off)for(const p of people){if(p.model!='police'||p.base||p.hide||p.down>0||p._d>[30,50,80][Q])continue;const add=(I,m)=>{if(I.count<I.instanceMatrix.count)I.setMatrixAt(I.count++,_t3m.multiplyMatrices(M4(p.x,p.y,p.z,0,p.a),m))};p.arm3=p.arm3||(Math.random()<.65?Math.random()<.75?'stm':'hera':'-');add(K.g34,M4(-.205,.90,.02,0,-Math.PI/2,-1.25));if(K[p.arm3]&&!(stopS&&stopS.p==p)&&!(typeof WD!='undefined'&&WD&&WD.c&&WD.c.p==p))add(K[p.arm3],M4(.02,1.2,.19,0,0,-.78))}
+  for(const k of['stm','hera','g34']){K[k].visible=K[k].count>0;K[k].instanceMatrix.needsUpdate=true}}
+
+// ---------- inside: a coffee corner in the supermarket, a lounge in the tower
+function put3(R,S,k,x,y,z,ry=0,s=1){R.m3=R.m3||vMat({map:S.map,vertexColors:true});const m=new T.Mesh(S.g[k][0],R.m3);m.position.set(x,y,z);m.rotation.y=ry;m.scale.setScalar(s);R.G.add(m);return m}
+function fitShop(R){return S=>{if(R.done)return;R.done=1;const o=[],b=(w,h,d,c,x,y,z)=>o.push([box(w,h,d),c,M4(x,y,z)]);put3(R,S,'case',-8.6,0,7.2,Math.PI,1.18);b(3,.92,.72,'#5a3a24',-5.4,.46,7.35);b(3.1,.06,.8,'#d9c9ae',-5.4,.95,7.33);b(3.1,.5,.05,'#3a2a1e',-5.4,1.9,7.86);const s=vSign('COFFEE AND BREAD',2.8,.4,'#3a2a1e','#ede1cc');s.position.set(-5.4,1.9,7.82);s.rotation.y=Math.PI;R.G.add(s);
+  put3(R,S,'espresso',-4.5,.98,7.35,Math.PI,1.25);put3(R,S,'tray',-5.55,.98,7.3,Math.PI);put3(R,S,'tray',-6.3,.98,7.3,Math.PI-.08);for(const[x,z,a]of[[-4.95,7.1,.4],[-4.98,7.32,2],[-4.0,7.12,3.4]])put3(R,S,'coffee',x,.98,z,a);
+  b(2.7,.06,1.45,'#e6dcc8',-6.6,.82,4.45);b(2.55,.76,1.3,'#7d5030',-6.6,.4,4.45);put3(R,S,'food',-6.6,.85,4.45,Math.PI);for(const x of[2.6,4.7,6.8])put3(R,S,'rack',x,0,-7.05,0,1.05);R.G.add(new T.Mesh(bake(o),vMat({vertexColors:true})));
+  R.hard.push([-9.65,6.6,-7.55,8],[-7,6.9,-3.8,8],[-8,3.7,-5.2,5.2],[1.6,-8,7.8,-6.45])}}
+function fitLobby(R){return S=>{if(R.done)return;R.done=1;if(R.old)R.old.visible=false;put3(R,S,'lounge',4.6,0,2.4,Math.PI/2);R.hard.pop();R.hard.push([3.3,.6,7,4.2])}}
+let m3T=0;
+function moreTick(dt){heliTick(dt);if(!playing)return;kitTick(dt);if(m3T<0)return;m3T+=dt;if(m3T>3&&!M3D.tree&&!race)growTrees().catch(()=>0);if(m3T>6){m3T=-1;openTown().catch(()=>0)}}
