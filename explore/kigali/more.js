@@ -1,7 +1,7 @@
 'use strict';
 // Kuri's own uploads, made light by tools/explore-kigali/more3d.py: two helicopters, food and a coffee corner, a lounge and a dining table,
 // what the police carry, six kinds of tree and real grass. Each set is fetched once, when it is wanted.
-const M3D={},M3V={air:'air3d.json?v=a34c9355',town:'town3d.json?v=2f064498',tree:'tree3d.json?v=25d0921e'};
+const M3D={},M3V={air:'air3d.json?v=96532151',town:'town3d.json?v=2f064498',tree:'tree3d.json?v=25d0921e'};
 function m3(n){return M3D[n]=M3D[n]||(async()=>{const r=await fetch(M3V[n]);if(!r.ok)throw Error(r.status);const D=await r.json(),i=new Image();await new Promise((ok,no)=>{i.onload=ok;i.onerror=no;i.src=D.pic});const t=new T.Texture(i);t.encoding=T.sRGBEncoding;t.flipY=false;t.anisotropy=Q?4:1;t.needsUpdate=true;
   const o={map:t,g:{},at:{},m:new T.MeshLambertMaterial({map:t,vertexColors:true,side:T.DoubleSide})};if(n=='air')o.m.color.setRGB(1.7,1.75,1.8);for(const k in D.it)o.g[k]=D.it[k].map((d,j)=>{if(d.at)o.at[k]=d.at;return m3geo(d)});M3D[n].o=o;return o})().catch(e=>{console.warn('[more] '+n,e);M3D[n]=null;throw e})}
 const M3L=[...Array(256)].map((_,i)=>{const v=i/255;return v<=.04045?v/12.92:Math.pow((v+.055)/1.055,2.4)});
@@ -58,4 +58,4 @@ function fitShop(R){return S=>{if(R.done)return;R.done=1;const o=[],b=(w,h,d,c,x
   R.hard.push([-9.65,6.6,-7.55,8],[-7,6.9,-3.8,8],[-8,3.7,-5.2,5.2],[1.6,-8,7.8,-6.45])}}
 function fitLobby(R){return S=>{if(R.done)return;R.done=1;if(R.old)R.old.visible=false;put3(R,S,'lounge',4.6,0,2.4,Math.PI/2);R.hard.pop();R.hard.push([3.3,.6,7,4.2])}}
 let m3T=0;
-function moreTick(dt){heliTick(dt);if(!playing)return;kitTick(dt);if(m3T<0)return;m3T+=dt;if(m3T>3&&!M3D.tree&&!race)growTrees().catch(()=>0);if(m3T>6){m3T=-1;openTown().catch(()=>0)}}
+function moreTick(dt){heliTick(dt);if(!playing)return;life3Tick(dt);kitTick(dt);if(m3T<0)return;m3T+=dt;if(m3T>3&&!M3D.tree&&!race)growTrees().catch(()=>0);if(m3T>6){m3T=-1;openTown().catch(()=>0)}}

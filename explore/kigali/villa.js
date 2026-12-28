@@ -43,7 +43,7 @@ function buildVilla(scene,h){
 // ---------- the vehicles in the yard: walk up to one and take it
 function yardFill(){if(!VILLA.on)return;for(const[k,u,v,t,c]of BAYS){if(moto&&moto.kind==k&&!(moto.yard))continue;if(YARD.some(q=>q.kind==k))continue;const[x,z]=LQ(u,v),q=vehicle(k,x,z,LOT.a+t,c,true);q.yard=1;q.color=c;q.y=-1e9;place(q,1);YARD.push(q)}}
 function yardEmpty(){for(const q of YARD.splice(0))drop(q)}
-let yT=0;function yardTick(dt){roomTick(dt);riderTick(dt);if((yT-=dt)>0)return;yT=.6;const d=Math.hypot(P.x-LOT.x,P.z-LOT.z),want=VILLA.on&&!race&&!AIR&&P.z<TZ0&&d<130;if(want&&YARD.length<BAYS.length-1)yardFill();else if(!want&&YARD.length&&d>170)yardEmpty()}
+let yT=0;function yardTick(dt){roomTick(dt);riderTick(dt);if((yT-=dt)>0)return;yT=.6;const d=Math.hypot(P.x-LOT.x,P.z-LOT.z),want=VILLA.on&&!race&&!AIR&&P.z<TZ0&&d<130;if(want&&YARD.length<bays().length)yardFill();else if(!want&&YARD.length&&d>170)yardEmpty()}
 const yardNear=()=>{if(P.car||!YARD.length)return null;let b=null,bd=2.4;for(const v of YARD){const d=Math.hypot(v.x-P.x,v.z-P.z)-(v.K.two?-.2:v.K.r*.7);if(d<bd){bd=d;b=v}}return b};
 function yardTake(v){const old=moto,at=[v.x,v.z,v.a],i=YARD.indexOf(v);if(old.riders)return;drop(v);YARD.splice(i,1);const was=[old.kind,save.color];P.car=null;setRide(v.kind,v.color);Object.assign(moto,{x:at[0],z:at[1],a:at[2],v:0,lat:0,steer:0,yr:0,y:-1e9});place(moto,1);P.car=moto;gear();camFree=0;camYaw=moto.a;sfx.start();toast(v.K.two?'Helmet on. The gate is open.':'Seatbelt on. The gate is open.');yT=1.2}
 const inYard=(x,z)=>{const[u,v]=lotUV(x,z);return Math.abs(u)<18&&v>-14&&v<14};
