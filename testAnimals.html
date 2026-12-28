@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light dark"><meta name="robots" content="noindex">
+<title>Animal line-up test</title>
+<link rel="stylesheet" href="/assets/fonts.css">
+<style>
+:root{--y:#c9a876;--l:#ede1cc;--c:#f6f1e7;--b:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}[hidden]{display:none!important}
+html,body{height:100%;overflow:hidden;background:#b9b2a5;color:var(--c);font:400 15px/1.45 Inter,system-ui,sans-serif;-webkit-user-select:none;user-select:none}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+button,select{font:500 15px/1 Inter,system-ui,sans-serif;color:inherit;background:none;border:0;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:2px solid var(--y);outline-offset:2px}
+#p{position:fixed;left:12px;bottom:calc(12px + var(--b));width:372px;max-width:calc(100% - 24px);background:rgba(12,11,10,.90);border-radius:18px;padding:12px}
+.r{display:flex;align-items:center;gap:8px}.r+.r,.g{margin-top:10px}
+.n{flex:none;width:44px;height:44px;border-radius:12px;background:#2a2723;font-size:20px}
+#s{flex:1;min-width:0;height:44px;border-radius:12px;background:#2a2723;padding:0 12px;font-size:16px;color:var(--c)}#s option{color:#111;background:#fff}
+#t{width:100%;border-collapse:collapse;margin-top:10px;font-variant-numeric:tabular-nums}#t th{font-weight:400;color:#b8b0a2;text-align:right;padding:2px 0}#t th:first-child,#t td:first-child{text-align:left}#t td{text-align:right;padding:3px 0;border-top:1px solid #34302a}#t .x{color:#ffb27a}
+.g{display:flex;flex-wrap:wrap;gap:8px}.g button{min-height:44px;padding:0 14px;border-radius:12px;background:#2a2723}.g button[aria-pressed=true]{background:var(--y);color:#17130c}
+#e{position:fixed;inset:auto 12px 50% 12px;text-align:center;color:#111}
+#fold{position:absolute;right:12px;top:-52px;height:44px;padding:0 16px;border-radius:12px;background:rgba(12,11,10,.90)}
+@media(max-width:600px){#p{padding:10px}.g button{padding:0 11px;font-size:14px}}
+</style></head><body>
+<canvas id="c" aria-label="All animals in one row. Drag to turn, pinch to zoom. In the whole row, drag to move along it."></canvas>
+<p id="e" hidden></p>
+<div id="p"><button id="fold" aria-expanded="true">Hide panel</button>
+<div class="r"><button class="n" id="a" aria-label="Previous animal">‹</button><select id="s" aria-label="Animal"></select><button class="n" id="z" aria-label="Next animal">›</button></div>
+<div id="m"><table id="t"></table>
+<div class="g" id="vw"><button data-v="side">Side</button><button data-v="front">Front</button><button data-v="top">Top</button><button data-v="three">Turned</button></div>
+<div class="g"><button id="walk" aria-pressed="true">Walk</button><button id="act" aria-pressed="false" hidden></button><button id="fit" aria-pressed="false" hidden>Full length</button><button id="box" aria-pressed="false">Size box</button><button id="jn" aria-pressed="false">Joints</button></div></div></div>
+<script src="explore/kigali/three.min.js"></script><script src="src/world/animalFactory.js"></script>
+<script>
+'use strict';
+const T=THREE,F=AnimalFactory,$=i=>document.getElementById(i);
+// every species in one row, park by park; two animals also show their second look
+const ROW=[['elephant'],['lion'],['lion',{male:false},'Lioness'],['buffalo'],['rhino'],['leopard'],['giraffe'],['hippo'],['crocodile'],
+ ['gorilla',{},'Mountain gorilla, silverback'],['gorilla',{isSilverback:false},'Mountain gorilla, female'],['golden_monkey'],['forest_elephant'],['buffalo',{span:.85},'Cape buffalo, Volcanoes'],
+ ['chimp'],['colobus'],['blue_monkey'],['baboon'],['kingfisher'],['crane'],['fish_school']];
+const PARK={forest_elephant:'Volcanoes'},ACT={gorilla:['Chest beat',{state:'chestBeat'}],chimp:['Sit',{state:'perch'}],crane:['Fly',{state:'fly'}],hippo:['In water',{waterY:.85}],crocodile:['In water',{waterY:.3}]};
+const getGroundY=()=>0;let ren,scene,cam,A=[],cur=0,walk=1,box=0,jn=0,act=0,fit=0,clock=0;
+function label(text){const c=document.createElement('canvas'),g=c.getContext('2d');c.width=512;c.height=80;g.font='600 40px Inter,system-ui,sans-serif';g.fillStyle='#2b2721';g.textAlign='center';g.textBaseline='middle';g.fillText(text,256,40,500);const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;return new T.Mesh(new T.PlaneGeometry(1,.156),new T.MeshBasicMaterial({map:t,transparent:true,depthWrite:false}))}
+function build(){
+ ren=new T.WebGLRenderer({canvas:$('c'),antialias:true});ren.outputEncoding=T.sRGBEncoding;ren.shadowMap.enabled=true;ren.shadowMap.type=T.PCFSoftShadowMap;ren.setPixelRatio(Math.min(devicePixelRatio,2));
+ scene=new T.Scene();scene.background=new T.Color('#c3bcae');cam=new T.PerspectiveCamera(32,1,.02,400);
+ scene.add(new T.HemisphereLight(0xffffff,0x9a917f,.52));const sun=window.sun=new T.DirectionalLight(0xfff2dd,.62);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.bias=-.0004;sun.shadow.normalBias=.012;scene.add(sun,sun.target);
+ const fill=new T.DirectionalLight(0xcfe0ff,.14);fill.position.set(-6,4,-8);scene.add(fill);
+ let x=0;for(const[k,o={},nm]of ROW){const an=F.create(k,o),D=an.def,z=F.measure(k,o),w=k=='fish_school'?3:Math.max(z.W||.5,.5),d=k=='fish_school'?1.6:z.full;x+=w/2;
+  const st=new T.Group();st.position.x=x;scene.add(st);st.add(an.root);
+  const gap=Math.max(.7,w*.35),pw=w+gap,pd=26,pl=new T.Mesh(new T.PlaneGeometry(pw,pd),new T.ShadowMaterial({opacity:.38}));pl.rotation.x=-Math.PI/2;pl.receiveShadow=true;pl.position.set(x+gap/2,0,0);scene.add(pl);      // its own shadow plane at y = 0
+  const lb=label(nm||D.name),ls=Math.min(2.4,Math.max(.7,w*1.05));lb.scale.set(ls,ls,1);lb.rotation.x=-Math.PI/2;lb.position.set(0,.002,d/2+.3+ls*.1);st.add(lb);
+  const L=new T.Box3().setFromObject(an.root);if(k=='fish_school')L.set(new T.Vector3(-1.5,.2,-.8),new T.Vector3(1.5,.9,.8));if(k=='kingfisher')L.translate(new T.Vector3(0,1.31,0));const bh=new T.Box3Helper(L.clone().translate(new T.Vector3(-0,0,0)),0x7a3d00);bh.visible=false;st.add(bh);
+  const wt=new T.Mesh(new T.PlaneGeometry(w+1.6,d+1.6),new T.MeshBasicMaterial({color:new T.Color('#3f7f8c').convertSRGBToLinear(),transparent:true,opacity:.6,depthWrite:false,side:T.DoubleSide}));wt.rotation.x=-Math.PI/2;wt.visible=false;st.add(wt);
+  const js=new T.Group();js.visible=false;st.add(js);const r=Math.max(.012,(L.max.y-L.min.y)*.013);for(const n in an.J)if(n!='body'){const s=new T.Mesh(DOT,DOTM);s.scale.setScalar(r);s.renderOrder=9;s.userData.j=an.J[n];js.add(s)}
+  A.push({f:F.stretch(k,o),k,o,nm:nm||D.name,an,D,z,st,L,bh,wt,js,x,w,gap});x+=w/2+gap}
+ const W=x+8,g=new T.Mesh(new T.PlaneGeometry(W+80,90),new T.MeshBasicMaterial({color:new T.Color('#cfc8ba').convertSRGBToLinear()}));g.rotation.x=-Math.PI/2;g.position.set(x/2,-.006,0);scene.add(g);
+ const V=[];for(let i=-5;i<=Math.ceil(x)+5;i++)V.push(i,-.003,-6,i,-.003,6);for(let i=-6;i<=6;i++)V.push(-5,-.003,i,Math.ceil(x)+5,-.003,i);const gg=new T.BufferGeometry();gg.setAttribute('position',new T.Float32BufferAttribute(V,3));scene.add(new T.LineSegments(gg,new T.LineBasicMaterial({color:0x6f6757,transparent:true,opacity:.35})));   // 1 metre squares
+ A.forEach((q,i)=>{const o=document.createElement('option');o.value=i;o.textContent=q.nm;$('s').append(o)});const o=document.createElement('option');o.value=-1;o.textContent='Whole row';$('s').prepend(o)}
+const DOT=new T.SphereGeometry(1,10,8),DOTM=new T.MeshBasicMaterial({color:0xff5a1f,depthTest:false,transparent:true});
+// camera: drag turns, two fingers or wheel zoom
+const C={yaw:.75,pit:.16,d:8,t:new T.Vector3(),to:null};
+function aim(v){const q=A[cur],s=new T.Vector3(),c=new T.Vector3();if(cur<0){s.set(innerWidth>760?16:7,5.2,3);c.set(C.row||3,2,0)}else{q.L.getSize(s);q.L.getCenter(c);c.x+=q.x;if(q.k=='crane'&&act){c.y+=.95;s.x=1.9}}
+ const y=v=='side'?Math.PI/2:v=='front'?0:v=='top'?0:v=='three'?.75:C.yaw,p=v=='top'?1.55:v=='three'?.16:v?.04:C.pit,ca=Math.abs(Math.cos(y)),sa=Math.abs(Math.sin(y)),w=v=='top'?s.x:s.x*ca+s.z*sa,h=v=='top'?s.z:s.y+.25*Math.min(s.x,s.z),pn=$('m').hidden?70:$('p').getBoundingClientRect().height+70,wide=cur>=0&&innerWidth>760&&innerWidth>innerHeight,H=innerHeight,W=innerWidth,fw=wide?(W-420)/W:1,fh=wide?.86:(H-pn)/H*.92,tn=Math.tan(cam.fov*Math.PI/360),d=Math.max(h/2/tn/Math.max(.25,fh),w/2/tn/cam.aspect/fw)*1.14+(v=='top'?s.y/2:(s.x*sa+s.z*ca)/2);
+ C.off=[wide?-210:0,wide?0:pn/2-8];C.to={yaw:C.yaw+Math.atan2(Math.sin(y-C.yaw),Math.cos(y-C.yaw)),pit:p,d:Math.max(.6,d),t:c}}
+function pose(dt){if(C.to){const k=dt===1?1:1-Math.exp(-dt*7);for(const i of['yaw','pit','d'])C[i]+=(C.to[i]-C[i])*k;C.t.lerp(C.to.t,k);if(Math.abs(C.to.d-C.d)<.002&&Math.abs(C.to.yaw-C.yaw)<.002&&C.t.distanceTo(C.to.t)<.002)C.to=null}
+ cam.position.set(C.t.x+Math.sin(C.yaw)*Math.cos(C.pit)*C.d,Math.max(.03,C.t.y+Math.sin(C.pit)*C.d),C.t.z+Math.cos(C.yaw)*Math.cos(C.pit)*C.d);cam.lookAt(C.t);const o=C.off||[0,0];cam.setViewOffset(innerWidth,innerHeight,o[0],o[1],innerWidth,innerHeight);cam.near=Math.max(.02,C.d*.05);cam.updateProjectionMatrix();
+ const s=cur<0?14:Math.max(1.2,A[cur].L.getSize(new T.Vector3()).length()*.75),c=sun.shadow.camera;sun.target.position.set(C.t.x,0,0);sun.position.set(C.t.x+s*.9,s*2,s*1.1);if(c.right!==s){c.left=c.bottom=-s;c.right=c.top=s;c.near=.05;c.far=s*6;c.updateProjectionMatrix()}}
+function draw(dt){clock+=dt;for(let i=0;i<A.length;i++){const q=A[i];if(cur>=0?i!==cur:Math.abs(q.x-C.t.x)>C.d*1.6+4){q.st.visible=false;continue}q.st.visible=true;const on=act&&i===cur,x=on&&ACT[q.k]?ACT[q.k][1]:{},o={moving:walk,getGroundY,...x};
+  let w=x.waterY;if(q.k=='fish_school'){o.waterY=.95;w=i===cur?.95:undefined}if(q.k=='kingfisher'){o.waterY=0}
+  if(q.f>1){const s=fit?q.f:1;if(q.an.root.scale.z!=s){q.an.root.scale.z=s;q.bh.box.copy(q.L);q.bh.box.min.z*=s;q.bh.box.max.z*=s}}q.an.update(clock,o);q.wt.visible=w!==undefined;if(q.wt.visible)q.wt.position.y=w;q.bh.visible=!!box&&(cur<0||i===cur);q.js.visible=!!jn&&(cur<0||i===cur);if(q.js.visible){q.st.updateMatrixWorld(true);for(const s of q.js.children){s.userData.j.getWorldPosition(s.position);s.position.x-=q.x}}}
+ if(cur>=0&&A[cur].k=='kingfisher')C.t.y=(C.to?C.to.t:C.t).y=A[cur].an.root.position.y;
+ pose(dt);ren.render(scene,cam)}
+const f2=v=>v===undefined?'':v<1?v.toFixed(2):v.toFixed(1)+'0'.slice(0,0);
+function show(i,v){cur=i;act=0;$('s').value=i;const t=$('t');t.textContent='';const q=A[i];$('act').hidden=!(q&&ACT[q.k]);if(q&&ACT[q.k])$('act').textContent=ACT[q.k][0];$('act').setAttribute('aria-pressed',false);$('fit').hidden=!(q&&q.f>1);$('vw').hidden=!q;
+ if(q){const g=q.D.target,z=q.z,rows=[['Length, no tail',g.L,z.L*(fit?q.f:1)],[q.D.measure=='wings'||q.D.measure=='top'?'Height, top':'Shoulder height',g.H,q.D.measure=='top'?z.top:z.H],['Top of head',g.top,z.top],['Width',g.W,z.W]];
+  if(q.k=='crocodile')rows[0][0]='Length with tail';if(q.k=='kingfisher'){rows[0][0]='Length, no beak';rows[0][2]=z.L-.13;rows[3][0]='Wingspan'}if(q.k=='crane')rows[3][0]='Wingspan';
+  const tr=(a,h)=>{const r=t.insertRow();a.forEach((x,j)=>{const c=document.createElement(h?'th':'td');c.textContent=x;r.append(c)});return r};tr(['Metres','Blueprint','Built'],1);for(const[n,a,b]of rows)if(a&&b!==undefined){const r=tr([n,a.toFixed(2),b.toFixed(2)]);if(Math.abs(b/a-1)>.1)r.cells[2].className='x'}}
+ aim(v||'three')}
+function start(){try{build()}catch(e){$('e').hidden=false;$('e').textContent='The animals could not be drawn: '+e.message;throw e}
+ const size=()=>{ren.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();aim()};
+ show(0);size();aim('three');pose(1);addEventListener('resize',size);
+ const n=A.length;$('a').onclick=()=>show(cur<=0?n-1:cur-1);$('z').onclick=()=>show((cur+1)%n);$('s').onchange=e=>show(+e.target.value,+e.target.value<0?'front':0);
+ for(const b of document.querySelectorAll('[data-v]'))b.onclick=()=>aim(b.dataset.v);
+ const tg=(id,f)=>$(id).onclick=()=>$(id).setAttribute('aria-pressed',!!f());tg('walk',()=>walk=1-walk);$('fit').onclick=()=>{fit=1-fit;$('fit').setAttribute('aria-pressed',!!fit);const y=C.to;show(cur);C.to=y};tg('box',()=>box=1-box);tg('jn',()=>jn=1-jn);tg('act',()=>{act=1-act;if(A[cur].k=='crane')aim(act?'front':'three');return act});
+ $('fold').onclick=()=>{const h=$('m').hidden=!$('m').hidden;$('fold').textContent=h?'Show panel':'Hide panel';$('fold').setAttribute('aria-expanded',!h);aim()};
+ const P=new Map(),c=$('c');let pd=0;c.onpointerdown=e=>{P.set(e.pointerId,[e.clientX,e.clientY]);try{c.setPointerCapture(e.pointerId)}catch(_){}C.to=null};c.onpointerup=c.onpointercancel=e=>{P.delete(e.pointerId);pd=0};
+ c.onpointermove=e=>{const o=P.get(e.pointerId);if(!o)return;const x=e.clientX-o[0],y=e.clientY-o[1];P.set(e.pointerId,[e.clientX,e.clientY]);if(P.size==1&&cur<0){C.row=C.t.x=Math.min(A[A.length-1].x,Math.max(0,C.t.x-x*C.d*2*Math.tan(cam.fov*Math.PI/360)/innerHeight))}else if(P.size==1){C.yaw-=x*.007;C.pit=Math.min(1.55,Math.max(-.05,C.pit+y*.006))}else if(P.size==2){const[a,b]=[...P.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(pd)C.d=Math.min(90,Math.max(.35,C.d*pd/d));pd=d}};
+ c.addEventListener('wheel',e=>{e.preventDefault();C.to=null;C.d=Math.min(90,Math.max(.35,C.d*Math.exp(e.deltaY*.001)))},{passive:false});
+ addEventListener('keydown',e=>{if(e.target==document.body){if(e.key=='ArrowLeft')$('a').click();if(e.key=='ArrowRight')$('z').click()}});
+ let l=0;if(!window.__hold)requestAnimationFrame(function loop(t){const dt=Math.min(.05,(t-l)/1000||.016);l=t;draw(dt);requestAnimationFrame(loop)});window.__ready=1}
+start();
+</script></body></html>
