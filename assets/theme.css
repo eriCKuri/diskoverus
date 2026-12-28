@@ -1074,5 +1074,7 @@ html[data-theme="light"] .mo-light{background:radial-gradient(260px circle at va
     @keyframes moDrift{from{translate:0 0; scale:1;} to{translate:0 5%; scale:1.12;}}
     .hero-slides{transform-origin:50% 100%; animation:moCover linear both; animation-timeline:scroll(root); animation-range:0 100vh;}
     @keyframes moCover{from{scale:1;} to{scale:1.14;}}
+    .mo-read{position:fixed; left:0; right:0; top:0; height:2px; z-index:60; pointer-events:none; transform-origin:0 50%; background:linear-gradient(90deg,#b1a38d,#c9a876,#ede1cc); animation:moRead linear both; animation-timeline:scroll(root);}
+    @keyframes moRead{from{transform:scaleX(0);} to{transform:none;}}
   }
 }

@@ -66,7 +66,7 @@
       if(group){ rows.delete(en.target); group.forEach(play); }
       if(en.target._mo && en.target.classList.contains('mo-wait')) play(en.target, n++);
     });
-  }, {rootMargin:'0px 0px -7% 0px'});
+  }, {rootMargin:'100000px 0px -7% 0px'}); /* the big first number: anything scrolled past very fast shows too */
 
   function look(root){
     if(calm.matches) return;
@@ -161,6 +161,32 @@
     var d = e.target; if(calm.matches || d.tagName !== 'DETAILS' || !d.open || d.closest('header')) return;
     Array.prototype.forEach.call(d.children, function(c){ if(c.tagName !== 'SUMMARY') c.animate([{opacity:0, translate:'0 -8px'}, {opacity:1, translate:'0 0'}], {duration:320, easing:EASE}); });
   }, true);
+
+  /* ───── photos that arrive late fade in instead of popping ───── */
+  document.addEventListener('load', function(e){
+    var m = e.target; if(calm.matches || m.tagName !== 'IMG' || m.loading !== 'lazy' || m._moIn) return;
+    m._moIn = 1;
+    var r = m.getBoundingClientRect(); if(!r.width || r.top > innerHeight || r.bottom < 0) return;
+    m.animate([{opacity:0}, {opacity:1}], {duration:450, easing:'ease-out'});
+  }, true);
+
+  /* ───── filters: the cards that stay glide into place ───── */
+  document.addEventListener('click', function(e){
+    if(calm.matches || !e.target.closest || !e.target.closest('.pc-chip, .nw-chip, .bf-chip')) return;
+    setTimeout(function(){
+      var n = 0;
+      document.querySelectorAll('.pc-card, .nw-card, .jr-card').forEach(function(c){
+        if(n > 8 || c.classList.contains('mo-wait')) return;
+        var r = c.getBoundingClientRect(); if(!r.height || r.top > innerHeight || r.bottom < 0 || r.left > innerWidth) return;
+        c.animate([{opacity:0, translate:'0 14px'}, {opacity:1, translate:'0 0'}], {duration:420, delay:45 * n++, easing:EASE, fill:'backwards'});
+      });
+    }, 20);
+  });
+
+  /* ───── journal posts: a thin gold line shows how far you've read ───── */
+  if(document.querySelector('main.jr article.post') && CSS.supports('animation-timeline:scroll()')){
+    var bar = document.createElement('div'); bar.className = 'mo-read'; bar.setAttribute('aria-hidden', 'true'); document.body.appendChild(bar);
+  }
 
   /* ───── cursor light: only with a mouse or trackpad ───── */
   if(matchMedia('(hover:hover) and (pointer:fine)').matches){
