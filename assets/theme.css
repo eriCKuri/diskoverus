@@ -1037,3 +1037,42 @@ html[data-theme="light"] .du-warn{background:#fff4e6;}
 html[data-theme="light"] .du-warn b, html[data-theme="light"] .du-warn-tag{color:#8a4a0c;}
 html[data-theme="light"] .du-warn p, html[data-theme="light"] .du-warn a{color:#221c13;}
 html[data-theme="light"] .du-warn span{color:#5c5342;}
+
+/* ═════════════ Motion cues (28 Dec 2026) ═════════════
+   The quiet movement on every page. The script half is assets/motion.js, which also explains how to add a cue.
+   All of it switches off for people who ask their device for less motion. */
+.mo-wait{opacity:0;}
+@media print{ .mo-wait{opacity:1 !important;} }
+.mo-lit{position:relative;}
+.mo-light{position:absolute; inset:0; z-index:2; border-radius:inherit; pointer-events:none; background:radial-gradient(260px circle at var(--x,50%) var(--y,50%), rgba(201,168,118,.20), rgba(201,168,118,0) 70%);}
+html[data-theme="light"] .mo-light{background:radial-gradient(260px circle at var(--x,50%) var(--y,50%), rgba(201,168,118,.24), rgba(201,168,118,0) 70%);}
+
+@media (prefers-reduced-motion:no-preference){
+  /* page change: a soft fade, and the photo you tapped grows into the next page's main photo */
+  @view-transition{navigation:auto;}
+  .pc-hero-inner, .post-img{view-transition-name:du-hero;}
+  ::view-transition-old(root), ::view-transition-new(root){animation-duration:.28s; animation-timing-function:ease;}
+  ::view-transition-group(du-hero){animation-duration:.5s; animation-timing-function:cubic-bezier(.3,.7,.2,1);}
+  ::view-transition-old(du-hero), ::view-transition-new(du-hero){width:100%; height:100%; object-fit:cover; overflow:clip; animation-duration:.4s;}
+
+  /* section change: a gold line draws itself above the title */
+  .mo-line{position:relative;}
+  .mo-line::before{content:""; position:absolute; left:0; right:0; top:-16px; height:1px; pointer-events:none; transform-origin:0 50%; background:linear-gradient(90deg, #c9a876, rgba(201,168,118,.12) 70%, transparent); animation:moLine 1.1s cubic-bezier(.2,.7,.2,1) both;} /* takes no space, so nothing jumps */
+  @keyframes moLine{from{transform:scaleX(0);} to{transform:none;}}
+
+  /* photos lean in a little under a mouse */
+  @media (hover:hover) and (pointer:fine){
+    .jr-card, .pc-nearby-card{overflow:hidden;}
+    .jr-card img, .pc-nearby-card img, .pc-film img, .pc-shot img, .home-gal-card img, .pc-v2 .pc-thumb{transition:scale .7s cubic-bezier(.2,.7,.2,1);}
+    .jr-card:hover img, .pc-nearby-card:hover img, .pc-film:hover img, .pc-shot:hover img, .home-gal-card:hover img, .pc-v2:hover .pc-thumb{scale:1.045;}
+  }
+
+  /* depth: the main photo at the top moves slower than the page. No script needed; follows the page scroll itself,
+     because the photo frames clip their content and would stop a view() timeline. */
+  @supports (animation-timeline:scroll()){
+    .pc-hero-inner > img{animation:moDrift linear both; animation-timeline:scroll(root); animation-range:0 560px;}
+    @keyframes moDrift{from{translate:0 0; scale:1;} to{translate:0 5%; scale:1.12;}}
+    .hero-slides{transform-origin:50% 100%; animation:moCover linear both; animation-timeline:scroll(root); animation-range:0 100vh;}
+    @keyframes moCover{from{scale:1;} to{scale:1.14;}}
+  }
+}
