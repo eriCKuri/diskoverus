@@ -56,7 +56,7 @@ function buildVenues(scene,h){
   // ---- small helpers for buildings
   const face=(p,rx,rz)=>{const c=cen(p),f=Math.atan2(rx-c[0],rz-c[1]);let b=null;p.forEach((a,i)=>{const q=p[(i+1)%p.length],m=[(a[0]+q[0])/2,(a[1]+q[1])/2],l=Math.hypot(q[0]-a[0],q[1]-a[1]);let nx=(q[1]-a[1])/l,nz=-(q[0]-a[0])/l;if(nx*(m[0]-c[0])+nz*(m[1]-c[1])<0){nx=-nx;nz=-nz}const s=(nx*Math.sin(f)+nz*Math.cos(f))*Math.sqrt(l);if(!b||s>b.s)b={s,m,l,a:Math.atan2(nx,nz)}});return b};
   const tree=(x,z,s=1)=>{if(roadAt(x,z)||solidTop(x,z)>-1e8)return;(WORLD.trees=WORLD.trees||[]).push([x,z,0,s*.8]);prop(x,z,.25,0)};
-  const palm=(x,z)=>{if(roadAt(x,z)||solidTop(x,z)>-1e8)return;add([[cylAB([0,0,0],[.2,6,0],.22,.15,7),'#8c7a62'],...[...Array(10)].map((_,i)=>[tube([[.2,6,0],[.2+Math.cos(i*.628)*1.4,6.7,Math.sin(i*.628)*1.4],[.2+Math.cos(i*.628)*2.8,5.7,Math.sin(i*.628)*2.8]],.16,5,4),i%2?'#4f7f34':'#5f9040'])],x,z);prop(x,z,.25,0)};
+  const palm=(x,z)=>{if(roadAt(x,z)||solidTop(x,z)>-1e8)return;(WORLD.trees=WORLD.trees||[]).push([x,z,7,.66]);prop(x,z,.25,0)};
   const F3={
     green:facade(512,384,24,18,towerPic('glass2',.084,.4,.834,.6,'#1f7a62'),g=>{for(let j=0;j<6;j++)for(let i=0;i<12;i++)if(rnd()<.35){g.fillStyle='#ffe3a8';g.fillRect(i*42.7+1,j*64+1,40,62)}},{glow:.6,sky:2.2}),
     shops:facade(512,128,24,5,(g,W,Hh)=>{g.fillStyle='#d9d9d3';g.fillRect(0,0,W,Hh);for(let i=0;i<8;i++){g.fillStyle='#2f3d42';g.fillRect(i*64+5,26,54,102);g.fillStyle='#7f9aa2';g.fillRect(i*64+8,30,24,96);g.fillStyle=['#c8322a','#2b6cb0','#e0a11c','#2f8f5a'][i%4];g.fillRect(i*64+4,6,56,17)}},g=>{g.fillStyle='#ffd796';for(let i=0;i<8;i++)g.fillRect(i*64+5,26,54,102)},{glow:.9}),

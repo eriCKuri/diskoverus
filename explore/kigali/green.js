@@ -43,18 +43,18 @@ function buildGreen(scene,h){
 }
 // ---------- groves: whole little woods beside the big roads and between the houses, detailed near you, very light far away
 const groveAt=(x,z)=>.5+.27*Math.sin(x*.021+1.7*Math.sin(z*.013))+.27*Math.cos(z*.024+1.3*Math.sin(x*.017));
-function groves(scene,kinds,leafM,ok){
-  const max=[4600,11500,25000][Q],L={9:[],0:[],2:[],3:[],8:[]},seen=new Set(),core=(x,z)=>Math.hypot(x-1000,z+400)<2600||Math.hypot(x+2500,z+1000)<1500;let n=0;
-  const put=(x,z,m,sc)=>{const k=(x/3.4|0)+','+(z/3.4|0);if(seen.has(k)||!ok(x,z))return;seen.add(k);const r=rnd(),q=m||(r<.46?9:r<.70?0:r<.90?2:r<.95?3:8);L[q].push([x,z,rnd()*6,sc||.72+rnd()*.55,-.1]);prop(x,z,.28,0);n++};
+function groves(scene,kinds,leafM,matOf,ok){
+  const max=[4600,11500,25000][Q],L={9:[],0:[],2:[],8:[],1:[],11:[],12:[],13:[]},seen=new Set(),core=(x,z)=>Math.hypot(x-1000,z+400)<2600||Math.hypot(x+2500,z+1000)<1500;let n=0;
+  const put=(x,z,m,sc)=>{const k=(x/3.4|0)+','+(z/3.4|0);if(seen.has(k)||!ok(x,z))return;seen.add(k);const r=rnd(),q=m!==undefined?m:(r<.20?9:r<.44?0:r<.64?2:r<.78?13:r<.88?12:r<.95?11:8);L[q].push([x,z,rnd()*6,sc||.72+rnd()*.55,-.1]);prop(x,z,.28,0);n++};
   // dual roads: two close rows on each side, feathery trees and shade trees mixed, then the other main roads
-  {const st=[17,11,6.5][Q];for(const e of EDGES)if(e.x)for(let s=e.t0+8;s<e.t1-8;s+=st)for(const g of[-1,1])for(let j=0;j<2;j++){const o=(13+j*6.5+rnd()*3+e.x)*g,q=at(e,s+rnd()*st*.6+j*st*.4),x=q[0]-q[3]*o,z=q[1]+q[2]*o;if(groveAt(x,z)<.2)continue;const r=rnd();put(x,z,r<.42?2:r<.62?9:r<.9?0:3,.85+rnd()*.4)}}
+  {const st=[17,11,6.5][Q];for(const e of EDGES)if(e.x)for(let s=e.t0+8;s<e.t1-8;s+=st)for(const g of[-1,1])for(let j=0;j<2;j++){const o=(13+j*6.5+rnd()*3+e.x)*g,q=at(e,s+rnd()*st*.6+j*st*.4),x=q[0]-q[3]*o,z=q[1]+q[2]*o;if(groveAt(x,z)<.2)continue;const r=rnd();put(x,z,r<.34?2:r<.50?9:r<.70?0:r<.80?12:r<.92?11:1,.85+rnd()*.4)}}
   const E=EDGES.filter(e=>e.k==2&&!e.ow&&!e.x&&!e.pv);const tot=E.reduce((a,e)=>a+e.len,0),st=Math.max(4,tot*2*3/(max*1.25));
   for(const e of E)for(let s=e.t0+6;s<e.t1-6;s+=st)for(const g of[-1,1])for(let j=0;j<3;j++){if(n>max*.72)break;const o=(12.5+j*8.5+rnd()*7+e.x)*g,q=at(e,s+rnd()*st),x=q[0]-q[3]*o,z=q[1]+q[2]*o,w=groveAt(x,z);if(w<(core(x,z)?.40:.58)+j*.05)continue;put(x,z)}
   // round the houses in the green heart of the city
-  for(let i=0;i<max*3&&n<max;i++){const b=C.b[rnd()*C.b.length|0];if(!core(b[0],b[1]))continue;const a=rnd()*6.283,r=Math.max(b[2],b[3])*.5+2.6+rnd()*7,x=b[0]+Math.cos(a)*r,z=b[1]+Math.sin(a)*r;if(groveAt(x,z)<.34)continue;put(x,z,0,.6+rnd()*.5)}
+  for(let i=0;i<max*3&&n<max;i++){const b=C.b[rnd()*C.b.length|0];if(!core(b[0],b[1]))continue;const a=rnd()*6.283,r=Math.max(b[2],b[3])*.5+2.6+rnd()*7,x=b[0]+Math.cos(a)*r,z=b[1]+Math.sin(a)*r;if(groveAt(x,z)<.34)continue;put(x,z,rnd()<.6?13:0,.6+rnd()*.5)}
   const lite=(h,r,c,col1,col2,k)=>treeGeo([[cylAB([0,-.3,0],[0,h,0],r,r*.6,4),col1]],[cards([4,5,7][Q],c[0],c[1],h+c[1]*k,c[2],col2,0)]);
-  const LO={9:lite(2.6,.24,[3.7,1.7,2.9],'#5d4d3e','#4f7432',.95),0:lite(3.2,.2,[2.6,1.6,2.2],'#6b5644','#6f8f42',.95),2:lite(6.2,.15,[1.25,3.1,1.75],'#b9ad97','#7f9f62',.95),3:lite(6.2,.18,[2.2,.7,1.7],'#8a7657','#5f8440',.3),8:lite(1.0,.12,[.75,3.0,1.25],'#6b5a45','#3f6a2c',1)};
-  const N=[150,140,150][Q],D=[45,85,190][Q],F=[480,950,2300][Q];for(const k in L){chunked(scene,L[k],kinds[k],leafM,D,N,true);}const lo={9:LO[9],2:LO[2]};L[9].push(...L[0],...L[3]);L[2].push(...L[8]);for(const k in lo){let c0=WORLD.chunks.length;chunked(scene,L[k],lo[k],leafM,F,N,false);for(let i=c0;i<WORLD.chunks.length;i++)WORLD.chunks[i].near=D}
+  const LO={9:lite(2.6,.24,[3.7,1.7,2.9],'#5d4d3e','#3d6129',.95),0:lite(3.2,.2,[2.6,1.6,2.2],'#6b5644','#4a6c30',.95),2:lite(6.2,.15,[1.25,3.1,1.75],'#7a6a58','#6b8a58',.95),8:lite(1.0,.12,[.75,3.0,1.25],'#6b5a45','#3f6a2c',1)};
+  const N=[150,140,150][Q],D=[45,85,190][Q],F=[480,950,2300][Q];for(const k in L){chunked(scene,L[k],kinds[k],matOf(k),D,N,true);}const lo={9:LO[9],2:LO[2]};L[9].push(...L[0],...L[1],...L[11],...L[13]);L[2].push(...L[8],...L[12]);for(const k in lo){let c0=WORLD.chunks.length;chunked(scene,L[k],lo[k],leafM,F,N,false);for(let i=c0;i<WORLD.chunks.length;i++)WORLD.chunks[i].near=D}
   WORLD.groves=n}
 // ---------- all festive lights in two draws a district: twinkling points and glowing strips
 function festive(scene){

@@ -332,7 +332,7 @@ function play(m,then,trk,quick){
   camera(.01);for(let i=0;i<NCAR;i++)spawnCar(1);for(let i=0;i<NPED;i++)spawnPed(1);
   if(trk){playing=true;paused=false;cam.fov=60;return startRace()}if(quick){playing=true;paused=false;cam.fov=60;return}
   openGarage(()=>{playing=true;cam.fov=60;if(then)return then();if(mode=='explore'){camYaw=Math.atan2(DOME.x-P.x,DOME.z-P.z);camFree=1.5}toast(mode=='explore'?(MOBILE?'Left thumb steers, right thumb goes.':'W A S D to ride, G for the guide, M for the map.'):(MOBILE?'Left thumb steers. Right thumb: go and brake.':'W A S D to ride. E to get on and off. M for the map.'))})}
-function pause(on=!paused){if(!playing||bigMap||garage||!$('guide').hidden)return;paused=on;$('pause').hidden=!on;if(on){payBtn();$('pmis').textContent=QS.on?'Stop this mission':'Missions';savePos();store()}}
+function pause(on=!paused){if(!playing||bigMap||garage||!$('guide').hidden)return;paused=on;$('pause').hidden=!on;if(on){payBtn();$('retry').hidden=!(trip||race);$('again').hidden=mode!='story';$('pmis').textContent=QS.on?'Stop this mission':'Missions';savePos();store()}}
 
 function bindInput(){
   const code=e=>e.code||'';addEventListener('keydown',e=>{if(/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName))return;if(e.repeat){if(/Arrow|Space/.test(code(e)))e.preventDefault();return}keys[code(e)]=1;if(!playing){return}if(/Arrow|Space/.test(code(e))&&e.target.tagName!='BUTTON')e.preventDefault();
