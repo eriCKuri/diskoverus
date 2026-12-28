@@ -1,0 +1,454 @@
+{
+ "about": "Reference places for the game. Built once, never fetched while someone plays. The middle points and sizes of the hubs were picked by hand on the map.",
+ "source": "© OpenStreetMap contributors (ODbL). Places from Nominatim, driving distances from the OSRM demo server. Read on 28 December 2026.",
+ "hubs": {
+  "kcc": {
+   "name": "Kigali Convention Centre",
+   "lon": 30.0929,
+   "lat": -1.9551,
+   "radius": 420
+  },
+  "remera": {
+   "name": "Gisimenti, Remera",
+   "lon": 30.1100143,
+   "lat": -1.9590151,
+   "radius": 520
+  },
+  "amahoro": {
+   "name": "Amahoro Stadium",
+   "lon": 30.1145,
+   "lat": -1.9565,
+   "radius": 380
+  },
+  "cbd": {
+   "name": "Nyarugenge, city centre",
+   "lon": 30.0588,
+   "lat": -1.947,
+   "radius": 700
+  },
+  "airport": {
+   "name": "Kigali International Airport",
+   "lon": 30.1389,
+   "lat": -1.9632,
+   "radius": 350
+  }
+ },
+ "drives": [
+  {
+   "a": "kcc",
+   "b": "amahoro",
+   "metres": 3966,
+   "seconds": 387
+  },
+  {
+   "a": "amahoro",
+   "b": "kcc",
+   "metres": 3278,
+   "seconds": 458
+  },
+  {
+   "a": "kcc",
+   "b": "cbd",
+   "metres": 7839,
+   "seconds": 674
+  },
+  {
+   "a": "cbd",
+   "b": "kcc",
+   "metres": 6103,
+   "seconds": 723
+  },
+  {
+   "a": "amahoro",
+   "b": "cbd",
+   "metres": 9172,
+   "seconds": 787
+  },
+  {
+   "a": "cbd",
+   "b": "amahoro",
+   "metres": 9566,
+   "seconds": 840
+  },
+  {
+   "a": "kcc",
+   "b": "airport",
+   "metres": 6793,
+   "seconds": 708
+  },
+  {
+   "a": "airport",
+   "b": "kcc",
+   "metres": 6163,
+   "seconds": 783
+  },
+  {
+   "a": "amahoro",
+   "b": "airport",
+   "metres": 4089,
+   "seconds": 440
+  },
+  {
+   "a": "airport",
+   "b": "amahoro",
+   "metres": 3209,
+   "seconds": 393
+  },
+  {
+   "a": "cbd",
+   "b": "airport",
+   "metres": 11768,
+   "seconds": 1067
+  },
+  {
+   "a": "airport",
+   "b": "cbd",
+   "metres": 11776,
+   "seconds": 1021
+  }
+ ],
+ "regions": {
+  "bugesera_circuit": {
+   "name": "Nyamata, Bugesera",
+   "lon": 30.1226269,
+   "lat": -2.1492716
+  },
+  "musanze_volcanoes": {
+   "name": "Musanze",
+   "lon": 29.63631,
+   "lat": -1.50405
+  },
+  "akagera_park": {
+   "name": "Akagera",
+   "lon": 30.745,
+   "lat": -1.898
+  },
+  "lake_kivu": {
+   "name": "Lake Kivu, Karongi",
+   "lon": 29.338,
+   "lat": -2.048
+  }
+ },
+ "hotels": [
+  {
+   "name": "Hôtel des Mille Collines",
+   "lon": 30.0621122,
+   "lat": -1.9470528
+  },
+  {
+   "name": "Heaven Restaurant & Boutique Hotel",
+   "lon": 30.0650321,
+   "lat": -1.9460229
+  },
+  {
+   "name": "Sainte Famille Hotel",
+   "lon": 30.0638319,
+   "lat": -1.9441187
+  },
+  {
+   "name": "Onomo Hotel",
+   "lon": 30.0722234,
+   "lat": -1.9482032
+  },
+  {
+   "name": "Grace Hotel",
+   "lon": 30.0617357,
+   "lat": -1.964317
+  },
+  {
+   "name": "Zenith Hotel",
+   "lon": 30.0822768,
+   "lat": -1.9522861
+  },
+  {
+   "name": "Home Free Hotel",
+   "lon": 30.0842251,
+   "lat": -1.952155
+  },
+  {
+   "name": "Legend Hotel",
+   "lon": 30.0726429,
+   "lat": -1.9322744
+  },
+  {
+   "name": "Hill View Hotel",
+   "lon": 30.0637547,
+   "lat": -1.9454724
+  },
+  {
+   "name": "Okapi Hotel",
+   "lon": 30.0611574,
+   "lat": -1.9410746
+  },
+  {
+   "name": "Great Hotel Kiyovu",
+   "lon": 30.069605,
+   "lat": -1.9587918
+  },
+  {
+   "name": "Kigali Serena Hotel",
+   "lon": 30.0626615,
+   "lat": -1.9562469
+  },
+  {
+   "name": "Inside Africa Boutique Hotel",
+   "lon": 30.0706597,
+   "lat": -1.9498787
+  },
+  {
+   "name": "Hotel Gloria",
+   "lon": 30.0578388,
+   "lat": -1.9479262
+  },
+  {
+   "name": "M Hotel",
+   "lon": 30.0728897,
+   "lat": -1.9498533
+  },
+  {
+   "name": "Galaxy Hotel",
+   "lon": 30.0626541,
+   "lat": -1.9463095
+  },
+  {
+   "name": "One Click Hotel",
+   "lon": 30.0692283,
+   "lat": -1.9490505
+  },
+  {
+   "name": "Resident Hotel",
+   "lon": 30.0477905,
+   "lat": -1.9401028
+  },
+  {
+   "name": "Hotel Gorillas",
+   "lon": 30.0698062,
+   "lat": -1.9506185
+  },
+  {
+   "name": "Stipp Hotel",
+   "lon": 30.0682894,
+   "lat": -1.9599921
+  },
+  {
+   "name": "Sky Hotel",
+   "lon": 30.0574064,
+   "lat": -1.9528484
+  },
+  {
+   "name": "Four Points by Sheraton Kigali",
+   "lon": 30.0617053,
+   "lat": -1.9555872
+  },
+  {
+   "name": "The Nest",
+   "lon": 30.0823915,
+   "lat": -1.9534555
+  },
+  {
+   "name": "Le Garni",
+   "lon": 30.0625488,
+   "lat": -1.9455475
+  },
+  {
+   "name": "King’s Hospitality",
+   "lon": 30.0805076,
+   "lat": -1.9526785
+  },
+  {
+   "name": "Urban by CityBlue Kigali",
+   "lon": 30.0690638,
+   "lat": -1.9489466
+  },
+  {
+   "name": "St Paul Pastoral Centre",
+   "lon": 30.0646023,
+   "lat": -1.9434288
+  },
+  {
+   "name": "Step Town Motel",
+   "lon": 30.0652083,
+   "lat": -1.9411967
+  },
+  {
+   "name": "The Retreat",
+   "lon": 30.0650944,
+   "lat": -1.9473171
+  },
+  {
+   "name": "Sportsview Hotel",
+   "lon": 30.112408,
+   "lat": -1.9543887
+  },
+  {
+   "name": "Woodland Hotel",
+   "lon": 30.1297459,
+   "lat": -1.9424628
+  },
+  {
+   "name": "Luxury Hotel",
+   "lon": 30.1322601,
+   "lat": -1.9358282
+  },
+  {
+   "name": "The Manor Hotel",
+   "lon": 30.0974778,
+   "lat": -1.9324778
+  },
+  {
+   "name": "Great Apartment Hotel",
+   "lon": 30.124275,
+   "lat": -1.9620267
+  },
+  {
+   "name": "Freedom Hotel",
+   "lon": 30.1295242,
+   "lat": -1.9409228
+  },
+  {
+   "name": "Hilltop Hotel & Country Club",
+   "lon": 30.1221878,
+   "lat": -1.9621578
+  },
+  {
+   "name": "Elite Hotel Rwanda",
+   "lon": 30.1126393,
+   "lat": -1.9594043
+  },
+  {
+   "name": "Civitas Hotel",
+   "lon": 30.109147,
+   "lat": -1.96044
+  },
+  {
+   "name": "Amata n’Ubuki Boutique Hotel",
+   "lon": 30.0992724,
+   "lat": -1.9510943
+  },
+  {
+   "name": "Lebanon Hotel",
+   "lon": 30.1109688,
+   "lat": -1.9539086
+  },
+  {
+   "name": "Hotel Villa Portofino Kigali",
+   "lon": 30.0974672,
+   "lat": -1.9266823
+  },
+  {
+   "name": "Kigali Diplomat Hotel",
+   "lon": 30.0966048,
+   "lat": -1.9529765
+  },
+  {
+   "name": "Rainbow Hotel",
+   "lon": 30.106565,
+   "lat": -1.9736966
+  },
+  {
+   "name": "Hotel Beausejour",
+   "lon": 30.1046633,
+   "lat": -1.9581221
+  },
+  {
+   "name": "Lemigo Hotel",
+   "lon": 30.0976803,
+   "lat": -1.9553304
+  },
+  {
+   "name": "Quiet Haven Hotel",
+   "lon": 30.0990412,
+   "lat": -1.9345114
+  },
+  {
+   "name": "Garr Hotel",
+   "lon": 30.1001244,
+   "lat": -1.9360584
+  },
+  {
+   "name": "Zaria Court Hotel",
+   "lon": 30.1120156,
+   "lat": -1.957488
+  },
+  {
+   "name": "Classic Hotel",
+   "lon": 30.1005035,
+   "lat": -1.9688067
+  },
+  {
+   "name": "Orient Park Hotel",
+   "lon": 30.0983466,
+   "lat": -1.9282956
+  },
+  {
+   "name": "Hôtel Chez Lando",
+   "lon": 30.1082839,
+   "lat": -1.9593142
+  },
+  {
+   "name": "Gorillas Golf Hotel",
+   "lon": 30.1049266,
+   "lat": -1.9457965
+  },
+  {
+   "name": "Hôtel Le Printemps",
+   "lon": 30.1247953,
+   "lat": -1.9490333
+  },
+  {
+   "name": "The Hut",
+   "lon": 30.093694,
+   "lat": -1.9576457
+  },
+  {
+   "name": "Ibiwi House",
+   "lon": 30.1191468,
+   "lat": -1.9681076
+  },
+  {
+   "name": "Le Paradis",
+   "lon": 30.1323443,
+   "lat": -1.9567772
+  },
+  {
+   "name": "Kalih Villa",
+   "lon": 30.1050041,
+   "lat": -1.9602105
+  },
+  {
+   "name": "Wailers Lodge",
+   "lon": 30.1124438,
+   "lat": -1.9618869
+  },
+  {
+   "name": "Airport Inn Motel",
+   "lon": 30.1346777,
+   "lat": -1.9616447
+  },
+  {
+   "name": "Sunflower Homes Villa",
+   "lon": 30.1157159,
+   "lat": -1.9285719
+  },
+  {
+   "name": "Radisson Blu",
+   "lon": 30.0927266,
+   "lat": -1.9546123
+  },
+  {
+   "name": "Park View Courts",
+   "lon": 30.102967,
+   "lat": -1.9456568
+  },
+  {
+   "name": "Five to Five Hotel",
+   "lon": 30.1103093,
+   "lat": -1.9552457
+  },
+  {
+   "name": "Land Start Hotel",
+   "lon": 30.1110243,
+   "lat": -1.9585287
+  }
+ ]
+}
