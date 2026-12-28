@@ -3,7 +3,7 @@
 const DEFS={stars:0,pts:0,best:{},who:'w',weather:'dry',daily:{},st:{km:0,clean:0,trips:0,cams:0,night:0,far:0,perfect:0}};
 for(const k in DEFS)if(save[k]===undefined)save[k]=DEFS[k];save.st=Object.assign({},DEFS.st,save.st);if(!save.v3){save.v3=1;save.ride='sport';save.color='#c4161c'}
 const UNLOCK=[[5,'paint','#1b1550','Midnight paint'],[10,'gold','wheels','Gold wheels'],[20,'paint','#b98a1e','Gold paint'],[30,'ride','bus','Drive a minibus'],[45,'glow','glow','Neon underglow']];
-const has=k=>{const u=UNLOCK.find(u=>u[2]==k);return !u||save.stars>=u[0]};
+const has=k=>{const u=UNLOCK.find(u=>u[2]==k);return !u||save.stars>=u[0]||!!save.own[k]};
 const GOALS=[['km','Drive 25 km in total',25,'km'],['clean','Drive 5 km without a crash',5,'km'],['trips','Finish 10 trips',10,''],['perfect','Get three stars on 5 trips',5,''],['cams','Pass 10 speed cameras within the limit',10,''],['night','Finish a trip after dark',1,''],['far','Finish a trip longer than 8 km',1,'']];
 let TP=[],trip=null,routeMode='main',cleanRun=0,mult=1,lastPlan=null;
 function prepPlaces(){TP=SPOTS.map(s=>({n:s.n,a:s.a,x:s.sx,z:s.sz,fx:s.x,fz:s.z})).concat(PLACES.map(([n,o,l])=>{const[x,z]=geo2(o,l),m=nearestRoad(x,z,1),q=m.d<450&&!m.e.ow?m:nearestDrive(x,z);return{n,a:'Neighbourhood',x:q.x,z:q.z,fx:q.x+Math.sin(q.a)*50,fz:q.z+Math.cos(q.a)*50}})).sort((a,b)=>a.n<b.n?-1:1)}
@@ -47,21 +47,22 @@ function driveTick(dt){        // points and streaks, for driving yourself only
   if(!auto&&sp>1.5&&roadAt(v.x,v.z)){const m=sp*dt,o=cleanRun;cleanRun+=m;save.st.km+=m/1000;save.pts+=m*.1*mult*(P.over?.3:1);save.st.clean=Math.max(save.st.clean,cleanRun/1000);const M=Math.min(5,1+Math.floor(cleanRun/500));if(M>mult){mult=M;tip(`Clean driving: points ×${M}`);sfx.pop()}if(Math.floor(cleanRun/1000)>Math.floor(o/1000)){addStars(1,`${Math.floor(cleanRun/1000)} km without a crash or fine. +1 star`)}}
   if(trip&&!trip.over&&Math.hypot(trip.B.x-v.x,trip.B.z-v.z)<17&&sp<5)finish()}
 function finish(){
-  const t=trip;t.over=1;const s=1+(t.crash?0:1)+(t.fine?0:1),n=t.auto?0:s*(t.daily?2:1),k=bestKey(t.A,t.B),b=save.best[k],nb=!t.auto&&(!b||s>b.s||s==b.s&&t.t<b.t);
+  const t=trip;t.over=1;payDrive();const s=1+(t.crash?0:1)+(t.fine?0:1),n=t.auto?0:s*(t.daily?2:1),k=bestKey(t.A,t.B),b=save.best[k],nb=!t.auto&&(!b||s>b.s||s==b.s&&t.t<b.t);
   if(!t.auto){save.st.trips++;if(s==3)save.st.perfect++;if(WORLD.night.value>.5){save.st.night++;passHit('@night')}if(t.L>8000)save.st.far++;save.pts+=s*100;if(nb)save.best[k]={s,t:Math.round(t.t)};if(t.daily){const y=new Date(Date.now()-864e5),ys=y.getFullYear()+'-'+(y.getMonth()+1)+'-'+y.getDate();save.daily={d:today(),run:save.daily.d==ys?(save.daily.run||0)+1:1}}}
-  const u=addStars(n)||null;store();setTarget(null);setAuto(false);trip=null;paused=true;$('hud').classList.add('dim');$('done').hidden=false;$('dt').textContent=t.B.n;$('ds').innerHTML=star(t.auto?0:s);const next=UNLOCK.find(u=>save.stars<u[0]);
+  const u=addStars(n)||null;store();setTarget(null);setAuto(false);trip=null;paused=true;$('hud').classList.add('dim');$('done').hidden=false;$('dt').textContent=t.B.n;$('ds').innerHTML=star(t.auto?0:s);const next=UNLOCK.find(u=>save.stars<u[0]&&!has(u[2]));
   $('dn').textContent=t.auto?'Auto-ride did the driving, so no stars this time.':s==3?'Three stars. No crashes and no fines.':t.crash&&t.fine?'You arrived. Avoid crashes and fines for the other two stars.':t.crash?'Drive it without a crash for the third star.':'Drive it without a fine for the third star.';
-  $('dl').innerHTML='';for(const[a,x]of[['Distance',km(t.L)],['Time',(t.t/60|0)+' min '+String(Math.round(t.t%60)).padStart(2,'0')+' s'],['Top speed',Math.round(t.top)+' km/h'],['Crashes',t.crash],['Fines',t.fine],['Points',Math.round(save.pts-t.p0).toLocaleString('en')]]){const d=document.createElement('div'),e=document.createElement('b');e.textContent=x;d.append(e,a);$('dl').append(d)}
+  $('dl').innerHTML='';for(const[a,x]of[['Distance',km(t.L)],['Time',(t.t/60|0)+' min '+String(Math.round(t.t%60)).padStart(2,'0')+' s'],['Top speed',Math.round(t.top)+' km/h'],['Crashes',t.crash],['Fines',t.fine],['Francs earned',((DR.auto?0:DR.pay||0)+DR.got).toLocaleString('en')]]){const d=document.createElement('div'),e=document.createElement('b');e.textContent=x;d.append(e,a);$('dl').append(d)}
   $('du').textContent=u?`Unlocked: ${u[3]}`:nb&&b?'New best for this route':next?`${next[0]-save.stars} more star${next[0]-save.stars==1?'':'s'} until ${next[3].toLowerCase()}`:''}
 function openRewards(){
   if(playing)paused=true;$('rewards').hidden=false;$('rs').textContent=save.stars;const w=$('rl');w.textContent='';const row=(a,p,done,r)=>{const d=document.createElement('div'),t=document.createElement('span'),b=document.createElement('i'),e=document.createElement('b');d.className=done?'ok':'';t.textContent=a;e.textContent=r;b.style.setProperty('--p',clamp(p,0,1)*100+'%');d.append(t,e,b);w.append(d)},hd=x=>{const h=document.createElement('h3');h.textContent=x;w.append(h)};
-  hd('Unlock with stars');for(const u of UNLOCK)row(u[3],save.stars/u[0],save.stars>=u[0],save.stars>=u[0]?'Unlocked':`${save.stars} of ${u[0]}`);hd('Goals');for(const[k,n,m,un]of GOALS){const v=save.st[k];row(n,v/m,v>=m,v>=m?'Done':`${un?v.toFixed(1):v} of ${m}${un?' '+un:''}`)}row('Visit every place',seenSpots.size/SPOTS.length,seenSpots.size>=SPOTS.length,`${seenSpots.size} of ${SPOTS.length}`)}
+  hd('Unlock with stars');for(const u of UNLOCK)row(u[3],has(u[2])?1:save.stars/u[0],has(u[2]),has(u[2])?'Unlocked':`${save.stars} of ${u[0]}`);hd('Goals');for(const[k,n,m,un]of GOALS){const v=save.st[k];row(n,v/m,v>=m,v>=m?'Done':`${un?v.toFixed(1):v} of ${m}${un?' '+un:''}`)}row('Visit every place',seenSpots.size/SPOTS.length,seenSpots.size>=SPOTS.length,`${seenSpots.size} of ${SPOTS.length}`)}
 
 // ---------- who is driving
 const WHO={w:{model:'wCasual',style:'braids',top:'#ff4f7b',bot:'#27303f',skin:'#6f4630',h:.98},m:{model:'mCasual',style:'short',top:'#2f7dc0',bot:'#27303f',skin:'#754c34',h:1.0},k:{model:'mKit',style:'short',top:'#2f7dc0',bot:'#27303f',skin:'#754c34',h:1.0},d:{model:'wKit',style:'braids',top:'#ff4f7b',bot:'#27303f',skin:'#6f4630',h:.98}};
+for(const k of DRIVERS2){const c=CAST[k];WHO[k]={model:isF(k)?'wCasual':'mCasual',style:isF(k)?'braids':'short',top:c[3],bot:c[4],skin:c[2],h:1,n:c[0]}}save.who=mapWho(save.who);const CFACE={Sofia:'sofia'};loadCast(save.who);
 function freeBody(p){if(p.body){p.body.p=null;p.body.m.visible=false;p.body=null}}
-function setWho(k){save.who=k;store();const b=P.body;if(!b)return;freeBody(b);Object.assign(b,WHO[k],{skirt:0});b.bag=0}
-const nm=s=>save.who=='m'||save.who=='k'?s.replace(/Keza/g,'Ganza').replace('sensible girl','sensible boy'):s;
+function setWho(k){k=mapWho(k);const old=save.who;save.who=k;store();const b=P.body;if(!b)return;const put=()=>{if(save.who!=k||!P.body)return;if(RIG[k])wear(P.body,k)};if(RIG[k])put();else{if(!RIG[b.model]||!RIG[b.model].cast){freeBody(b);Object.assign(b,WHO[k],{skirt:0});b.bag=0}loadCast(k).then(put)}if(old!=k)unloadCast(old)}
+const nm=s=>{const w=WHO[save.who];s=s.replace(/Keza/g,w&&w.n||'Keza');return isF(save.who)?s:s.replace('sensible girl','sensible boy')};
 FACE.Ganza=['#5f3d2b','#2f7dc0','short'];
 function bindTrip(){
   bindPass();

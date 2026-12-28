@@ -22,7 +22,7 @@ for i,e in enumerate(E):adj.setdefault(e[0],[]).append(i);adj.setdefault(e[1],[]
 P=[LineString(e[3]).buffer(w,cap_style='flat',join_style='round') if w else Polygon() for e,w in zip(E,ws)]
 ND={}
 for n,a in adj.items():
-    r=max(ws[i] for i in a)
+    r=4.8 if any(E[i][6]==1 for i in a) else max(ws[i] for i in a)   # at a roundabout the wide road must not bite into the island
     if r and (len(a)>1):ND[n]=Point(N[n]).buffer(r,16)
 polys=[p for p in P if not p.is_empty]+list(ND.values());R=unary_union(polys);parts=list(R.geoms) if hasattr(R,'geoms') else [R];print('road surface',round(R.area/1e6,2),'km2',len(parts),'pieces')
 # corners: close the notch between two streets with a curve

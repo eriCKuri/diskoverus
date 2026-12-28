@@ -36,8 +36,8 @@ function laneGo(v,dt,speed){
 
 // ---------- wheels of everyone else's cars: one shared shape per kind, so they can all turn cheaply
 const ROLL=[],ROLLM={};
-function rollers(k,key){if(ROLLM[key])return ROLLM[key];const two=!k.wheels[1]||k.wheels.length==2,w0=k.wheels[0],mk=g=>{const m=new T.InstancedMesh(g,k.wm&&two?k.wm:VG.dm,NCAR*6+24);m.frustumCulled=false;m.castShadow=Q>0;m.count=0;m.visible=false;m.renderOrder=0;m.instanceMatrix.setUsage(T.DynamicDrawUsage);scene.add(m);return m};
-  return ROLLM[key]={two,r:w0[1],R:mk(two?k.wheel:lightWheel(w0[1],.22*(w0[4]||1),1)),L:two?null:mk(lightWheel(w0[1],.22*(w0[4]||1),-1)),C:k.crank?mk(k.crank):null}}
+function rollers(k,key){if(ROLLM[key])return ROLLM[key];const two=!k.wheels[1]||k.wheels.length==2,w0=k.wheels[0],big=/truck|bus|coaster|coach/.test(key),mk=g=>{const m=new T.InstancedMesh(g,k.wm&&two?k.wm:VG.dm,NCAR*6+24);m.frustumCulled=false;m.castShadow=Q>0;m.count=0;m.visible=false;m.renderOrder=0;m.instanceMatrix.setUsage(T.DynamicDrawUsage);scene.add(m);return m};
+  return ROLLM[key]={two,r:w0[1],R:mk(two?k.wheel:big?steelWheel(w0[1],.24):lightWheel(w0[1],.22*(w0[4]||1),1)),L:two?null:mk(big?steelWheel(w0[1],.24):lightWheel(w0[1],.22*(w0[4]||1),-1)),C:k.crank?mk(k.crank):null}}
 const _w1=new T.Matrix4(),_w2=new T.Matrix4(),_we=new T.Euler(0,0,0,'YXZ'),_wq=new T.Quaternion(),_wp=new T.Vector3(),_ws=new T.Vector3();
 function rollTick(){for(const k in ROLLM)for(const s of['R','L','C'])if(ROLLM[k][s])ROLLM[k][s].count=0;const put=(m,b,x,y,z,ry,rx,s)=>{if(m.count>=m.instanceMatrix.count)return;_w1.compose(_wp.set(x,y,z),_wq.setFromEuler(_we.set(rx,ry,0)),_ws.set(1,s,s));m.setMatrixAt(m.count++,_w2.multiplyMatrices(b,_w1))};
   for(let i=ROLL.length-1;i>=0;i--){const v=ROLL[i];if(!v.g.parent){ROLL.splice(i,1);continue}if(!v.g.visible)continue;const k=VG[v.wk],o=rollers(k,v.wk),st=v.dl!==undefined?v.dl:(v.steer||0)*v.K.st/(1+Math.abs(v.v)*.07);
