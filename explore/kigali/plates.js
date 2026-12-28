@@ -1,0 +1,18 @@
+'use strict';
+// One number plate for every car in the game: DISKOVER US. The spot is found by feeling for a flat piece of bodywork from the front and from behind.
+const PLT={m:null,q:null,I:null,S:{}};
+const plateMat=()=>PLT.m=PLT.m||new T.MeshLambertMaterial({map:tex(cvs(512,140,g=>{g.fillStyle='#17191c';g.fillRect(0,0,512,140);g.fillStyle='#f2bd1f';g.fillRect(7,7,498,126);g.fillStyle='#14161a';g.font='800 74px Inter,Arial,sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillText('DISKOVER US',256,75,470)}),0),polygonOffset:true,polygonOffsetFactor:-2});
+function plateSpots(L,W,ty=[.62,.42]){const inv=W.clone().invert(),R=new T.Raycaster(),out=[];for(const s of[-1,1]){let best=null;for(let y=s<0?ty[0]+.42:ty[1]+.2;y>=.3;y-=.06){const h=[-.19,0,.19].map(x=>{R.set(new T.Vector3(x,y,s*9).applyMatrix4(W),new T.Vector3(0,0,-s).transformDirection(W));const q=R.intersectObjects(L,false)[0];return q?q.point.clone().applyMatrix4(inv).z*s:null});if(h.some(q=>q===null))continue;const mx=Math.max(...h),sc=mx-(mx-Math.min(...h))*4-Math.abs(y-(s<0?ty[0]:ty[1]))*.5;if(!best||sc>best.sc)best={sc,y,z:mx}}if(best)out.push([best.y,s*(best.z+.014),s])}return out}
+const plateQuad=()=>PLT.q=PLT.q||new T.PlaneGeometry(.56,.153);
+function plateGeo(S){const P=[],N=[],U=[];for(const[y,z,s]of S){const q=plateQuad(),p=q.attributes.position,u=q.attributes.uv;for(const i of[0,2,1,2,3,1]){P.push(p.getX(i)*s,p.getY(i)+y,z);N.push(0,0,s);U.push(u.getX(i),u.getY(i))}}const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(P,3));g.setAttribute('normal',new T.Float32BufferAttribute(N,3));g.setAttribute('uv',new T.Float32BufferAttribute(U,2));return g}
+const plateOK=k=>!(KIND[k]&&KIND[k].two)&&!/^race|moto|bike/.test(k);
+// worked out once for each model
+function plateFor(k){if(PLT.S[k])return PLT.S[k];const v=VG[k],M=new T.Matrix4(),m=new T.MeshBasicMaterial({side:T.DoubleSide});const S=plateSpots([v.paint,v.dark].filter(Boolean).map(g=>new T.Mesh(g,m)),M,k=='k_q6'?[.98,.98]:undefined);
+  // our own vans already carry an empty plate: ours goes exactly over it
+  if(/^(suv|bus|coaster|truck|boxtruck|muscle|hyper|gt|ev|sport)$/.test(k))for(const q of S){const s=q[2];let a=9,b=-9,z=-9,n=0;for(const g of[v.dark,v.light]){if(!g||!g.attributes.color)continue;const p=g.attributes.position,c=g.attributes.color;for(let i=0;i<p.count;i++){const x=p.getX(i),y=p.getY(i),d=p.getZ(i)*s,r=c.getX(i),e=c.getY(i),u=c.getZ(i);if(Math.abs(x)>.33||d<1.4||y>1.4||y<.3)continue;if(s<0?r>.45&&e>.28&&u<.12:r>.55&&e>.55&&u>.5){a=Math.min(a,y);b=Math.max(b,y);z=Math.max(z,d);n++}}}if(n>3&&b-a<.24){q[0]=(a+b)/2;q[1]=s*(z+.012)}}
+  return PLT.S[k]=S}
+// the traffic: all plates in one go
+const _pm=new T.Matrix4(),_pl=new T.Matrix4();
+function plateTick(){if(!PLT.I){PLT.I=new T.InstancedMesh(plateQuad(),plateMat(),160);PLT.I.frustumCulled=false;PLT.I.renderOrder=7;scene.add(PLT.I)}let n=0;for(const v of cars){const k=v.wk||v.kind;if(!v.g.visible||!plateOK(k)||!VG[k]||n>157)continue;const d=Math.hypot(v.x-cam.position.x,v.z-cam.position.z);if(d>[45,60,90][Q])continue;for(const[y,z,s]of plateFor(k))PLT.I.setMatrixAt(n++,_pm.multiplyMatrices(v.g.matrix,_pl.makeRotationY(s>0?0:Math.PI).setPosition(0,y,z)))}PLT.I.count=n;PLT.I.instanceMatrix.needsUpdate=true}
+// parked cars: one batch for each group
+function plateLot(k,l){if(!plateOK(k))return null;const S=plateFor(k),I=new T.InstancedMesh(plateQuad(),plateMat(),l.length*S.length);let n=0;for(const p of l)for(const[y,z,s]of S)I.setMatrixAt(n++,_pm.multiplyMatrices(p.m,_pl.makeRotationY(s>0?0:Math.PI).setPosition(0,y,z)));I.renderOrder=7;I.frustumCulled=false;return I}

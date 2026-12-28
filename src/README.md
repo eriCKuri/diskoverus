@@ -22,3 +22,9 @@ Not checked: whether Google has 3D buildings for Kigali. Look at it in Google Ea
 1. Add its reference point to `regions` in `data/rwanda_places.json` and its id to `RegionId` in `contracts.ts`.
 2. Add it to `REGIONS` in `regions.ts`. `page` is empty for a place inside the city game, or a page address such as `parks.html#akagera`. Use `status: 'planned'` until it's built.
 3. In `alive.js`: `REG.register('my_region', { load(){…}, unload(){…} })`. `unload` must clear what `load` made; `MOD.disposeTree(object)` frees meshes. Then `REG.enter('my_region')`. `bugesera_circuit` is the working example.
+
+# src/world/animalFactory.js
+
+First try at Kuri's animal blueprint (28 Dec 2026): animals put together from separate parts. Kuri found them not smooth, so it is
+NOT used. The chosen way is one sculpted skin per animal: `tools/explore-kigali/wild/beasts.py` writes `explore/kigali/beasts.json`,
+`explore/kigali/park_beasts.js` draws and moves it. Look at them all with `testAnimals.html` in the repo root.

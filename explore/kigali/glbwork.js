@@ -1,7 +1,10 @@
 // Runs beside the game, so nothing freezes: puts a downloaded car at real size, on the ground, nose forward,
 // thins out very heavy models, splits off the four wheels and joins parts that share a material.
 import {MeshoptSimplifier as S} from './lib/meshopt_simplifier.js';
-onmessage=async e=>{const{id,parts,cfg,jobs}=e.data;try{await S.ready;const base=ready(parts,cfg),buf=[],out=jobs.map(j=>make(parts,base,j,buf));postMessage({id,hubs:base.hubs,out},buf)}catch(x){postMessage({id,error:String(x&&x.message||x)})}};
+onmessage=async e=>{let{id,parts,cfg,jobs}=e.data;try{if(cfg.join)parts=weld(parts);await S.ready;const base=ready(parts,cfg),buf=[],out=jobs.map(j=>make(parts,base,j,buf));postMessage({id,hubs:base.hubs,out},buf)}catch(x){postMessage({id,error:String(x&&x.message||x)})}};
+// some files cut one body into slices: put them back together, or thinning would tear the edges
+function weld(parts){const by=new Map(),out=[];for(const p of parts){const k=p.mat+'_'+p.still+'_'+p.flip+'_'+!!p.uv;let g=by.get(k);if(!g){by.set(k,g=[]);out.push(g)}g.push(p)}
+  return out.map(g=>{if(g.length==1)return g[0];const n=g.reduce((a,p)=>a+p.pos.length/3,0),m=g.reduce((a,p)=>a+p.idx.length,0),o={...g[0],pos:new Float32Array(n*3),nor:new Float32Array(n*3),uv:g[0].uv?new Float32Array(n*2):null,idx:new Uint32Array(m)};let v=0,i=0;for(const p of g){o.pos.set(p.pos,v*3);o.nor.set(p.nor,v*3);if(o.uv)o.uv.set(p.uv,v*2);for(let q=0;q<p.idx.length;q++)o.idx[i+q]=p.idx[q]+v;i+=p.idx.length;v+=p.pos.length/3}return o})}
 function ready(parts,cfg){
   // 1. turn (yaw), then measure
   const c=Math.round(Math.cos(cfg.yaw||0)*1e6)/1e6,s=Math.round(Math.sin(cfg.yaw||0)*1e6)/1e6,lo=[1e9,1e9,1e9],hi=[-1e9,-1e9,-1e9];let total=0;

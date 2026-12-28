@@ -10,6 +10,8 @@ Kuri's car files (github.com/eriCKuri/Game-Assets), changed by us: size, pivot, 
 - "2020 Ferrari SF90 Stradale" by Ddiaz Design, CC BY-NC-SA 4.0. https://sketchfab.com/3d-models/2020-ferrari-sf90-stradale-4f29eca908de4facbac3ed6f9519c585
 - "2000 Ford Mustang SVT Cobra R" by Ddiaz Design, CC BY-NC-SA 4.0. https://sketchfab.com/3d-models/2000-ford-mustang-svt-cobra-r-b47749527ffe47ef987bb0f50561afb7
 - "1970 Buick GSX" by OUTPISTON, CC BY-NC-SA 4.0. https://sketchfab.com/3d-models/1970-buick-gsx-121bbfc2b4ef4c72a52f4c664765e69c
+- "Desert 4x4" (file q6waj.glb): supplied by Kuri. Maker not known; if it is yours, write to contact@diskoverus.com and we will credit it or take it out.
+- Smaller copies of the Maybach, Ferrari, Mustang, Buick and 4x4 drive in the traffic. Copies of the CC BY-NC-SA cars stay under that licence. Changed by us: size, colours, number plates, fewer details.
 Licences: https://creativecommons.org/licenses/by/4.0/ and https://creativecommons.org/licenses/by-nc-sa/4.0/ . The car makers are not involved in this game.
 Car loading: GLTFLoader and DRACOLoader (three.js, MIT), meshoptimizer by Arseny Kapoulkine (MIT), Draco decoder (Google, Apache 2.0).
 People: adapted from Microsoft Rocketbox avatars, (c) Microsoft Corporation, MIT License. https://github.com/microsoft/Microsoft-Rocketbox
@@ -42,7 +44,7 @@ Sport motorcycle, home and airport ground vehicles: our own models. The house is
 
 Music in the game: Seven AM on the Hill, Midnight Boulevard and Where the Sun Goes to Rest, supplied by Kuri. The artwork on the living room wall comes from a picture Kuri supplied.
 
-The race car is our own model, built for this game to the measurements on Kuri's blueprint. Teams and drivers are invented; the letters on the cars are ours, not sponsors.
+The race cars use the F1 model credited above, repainted by us. The car seen from inside the helmet is our own model, built to the measurements on Kuri's blueprint. Teams and drivers are invented; the letters on the cars are ours, not sponsors.
 Kandt House Museum, the Belgian Peacekeepers Memorial and Silver Hotel follow public photographs and are simplified. Other hotels and cafés show their name on a simple building close to their real address.
 
 Beyond Kigali (Nyungwe, Akagera, Volcanoes, Lake Kivu)
