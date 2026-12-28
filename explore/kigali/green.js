@@ -48,7 +48,7 @@ function groves(scene,kinds,leafM,ok){
   const put=(x,z,m,sc)=>{const k=(x/3.4|0)+','+(z/3.4|0);if(seen.has(k)||!ok(x,z))return;seen.add(k);const r=rnd(),q=m||(r<.46?9:r<.70?0:r<.90?2:r<.95?3:8);L[q].push([x,z,rnd()*6,sc||.72+rnd()*.55,-.1]);prop(x,z,.28,0);n++};
   // dual roads: two close rows on each side, feathery trees and shade trees mixed, then the other main roads
   {const st=[17,11,6.5][Q];for(const e of EDGES)if(e.x)for(let s=e.t0+8;s<e.t1-8;s+=st)for(const g of[-1,1])for(let j=0;j<2;j++){const o=(13+j*6.5+rnd()*3+e.x)*g,q=at(e,s+rnd()*st*.6+j*st*.4),x=q[0]-q[3]*o,z=q[1]+q[2]*o;if(groveAt(x,z)<.2)continue;const r=rnd();put(x,z,r<.42?2:r<.62?9:r<.9?0:3,.85+rnd()*.4)}}
-  const E=EDGES.filter(e=>e.k==2&&!e.ow&&!e.x);const tot=E.reduce((a,e)=>a+e.len,0),st=Math.max(4,tot*2*3/(max*1.25));
+  const E=EDGES.filter(e=>e.k==2&&!e.ow&&!e.x&&!e.pv);const tot=E.reduce((a,e)=>a+e.len,0),st=Math.max(4,tot*2*3/(max*1.25));
   for(const e of E)for(let s=e.t0+6;s<e.t1-6;s+=st)for(const g of[-1,1])for(let j=0;j<3;j++){if(n>max*.72)break;const o=(12.5+j*8.5+rnd()*7+e.x)*g,q=at(e,s+rnd()*st),x=q[0]-q[3]*o,z=q[1]+q[2]*o,w=groveAt(x,z);if(w<(core(x,z)?.40:.58)+j*.05)continue;put(x,z)}
   // round the houses in the green heart of the city
   for(let i=0;i<max*3&&n<max;i++){const b=C.b[rnd()*C.b.length|0];if(!core(b[0],b[1]))continue;const a=rnd()*6.283,r=Math.max(b[2],b[3])*.5+2.6+rnd()*7,x=b[0]+Math.cos(a)*r,z=b[1]+Math.sin(a)*r;if(groveAt(x,z)<.34)continue;put(x,z,0,.6+rnd()*.5)}

@@ -24,7 +24,7 @@ function fineGround(){FD=C.D/FN;FX=(C.nx-1)*FN+1;FZ=(C.nz-1)*FN+1;FH=new Float32
     for(let j=j0;j<=j1;j++)for(let i=i0;i<=i1;i++){const d=dist(i*FD-ox,j*FD-oz);if(d>=R)continue;const c=j*FX+i,w=1/Math.pow(Math.max(0,d-1.5)*.6+1,5);W[c]+=w;Y[c]+=w*y;const g=1-sst(2.2,R,d);if(g>M[c])M[c]=g}};
   for(const b of C.b){const[x,z,w,d,a]=b,co=Math.cos(a),si=Math.sin(a),p=(u,v)=>[x+u*co-v*si,z+u*si+v*co],u=w*.4,v=d*.4;terrace(x,z,Math.hypot(w,d)/2,(X,Z)=>{const dx=X-x,dz=Z-z,U=Math.abs(dx*co+dz*si)-w/2,V=Math.abs(-dx*si+dz*co)-d/2;return Math.hypot(Math.max(0,U),Math.max(0,V))},[[x,z],p(u,v),p(-u,v),p(u,-v),p(-u,-v)],clamp(Math.max(w,d)*.35,5,13))}
   if(C.lot){const k=[];for(const u of[-14,0,14])for(const v of[-11,0,12])k.push(LQ(u,v));terrace(LOT.x,LOT.z,24,(X,Z)=>{const[u,v]=lotUV(X,Z);return Math.hypot(Math.max(0,Math.abs(u)-19),Math.max(0,Math.abs(v)-15))},k,7);const t=terrace;t(LOT.x,LOT.z,24,(X,Z)=>{const[u,v]=lotUV(X,Z);return Math.hypot(Math.max(0,Math.abs(u)-19),Math.max(0,Math.abs(v)-15))},k,7)}
-  for(const q of C.poly){const p=q[1];let x=0,z=0;for(const k of p){x+=k[0]/p.length;z+=k[1]/p.length}const r=Math.max(...p.map(k=>Math.hypot(k[0]-x,k[1]-z)));terrace(x,z,r,(X,Z)=>{if(inPoly(p,X,Z))return 0;let m=1e9;for(let i=0;i<p.length;i++){const A=p[i],B=p[(i+1)%p.length],dx=B[0]-A[0],dz=B[1]-A[1],t=clamp(((X-A[0])*dx+(Z-A[1])*dz)/(dx*dx+dz*dz||1),0,1);m=Math.min(m,Math.hypot(X-A[0]-dx*t,Z-A[1]-dz*t))}return m},[[x,z],...p],clamp(r*.5,6,14))}
+  for(const q of C.poly.concat((C.flat||[]).map(p=>[0,p]))){const p=q[1];let x=0,z=0;for(const k of p){x+=k[0]/p.length;z+=k[1]/p.length}const r=Math.max(...p.map(k=>Math.hypot(k[0]-x,k[1]-z)));terrace(x,z,r,(X,Z)=>{if(inPoly(p,X,Z))return 0;let m=1e9;for(let i=0;i<p.length;i++){const A=p[i],B=p[(i+1)%p.length],dx=B[0]-A[0],dz=B[1]-A[1],t=clamp(((X-A[0])*dx+(Z-A[1])*dz)/(dx*dx+dz*dz||1),0,1);m=Math.min(m,Math.hypot(X-A[0]-dx*t,Z-A[1]-dz*t))}return m},[[x,z],...p],clamp(r*.5,6,14))}
   for(let c=0;c<W.length;c++)if(M[c])FH[c]=lerp(FH[c],Y[c]/W[c],M[c]);W.fill(0);Y.fill(0);M.fill(0);
   EDGES.forEach((e,n)=>{const q=C.pr[n],m=q.length,y=new Float32Array(m);let a=0;for(let i=0;i<m;i++)y[i]=(a+=q[i])/20;const yAt=s=>{const f=clamp(s/(e.len||1),0,1)*(m-1),i=Math.min(m-2,f|0);return lerp(y[i],y[i+1],f-i)};
     const flat=(e.ped?6.5:e.ow?5.2:e.k==2?8.7+e.x:e.asp?6:4.2)+(e.k==2?5.2:4.2),fall=e.k==2?20:13,R=flat+fall;
@@ -46,7 +46,7 @@ let EDGES,ADJ;
 function prepRoads(){
   ADJ=C.nodes.map(()=>[]);
   EDGES=C.edges.map((e,i)=>{const p=e[3],L=[0];for(let k=1;k<p.length;k++)L.push(L[k-1]+Math.hypot(p[k][0]-p[k-1][0],p[k][1]-p[k-1][1]));
-    ADJ[e[0]].push(i);ADJ[e[1]].push(i);return{a:e[0],b:e[1],k:e[2],p,L,len:L[L.length-1],x:e[5]||0,ow:e[6]==1,ped:e[6]==2,asp:e[6]==3||e[6]==1||e[6]>5,s:e[2]==2?'A':'CAAARARC'[e[6]||0]}});
+    ADJ[e[0]].push(i);ADJ[e[1]].push(i);return{a:e[0],b:e[1],k:e[2],p,L,len:L[L.length-1],x:e[5]||0,ow:e[6]==1,ped:e[6]==2,asp:e[6]==3||e[6]==1||e[6]>5,s:e[2]==2?'A':'CAAARARC'[e[6]||0],pv:e[7]||0}});
 }
 function at(e,s){             // point and direction at distance s along an edge
   const {p,L}=e;s=clamp(s,0,e.len);let i=1;while(i<L.length-1&&L[i]<s)i++;

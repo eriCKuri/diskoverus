@@ -6,7 +6,7 @@ const wrapA=a=>Math.atan2(Math.sin(a),Math.cos(a));
 const laneAt=(v,e)=>laneO(e,v.lane)+(v.kind=='bike'?(e.k==2?1.75:e.ow?.6:e.asp?1.15:.75):v.K.two?.35:0)+(v.pl||0);
 function railEdge(v,r,s){const q=at(r.e,s),o=laneAt(v,r.e)*r.dir;return[q[0]-q[3]*o,q[1]+q[2]*o,q[2]*r.dir,q[3]*r.dir]}
 function pickNext(v,e=v.e,dir=v.dir){const n=dir>0?e.b:e.a,h=(g,a)=>{const o=g.a==n,q=at(g,a?(dir>0?e.len-3:3):o?Math.min(6,g.len):Math.max(0,g.len-6)),d=a?dir:o?1:-1;return Math.atan2(q[2]*d,q[3]*d)},h0=h(e,1),far=g=>g.a==n?g.b:g.a;
-  let opt=ADJ[n].filter(i=>{const g=EDGES[i];return g!=e&&!g.ped&&!(g.ow&&g.b==n)});const good=opt.filter(i=>{const g=EDGES[i];return g.len>7&&Math.abs(wrapA(h(g)-h0))<2.3&&ADJ[far(g)].some(j=>EDGES[j]!=g&&!EDGES[j].ped)});if(good.length)opt=good;
+  let opt=ADJ[n].filter(i=>{const g=EDGES[i];return g!=e&&!g.ped&&!(g.ow&&g.b==n)&&!(g.pv&&!e.pv&&(!guest(v)||g.pv==6))});const good=opt.filter(i=>{const g=EDGES[i];return g.len>7&&Math.abs(wrapA(h(g)-h0))<2.3&&ADJ[far(g)].some(j=>EDGES[j]!=g&&!EDGES[j].ped)});if(good.length)opt=good;
   if(!opt.length)return-1;const main=opt.filter(i=>EDGES[i].k==2),ring=e.ow?opt.find(i=>EDGES[i].ow):undefined;return ring!==undefined&&Math.random()<.45?ring:main.length&&Math.random()<.8?pick(main):pick(opt)}
 function planTurn(v,r){          // one smooth curve from this lane into the next
   const e=r.e,i=pickNext(v,e,r.dir),u=i<0,g=u?e:EDGES[i],n=r.dir>0?e.b:e.a,dir=u?-r.dir:g.a==n?1:-1,cut=(q,d,len)=>clamp(d,q.ow?3:2.5,Math.min(len*.46,22)),

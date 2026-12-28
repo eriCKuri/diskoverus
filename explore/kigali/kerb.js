@@ -4,7 +4,7 @@ const STANDS=[],lift0=.47;
 function furnish(scene,mat){
   const h=(a,b)=>{const v=Math.sin(a*127.1+b*311.7)*43758.5453;return v-Math.floor(v)},free=(x,z,r=.9)=>[[0,0],[r,0],[-r,0],[0,r],[0,-r]].every(([a,b])=>solidTop(x+a,z+b)<-1e8&&!near(x+a,z+b).some(o=>o.cr&&!o.dead&&Math.hypot(o.x-x-a,o.z-z-b)<o.cr+.35)),
    seat=[],bin=[],bed=[],lid=[],drain=[],stop=[],mo=[],hill=(e,s)=>{const a=at(e,s-5),b=at(e,s+5);return Math.abs(H(a[0],a[1])-H(b[0],b[1]))/10};
-  EDGES.forEach((e,i)=>{if(e.i===undefined||e.ped||e.ow||!e.asp&&e.k!=2||e.k==3)return;const big=e.k==2,w=big?7.95+e.x:5.35,lift=big?.44:.36,pt=(s,o)=>{const q=at(e,s);return[q[0]-q[3]*o,q[1]+q[2]*o,Math.atan2(q[3]*o,-q[2]*o)]};
+  EDGES.forEach((e,i)=>{if(e.i===undefined||e.ped||e.ow||e.pv||!e.asp&&e.k!=2||e.k==3)return;const big=e.k==2,w=big?7.95+e.x:5.35,lift=big?.44:.36,pt=(s,o)=>{const q=at(e,s);return[q[0]-q[3]*o,q[1]+q[2]*o,Math.atan2(q[3]*o,-q[2]*o)]};
     // round covers and kerb drains
     for(let s=e.t0+9+h(i,1)*16;s<e.t1-6;s+=34+h(i,s)*22){const c=pt(s,(h(i,s+3)<.5?-1:1)*(big?1.9:1.3));lid.push([c[0],c[1],h(i,s)*6,1,big?.285:.215])}
     for(let s=e.t0+7;s<e.t1-6;s+=big?26:38)for(const g of[-1,1]){const c=pt(s,g*(halfW(e)-.32));drain.push([c[0],c[1],c[2],1,big?.285:.215])}
