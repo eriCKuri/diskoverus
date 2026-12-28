@@ -1,0 +1,58 @@
+'use strict';
+// Reasons to come back: three small goals a day, a photo album of the city, and a name you earn. Everything stays on this device.
+// No countdowns and nothing to lose: a missed day costs nothing (Kuri's visitors should enjoy it, not feel chased).
+const TDY=save.tdy=save.tdy||{d:'',g:[],p:{},ok:{},n:0,done:0},ALB={key:'kgl-album',pic:{},busy:0};
+try{ALB.pic=JSON.parse(localStorage.getItem(ALB.key)||'{}')||{}}catch(e){}
+const TGOAL={
+  clean:{t:'Drive 3 km without a bump',m:3000,u:'m'},ride:{t:'Ride 2 km on a moto or a bicycle',m:2000,u:'m'},night:{t:'Drive 2 km after dark',m:2000,u:'m'},
+  coins:{t:'Collect 25 coins',m:25},place:{t:'Drive yourself to 2 places from the guide',m:2},photo:{t:'Take a photo at a place that isn’t in your album yet',m:1},
+  folk:{t:'Say hello to 2 people',m:2},food:{t:'Sit down for a meal in Biryogo',m:1},wave:{t:'Wave to people 5 times while you walk',m:5},tower:{t:'Go up Kigali City Tower',m:1},shop:{t:'Do the shopping for a neighbour',m:1}},
+ GSET=[['clean','ride','night'],['coins','place','photo'],['folk','food','wave','tower','shop']];
+const PHOTO=['Kigali Convention Centre','Kigali City Tower','KIGALI sign','Amahoro Stadium','BK Arena','City Hall and Gorilla Statue','Biryogo Car-Free Street','Nyarutarama Lake','Kigali Golf Course','Kimironko Market','Sonatube','Nyandungu Eco-Park','Kandt House Museum','Zaria Court','Inema Arts Center','Kigali Heights'];
+// where to look: the Convention Centre is its dome, seen from further away
+const aimOf=s=>s.n=='Kigali Convention Centre'?[DOME.x,DOME.z,420,17]:[s.x,s.z,210,0];
+const photoSpots=()=>photoSpots.l=photoSpots.l||PHOTO.map(n=>SPOTS.find(s=>s.n==n)).filter(Boolean).map(fixS),albumN=()=>photoSpots().filter(s=>ALB.pic[s.n]).length;
+const RANK=[[0,'Newcomer'],[40,'Visitor'],[120,'Neighbour'],[260,'Local'],[450,'City guide'],[700,'Umunyakigali, a true Kigalian']],
+ rankPts=()=>TDY.done*10+albumN()*10+Object.keys((save.vis||{}).met||{}).length*3+((save.vis||{}).drops||0)*5+(save.seen||[]).length*2,rankOf=p=>RANK.filter(r=>p>=r[0]).pop();
+function newDay(){const d=today();if(TDY.d==d)return;let h=2166136261;for(const c of d)h=Math.imul(h^c.charCodeAt(0),16777619)>>>0;TDY.d=d;TDY.p={};TDY.ok={};
+  TDY.g=GSET.map((l,i)=>{let q=l.filter(k=>k!='photo'||albumN()<photoSpots().length);return q[(h>>>(i*7))%q.length]});store()}
+function goal(k,n,to){if(!playing||mode!='explore'||race||!TDY.g.includes(k)||TDY.ok[k])return;const G=TGOAL[k];TDY.p[k]=to!==undefined?to:(TDY.p[k]||0)+n;if(TDY.p[k]<G.m)return;TDY.p[k]=G.m;TDY.ok[k]=1;TDY.done++;const r0=rankOf(rankPts()-10),all=TDY.g.every(q=>TDY.ok[q]);
+  earn(all?7000:2000);if(all){TDY.n++;addStars(1)}store();sfx.win();const r=rankOf(rankPts());banner(all?'All three goals done':'Goal done',r!==r0?`You’re now: ${r[1]}`:all?'7,000 francs and a star. New goals tomorrow':`${G.t}. 2,000 francs`,4.4)}
+// what counts, picked up from the parts of the game that already know
+{const e0=earn;earn=function(n,q){e0(n,q);if(n==50&&q)goal('coins',1)};
+ const b0=brokeClean;brokeClean=function(){b0();if(!TDY.ok.clean)TDY.p.clean=0};
+ const p0=payDrive;payDrive=function(){const a=DR.auto,k=DR.key,L=DR.L,s=p0();if(k&&!a&&L>=250)goal('place',1);return s}}
+BUS.on(e=>{if(e.type=='emote'&&e.source=='player'&&!P.car)goal('wave',1)});
+const TT={met:null,eat:0,roof:0,drops:null,hi:0,s:0,off:0};
+function todayTick(dt){if(!playing||paused||mode!='explore')return;if(TDY.d!=today())newDay();
+  if(!TT.hi&&!WK.on&&!dlg&&!race&&!AIR&&(TT.off+=dt)>14){TT.hi=1;const l=TDY.g.filter(k=>!TDY.ok[k]);if(l.length)toast(`Today: ${TGOAL[l[0]].t.charAt(0).toLowerCase()+TGOAL[l[0]].t.slice(1)}. See all three in the guide`)}
+  const v=P.car;if(v&&!auto&&!race&&!AIR&&P.z<TZ0){const d=Math.abs(v.v)*dt;if(d>0){goal('clean',d);if(/^(moto|sbike|bike)$/.test(v.kind))goal('ride',d);if(WORLD.night.value>.5)goal('night',d)}}
+  if((TT.s-=dt)>0)return;TT.s=.5;const V=save.vis||{},m=Object.keys(V.met||{}).length,dr=V.drops||0;if(TT.met!==null&&m>TT.met)goal('folk',m-TT.met);TT.met=m;if(TT.drops!==null&&dr>TT.drops)goal('shop',dr-TT.drops);TT.drops=dr;
+  if(P.eat&&!TT.eat)goal('food',1);TT.eat=P.eat?1:0;const rf=VIS&&VIS.k=='roof'?1:0;if(rf&&!TT.roof)goal('tower',1);TT.roof=rf}
+// ---------- photos
+const camDir=()=>{const e=cam.matrixWorld.elements;return Math.atan2(-e[8],-e[10])};
+function photoNear(){if(race||AIR||chaser||hush||P.z>TZ0||carSp()>1.5)return null;let b=null,bd=1;for(const s of photoSpots()){if(ALB.pic[s.n])continue;const[x,z,R]=aimOf(s),d=Math.hypot(x-P.x,z-P.z);if(d/R>bd||d<9)continue;const a=Math.atan2(x-cam.position.x,z-cam.position.z)-camDir();if(Math.abs(Math.atan2(Math.sin(a),Math.cos(a)))>.55)continue;b=s;bd=d/R}return b}
+const photoOffer=()=>{const s=photoNear();return s?[{id:'photo',label:'Take a photo of '+s.n,x:P.x,z:P.z,r:10,rank:3,run:()=>snap(s)}]:[]};
+{const r0=inReach;inReach=function(){const L=r0();if(!dlg&&!paused&&!AIR&&!flyS&&!P.eat&&!WK.on&&!VIS&&mode=='explore'&&!QS.on)L.push(...photoOffer());return L}}
+function snap(s){if(ALB.busy)return;ALB.busy=1;paused=true;const el=ren.domElement,F0=cam.fov,C0=cam.position.clone(),Q0=cam.quaternion.clone(),bh=P.body&&P.body.hide,vv=P.car&&P.car.g.visible;
+  if(s){const[x,z,,up]=aimOf(s),d=Math.hypot(x-P.x,z-P.z)||1;if(P.car)P.car.g.visible=false;if(P.body)P.body.hide=true;cam.position.set(P.x+(x-P.x)/d*2.6,H(P.x,P.z)+3.4,P.z+(z-P.z)/d*2.6);cam.fov=48;cam.updateProjectionMatrix();const tp=solidTop(x,z),g0=H(x,z);cam.lookAt(x,g0+(up||clamp((tp>g0?(tp-g0)*.5:7),4,d*.3)),z);cam.updateMatrixWorld();cull(cam);drawPeople();for(let i=0;i<4;i++){tuftTick();detailTick()}}
+  paint();
+  const W=1200,HH=900,c=document.createElement('canvas');c.width=W;c.height=HH+170;const g=c.getContext('2d');g.fillStyle='#f6f1e7';g.fillRect(0,0,W,c.height);const k=Math.max((W-60)/el.width,(HH-60)/el.height),w=(W-60)/k,h=(HH-60)/k;g.imageSmoothingQuality='high';g.drawImage(el,(el.width-w)/2,(el.height-h)/2,w,h,30,30,W-60,HH-60);
+  const n=s?s.n:'Kigali';g.fillStyle='#17130c';g.textBaseline='middle';g.font='600 58px Fraunces,Georgia,serif';g.fillText(n,40,HH+42,W-80);g.fillStyle='#7d6a45';g.font='500 30px Inter,Arial,sans-serif';g.fillText('Explore Kigali in 3D  ·  diskoverus.com',40,HH+108);g.textAlign='right';g.fillStyle='#17130c';g.font='600 34px Fraunces,Georgia,serif';g.fillText('Diskover Us',W-40,HH+108);
+  if(s){if(P.car)P.car.g.visible=vv;if(P.body)P.body.hide=bh;cam.fov=F0;cam.updateProjectionMatrix();cam.position.copy(C0);cam.quaternion.copy(Q0);cam.updateMatrixWorld()}
+  sfx.noise(.05,3200,.25);setTimeout(()=>sfx.noise(.06,1800,.2),70);
+  if(s){const m=document.createElement('canvas');m.width=200;m.height=150;m.getContext('2d').drawImage(c,30,30,W-60,HH-60,0,0,200,150);ALB.pic[s.n]=m.toDataURL('image/jpeg',.62);try{localStorage.setItem(ALB.key,JSON.stringify(ALB.pic))}catch(e){}}
+  showSnap(c,s)}
+function showSnap(c,s){const o=document.createElement('section');o.id='snap';o.className='full';o.setAttribute('role','dialog');o.setAttribute('aria-label','Your photo');const im=new Image();im.alt=s?'Your photo of '+s.n:'Your photo of Kigali';im.src=c.toDataURL('image/jpeg',.9);o.append(im);const r=document.createElement('div');o.append(r);
+  const p=document.createElement('p');p.textContent=s?`Photo ${albumN()} of ${photoSpots().length} in your album`:'The picture stays on your device until you save or share it';r.append(p);const b1=document.createElement('button'),b2=document.createElement('button');b1.textContent='Save or share';b2.textContent='Keep playing';b2.className='go';r.append(b1,b2);
+  b1.onclick=()=>c.toBlob(async b=>{const n='kigali-'+(s?s.n:'photo').toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'.jpg',f=typeof File=='function'?new File([b],n,{type:'image/jpeg'}):null;try{if(f&&navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f]});return}}catch(e){if(e.name=='AbortError')return}const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=n;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),9000)},'image/jpeg',.92);
+  b2.onclick=()=>{o.remove();paused=false;ALB.busy=0;if(s){earn(1000);if(TDY.g.includes('photo')&&!TDY.ok.photo)goal('photo',1);else if(albumN()==photoSpots().length){addStars(3);banner('Album complete','Every view of the city. Three stars',5)}else toast('In your album. 1,000 francs')}};document.body.append(o);b2.focus()}
+// ---------- the guide: today first
+{const t0=todoList;todoList=function(w,el){newDay();const p=rankPts(),r=rankOf(p),nx=RANK.find(q=>q[0]>p),c=el('article',null,w);c.className='tdy';const h=el('h3','Today in Kigali',c);if(TDY.g.every(k=>TDY.ok[k]))el('span','All done',h,'seen');
+  for(const k of TDY.g){const G=TGOAL[k],v=Math.min(G.m,TDY.p[k]||0),q=el('div',null,c,'gl'+(TDY.ok[k]?' ok':''));el('b',G.t,q);el('small',TDY.ok[k]?'Done':G.u=='m'?`${(v/1000).toFixed(1)} of ${G.m/1000} km`:`${v} of ${G.m}`,q);const b=el('i',null,q);b.style.setProperty('--f',v/G.m)}
+  el('p','2,000 francs each, and 5,000 more with a star for all three. New goals every day. Nothing is lost if you skip one.',c);el('small',`You’re a ${r[1]}.`.replace('a Umu','an Umu')+(nx?` ${nx[0]-p} points to ${nx[1]}.`:'')+(TDY.n?` Days completed: ${TDY.n}.`:''),c);
+  const a=el('article',null,w),S=photoSpots(),ah=el('h3','Kigali photo album',a);a.className='alb';if(albumN()==S.length)el('span','Complete',ah,'seen');el('small',`${albumN()} of ${S.length} places`,a);el('p','Stop near a place, turn the view towards it and take the picture. You can save or share every photo.',a);const G2=el('div',null,a,'ag');for(const s of S){const b=el('button',null,G2);b.setAttribute('aria-label',ALB.pic[s.n]?s.n+', in your album':'Show the way to '+s.n);if(ALB.pic[s.n]){b.style.backgroundImage=`url(${ALB.pic[s.n]})`;b.className='on'}el('span',s.n,b);b.onclick=()=>{closeGuide();const q=nearestDrive(s.sx,s.sz);setTarget({x:q.x,z:q.z,label:s.n});toast(P.car?'Follow the line to '+s.n:'Get on your ride first. It’s marked on the map')}}
+  t0(w,el)}}
+{const st=document.createElement('style');st.textContent=`#snap{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:max(14px,env(safe-area-inset-top)) 14px max(14px,env(safe-area-inset-bottom));background:rgba(8,7,5,.9);z-index:60}#snap img{max-width:min(92vw,760px);max-height:68vh;border-radius:4px;box-shadow:0 18px 50px #000a;transform:rotate(-.6deg)}#snap div{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center}#snap p{flex-basis:100%;text-align:center;margin:0;color:#ede1cc;font-size:15px}#snap button{min-height:46px;padding:0 20px;border-radius:23px;border:1px solid #c9a87699;background:#17130c;color:#f6f1e7;font:600 15px Inter,Arial,sans-serif}#snap button.go{background:#c9a876;color:#17130c}
+#guide .gl{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:baseline;margin:10px 0}#guide .gl b{font-weight:600;font-size:15px}#guide .gl i{grid-column:1/-1;height:5px;border-radius:3px;background:linear-gradient(#c9a876,#c9a876) left/calc(var(--f)*100%) 100% no-repeat,#ffffff1f}#guide .gl.ok b{opacity:.7}
+#guide .ag{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px;margin-top:10px}#guide .ag button{position:relative;aspect-ratio:4/3;min-height:78px;border-radius:10px!important;border:1px dashed #c9a87666;background:#ffffff0a center/cover;padding:6px;display:flex;align-items:flex-end;text-align:left;color:#ede1cc;font:500 12px/1.2 Inter,Arial,sans-serif;overflow:hidden}#guide .ag button.on{border:0;color:#fff}#guide .ag button.on span{text-shadow:0 1px 4px #000,0 0 2px #000}`;document.head.append(st)}

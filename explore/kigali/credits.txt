@@ -34,6 +34,7 @@ Building fronts, roof sheets, plaster, stone, fabric and the sunset sky: picture
 Minibus, midibus, 4x4, leaves, blossom and palm fronds: our own models, made with Blender (blender.org) and Python. No brand designs or logos.
 
 Sky, overcast sky, asphalt, paving and grass surfaces: Poly Haven (polyhaven.com), CC0. Kloofendal 48d Partly Cloudy, Mud Road, Asphalt Pit Lane, Brick Pavement 03, Leafy Grass. Changed by us.
+Saloon, police car and police motorbike: our own models, coloured after photographs Kuri supplied. No real make, and the round badge is ours, not the real police emblem.
 Sports cars: our own design and model. No real make. The race engineer is invented.
 
 Glass towers, white office tower, clay tiles, metal roof, volcanic stone, interlocking paving, red brick and grass: pictures Kuri generated with Gemini for this game, cut and given relief here.

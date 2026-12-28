@@ -7,7 +7,7 @@ const plateQuad=()=>PLT.q=PLT.q||new T.PlaneGeometry(.56,.153);
 function plateGeo(S){const P=[],N=[],U=[];for(const[y,z,s]of S){const q=plateQuad(),p=q.attributes.position,u=q.attributes.uv;for(const i of[0,2,1,2,3,1]){P.push(p.getX(i)*s,p.getY(i)+y,z);N.push(0,0,s);U.push(u.getX(i),u.getY(i))}}const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(P,3));g.setAttribute('normal',new T.Float32BufferAttribute(N,3));g.setAttribute('uv',new T.Float32BufferAttribute(U,2));return g}
 const plateOK=k=>!(KIND[k]&&KIND[k].two)&&!/^race|moto|bike/.test(k);
 // worked out once for each model
-function plateFor(k){if(PLT.S[k])return PLT.S[k];const v=VG[k],M=new T.Matrix4(),m=new T.MeshBasicMaterial({side:T.DoubleSide});const S=plateSpots([v.paint,v.dark].filter(Boolean).map(g=>new T.Mesh(g,m)),M,k=='k_q6'?[.98,.98]:undefined);
+function plateFor(k){if(PLT.S[k])return PLT.S[k];const v=VG[k],M=new T.Matrix4(),m=new T.MeshBasicMaterial({side:T.DoubleSide});const S=plateSpots([v.paint,v.dark].filter(Boolean).map(g=>new T.Mesh(g,m)),M,k=='k_q6'?[.98,.98]:/^(sedan|police)$/.test(k)?[.725,.50]:undefined);
   // our own vans already carry an empty plate: ours goes exactly over it
   if(/^(suv|bus|coaster|truck|boxtruck|muscle|hyper|gt|ev|sport)$/.test(k))for(const q of S){const s=q[2];let a=9,b=-9,z=-9,n=0;for(const g of[v.dark,v.light]){if(!g||!g.attributes.color)continue;const p=g.attributes.position,c=g.attributes.color;for(let i=0;i<p.count;i++){const x=p.getX(i),y=p.getY(i),d=p.getZ(i)*s,r=c.getX(i),e=c.getY(i),u=c.getZ(i);if(Math.abs(x)>.33||d<1.4||y>1.4||y<.3)continue;if(s<0?r>.45&&e>.28&&u<.12:r>.55&&e>.55&&u>.5){a=Math.min(a,y);b=Math.max(b,y);z=Math.max(z,d);n++}}}if(n>3&&b-a<.24){q[0]=(a+b)/2;q[1]=s*(z+.012)}}
   return PLT.S[k]=S}
