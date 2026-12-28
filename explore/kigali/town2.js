@@ -55,10 +55,9 @@ function buildTown2(scene,h){
   // ---- the downtown bus stop: long grey roofs, rows of buses, people waiting
   {const am=mapMat(TEX.asphalt,-1);for(const k of['busA','busB']){const p=P2[k],o=drape(p,.12,am,5),u=o.geometry.attributes.uv;for(let i=0;i<u.array.length;i++)u.array[i]/=10.7}
     const roof=(p,ht,c)=>{const[a,y]=seat(p),R=insetP(p,-.8),o=[];wall(R,y+ht-.5,y+ht,flatC(c));cap(R,y+ht,flatC('#8f979b'));cap(R,y+ht-.5,pale);along(insetP(p,.9),7,(x,z)=>{o.push([box(.3,ht-.4,.3),'#e2dfd6',M4(x-p[0][0],ht/2-.2,z-p[0][1])]);prop(x,z,.25,0)});add(o,p[0][0],p[0][1],y,0,two);return y};
-    roof(P2.busT,5.2,'#2f6fa8');side('DOWNTOWN',16,1.9,P2.busT,2,seat(P2.busT)[1]+4.1,'#ffffff',1.1);{const p=P2.busS,[a,y]=seat(p);block(p,a,y+8.5,F.khPod,flatC('#8f979b'),.8);solid(p,y+8.5)}
+    {const p=P2.busS,[a,y]=seat(p);block(p,a,y+8.5,F.khPod,flatC('#8f979b'),.8);solid(p,y+8.5)}
     for(const k of['red1','red2','red3']){const p=P2[k],[a,y]=seat(p);block(p,a,y+(k=='red1'?5.6:7),F.market,flatC('#a5533f'),.5);solid(p,y+(k=='red1'?5.6:7))}
-    const L=WORLD.parked=WORLD.parked||[];[[-2906.9,-1348.2],[-2891.0,-1357.1],[-2874.8,-1364.1],[-2865.1,-1370.3],[-2854.5,-1376.6],[-2877.4,-1350.3],[-2858.2,-1357.5],[-2848.1,-1363.7],[-2903.7,-1334.3],[-2893.6,-1340.5],[-2903.1,-1326.4],[-2894.8,-1331.6],[-2873.6,-1335.5],[-2853.6,-1346.4]].forEach((q,i)=>{if(!roadAt(q[0],q[1]))L.push([q[0],q[1],-1.06+(i%2?Math.PI:0),i%3?'coaster':'coach',i%3?['#2f7fc0','#f1f1ec','#2f6fa8'][i%2]:'#f1f1ec'])});
-    for(const[i,q]of[[-2916.1,-1351.6],[-2898.1,-1362.1],[-2882.2,-1371.1],[-2866.3,-1380.0]].entries()){const S={x:q[0],z:q[1],p:[]};for(let k=0;k<6;k++)S.p.push([q[0]+(k%4-1.5)*1.3+(k%3)*.4,q[1]+(k>>2)*1.4+(k%2)*.5,k*2.1+i]);STANDS.push(S)}}
+  }
   // ---- hotel names on the buildings that carry them
   for(const[n,b]of WORLD.hot2||[]){const q=nearestRoad(b[0],b[1]),c=Math.cos(b[4]),s=Math.sin(b[4]);let best=null;for(const[u,v]of[[1,0],[-1,0],[0,1],[0,-1]]){const nx=u*c-v*s,nz=u*s+v*c,k=nx*(q.x-b[0])+nz*(q.z-b[1]);if(!best||k>best[0])best=[k,nx,nz,(u?b[2]:b[3])/2,u?b[3]:b[2]]}const[,nx,nz,d,w]=best,W2=Math.min(w*.8,n.length*.95),y=H(b[0],b[1])+b[5]*3.2-1.1;sign(n,W2,Math.min(1.9,W2/n.length*1.5),b[0]+nx*(d+.45),y,b[1]+nz*(d+.45),Math.atan2(nx,nz),'#ffffff')}
   // ---- petrol stations: a lit canopy, two islands of pumps, a small shop, the price board by the road

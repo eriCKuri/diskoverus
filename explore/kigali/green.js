@@ -7,12 +7,14 @@ const nightLeaves=(m,flat)=>{   // warm light from the street lamps and garden s
 const GREEN={pool:[],uok:null,ccb:null,ring:[998,-619],pts:[],bars:[],palms:[]};
 const plotOf=(b,m=0)=>{const c=Math.cos(b[4]),s=Math.sin(b[4]),w=b[2]/2+m,d=b[3]/2+m;return[[-w,-d],[w,-d],[w,d],[-w,d]].map(([u,v])=>[b[0]+u*c-v*s,b[1]+u*s+v*c])};
 function prepGreen(){
+  {const p=C.lm.parl,O=p[0],e=Math.atan2(p[1][1]-O[1],p[1][0]-O[0]),r=[[-12,-16],[150,-16],[150,76],[-12,76]].map(([a,s])=>[O[0]+Math.cos(e)*a-Math.sin(e)*s,O[1]+Math.sin(e)*a+Math.cos(e)*s]);C.b=C.b.filter(b=>!inPoly(r,b[0],b[1]));if(C.walls)C.walls=C.walls.filter(w=>!inPoly(r,w[0],w[1]))}
   const find=(x,z)=>C.b.reduce((a,b)=>{const d=Math.hypot(b[0]-x,b[1]-z);return d<a[0]?[d,b]:a},[6,null])[1],A=find(1061.9,-507.1),B=find(1061.2,-446.7);
   if(A)GREEN.uok=plotOf(A);if(B)GREEN.ccb=plotOf(B);const kill=[A&&plotOf(A,5),B&&plotOf(B,5)].filter(Boolean);if(!kill.length)return;
   C.b=C.b.filter(b=>!kill.some(p=>inPoly(p,b[0],b[1])));if(C.walls)C.walls=C.walls.filter(w=>!kill.some(p=>inPoly(p,w[0],w[1])));(WORLD.clear=WORLD.clear||[]).push(...kill)}
 // a light on a building or in a tree: x, y, z, colour, size
 const glow=(x,y,z,c,s=1)=>GREEN.pts.push([x,y,z,c,s]),bar=(a,b,c,t=.16)=>GREEN.bars.push([a,b,c,t]);
 function buildGreen(scene,h){
+  if(NEWT.mon)WORLD.parked=(WORLD.parked||[]).filter(p=>Math.hypot(p[0]-NEWT.mon[0],p[1]-NEWT.mon[1])>15);
   const{add,wall,cap,block,flatC,solid,sign,tree,lawn,seat,cen}=h,two=new T.MeshLambertMaterial({vertexColors:true,side:T.DoubleSide});
   const edge=(p,i)=>{const a=p[i],b=p[(i+1)%p.length],c=cen(p),l=Math.hypot(b[0]-a[0],b[1]-a[1]);let n=[(b[1]-a[1])/l,-(b[0]-a[0])/l];const m=[(a[0]+b[0])/2,(a[1]+b[1])/2];if((m[0]-c[0])*n[0]+(m[1]-c[1])*n[1]<0)n=[-n[0],-n[1]];return{a,b,n,m,l,at:(k,o)=>[lerp(a[0],b[0],k)+n[0]*o,lerp(a[1],b[1],k)+n[1]*o],ry:Math.atan2(n[0],n[1])}};
   // ---- University of Kigali: four floors of cream panels and dark windows under a long metal roof
@@ -42,11 +44,12 @@ function buildGreen(scene,h){
 // ---------- groves: whole little woods beside the big roads and between the houses, detailed near you, very light far away
 const groveAt=(x,z)=>.5+.27*Math.sin(x*.021+1.7*Math.sin(z*.013))+.27*Math.cos(z*.024+1.3*Math.sin(x*.017));
 function groves(scene,kinds,leafM,ok){
-  const max=[3800,9500,22000][Q],L={9:[],0:[],2:[],3:[],8:[]},seen=new Set(),core=(x,z)=>Math.hypot(x-1000,z+400)<2600||Math.hypot(x+2500,z+1000)<1500;let n=0;
+  const max=[4600,11500,25000][Q],L={9:[],0:[],2:[],3:[],8:[]},seen=new Set(),core=(x,z)=>Math.hypot(x-1000,z+400)<2600||Math.hypot(x+2500,z+1000)<1500;let n=0;
   const put=(x,z,m,sc)=>{const k=(x/3.4|0)+','+(z/3.4|0);if(seen.has(k)||!ok(x,z))return;seen.add(k);const r=rnd(),q=m||(r<.46?9:r<.70?0:r<.90?2:r<.95?3:8);L[q].push([x,z,rnd()*6,sc||.72+rnd()*.55,-.1]);prop(x,z,.28,0);n++};
-  // beside the main roads
-  const E=EDGES.filter(e=>e.k==2&&!e.ow);const tot=E.reduce((a,e)=>a+e.len,0),st=Math.max(4,tot*2*3/(max*1.25));
-  for(const e of E)for(let s=e.t0+6;s<e.t1-6;s+=st)for(const g of[-1,1])for(let j=0;j<3;j++){if(n>max*.72)break;const o=(12.5+j*8.5+rnd()*7+e.x)*g,q=at(e,s+rnd()*st),x=q[0]-q[3]*o,z=q[1]+q[2]*o,w=groveAt(x,z);if(w<(e.x||core(x,z)?.40:.58)+j*.05)continue;put(x,z)}
+  // dual roads: two close rows on each side, feathery trees and shade trees mixed, then the other main roads
+  {const st=[17,11,6.5][Q];for(const e of EDGES)if(e.x)for(let s=e.t0+8;s<e.t1-8;s+=st)for(const g of[-1,1])for(let j=0;j<2;j++){const o=(13+j*6.5+rnd()*3+e.x)*g,q=at(e,s+rnd()*st*.6+j*st*.4),x=q[0]-q[3]*o,z=q[1]+q[2]*o;if(groveAt(x,z)<.2)continue;const r=rnd();put(x,z,r<.42?2:r<.62?9:r<.9?0:3,.85+rnd()*.4)}}
+  const E=EDGES.filter(e=>e.k==2&&!e.ow&&!e.x);const tot=E.reduce((a,e)=>a+e.len,0),st=Math.max(4,tot*2*3/(max*1.25));
+  for(const e of E)for(let s=e.t0+6;s<e.t1-6;s+=st)for(const g of[-1,1])for(let j=0;j<3;j++){if(n>max*.72)break;const o=(12.5+j*8.5+rnd()*7+e.x)*g,q=at(e,s+rnd()*st),x=q[0]-q[3]*o,z=q[1]+q[2]*o,w=groveAt(x,z);if(w<(core(x,z)?.40:.58)+j*.05)continue;put(x,z)}
   // round the houses in the green heart of the city
   for(let i=0;i<max*3&&n<max;i++){const b=C.b[rnd()*C.b.length|0];if(!core(b[0],b[1]))continue;const a=rnd()*6.283,r=Math.max(b[2],b[3])*.5+2.6+rnd()*7,x=b[0]+Math.cos(a)*r,z=b[1]+Math.sin(a)*r;if(groveAt(x,z)<.34)continue;put(x,z,0,.6+rnd()*.5)}
   const lite=(h,r,c,col1,col2,k)=>treeGeo([[cylAB([0,-.3,0],[0,h,0],r,r*.6,4),col1]],[cards([4,5,7][Q],c[0],c[1],h+c[1]*k,c[2],col2,0)]);
