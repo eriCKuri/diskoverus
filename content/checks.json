@@ -458,6 +458,112 @@
           "url": "https://www.gov.uk/eta"
         }
       ]
+    },
+    "Portugal": {
+      "checked": "2026-12-28",
+      "what": "visa rules for UK passports and the Pena Palace price",
+      "links": [
+        {
+          "name": "UK government: Portugal entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/portugal/entry-requirements"
+        },
+        {
+          "name": "Parques de Sintra: prices",
+          "url": "https://www.parquesdesintra.pt/en/plan-your-visit/opening-times-and-prices/"
+        }
+      ]
+    },
+    "India": {
+      "checked": "2026-12-28",
+      "what": "visa rules for UK passports, Taj Mahal tickets and the safety advice",
+      "links": [
+        {
+          "name": "UK government: India entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/india/entry-requirements"
+        },
+        {
+          "name": "UK government: India travel advice",
+          "url": "https://www.gov.uk/foreign-travel-advice/india"
+        },
+        {
+          "name": "Taj Mahal: official tickets",
+          "url": "https://tajmahal.gov.in/ticketing.aspx"
+        }
+      ]
+    },
+    "Indonesia": {
+      "checked": "2026-12-28",
+      "what": "visa rules for UK passports, visa price and the Bali levy",
+      "links": [
+        {
+          "name": "UK government: Indonesia entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/indonesia/entry-requirements"
+        }
+      ]
+    },
+    "United Arab Emirates": {
+      "checked": "2026-12-28",
+      "what": "visa rules for UK passports and the safety advice",
+      "links": [
+        {
+          "name": "UK government: UAE entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/entry-requirements"
+        },
+        {
+          "name": "UK government: UAE travel advice",
+          "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates"
+        }
+      ]
+    },
+    "Nigeria": {
+      "checked": "2026-12-28",
+      "what": "visa rules for UK passports and the safety advice",
+      "links": [
+        {
+          "name": "UK government: Nigeria entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/nigeria/entry-requirements"
+        },
+        {
+          "name": "UK government: Nigeria travel advice",
+          "url": "https://www.gov.uk/foreign-travel-advice/nigeria"
+        }
+      ]
+    },
+    "Algeria": {
+      "checked": "2026-12-28",
+      "what": "visa rules for UK passports, Sahara visa on arrival and the safety advice",
+      "links": [
+        {
+          "name": "UK government: Algeria entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/algeria/entry-requirements"
+        },
+        {
+          "name": "Algerian Embassy in Brussels: Sahara visa on arrival",
+          "url": "https://embbrussels.mfa.gov.dz/announcements/algerian-great-south-tourist-destination-new-visa-issuance-measures"
+        },
+        {
+          "name": "UK government: Algeria travel advice",
+          "url": "https://www.gov.uk/foreign-travel-advice/algeria"
+        }
+      ]
+    },
+    "Gambia": {
+      "checked": "2026-12-28",
+      "what": "visa rules for UK, US and Canadian passports, and the airport fee",
+      "links": [
+        {
+          "name": "UK government: The Gambia entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/gambia/entry-requirements"
+        },
+        {
+          "name": "US State Department: The Gambia",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/the-gambia.html"
+        },
+        {
+          "name": "Government of Canada: The Gambia",
+          "url": "https://travel.gc.ca/destinations/gambia-the"
+        }
+      ]
     }
   }
 }
