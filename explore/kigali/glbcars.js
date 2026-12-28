@@ -14,7 +14,7 @@ const GLB_CARS={
   cobra:{file:'2000_ford_mustang_svt_cobra_r.glb',len:4.65,wheels:[[.158,.267,.0735,.066],[.168,-.282,.0735,.067]],paint:/2000Paint_/,spin:/3DWheel1A/,free:1,like:'muscle',n:'Mustang Cobra R',d:'V8 with a big rear wing, 2000',k:{r:.97,len:2.28,acc:7.8,pow:200,drag:.00078,wb:2.55,st:.6,max:74},kg:1630},
   gsx:{file:'1970_buick_gsx.glb',len:5.14,wheels:[[.158,.298,.0655,.054],[.158,-.252,.0655,.054]],paint:/^body$/,spin:/_wheel_wheel|_wheel_tire|drum|disc/i,free:1,like:'muscle',n:'Buick GSX',d:'American classic, 1970',k:{r:1,len:2.52,acc:6.6,pow:180,drag:.00098,wb:2.83,st:.6,max:58},kg:1640},
   // The upload of this one stopped 27 KB too early, so no browser can open it. Upload it again, then change off to 0.
-  q6:{file:'q6waj.glb',len:4.7,free:0,off:1,like:'suv',n:'4x4',d:'',k:{r:1,len:2.3,acc:5.4,pow:115,drag:.0014,wb:2.8,st:.6,max:42},kg:2400}
+  q6:{file:'q6waj.glb',len:4.7,wheels:[[.240,.356,.131,.100],[.240,-.343,.131,.100]],free:0,off:1,like:'suv',n:'Desert 4x4',d:'Big tyres, goes anywhere',k:{r:1,len:2.3,acc:5.4,pow:115,drag:.0014,wb:2.8,st:.6,max:42},kg:2400}
 };
 const GLB={have:new Map(),busy:null,bad:{},max:MOBILE?1:2,budget:[60000,90000,220000][Q],n:0};
 for(const id in GLB_CARS){const c=GLB_CARS[id];if(!c.k||c.off||GLB_LIVE&&!c.free)continue;KIND[id]=Object.assign({glb:id},c.k);KG[id]=c.kg;RIDES.splice(RIDES.findIndex(r=>r[0]=='bus'),0,[id,c.n,c.d])}
