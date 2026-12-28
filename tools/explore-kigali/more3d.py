@@ -18,7 +18,7 @@ SETS={'air':dict(tile=512,q=.84,items={
  'food':dict(f=R+'super_market_asset_low_poly_pixel.glb',sel="!/knife/.test(q.material.name)",yaw=0,size=2.5,tris=5200),
  'stm':dict(f=R+'low-poly_stm-556.glb',sel='!(c.x>.2&&c.y<-.2)',yaw=0,size=.92,tris=1700),
  'hera':dict(f=R+'low-poly_hera_h6.glb',sel="!/^Cyl/.test(q.name)",yaw=0,size=1.12,tris=1500,roll=1),
- 'g34':dict(f=R+'low-poly_g34_gen6.glb',sel='1',yaw=0,size=.2,tris=420),
+ 'g34':dict(f=R+'low-poly_g34_gen6.glb',sel="!/brass|copper/.test(q.material.name)",yaw=0,size=.2,tris=420),
  'dine':dict(f=IN,sel="c.x>1.5&&c.z>-3&&c.z<3.4&&s.y<2.2&&s.y>1&&s.x<2",yaw=1.5708,size=2.9,tris=5200),
  'lounge':dict(f=IN,sel="(/node/.test(q.parent.name)?0:s.x>6&&s.x<7&&s.y>1&&s.y<2)||(q.material.name=='material_14'&&s.y<1.4&&s.x<3)||(/Cylinder/.test(q.name)&&c.x<-3&&c.z>0&&c.z<1.2)",yaw=0,size=3.6,tris=5200),
  'bed':dict(f=IN,sel="s.x>4.5&&s.x<5.5&&s.y>2&&s.y<2.4",yaw=0,size=2.3,tris=5000)}),

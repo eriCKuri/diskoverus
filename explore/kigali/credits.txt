@@ -17,6 +17,27 @@ Furniture in the house and things on the pavement, changed by us (size, colours,
 - "Vintage Living Room Furniture Pack (Game-Ready)" by Renend Studio, CC BY 4.0. https://sketchfab.com/3d-models/vintage-living-room-furniture-pack-game-ready-1c30b758a8624600818547d4634b47ad
 - "Furniture set" by Korusss, CC BY 4.0. https://sketchfab.com/3d-models/furniture-set-1c0796ef8c7a47a1ae0e39ea22bd1c76
 - "Modular City Street Pack - Low Poly" by Aghasonic, CC BY 4.0. https://sketchfab.com/3d-models/modular-city-street-pack-low-poly-cbfa45e7669444829bd17543a19e63f0
+- "classic_motorcycle 3d model free" by iGauravRajput, CC BY 4.0. https://sketchfab.com/3d-models/classic-motorcycle-3d-model-free-448c1fccce964481b05559db9ac990a0
+- "Gravel Rally tree pack (27 trees, 3 seasons)" by deni_spa, CC BY 4.0. https://sketchfab.com/3d-models/gravel-rally-tree-pack-27-trees-3-seasons-65da19fc1a4449a988f8dbaf2513ae59
+- "Free Pack - Stylized Grass" by PolyOne Studio, CC BY 4.0. https://sketchfab.com/3d-models/free-pack-stylized-grass-94d59aa1c7414a4c9fa2ea1646ab1758
+- "van hool a500 algerian bus" by Belmihoub, CC BY 4.0. https://sketchfab.com/3d-models/van-hool-a500-algerian-bus-102a5b1d5dae4a15b44484cba54f941b
+- "Scania Touring (2026)" by geyges, Sketchfab Standard licence. https://sketchfab.com/3d-models/scania-touring-2026-24153002d63147b08241d5fa0812478d
+- "MH-6 Little Bird [Low Poly]" by Muhamad Mirza Arrafi, CC BY 4.0. https://sketchfab.com/3d-models/mh-6-little-bird-low-poly-d7068144bfeb4d91bde5d30755657d97
+- "AH-64E with AGM-114K Hellfire" by Jeyhun1985, CC BY 4.0. https://sketchfab.com/3d-models/ah-64e-with-agm-114k-hellfire-735514a9dcbd4ab99a661212adeb0f02
+- "low-poly STM-556" by D_U, CC BY 4.0. https://sketchfab.com/3d-models/low-poly-stm-556-bd1b7c5385724474b6efff71b0b0bb1a
+- "Low-Poly Hera H6" by TastyTony, CC BY 4.0. https://sketchfab.com/3d-models/low-poly-hera-h6-b1e761fac6aa4f8fae75406649461955
+- "low-poly G34 Gen6" by D_U, CC BY 4.0. https://sketchfab.com/3d-models/low-poly-g34-gen6-ee45c46235c148e893bf4d9a96dead1c
+- "Rustic Vegetable Display Rack 3D Model" by qanitaarif0207, CC BY 4.0. https://sketchfab.com/3d-models/rustic-vegetable-display-rack-3d-model-3518e5fe4c4f4edc9bb6d87dae9a7be1
+- "Bakery Display Case 3D Model" by qanitaarif0207, CC BY 4.0. https://sketchfab.com/3d-models/bakery-display-case-3d-model-99c1599a256a4c31b71b32acfc7947e0
+- "Croissant Tray 3D Clay Model" by qanitaarif0207, CC BY 4.0. https://sketchfab.com/3d-models/croissant-tray-3d-clay-model-0960a0f6eaf84515a240cba82256d283
+- "Coffee" by Rosnandie Yikie, CC BY 4.0. https://sketchfab.com/3d-models/coffee-963a9e5d288c42509886c5efd4fedd3c
+- "De’Longhi La Specialista | Espresso Machine" by Triple N Studio, Sketchfab Standard licence. https://sketchfab.com/3d-models/delonghi-la-specialista-espresso-machine-9ee4b45d31e84b908e3d19c8b4b3d8a2
+- "Super market asset [low poly] [pixel]" by Kanna-Nakajima, CC BY 4.0. https://sketchfab.com/3d-models/super-market-asset-low-poly-pixel-9d6158220c894c2a8e28e48178f72a6c
+- "interior (20)" by dasy444, Sketchfab Standard licence. https://sketchfab.com/3d-models/interior-20-07c3158ef58d4d03b4d616afc246d077
+- "2026 Redbull RB22" by Dave Love SketchFab, CC BY 4.0. https://sketchfab.com/3d-models/2026-redbull-rb22-0a3d24a58e0549d591a5a48c22eec383
+All of these were made much lighter and changed by us: fewer triangles, new colours, and names, logos and number plates removed. From the race car only the bare shape is used; its paint, letters and numbers are ours. The helicopters, buses and other vehicles have no link with the makers or operators of the real ones.
+Shop fronts, buildings, gates, market goods, lawns, red earth and hedge: pictures Kuri generated with Gemini for this game.
+Diskover Motors, the people who offer jobs, and the room behind the painting are invented. The range has targets only.
 Licences: https://creativecommons.org/licenses/by/4.0/ and https://creativecommons.org/licenses/by-nc-sa/4.0/ . The car makers are not involved in this game.
 Car loading: GLTFLoader and DRACOLoader (three.js, MIT), meshoptimizer by Arseny Kapoulkine (MIT), Draco decoder (Google, Apache 2.0).
 People: adapted from Microsoft Rocketbox avatars, (c) Microsoft Corporation, MIT License. https://github.com/microsoft/Microsoft-Rocketbox
