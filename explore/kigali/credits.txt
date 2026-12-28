@@ -4,6 +4,14 @@ Map data: (c) OpenStreetMap contributors, Open Database License. https://www.ope
 Hills: Terrain Tiles on the AWS Open Data registry (Mapzen), built from NASA SRTM and other public height data. https://registry.opendata.aws/terrain-tiles/
 Sports car: adapted from "Car Concept" by Eric Chadwick and Unity Fan, CC BY 4.0. https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
 Hatchback, sedan, SUV, pickup and bus: adapted from the Gazebo Models collection, Nathan Koenig, CC BY 3.0, with the paint and window pictures redone. https://github.com/osrf/gazebo_models
+Kuri's car files (github.com/eriCKuri/Game-Assets), changed by us: size, pivot, fewer triangles, joined parts, paint and glass.
+- "F1 CAR 2026 NC" by Abu Saif, CC BY 4.0. https://sketchfab.com/3d-models/f1-car-2026-nc-f13c15cf750f474b86f3c8b57d2a3d62
+- "Mercedes-Benz Maybach 2022" by Mpgs Studios, CC BY 4.0. https://sketchfab.com/3d-models/mercedes-benz-maybach-2022-979f37a878f04b2a8d888b62ea6027e9
+- "2020 Ferrari SF90 Stradale" by Ddiaz Design, CC BY-NC-SA 4.0. https://sketchfab.com/3d-models/2020-ferrari-sf90-stradale-4f29eca908de4facbac3ed6f9519c585
+- "2000 Ford Mustang SVT Cobra R" by Ddiaz Design, CC BY-NC-SA 4.0. https://sketchfab.com/3d-models/2000-ford-mustang-svt-cobra-r-b47749527ffe47ef987bb0f50561afb7
+- "1970 Buick GSX" by OUTPISTON, CC BY-NC-SA 4.0. https://sketchfab.com/3d-models/1970-buick-gsx-121bbfc2b4ef4c72a52f4c664765e69c
+Licences: https://creativecommons.org/licenses/by/4.0/ and https://creativecommons.org/licenses/by-nc-sa/4.0/ . The car makers are not involved in this game.
+Car loading: GLTFLoader and DRACOLoader (three.js, MIT), meshoptimizer by Arseny Kapoulkine (MIT), Draco decoder (Google, Apache 2.0).
 People: adapted from Microsoft Rocketbox avatars, (c) Microsoft Corporation, MIT License. https://github.com/microsoft/Microsoft-Rocketbox
 Sky light: Poly Haven, CC0. https://polyhaven.com
 3D engine: three.js, MIT License. https://threejs.org
