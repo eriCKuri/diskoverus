@@ -28,10 +28,11 @@ C={'k_sf90':dict(file='2020_ferrari_sf90_stradale.glb',len=4.71,wheels=[[.181,.2
 'k_maybach':dict(file='mercedes-benz_maybach_2022-v1.glb',len=5.47,yaw=PI/2,wheels=[[.1475,.333,.067,.056],[.1475,-.275,.067,.056]],paint='^Car_Paint_With_Flakes',skip='^Material.00[45]$',tris=15000,join=1),
 'k_cobra':dict(file='2000_ford_mustang_svt_cobra_r.glb',len=4.65,wheels=[[.158,.267,.0735,.066],[.168,-.282,.0735,.067]],paint='2000Paint_',glass='WindowA'),
 'k_gsx':dict(file='1970_buick_gsx.glb',len=5.14,wheels=[[.158,.298,.0655,.054],[.158,-.252,.0655,.054]],paint='^body$',glass='^window$'),
+'k_e92':dict(file='2008_bmw_m3_e92.glb',len=4.62,wheels=[[.164,.325,.071,.056],[.164,-.272,.071,.056]],paint='^body$',glass='^window$'),
 'k_q6':dict(file='q6waj.glb',len=4.7,wheels=[[.240,.356,.131,.100],[.240,-.343,.131,.100]],paint='.*',keep=1,tris=18000)}
 with sync_playwright() as p:
     b=p.chromium.launch();g=b.new_page();g.set_default_timeout(280000);g.on('pageerror',lambda e:print('ERR',e));g.goto(f'http://127.0.0.1:{S.server_port}/bake.html');g.wait_for_function('window.ok');O={}
     for k,c in C.items():
         o,st,nm=g.evaluate('c=>bake(c)',c);O[k]=o;print(k,st,o['w'],nm if '-v' in sys.argv else '')
     b.close()
-json.dump(O,open('/home/claude/diskoverus/explore/kigali/kuri.json','w'),separators=(',',':'))
+O.pop('k_m3',None);json.dump(O,open('/home/claude/diskoverus/explore/kigali/kuri.json','w'),separators=(',',':'))

@@ -91,7 +91,7 @@ function assetCar(key,sy=1,sr=1){
 // cars modelled as solids (mk/fleet.py): paint with soft shade baked in, trim, lamps, clear glass with seats behind it
 let _gl=null,FLEETM=null;
 // copies of Kuri's own cars for the streets and car parks (tools/explore-kigali/bake3d.py): share of the traffic, half length, half width, wheelbase, colours
-const KCAR={k_maybach:{w:.09,l:2.68,r:1,wb:3.33,c:['#0d0f13','#101319']},k_cobra:{w:.05,l:2.28,r:.97,wb:2.55,c:['#b3161c','#17191c','#1b4f9c','#e8e6e0']},k_gsx:{w:.03,l:2.52,r:1,wb:2.83,c:['#e8e6e0','#c9971c','#7a1f22']},k_sf90:{w:.03,l:2.3,r:1,wb:2.65,c:['#c4161c','#c4161c','#e0a512','#17191c']},k_q6:{w:.14,l:2.3,r:1.2,wb:3.28,c:['#ffffff'],suv:1}};
+const KCAR={k_maybach:{w:.09,l:2.68,r:1,wb:3.33,c:['#0d0f13','#101319']},k_cobra:{w:.05,l:2.28,r:.97,wb:2.55,c:['#b3161c','#17191c','#1b4f9c','#e8e6e0']},k_e92:{w:.06,l:2.3,r:.98,wb:2.76,c:['#e8e6e0','#17191c','#9aa1a8','#1f3f7a','#b3161c']},k_gsx:{w:.03,l:2.52,r:1,wb:2.83,c:['#e8e6e0','#c9971c','#7a1f22']},k_sf90:{w:.03,l:2.3,r:1,wb:2.65,c:['#c4161c','#c4161c','#e0a512','#17191c']},k_q6:{w:.14,l:2.3,r:1.2,wb:3.28,c:['#ffffff'],suv:1}};
 const kPick=(L,suv)=>{let r=Math.random();for(const k in KCAR)if(!!KCAR[k].suv==!!suv&&VG[k]&&(r-=KCAR[k].w)<0)return k;return pick(L)};
 const GLS=()=>_gl=_gl||(()=>{const m=shiny({color:col('#0b1216'),roughness:.03,metalness:0,transparent:true,opacity:.62,depthWrite:false});m.k=1.35;m.onBeforeCompile=s=>{s.fragmentShader=s.fragmentShader.replace('gl_FragColor = vec4( outgoingLight, diffuseColor.a );','float fz=pow(1.-abs(dot(normalize(vViewPosition),normal)),3.);gl_FragColor=vec4(outgoingLight*(1.2+1.4*fz),mix(diffuseColor.a,.96,fz));')};return m})();
 // opaque dark windows on the other cars: smooth like glass instead of flat black

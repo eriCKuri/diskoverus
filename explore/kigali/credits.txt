@@ -10,8 +10,13 @@ Kuri's car files (github.com/eriCKuri/Game-Assets), changed by us: size, pivot, 
 - "2020 Ferrari SF90 Stradale" by Ddiaz Design, CC BY-NC-SA 4.0. https://sketchfab.com/3d-models/2020-ferrari-sf90-stradale-4f29eca908de4facbac3ed6f9519c585
 - "2000 Ford Mustang SVT Cobra R" by Ddiaz Design, CC BY-NC-SA 4.0. https://sketchfab.com/3d-models/2000-ford-mustang-svt-cobra-r-b47749527ffe47ef987bb0f50561afb7
 - "1970 Buick GSX" by OUTPISTON, CC BY-NC-SA 4.0. https://sketchfab.com/3d-models/1970-buick-gsx-121bbfc2b4ef4c72a52f4c664765e69c
+- "2008 BMW M3 E92" by OUTPISTON, CC BY-NC-SA 4.0. https://sketchfab.com/3d-models/2008-bmw-m3-e92-d9a76c89b9a34b628e7ef9663458e064
 - "Desert 4x4" (file q6waj.glb): supplied by Kuri. Maker not known; if it is yours, write to contact@diskoverus.com and we will credit it or take it out.
-- Smaller copies of the Maybach, Ferrari, Mustang, Buick and 4x4 drive in the traffic. Copies of the CC BY-NC-SA cars stay under that licence. Changed by us: size, colours, number plates, fewer details.
+- Smaller copies of the Maybach, Ferrari, Mustang, Buick, BMW and 4x4 drive in the traffic. Copies of the CC BY-NC-SA cars stay under that licence. Changed by us: size, colours, number plates, fewer details.
+Furniture in the house and things on the pavement, changed by us (size, colours, fewer pieces, smaller pictures):
+- "Vintage Living Room Furniture Pack (Game-Ready)" by Renend Studio, CC BY 4.0. https://sketchfab.com/3d-models/vintage-living-room-furniture-pack-game-ready-1c30b758a8624600818547d4634b47ad
+- "Furniture set" by Korusss, CC BY 4.0. https://sketchfab.com/3d-models/furniture-set-1c0796ef8c7a47a1ae0e39ea22bd1c76
+- "Modular City Street Pack - Low Poly" by Aghasonic, CC BY 4.0. https://sketchfab.com/3d-models/modular-city-street-pack-low-poly-cbfa45e7669444829bd17543a19e63f0
 Licences: https://creativecommons.org/licenses/by/4.0/ and https://creativecommons.org/licenses/by-nc-sa/4.0/ . The car makers are not involved in this game.
 Car loading: GLTFLoader and DRACOLoader (three.js, MIT), meshoptimizer by Arseny Kapoulkine (MIT), Draco decoder (Google, Apache 2.0).
 People: adapted from Microsoft Rocketbox avatars, (c) Microsoft Corporation, MIT License. https://github.com/microsoft/Microsoft-Rocketbox

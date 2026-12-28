@@ -49,7 +49,7 @@ function buildPlaces(scene,h){
 }
 // parked cars, one simple shared body
 // each parked car is one of the real car models up close, and a plain shape far away
-const FLEET=[['hatch',.36],['sedan',.30],['k_maybach',.04],['k_cobra',.025],['k_gsx',.015],['suv',.10],['pickup',.1],['bus',.06]];
+const FLEET=[['hatch',.36],['sedan',.27],['k_maybach',.04],['k_e92',.03],['k_cobra',.025],['k_gsx',.015],['suv',.10],['pickup',.1],['bus',.06]];
 function buildParked(scene){if(WORLD.motoP)WORLD.motoP();
   const L=(WORLD.parked||[]).filter(p=>solidTop(p[0],p[1])<-1e8).concat(WORLD.lift||[]),lots={},cells={},N=[70,90,140][Q],F1=[50,66,170][Q],F2=[190,330,900][Q],up=new T.Vector3(),q1=new T.Quaternion(),q2=new T.Quaternion(),yy=new T.Vector3(0,1,0);
   for(const p of L){let k=p[3];if(!k){let r=rnd();k='hatch';for(const[a,b]of FLEET)if((r-=b)<0){k=VG[a]?a:'sedan';break}}const n0=k=='coach'||k=='coaster'?N/2:N,key=[k,Math.floor(p[0]/n0),Math.floor(p[1]/n0)].join();(lots[key]=lots[key]||[]).push(p);const ck=[k=='coach'?2:k=='coaster'?1:0,Math.floor(p[0]/n0),Math.floor(p[1]/n0)].join();(cells[ck]=cells[ck]||[]).push(p)}

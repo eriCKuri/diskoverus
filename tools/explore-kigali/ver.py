@@ -2,7 +2,7 @@
 import re,hashlib
 V=lambda f:hashlib.sha1(open(f,'rb').read()).hexdigest()[:8]
 g=open('game.js').read();g=re.sub(r"fleet\.json\?v=\w+",'fleet.json?v='+V('fleet.json'),g);g=re.sub(r"city\.json\?v=\w+",'city.json?v='+V('city.json'),g);g=re.sub(r"kuri\.json\?v=\w+",'kuri.json?v='+V('kuri.json'),g);open('game.js','w').write(g)
-for f,n in(('park_beasts.js','beasts.json'),('park_game.js','parks.json')):
+for f,n in(('room.js','home3d.json'),('park_beasts.js','beasts.json'),('park_game.js','parks.json')):
     t=open(f).read();t=re.sub(re.escape(n)+r'\?v=\w+',n+'?v='+V(n),t);open(f,'w').write(t)
 import glob
 h=hashlib.sha1()
