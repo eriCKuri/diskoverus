@@ -361,7 +361,7 @@
     rejected: () => rejected,
     sign: () => sign
   });
-  var ALLOWED = ["RWANDA", "AFRICA GP", "AFRICA GRAND PRIX", "EXPLORE KIGALI", "DISKOVER US", "INKUBA TYRES", "THOUSAND HILLS", "WELCOME TO RWANDA", "150", "100", "50"], rejected = [];
+  var ALLOWED = ["RWANDA", "AFRICA GP", "AFRICA GRAND PRIX", "EXPLORE KIGALI", "DISKOVER US", "KIGALI 250", "THOUSAND HILLS", "WELCOME TO RWANDA", "150", "100", "50"], rejected = [];
   function sign(text) {
     return ALLOWED.includes(text) ? text : (rejected.push(text), "RWANDA");
   }

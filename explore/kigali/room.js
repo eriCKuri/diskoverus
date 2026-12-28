@@ -48,7 +48,7 @@ function buildRoom(scene,h,X){
   // lamps: three over the table, one woven over the sofa
   const l=[],lm=new T.MeshLambertMaterial({color:col('#fff0d2'),emissive:col('#ffcf8c'),emissiveIntensity:0,side:T.DoubleSide});WORLD.glowers.push([lm,1.9]);for(const[u,v,k]of[[-9.7,-7.2,1],[-9,-7.2,1],[-8.3,-7.2,1],[.5,-8.9,2.1]])l.push([lathe([[.03,.16],[.1,.12],[.15,.02],[.16,0]],18),'#ffffff',M4(u,k>1?2.15:1.95,v,0,0,0,k,k,k)],[box(.012,1.1,.012),'#2a2d30',M4(u,(k>1?2.4:2.05)+.55,v)]);const lg=bake(l);mesh(lg,lm,LOT.x,Y,LOT.z,ry).castShadow=false;
   {const p=q([-13.3,-12.8],[5.5,-12.8],[5.5,-1],[-13.3,-1]),xs=p.map(k=>k[0]),zs=p.map(k=>k[1]);hashAdd({poly:p,top:Y+6.6,roof:1},Math.min(...xs),Math.min(...zs),Math.max(...xs),Math.max(...zs))}
-  VILLA.bed=LQ(-8,-11.6);VILLA.start=LQ(-3.2,-7.6);ROOM.y=Y}
+  VILLA.start=LQ(-3.2,-7.6);ROOM.y=Y;buildBed(scene,h,X)}
 const inRoom=(x,z)=>{if(!VILLA.bed||Math.abs(x-LOT.x)>24||Math.abs(z-LOT.z)>24)return false;const[u,v]=lotUV(x,z);return u>-13.2&&u<4.4&&v>-12.6&&v<-2.6};
 // light inside follows the time of day and whether you are in it, the way eyes adjust
 function roomTick(dt){const want=!P.car&&inRoom(P.x,P.z);WORLD.inside=want;const n=WORLD.night?WORLD.night.value:0,k=want?.34+.1*(1-n):.16+n*.42;ROOM.k=ROOM.k<0?k:ROOM.k+(k-ROOM.k)*Math.min(1,dt*3);for(const m of ROOM.m)m.emissive.setRGB(ROOM.k,ROOM.k*(1-.06*n),ROOM.k*(1-.2*n))}
