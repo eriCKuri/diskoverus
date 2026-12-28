@@ -9,6 +9,14 @@
       "updated": "2026-07-30",
       "checked": "2026-12-02"
     },
+    "Algeria": {
+      "whole": false,
+      "text": "The UK government warns against all travel to within 30km of the borders with Libya, Mali, Mauritania and Niger, and parts of the border with Tunisia. The rest of the Tunisian border strip is for essential travel only.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/algeria",
+      "updated": "2026-09-25",
+      "checked": "2026-12-26"
+    },
     "Belarus": {
       "whole": true,
       "text": "The UK government warns against all travel to Belarus. It points to a serious risk of arrest for anyone the authorities see as an opponent, and to the war in neighboring Ukraine.",
@@ -65,6 +73,14 @@
       "updated": "2025-12-10",
       "checked": "2026-12-18"
     },
+    "India": {
+      "whole": false,
+      "text": "The UK government warns against all travel to Jammu and Kashmir, including Srinagar (flying to Jammu and staying in the city is the exception), and to within 10km of the Pakistan border, except the Wagah-Attari crossing. Manipur is for essential travel only.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/india",
+      "updated": "2026-10-07",
+      "checked": "2026-12-27"
+    },
     "Iran": {
       "whole": true,
       "text": "The UK government warns against all travel to Iran. British and British-Iranian people face a serious risk of arrest, and tension in the region can rise suddenly.",
@@ -120,6 +136,14 @@
       "url": "https://www.gov.uk/foreign-travel-advice/niger",
       "updated": "2026-10-23",
       "checked": "2026-12-09"
+    },
+    "Nigeria": {
+      "whole": false,
+      "text": "The UK government warns against all travel to parts of the country, including Borno, Yobe, Adamawa, Gombe, Katsina, Zamfara and Sokoto states and riverine areas in the south. Many others are for essential travel only, including Kano, Kaduna, Bauchi (Yankari), Plateau and Taraba. Check every stop on your route.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/nigeria",
+      "updated": "2026-12-17",
+      "checked": "2026-12-28"
     },
     "North Korea": {
       "whole": true,

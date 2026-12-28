@@ -1905,7 +1905,7 @@
         "practical": {
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
-          "timezone": "UTC+1",
+          "timezone": "UTC+0 (UTC+1 in summer)",
           "emergency": "112",
           "capital": "Lisbon",
           "dialingCode": "+351"
@@ -1923,7 +1923,7 @@
         },
         {
           "q": "How much does it cost to visit Pena Palace in Sintra?",
-          "a": "A standard adult ticket runs about €14 for the palace and park. Sintra gets extremely busy on weekends and in summer, so arriving early or booking a timed slot in advance saves a meaningful amount of queuing."
+          "a": "The full visit, with the palace, terraces and park, is €45 for an adult and €20 for ages 6 to 17 on the official 2027 price list. Under 6 is free. There's a separate ticket for the park only. Sintra gets extremely busy on weekends and in summer, so book your time slot ahead."
         },
         {
           "q": "How many days do you need in Portugal?",
@@ -7271,7 +7271,7 @@
       "uniqueness": "India is less one destination than a continent's worth of them under one flag: a desert state, a tropical coast, and the world's highest mountain range are all within its borders, each with its own language, cuisine and rhythm. Most first-time visitors pick one region rather than attempting the whole country at once, and that's the right instinct.",
       "snapshot": {
         "budget": "$",
-        "visa": "e-Visa required for most nationalities, apply online in advance",
+        "visa": "Visa needed for most nationalities. Many can apply online for an e-visa. You also fill in an e-arrival card up to 72 hours before landing.",
         "currency": "Indian rupee (INR)",
         "languages": "Hindi, English, and 20+ official regional languages",
         "tripLength": "14-21 days",
@@ -7555,11 +7555,11 @@
       "faq": [
         {
           "q": "Is India safe to visit?",
-          "a": "India's major tourist circuits, the Golden Triangle of Delhi-Agra-Jaipur, Goa, Kerala and Rajasthan, are generally safe for visitors who take normal precautions around traffic, food and water, and solo female travelers in particular. Petty theft and scams around major tourist sites are a more common issue than violent crime."
+          "a": "India's major tourist circuits, the Golden Triangle of Delhi-Agra-Jaipur, Goa, Kerala and Rajasthan, are generally safe for visitors who take normal precautions around traffic, food and water, and solo female travelers in particular. Petty theft and scams around major tourist sites are a more common issue than violent crime. Some areas are different: the UK government warns against all travel to Jammu and Kashmir, including Srinagar and its houseboats (flying to Jammu and staying in the city is the exception), and to within 10km of the Pakistan border, apart from the Wagah-Attari crossing. Manipur is for essential travel only."
         },
         {
           "q": "How much does it cost to visit the Taj Mahal?",
-          "a": "The foreigner entry ticket costs ₹1,300 (about $16), with an extra ₹200 if you want to enter the mausoleum's inner chamber where the actual tombs sit. That's a significant markup over the ticket price for Indian nationals, which runs closer to ₹50: a gap that's common at major monuments across the country, not unique to the Taj Mahal."
+          "a": "The foreigner ticket costs ₹1,100, plus ₹200 if you want to go inside the main mausoleum, so ₹1,300 for the full visit. Indian visitors pay ₹50, plus the same ₹200 for the mausoleum. Children under 15 get in free. The Taj Mahal is closed every Friday."
         },
         {
           "q": "How many days do you need in India?",
@@ -7567,7 +7567,7 @@
         },
         {
           "q": "Do I need a visa for India?",
-          "a": "Most nationalities need a visa. The e-Tourist Visa costs about $25 for 30 days for most eligible countries including the US, UK, Canada and EU, with longer one-year and five-year options available for more. India has occasionally offered a discounted off-season e-Visa rate, so it's worth checking current pricing before you apply."
+          "a": "Most nationalities need a visa. The e-Tourist Visa costs about $25 for 30 days for most eligible countries including the US, UK, Canada and EU, with longer one-year and five-year options available for more. India has occasionally offered a discounted off-season e-Visa rate, so it's worth checking current pricing before you apply. You also need to fill in an online e-arrival card, up to 72 hours before you land. It doesn't replace the visa."
         },
         {
           "q": "What's the best time to visit India?",
@@ -8154,7 +8154,7 @@
       "uniqueness": "Indonesia is the largest archipelago nation on Earth, spanning over 17,000 islands and three time zones, and sits on the Ring of Fire with more active volcanoes than any other country. Bali alone runs on a Hindu calendar and temple system found nowhere else in the world's largest Muslim-majority nation.",
       "snapshot": {
         "budget": "$$",
-        "visa": "Visa on arrival or e-visa, around $35 for most nationalities",
+        "visa": "Visa on arrival or e-visa for many nationalities: 500,000 rupiah (about $30) for 30 days. You also fill in the free All Indonesia arrival card.",
         "currency": "Indonesian rupiah (IDR)",
         "languages": "Indonesian; Balinese and other regional languages",
         "tripLength": "10-14 days",
@@ -8410,7 +8410,7 @@
         },
         {
           "q": "Do I need a visa for Indonesia?",
-          "a": "Most visitors can get a visa on arrival (around $35) or apply for an e-visa in advance, both valid for 30 days and extendable once. Requirements vary by nationality, so confirm before you fly."
+          "a": "Many visitors can get a visa on arrival for 500,000 rupiah (about $30), or apply online before the trip. It's valid for 30 days and can be extended once for another 30. You also need proof that you're leaving Indonesia, and the free All Indonesia arrival card, filled in within 72 hours of arriving. Going to Bali? There's a separate tourist levy of 150,000 rupiah. Rules vary by nationality, so confirm before you fly."
         },
         {
           "q": "Is Bali the same as Indonesia?",
@@ -39269,7 +39269,7 @@
       ],
       "snapshot": {
         "budget": "$",
-        "visa": "E-visa required for most nationalities including US, UK, EU, Canadian, and Australian passport holders, applied for online via the Nigeria Immigration Service portal, with processing typically taking 48-72 hours.",
+        "visa": "Visa needed for most nationalities, applied for online before you travel. There is no visa on arrival anymore. Bring a yellow fever certificate.",
         "currency": "Nigerian naira (NGN)",
         "languages": "English (official); Hausa, Yoruba, and Igbo widely spoken among 500+ languages",
         "tripLength": "7-9 days",
@@ -39309,11 +39309,11 @@
       "faq": [
         {
           "q": "Do I need a visa for Nigeria?",
-          "a": "Most nationalities, including US, UK, EU, Canadian, and Australian citizens, need an e-visa applied for online via the Nigeria Immigration Service portal, with processing typically taking 48-72 hours."
+          "a": "Most nationalities do, including US, UK, EU, Canadian and Australian citizens. You apply on the Nigeria Immigration Service portal before you travel, because visa on arrival is no longer available. You also fill in landing and departure cards online, and you need a yellow fever vaccination certificate (ages 9 months to 60). Processing times vary, so apply early."
         },
         {
           "q": "Is Nigeria safe for tourists?",
-          "a": "Lagos, Abuja, and the main southern tourist circuits see regular tourism with normal city precautions; it's worth checking current advisories closely for northern and some rural regions before finalizing an itinerary, as safety conditions vary significantly by area."
+          "a": "It depends a lot on where you go. The UK government warns against all travel to Borno, Yobe, Adamawa, Gombe, Katsina, Zamfara and Sokoto states, and to the riverine areas of several southern states. Many others are for essential travel only, including Kano, Kaduna, Bauchi (Yankari park), Plateau and Taraba. Lagos isn't on that list, but take normal big-city care. Check every stop on your route before you book."
         },
         {
           "q": "Is Nollywood really bigger than Hollywood?",
@@ -39329,7 +39329,7 @@
         },
         {
           "q": "How much does it cost to visit Yankari National Park?",
-          "a": "Foreign visitor entry runs roughly NGN 5,000-10,000 (about $3-7), plus a separate vehicle and guide fee. It's one of Nigeria's most popular wildlife and warm-spring destinations, and prices are modest relative to comparable East African parks."
+          "a": "Foreign visitor entry runs roughly NGN 5,000-10,000 (about $3-7), plus a separate vehicle and guide fee. It's one of Nigeria's most popular wildlife and warm-spring destinations, and prices are modest relative to comparable East African parks. Before you plan it: the park is in Bauchi State, which the UK government says is for essential travel only."
         }
       ],
       "activities": [
@@ -44416,7 +44416,7 @@
       ],
       "snapshot": {
         "budget": "$",
-        "visa": "E-visa or visa required in advance for most nationalities including US, UK, EU, Canadian, and Australian passport holders, typically arranged through a registered tour operator for Saharan itineraries.",
+        "visa": "Visa needed for most nationalities, arranged before you travel. For the Sahara, organized groups with an approved travel agency can get a visa on arrival of up to 30 days.",
         "currency": "Algerian dinar (DZD)",
         "languages": "Arabic and Tamazight (both official); French widely spoken",
         "tripLength": "9-11 days",
@@ -44456,11 +44456,11 @@
       "faq": [
         {
           "q": "Do I need a visa for Algeria?",
-          "a": "Most nationalities, including US, UK, EU, Canadian, and Australian citizens, need a visa or e-visa arranged in advance, typically through a registered tour operator for Saharan itineraries."
+          "a": "Yes, for most nationalities, and you normally arrange it at an Algerian consulate before you travel. For trips to the southern Sahara, such as Djanet and Tamanrasset, organized groups can get a visa on arrival of up to 30 days. An approved Algerian travel agency has to request it for you first. Confirm the steps with the consulate before you pay for anything."
         },
         {
           "q": "Is Algeria safe for tourists?",
-          "a": "The northern Roman-ruin circuit and major cities see regular, generally safe tourism; the far south and border regions require organized tours with proper permits, and it's worth checking current advisories closely before finalizing an itinerary."
+          "a": "The northern Roman ruins and major cities see regular tourism. The UK government warns against all travel to within 30km of the borders with Libya, Mali, Mauritania and Niger, and parts of the border with Tunisia. The rest of the Tunisian border strip is for essential travel only. Trips to the far south need an organized tour, so ask your agency exactly how close to a border the route goes."
         },
         {
           "q": "How significant are Algeria's Roman ruins?",
@@ -45271,7 +45271,7 @@
       ],
       "snapshot": {
         "budget": "$",
-        "visa": "Visa-free entry for up to 90 days for US, UK, EU, Canadian, and Australian passport holders.",
+        "visa": "UK and Canadian passports: no visa. US passports: visa needed, before you go or on arrival (about $100-105, cash only). UK visitors get 28 days, which can be extended.",
         "currency": "Gambian dalasi (GMD)",
         "languages": "English (official); Mandinka, Wolof, and Fula widely spoken",
         "tripLength": "7-9 days",
@@ -45311,7 +45311,7 @@
       "faq": [
         {
           "q": "Do I need a visa for The Gambia?",
-          "a": "Most Western passport holders, including US, UK, EU, Canadian, and Australian citizens, can enter visa-free for up to 90 days for tourism."
+          "a": "It depends on your passport. UK and Canadian visitors don't need one. US citizens do, and can get it before the trip or on arrival for about $100-105, cash only. UK visitors get a 28-day stamp, which can be extended twice by 28 days. Everyone should also bring cash for the airport security fee: $20 when you arrive and $20 when you leave. For other passports, ask a Gambian embassy before you book."
         },
         {
           "q": "Why has The Gambia been such a popular UK winter-sun destination?",
