@@ -1,5 +1,7 @@
 /* Diskover Us — shared site chrome: theme toggle + site-wide search.
    Loaded on every page. No dependencies. */
+/* the quiet movement on every page: one file, see assets/motion.js */
+(function(){ var me = document.currentScript, m = document.createElement('script'); m.src = me.src.replace('site.js', 'motion.js'); document.head.appendChild(m); })();
 (function(){
   var PRE = /\/(places|journal)\//.test(location.pathname) ? '../' : '';
 

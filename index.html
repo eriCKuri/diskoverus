@@ -6225,7 +6225,7 @@ if(window.__blogP) window.__blogP.then(data=>{
     const imgUrl=(p.image||'').trim();
     const thumb=imgUrl?`<div class="trend-thumb"><img src="${duImg(imgUrl,360)}" alt="" loading="lazy"></div>`:'';
     const badge=(p.countries&&p.countries[0])||'Journal';
-    return `<a class="trend-card glass reveal in" href="journal/${p.slug}.html">${thumb}
+    return `<a class="trend-card glass" href="journal/${p.slug}.html">${thumb}
       <div class="trend-body">
       <span class="trend-badge">${badge}</span>
       <h3>${p.title}</h3>
@@ -6291,13 +6291,7 @@ if(window.__galleryItemsP) window.__galleryItemsP.then(data=>{
 /* ---- UX polish: sign-up scroll, scroll-reveal, back to top ---- */
 /* Sign-up button opens the account modal — handled by the Firebase module below. */
 
-const revealTargets = document.querySelectorAll('.trending-head, .trend-card, .newsletter-inner');
-revealTargets.forEach(el=>el.classList.add('reveal'));
-document.querySelectorAll('.trend-card').forEach((el,i)=>{ el.style.transitionDelay = (i%3)*90+'ms'; });
-const revealObs = new IntersectionObserver(entries=>{
-  entries.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('in'); revealObs.unobserve(en.target); } });
-},{threshold:0.12});
-revealTargets.forEach(el=>revealObs.observe(el));
+/* cards and titles come in through assets/motion.js, the same on every page */
 
 const toTopBtn = document.getElementById('toTop');
 window.addEventListener('scroll', ()=>{ toTopBtn.classList.toggle('show', window.scrollY > 600); }, {passive:true});
@@ -6696,7 +6690,7 @@ window.__renderReviews = async function(slug, name){
     const grid = document.getElementById('storiesGrid');
     grid.innerHTML = rows.map(r=>{
       const snip=(r.text||'').slice(0,120)+((r.text||'').length>120?'…':'');
-      return `<a class="trend-card glass reveal in" href="places/${slugify(r.placeName||'')}.html">
+      return `<a class="trend-card glass" href="places/${slugify(r.placeName||'')}.html">
         <div class="trend-body">
         <span class="trend-badge">${esc(r.placeName||'Somewhere')}</span>
         <div style="margin-top:8px">${starsSvg(r.rating||0)}</div>
