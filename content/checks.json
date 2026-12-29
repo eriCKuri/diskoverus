@@ -564,6 +564,98 @@
           "url": "https://travel.gc.ca/destinations/gambia-the"
         }
       ]
+    },
+    "Ivory Coast": {
+      "checked": "2026-12-29",
+      "what": "visa, yellow fever and health form rules, and safety warnings",
+      "links": [
+        {
+          "name": "UK government: Côte d'Ivoire entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/cote-d-ivoire/entry-requirements"
+        },
+        {
+          "name": "UK government: Côte d'Ivoire warnings",
+          "url": "https://www.gov.uk/foreign-travel-advice/cote-d-ivoire"
+        }
+      ]
+    },
+    "Lesotho": {
+      "checked": "2026-12-29",
+      "what": "visa rules for UK, US and Canadian passports",
+      "links": [
+        {
+          "name": "UK government: Lesotho entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/lesotho/entry-requirements"
+        },
+        {
+          "name": "US State Department: Lesotho",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Lesotho.html"
+        },
+        {
+          "name": "Government of Canada: Lesotho",
+          "url": "https://travel.gc.ca/destinations/lesotho"
+        }
+      ]
+    },
+    "Eswatini": {
+      "checked": "2026-12-29",
+      "what": "visa rules for UK and US passports",
+      "links": [
+        {
+          "name": "UK government: Eswatini entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/eswatini/entry-requirements"
+        },
+        {
+          "name": "US State Department: Eswatini",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/eswatini.html"
+        }
+      ]
+    },
+    "Peru": {
+      "checked": "2026-12-29",
+      "what": "visa rules for UK passports, and safety warnings",
+      "links": [
+        {
+          "name": "UK government: Peru entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/peru/entry-requirements"
+        },
+        {
+          "name": "UK government: Peru warnings",
+          "url": "https://www.gov.uk/foreign-travel-advice/peru"
+        }
+      ]
+    },
+    "Sri Lanka": {
+      "checked": "2026-12-29",
+      "what": "travel authorization (ETA) rules and the list of 40 countries that get it free",
+      "links": [
+        {
+          "name": "Sri Lanka immigration: free tourist visas",
+          "url": "https://www.immigration.gov.lk/content/files/visa/Free%20Tourist%20Visas%20for%20Nationals%20of%2040%20Selected%20Countries.pdf"
+        },
+        {
+          "name": "UK government: Sri Lanka entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/sri-lanka/entry-requirements"
+        }
+      ]
+    },
+    "Jordan": {
+      "checked": "2026-12-29",
+      "what": "visa price, Jordan Pass visa rule, land departure tax, and safety warnings",
+      "links": [
+        {
+          "name": "UK government: Jordan entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/jordan/entry-requirements"
+        },
+        {
+          "name": "UK government: Jordan warnings",
+          "url": "https://www.gov.uk/foreign-travel-advice/jordan"
+        },
+        {
+          "name": "Jordan Pass (official)",
+          "url": "https://www.jordanpass.jo/Contents/jordanpass_prices.aspx"
+        }
+      ]
     }
   }
 }

@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "saudi-tourist-visa-90-days",
+      "title": "Saudi Arabia's single-entry tourist visa now allows 90 days, not 30",
+      "topic": "Visas",
+      "area": "Saudi Arabia",
+      "countries": [
+        "Saudi Arabia"
+      ],
+      "body": [
+        "New tourist visa rules were published in Saudi Arabia's official gazette on 25 December 2026. With a single-entry tourist visa you can now stay up to 90 days instead of 30, and you have three months to use it. The visa fee stays at 300 riyals (about $80), and you need medical insurance approved in Saudi Arabia.",
+        "The multiple-entry visa is still valid for a year, with 90 days in total, not 90 days per trip. The rules also got easier for people who live in the Gulf states: your job no longer matters, but your residence permit must be valid for at least three months."
+      ],
+      "tip": "Count your days from the day you first enter, and read the stay printed on your own visa. If you got yours before the change, don't assume the 90 days apply.",
+      "sources": [
+        {
+          "name": "Saudi Gazette",
+          "author": "",
+          "published": "2026-12-25",
+          "url": "https://saudigazette.com.sa/article/667224/saudi-arabia/saudi-arabia-extends-single-entry-tourist-visa-stay-to-90-days-expands-eligibility"
+        },
+        {
+          "name": "Gulf News",
+          "author": "Huda Ata",
+          "published": "2026-12-26",
+          "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-extends-tourist-visa-stay-to-90-days-eases-rules-for-gcc-residents-1.500796435"
+        }
+      ],
+      "added": "2026-12-29",
+      "checked": "2026-12-29",
+      "history": []
+    },
+    {
+      "id": "ivory-coast-health-declaration",
+      "title": "Ivory Coast wants an online health form if you come through another African country",
+      "topic": "Entry rules",
+      "area": "Ivory Coast",
+      "countries": [
+        "Ivory Coast"
+      ],
+      "body": [
+        "Because of Ebola, Ivory Coast checks travelers arriving from affected countries. If you come from another African country, or connect through one, you also have to fill in an online health declaration before you arrive.",
+        "The form is on the Destination Côte d'Ivoire website. It gives you a QR code to show when you land. You also need a yellow fever certificate, whichever way you fly."
+      ],
+      "tip": "Changing planes in Addis Ababa, Casablanca or Nairobi counts too. Save the QR code on your phone before you board.",
+      "sources": [
+        {
+          "name": "UK government: Côte d'Ivoire entry rules",
+          "author": "",
+          "published": "2026-11-09",
+          "url": "https://www.gov.uk/foreign-travel-advice/cote-d-ivoire/entry-requirements"
+        }
+      ],
+      "added": "2026-12-29",
+      "checked": "2026-12-29",
+      "history": []
+    },
+    {
       "id": "china-visa-free-extended-2028",
       "title": "China keeps visa-free entry for 49 countries until the end of 2028",
       "topic": "Visas",
@@ -694,22 +750,28 @@
         "Congo"
       ],
       "body": [
-        "The Republic of the Congo says citizens of every African country will be able to enter without a visa from 1 January 2027. The president repeated the date on 28 November 2026. This is Congo-Brazzaville, not the Democratic Republic of the Congo.",
-        "It isn't fully free of paperwork. The draft law approved by the government in October still asks for an online travel authorization (ETA) before you travel. The ETA and e-visa forms are now online, but I couldn't confirm that the law has passed, that applications are being processed, or what the ETA costs."
+        "The Republic of the Congo says citizens of every African country will be able to enter without a visa from 1 January 2027. Parliament has now passed the law, but reports from 26 and 28 December say the president still has to sign it. This is Congo-Brazzaville, not the Democratic Republic of the Congo.",
+        "It isn't fully free of paperwork. You still have to declare your trip online before you travel, with an online travel authorization (ETA). I couldn't confirm what the ETA costs, or that applications are already being processed."
       ],
       "tip": "Don't book for early January on this news alone. Ask a Congolese embassy what they accept that week.",
       "sources": [
+        {
+          "name": "Les Dépêches de Brazzaville, on allAfrica (in French)",
+          "author": "Parfait Wilfried Douniama",
+          "published": "2026-12-26",
+          "url": "https://fr.allafrica.com/stories/202612260064.html"
+        },
+        {
+          "name": "Afreeque (in French)",
+          "author": "",
+          "published": "2026-12-28",
+          "url": "https://afreeque.com/fr/news/le-congo-brazzaville-adopte-la-loi-supprimant-les-visas-pour-les-africains"
+        },
         {
           "name": "African Travel and Tourism Association (ATTA)",
           "author": "",
           "published": "2026-12-10",
           "url": "https://atta.travel/resource/congo-speeds-up-e-visa-and-eta-rollout-ahead-of-visa-free-travel-for-africans.html"
-        },
-        {
-          "name": "Africanews",
-          "author": "",
-          "published": "2026-05-26",
-          "url": "https://www.africanews.com/2026/05/26/congo-throws-open-its-borders-to-africa/"
         },
         {
           "name": "VisasNews, on the ETA and e-visa forms",
@@ -719,11 +781,15 @@
         }
       ],
       "added": "2026-12-23",
-      "checked": "2026-12-27",
+      "checked": "2026-12-29",
       "history": [
         {
           "date": "2026-12-27",
           "note": "The ETA and e-visa forms are online. Still no confirmation that the law has passed."
+        },
+        {
+          "date": "2026-12-29",
+          "note": "Parliament has passed the law. It still needs the president's signature before it takes effect."
         }
       ]
     },
