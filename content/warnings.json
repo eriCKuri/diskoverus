@@ -113,6 +113,14 @@
       "updated": "2026-11-18",
       "checked": "2026-12-27"
     },
+    "Kenya": {
+      "whole": false,
+      "text": "The UK government warns against all travel to Mandera, most of Garissa, parts of Wajir and Lamu County, except Lamu and Manda islands. The coast between the Tana and Galana rivers and Moyale are for essential travel only.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/kenya",
+      "updated": "2026-12-24",
+      "checked": "2026-12-28"
+    },
     "Lebanon": {
       "whole": false,
       "text": "The UK government warns against all travel to parts of the country, including the south, Beirut’s southern suburbs and areas near the Syrian border, because of conflict. Other areas, including Baalbek and the road to Beirut airport, are for essential travel only.",
@@ -201,6 +209,14 @@
       "updated": "2026-12-01",
       "checked": "2026-12-25"
     },
+    "Rwanda": {
+      "whole": false,
+      "text": "The UK government advises only essential travel to parts of Rusizi within 10km of the DR Congo border, including Kamembe Airport and the Rwandan islands in Lake Kivu.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/rwanda",
+      "updated": "2026-09-04",
+      "checked": "2026-12-27"
+    },
     "Somalia": {
       "whole": true,
       "text": "The UK government warns against all travel to most of Somalia because of terrorism and violence, and against all but essential travel to Awdal, Maroodijeh and Sahil in Somaliland.",
@@ -232,6 +248,22 @@
       "url": "https://www.gov.uk/foreign-travel-advice/syria",
       "updated": "2026-11-18",
       "checked": "2026-12-26"
+    },
+    "Tanzania": {
+      "whole": false,
+      "text": "The UK government advises only essential travel within 20km of the border with Cabo Delgado in Mozambique.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/tanzania",
+      "updated": "2026-10-30",
+      "checked": "2026-12-26"
+    },
+    "Uganda": {
+      "whole": false,
+      "text": "The US government says do not travel to Uganda, because of crime, health, terrorism and unrest. Governments disagree: the UK doesn't advise against going.",
+      "source": "US State Department",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.uga.html",
+      "updated": "2026-06-04",
+      "checked": "2026-12-22"
     },
     "Ukraine": {
       "whole": true,

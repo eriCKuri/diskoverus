@@ -84,6 +84,8 @@ def page(p, posts, shell):
     video = ('<h2>Watch it</h2><div class="jr-video"><iframe src="https://www.youtube-nocookie.com/embed/%s" title="%s" loading="lazy" allowfullscreen allow="encrypted-media; picture-in-picture"></iframe></div>' % (e(p['youtube']), e(p['title']))) if p.get('youtube') else ''
     src = ('<div class="jr-src"><h2>Sources</h2><ul>%s</ul></div>' % ''.join('<li><a href="%s" target="_blank" rel="noopener">%s</a></li>' % (e(s['url']), e(s['name'])) for s in p['sources'])) if p.get('sources') else ''
     cta = ('<p class="jr-cta"><a href="../places/%s.html">See more things to do in %s →</a></p>' % (slugify(cs[0]), e(cs[0]))) if cs else '<p class="jr-cta"><a href="../index.html">Pick your next place on the map →</a></p>'
+    author = ('<aside class="jr-author"><img src="../assets/logo.png" alt="" width="56" height="56" loading="lazy"><div><b>Written by Kuri</b><p>I\'m a filmmaker and motion designer in Kigali, Rwanda, and I started Diskover Us. '
+              'I film the places I visit and share what helps you plan your own trip.</p><a href="../index.html#about">About me</a> · <a href="https://www.youtube.com/@Diskover-Us" target="_blank" rel="noopener">Watch my films</a></div></aside>')
     rest = sorted((o for o in posts if o is not p), key=lambda o: -len(set(cs) & set(o.get('countries') or [])))[:3]
     return '''%s
 %s
@@ -120,7 +122,7 @@ window.addEventListener('load',function(){ document.dispatchEvent(new CustomEven
 ''' % (head, meta, header, p['slug'], e(p['title']), e(p.get('date')), mins,
        ('<img class="post-img" src="%s" alt="%s" fetchpriority="high">' % (e(small(p['image'], 960, '../')), e(p.get('imageCaption') or p['title'])) + (
            '<p class="jr-credit">%s. Photo: <a href="%s" target="_blank" rel="noopener">%s</a>, %s</p>' % (e(p.get('imageCaption')), e(p['imageSource']), e(p['imageCredit']), e(p['imageLicence'])) if p.get('imageCredit') else '')) if p.get('image') else '',
-       body, video, cta, src, tags, ''.join(card(o, '../') for o in rest), foot,
+       body, video, cta, src + author, tags, ''.join(card(o, '../') for o in rest), foot,
        json.dumps({'id': 'post-' + p['slug'], 'title': p['title']}, ensure_ascii=False).replace('</', '<\\/'))
 
 

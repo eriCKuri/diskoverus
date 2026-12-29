@@ -263,7 +263,7 @@
       ],
       "snapshot": {
         "budget": "$$$",
-        "visa": "Visa-free 90 days (Schengen) for US/UK/EU",
+        "visa": "Visa-free for 90 days (Schengen) for US, UK, Canadian and Australian visitors. EU citizens don't need a visa",
         "currency": "Euro (€)",
         "languages": "French",
         "tripLength": "7-10 days",
@@ -307,7 +307,7 @@
         },
         {
           "q": "How much does it cost to visit the Eiffel Tower and the Louvre?",
-          "a": "Eiffel Tower tickets range from about €15 for stairs to the second floor up to roughly €37 for the lift to the summit. The Louvre's standard adult ticket runs about €22, and both sights sell timed-entry tickets online that are worth booking well ahead in peak season to avoid multi-hour queues."
+          "a": "Eiffel Tower tickets range from about €15 for stairs to the second floor up to roughly €37 for the lift to the summit. The Louvre costs €32 for visitors from outside the European Economic Area and €22 for those from inside it, and both sights sell timed-entry tickets online that are worth booking well ahead in peak season to avoid multi-hour queues."
         },
         {
           "q": "How many days do you need in France?",
@@ -315,7 +315,7 @@
         },
         {
           "q": "Do I need a visa for France?",
-          "a": "US, UK, Canadian and most other Western passport holders can visit visa-free for up to 90 days within the Schengen Area, which France is part of. Longer stays or nationalities outside the visa-waiver list need a Schengen visa arranged in advance."
+          "a": "Citizens of 59 countries, the US and Canada among them, get 90 days without a visa. Most others need a Schengen visa for €90, but EU citizens don't. The 90 days count in any 180-day period, and for the whole Schengen area, not just France. Your passport should be valid for 3 months after the day you plan to leave Schengen. Since 10 April 2026 the Entry/Exit System is fully in use. The border takes your photo and fingerprints instead of stamping your passport. There's nothing to do before you travel. Children under 12 give no fingerprints. ETIAS, an online permit for visa-free visitors, is not open yet. The EU plans it for the second quarter of 2027."
         },
         {
           "q": "What's the best time to visit France?",
@@ -632,7 +632,7 @@
           "low": 60,
           "high": 155
         },
-        "travelSmart": "Boil or use bottled water, check locally. Not customary. Tipping can cause confusion."
+        "travelSmart": "Tap water is safe to drink. Not customary. Tipping can cause confusion."
       },
       "faq": [
         {
@@ -653,15 +653,15 @@
         },
         {
           "q": "Do I need a visa for Japan?",
-          "a": "Most US, UK, and EU passport holders can enter visa-free for up to 90 days for tourism. Always confirm current requirements for your specific nationality before booking."
+          "a": "Travelers from 74 countries and regions don't need one, including the US, Canada, the UK, Australia and the whole EU. Most can stay 90 days. Shorter visa-free stays: 15 days for Thailand and Indonesia, 30 days for Brunei and Qatar. Indonesians and Qataris must register their passport with a Japanese mission before they go. Your passport must be valid for the whole stay. Some airlines may refuse you with less than 6 months left."
         },
         {
           "q": "Is the JR Pass worth it?",
-          "a": "It depends on your route. If you're covering long distances between regions, Tokyo to Kyoto to Hiroshima, for instance, it usually pays for itself. If you're staying mostly in one city or region, individual tickets are often cheaper."
+          "a": "It depends on your route, and less often than it used to. The 7-day pass costs 53,000 yen, while Tokyo to Kyoto and back is about 28,000 yen in single tickets. Add up your own trains first. Staying in one region? Buy single tickets."
         },
         {
           "q": "How much do Japan's temples and shrines typically cost to enter?",
-          "a": "Most temple and shrine entry fees are modest, typically ¥300-1,000 (about $2-7), with a handful of headline sites like Kyoto's Kinkaku-ji running toward the higher end. Climbing Mt. Fuji during the official season requires a conservation contribution of around ¥2,000-4,000, separate from any hut or trail fees."
+          "a": "Most temple and shrine entry fees are modest, typically ¥300-1,000 (about $2-7), with a handful of headline sites like Kyoto's Kinkaku-ji running toward the higher end. Climbing Mt. Fuji cost ¥4,000 on every trail in the 2026 season, with mountain huts on top."
         }
       ],
       "heroImage": "https://images.unsplash.com/photo-1749642892861-0ab4bfcf42b0?auto=format&fit=crop&w=1400&q=65",
@@ -5406,7 +5406,7 @@
       "faq": [
         {
           "q": "Is Kenya safe for tourists?",
-          "a": "Established safari circuits, the Maasai Mara, Amboseli, Lake Nakuru, and the main coastal resorts, see heavy tourism and are generally safe with a reputable operator. As with any destination, check current travel advisories for specific regions before you go, particularly near the Somali border."
+          "a": "Parts of Kenya are fine to plan a trip around, but governments warn against the Somalia border area and some of the coast north of Malindi. The UK says no travel at all to Mandera County, most of Garissa County, parts of Wajir County, and Lamu County except Lamu and Manda islands. The UK also says only essential travel to Garissa Town, Moyale, part of Tana River County, and the coast strip between the Tana and Galana rivers. The US puts all of Kenya at level 3 of 4, 'reconsider travel'. Its do not travel list includes all of Lamu County, the coast north of Malindi, and Eastleigh and Kibera in Nairobi. Muggings, armed robbery and carjacking happen, mostly in big cities and on highways. Don't walk or drive at night."
         },
         {
           "q": "How much does a Kenya safari cost?",
@@ -5418,7 +5418,7 @@
         },
         {
           "q": "Do I need a visa or eTA for Kenya?",
-          "a": "Yes. Kenya requires an Electronic Travel Authorization (eTA) for nearly all visitors, applied for online before you fly. There is no visa on arrival anymore, so this has to be sorted before you board, not after you land. Since 5 October 2026 most visitors also need Kenya's own travel health insurance, about $44, which you buy during the eTA application. Citizens of East African Community countries don't need the insurance."
+          "a": "Most visitors need an online travel permit called the eTA before they fly, and Kenya's own travel health insurance. Apply at etakenya.go.ke. It usually takes 3 working days, but the UK advises applying at least 2 weeks before. US, UK, Canadian, Australian and German passports need the eTA. South Africa, Ghana, Singapore, Malaysia, Jamaica and some others don't for up to 90 days. Citizens of Uganda, Rwanda, Tanzania, Burundi, DR Congo and South Sudan don't need it for up to 180 days. Since 5 October 2026 most visitors must buy the Kenyan health insurance. Your own policy from home doesn't count. It lasts 90 days. No eTA needed for your passport? You may still need the insurance. It's sold separately on eCitizen."
         },
         {
           "q": "How many days do you need for a Kenya safari?",
@@ -6243,7 +6243,7 @@
       ],
       "snapshot": {
         "budget": "$$$",
-        "visa": "Visa on arrival or e-visa, about $50 (free for African Union, Commonwealth and Francophonie citizens)",
+        "visa": "Visa on arrival or e-visa, $50 (free for African Union, Commonwealth and Francophonie citizens)",
         "currency": "Rwandan franc (RWF)",
         "languages": "Kinyarwanda, English, French",
         "tripLength": "5-7 days",
@@ -6283,7 +6283,7 @@
       "faq": [
         {
           "q": "Is Rwanda safe to visit?",
-          "a": "Yes. Rwanda is consistently ranked among the safest countries in Africa for tourists, with low street crime and a strong, visible police presence in Kigali and around the parks. Standard travel precautions still apply, especially around border areas with the DRC, which most itineraries don't go near."
+          "a": "Kigali and the main parks see little crime, but stay away from the border with DR Congo. The UK advises only essential travel to parts of Rusizi within 10km of the DR Congo border, including Kamembe Airport and the Rwandan islands in Lake Kivu. Australia goes further and says not to travel to Rubavu district, which includes Gisenyi. The US puts all of Rwanda at level 3 of 4, 'reconsider travel'. Crime is relatively low, but bags and phones do get snatched in Kigali. Take a car at night instead of walking."
         },
         {
           "q": "How much does gorilla trekking cost?",
@@ -6295,7 +6295,7 @@
         },
         {
           "q": "Do I need a visa for Rwanda?",
-          "a": "Most nationalities can get a visa on arrival or apply for an e-visa in advance, generally around $50. Citizens of African Union, Commonwealth, and La Francophonie member countries can often get a free 30-day visa on arrival. Check the exact rules for your passport before you fly."
+          "a": "Everyone can get a visa on arrival. It's $50, or free for many passports. Free for 30 days: citizens of African Union, Commonwealth and Francophonie countries. Free for 90 days: 19 countries, among them Ghana, Senegal, Singapore, Qatar, Indonesia and the Philippines. East African Community citizens enter free for up to six months. Your passport needs 6 months left and one blank page. Been in DR Congo in the last 30 days, even in transit? Foreign visitors are refused entry, because of Ebola."
         },
         {
           "q": "What's the best time to see the gorillas?",
@@ -6317,7 +6317,7 @@
       "uniqueness": "Tanzania holds the largest share of the Serengeti-Mara ecosystem, so the Great Migration spends most of the year on its side of the border, not Kenya's. It's also one of the few countries where you can plausibly combine a snow-capped mountain summit, a Big Five safari, and a tropical island in a single two-week trip.",
       "snapshot": {
         "budget": "$$",
-        "visa": "e-Visa or visa on arrival, roughly $50-100 depending on nationality. Most visitors also need the government travel insurance ($44 on the mainland)",
+        "visa": "E-visa or visa on arrival: $50 for most passports, $100 for US citizens. Most visitors also need the government travel insurance, $44",
         "currency": "Tanzanian shilling (TZS)",
         "languages": "Swahili, English",
         "tripLength": "10-14 days",
@@ -6615,7 +6615,7 @@
       "faq": [
         {
           "q": "Is Tanzania safe to visit?",
-          "a": "Tanzania is generally safe for tourists, with a well-established safari industry and low rates of violent crime against visitors. Standard precautions apply in Dar es Salaam and Zanzibar's Stone Town, where petty theft is a bigger risk than anything in the parks themselves."
+          "a": "Most trips go fine with normal care, but stay away from the border with Mozambique. The US puts Tanzania at level 2 of 4, 'exercise increased caution'. The US lowered its warning from level 3 in October 2026. It still says to reconsider travel to the Mtwara region in the south, because of terrorism. Canada says to avoid all travel within 10 km of the Mozambique border in Mtwara. Protests can start with little notice and turn violent, and the internet can go down. Keep away from crowds. Bag snatching and robbery happen, above all in Dar es Salaam. Don't fight back."
         },
         {
           "q": "How much does a Serengeti or Ngorongoro safari cost?",
@@ -6627,7 +6627,7 @@
         },
         {
           "q": "Do I need a visa for Tanzania?",
-          "a": "Most nationalities need a visa, available as an e-Visa in advance or on arrival for roughly $50 to $100 depending on your passport. US citizens pay a higher single-entry fee than many other nationalities, so check the exact cost for your country before you fly. Most visitors also need Tanzania's own government travel insurance ($44 on the mainland), online or on arrival."
+          "a": "Many visitors do. It's $50 for most passports and $100 for Americans, online or on arrival, plus a $44 government insurance. US passport holders have to take the $100 multiple entry visa, even for one trip. The embassy lists $100 for Irish citizens too. Apply on the immigration website. It can take up to 10 days. Some nationalities can't get a visa on arrival and should apply two months ahead. Your passport needs 6 months left and a blank page. You also have to show a return ticket. The insurance has been required on the mainland since October 2026, and in Zanzibar since 2024. Your own travel insurance doesn't replace it. Going to both? Buy the insurance for the place where you land first. That one policy covers the whole trip, for up to 92 days."
         },
         {
           "q": "What's the best time for the wildebeest migration?",
@@ -22581,7 +22581,7 @@
       ],
       "snapshot": {
         "budget": "$$",
-        "visa": "E-visa required for most nationalities including US, UK, EU, Canadian, and Australian passport holders, applied for online before arrival, typically approved within about a week for stays up to 90 days.",
+        "visa": "E-visa needed for most passports, $50 for a single entry of up to 3 months. Apply online at least 10 days before you fly",
         "currency": "Ugandan shilling (UGX)",
         "languages": "English and Swahili (official); Luganda and other local languages widely spoken",
         "tripLength": "8-10 days",
@@ -22621,11 +22621,11 @@
       "faq": [
         {
           "q": "Do I need a visa for Uganda?",
-          "a": "Most nationalities, including US, UK, EU, Canadian, and Australian citizens, need an e-visa applied for online before arrival, typically approved within about a week for stays up to 90 days."
+          "a": "Most visitors do. Apply online before you fly. A single-entry tourist visa is $50. Use only the official site, visas.immigration.go.ug. Many lookalike sites add their own fees. You upload a passport copy, a photo, your travel plan and a hotel booking. An answer usually takes 2 to 3 working days, but immigration asks you to apply at least 10 days before. The approval is valid for 90 days. Print the letter with the barcode and show it when you land. Your passport needs 6 months left and one blank page."
         },
         {
           "q": "How much does gorilla trekking cost and is it worth it?",
-          "a": "Permits run several hundred dollars per person and require advance booking, often months ahead in peak season, most visitors who've done it describe the hour spent with a habituated gorilla family as genuinely unforgettable and worth the cost."
+          "a": "A gorilla permit is $800 for most visitors, or $600 in April, May and November. You buy it through a registered Ugandan tour operator, often months ahead in the busy season. The price includes the guide, park entry for that day and one hour with a gorilla family."
         },
         {
           "q": "How physically demanding is gorilla trekking?",
@@ -22633,7 +22633,7 @@
         },
         {
           "q": "Is Uganda safe for tourists?",
-          "a": "Established tourist circuits (Bwindi, Queen Elizabeth, Murchison Falls, Kampala) see regular safe tourism; as with any destination, check current advisories for border regions before finalizing an itinerary."
+          "a": "Governments disagree. The US says 'do not travel', while Australia says to be very careful and to avoid the border areas. The US puts all of Uganda at level 4 of 4, its highest warning, because of crime, health, terrorism and unrest. Australia says not to travel within 50 km of the South Sudan border, and to reconsider travel within 50 km of the DR Congo border. Several famous parks are near DR Congo. Two tourists and their driver were killed in Queen Elizabeth National Park in October 2023. Use a registered tour operator."
         },
         {
           "q": "Can I combine gorilla trekking with a broader safari?",
