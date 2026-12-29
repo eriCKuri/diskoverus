@@ -3,11 +3,11 @@
   "countries": {
     "Afghanistan": {
       "whole": true,
-      "text": "The UK government warns against all travel to Afghanistan.",
+      "text": "The UK government advises against all travel to Afghanistan, including organized tours. It says there is a high risk of British nationals being detained or kidnapped.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/afghanistan",
       "updated": "2026-07-30",
-      "checked": "2026-12-02"
+      "checked": "2026-12-29"
     },
     "Algeria": {
       "whole": false,
@@ -51,11 +51,19 @@
     },
     "Belarus": {
       "whole": true,
-      "text": "The UK government warns against all travel to Belarus. It points to a serious risk of arrest for anyone the authorities see as an opponent, and to the war in neighboring Ukraine.",
+      "text": "The UK government advises against all travel to Belarus.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/belarus",
       "updated": "2026-12-01",
-      "checked": "2026-12-25"
+      "checked": "2026-12-29"
+    },
+    "Benin": {
+      "whole": false,
+      "text": "The UK government advises against all travel to Pendjari and W national parks and the hunting areas next to them, the area between W and the Niger border, and all other areas within 5km of the Burkina Faso border. It advises only essential travel to the rest of Alibori and Atacora, and to the area between the RNIE 2 road (Tchaourou to Malanville) and the Nigerian border.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/benin",
+      "updated": "2026-11-04",
+      "checked": "2026-12-29"
     },
     "Bolivia": {
       "whole": false,
@@ -75,11 +83,11 @@
     },
     "Burkina Faso": {
       "whole": true,
-      "text": "The UK government warns against all travel to Burkina Faso because of terrorist attacks, kidnapping and an unstable political situation.",
+      "text": "The UK government advises against all travel to Burkina Faso because of terrorist attacks, kidnapping and an unstable political situation.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/burkina-faso",
       "updated": "2026-10-26",
-      "checked": "2026-12-13"
+      "checked": "2026-12-29"
     },
     "Burundi": {
       "whole": false,
@@ -107,19 +115,19 @@
     },
     "Central African Republic": {
       "whole": true,
-      "text": "The UK government warns against all travel outside the capital, and against all but essential travel to Bangui.",
+      "text": "The UK government advises against all travel to the Central African Republic, except the capital, Bangui, where it advises against all but essential travel.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/central-african-republic",
       "updated": "2026-12-03",
-      "checked": "2026-12-08"
+      "checked": "2026-12-29"
     },
     "Chad": {
       "whole": true,
-      "text": "The UK government warns against all but essential travel to the whole country, including the capital, and against all travel near the borders, around Lake Chad and in Tibesti. That includes the Ennedi region, one of the main sights.",
+      "text": "The UK government advises against all travel to parts of Chad: within 80km of the border with Libya, within 30km of all other borders, Tibesti, the Lake Chad region and western Kanem. It advises against all but essential travel to the rest of the country, including N'Djamena.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/chad",
       "updated": "2026-12-14",
-      "checked": "2026-12-26"
+      "checked": "2026-12-29"
     },
     "Colombia": {
       "whole": false,
@@ -127,6 +135,14 @@
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/colombia",
       "updated": "2026-12-18",
+      "checked": "2026-12-29"
+    },
+    "Congo": {
+      "whole": false,
+      "text": "The UK government advises against all travel to within 50km of the border with the Central African Republic, in the Likouala region.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/congo",
+      "updated": "2026-10-27",
       "checked": "2026-12-29"
     },
     "Cuba": {
@@ -145,6 +161,14 @@
       "updated": "2026-10-08",
       "checked": "2026-12-29"
     },
+    "Djibouti": {
+      "whole": false,
+      "text": "The UK government advises against all travel to the Djibouti-Eritrea border.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/djibouti",
+      "updated": "2026-07-27",
+      "checked": "2026-12-29"
+    },
     "Ecuador": {
       "whole": false,
       "text": "The UK government advises against all but essential travel to the coastal provinces of Esmeraldas, Manabí, Santa Elena, Guayas, El Oro, Los Ríos and Santo Domingo de los Tsáchilas, and to most of the area within 20km of the border with Colombia. Changing planes inside Guayaquil airport is not included.",
@@ -159,6 +183,14 @@
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/egypt",
       "updated": "2026-12-04",
+      "checked": "2026-12-29"
+    },
+    "Eritrea": {
+      "whole": true,
+      "text": "The UK government advises against all travel within 25km of all of Eritrea's land borders, and against all but essential travel to the rest of the country.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/eritrea",
+      "updated": "2026-11-09",
       "checked": "2026-12-29"
     },
     "Ethiopia": {
@@ -195,11 +227,11 @@
     },
     "Haiti": {
       "whole": true,
-      "text": "The UK government warns against all travel to Haiti because of the volatile security situation.",
+      "text": "The UK government advises against all travel to Haiti because of the volatile security situation. There are no British consular officials in the country, so help is severely limited.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/haiti",
       "updated": "2025-12-10",
-      "checked": "2026-12-18"
+      "checked": "2026-12-29"
     },
     "India": {
       "whole": false,
@@ -211,19 +243,19 @@
     },
     "Iran": {
       "whole": true,
-      "text": "The UK government warns against all travel to Iran. British and British-Iranian people face a serious risk of arrest, and tension in the region can rise suddenly.",
+      "text": "The UK government advises against all travel to Iran.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/iran",
       "updated": "2026-11-18",
-      "checked": "2026-12-25"
+      "checked": "2026-12-29"
     },
     "Iraq": {
       "whole": true,
-      "text": "The UK government warns against all travel to large parts of Iraq, and against all but essential travel to the rest, including most of Baghdad and the Kurdistan Region.",
+      "text": "The UK government advises against all travel to large parts of Iraq, including Ninawa, Kirkuk and Salah al-Din, and against all but essential travel to the rest, including Baghdad, Basra and the Kurdistan Region.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/iraq",
       "updated": "2026-12-22",
-      "checked": "2026-12-26"
+      "checked": "2026-12-29"
     },
     "Israel": {
       "whole": false,
@@ -275,11 +307,11 @@
     },
     "Libya": {
       "whole": true,
-      "text": "The UK government warns against all travel to most of Libya, and against all but essential travel to Tripoli, Misrata, Benghazi and the coast around Al-Bayda and Derna.",
+      "text": "The UK government advises against all but essential travel to Tripoli, Benghazi, Al-Bayda, Derna, Jebel Akhdar and Misrata. It advises against all travel to the rest of Libya.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/libya",
       "updated": "2026-07-21",
-      "checked": "2026-12-26"
+      "checked": "2026-12-29"
     },
     "Malaysia": {
       "whole": false,
@@ -291,11 +323,19 @@
     },
     "Mali": {
       "whole": true,
-      "text": "The UK government warns against all travel to Mali because of unpredictable security, kidnapping and blockades on main roads.",
+      "text": "The UK government advises against all travel to Mali because of the unpredictable security situation. It says people already there should leave by commercial flight if it's safe.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/mali",
       "updated": "2026-07-10",
-      "checked": "2026-12-23"
+      "checked": "2026-12-29"
+    },
+    "Mauritania": {
+      "whole": false,
+      "text": "The UK government advises against all travel to eastern Mauritania and within 25km of the Mali border, and against all but essential travel within 25km of Western Sahara and to several inland provinces and parts of Adrar and Tagant. Nouakchott, Nouadhibou city, the road between them and the town of Ouadane are not included.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritania",
+      "updated": "2026-10-19",
+      "checked": "2026-12-29"
     },
     "Mexico": {
       "whole": false,
@@ -323,19 +363,19 @@
     },
     "Myanmar": {
       "whole": false,
-      "text": "The UK government warns against all travel to many states and regions, including Rakhine, Kachin and northern Shan, because of an increasingly volatile conflict. Mandalay Region and southern and eastern Shan (Inle Lake) are for essential travel only.",
+      "text": "The UK government advises against all travel to large parts of Myanmar, including Rakhine, Kachin, Chin, Kayah, Kayin and Mon states, northern Shan, and Sagaing and Magway regions. It advises against all but essential travel to Mandalay Region, southern and eastern Shan, and some other areas.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/myanmar",
       "updated": "2026-08-04",
-      "checked": "2026-12-25"
+      "checked": "2026-12-29"
     },
     "Niger": {
       "whole": true,
-      "text": "The UK government warns against all travel to Niger. Kidnappings of foreigners have risen this year, and there is a risk of terrorist attacks everywhere, including the capital.",
+      "text": "The UK government advises against all travel to Niger because of kidnappings, terrorist attacks and political instability.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/niger",
       "updated": "2026-10-23",
-      "checked": "2026-12-09"
+      "checked": "2026-12-29"
     },
     "Nigeria": {
       "whole": false,
@@ -347,27 +387,27 @@
     },
     "North Korea": {
       "whole": true,
-      "text": "The UK government warns against all but essential travel to North Korea. Tension is high, and its embassy there is closed.",
+      "text": "The UK government advises against all but essential travel to North Korea because the security situation can change quickly without warning.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/north-korea",
       "updated": "2025-12-10",
-      "checked": "2026-12-23"
+      "checked": "2026-12-29"
     },
     "Pakistan": {
       "whole": false,
-      "text": "The UK government warns against all travel to parts of the country, including Balochistan, Peshawar, Swat, the Kalash valley, parts of the Karakoram Highway and areas near the Afghan border. Azad Kashmir and northern Sindh are among the areas for essential travel only.",
+      "text": "The UK government advises against all travel to parts of Pakistan, including Balochistan, much of Khyber Pakhtunkhwa (with Peshawar, Swat and the Kalash valley), the Karakoram Highway between Mansehra and Chilas, and within 10 miles of the Afghan border and the Line of Control. It advises only essential travel to Azad Kashmir, northern Sindh, Dera Ghazi Khan, some other districts of Khyber Pakhtunkhwa, and most areas within 5 miles of the Indian border.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/pakistan",
       "updated": "2026-12-23",
-      "checked": "2026-12-27"
+      "checked": "2026-12-29"
     },
     "Palestine": {
       "whole": false,
-      "text": "The UK government warns against all travel to Gaza and to Jenin, Tulkarm and Tubas in the West Bank, and against all but essential travel to much of the rest. Bethlehem, Jericho, East Jerusalem and Ramallah city are outside the warning.",
+      "text": "The UK government advises against all travel to Gaza and within 500m of its border, and to Jenin, Tulkarm and Tubas in the West Bank (except Route 90). It advises against all but essential travel to the rest of the West Bank, except East Jerusalem, Bethlehem Governorate, Ramallah city, Jericho city and the area south of it, and some main roads.",
       "source": "UK government",
-      "url": "https://www.gov.uk/foreign-travel-advice/palestine",
+      "url": "https://www.gov.uk/foreign-travel-advice/the-occupied-palestinian-territories",
       "updated": "2026-12-01",
-      "checked": "2026-12-21"
+      "checked": "2026-12-29"
     },
     "Papua New Guinea": {
       "whole": false,
@@ -395,11 +435,11 @@
     },
     "Russia": {
       "whole": true,
-      "text": "The UK government warns against all travel to Russia because of the war in Ukraine: drone attacks, few flights out and little help if something goes wrong.",
+      "text": "The UK government advises against all travel to Russia because of the war in Ukraine. It names drone attacks, few flights out, a higher risk of being detained and very limited help from the UK.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/russia",
       "updated": "2026-12-01",
-      "checked": "2026-12-25"
+      "checked": "2026-12-29"
     },
     "Rwanda": {
       "whole": false,
@@ -419,35 +459,35 @@
     },
     "Somalia": {
       "whole": true,
-      "text": "The UK government warns against all travel to most of Somalia because of terrorism and violence, and against all but essential travel to Awdal, Maroodijeh and Sahil in Somaliland.",
+      "text": "The UK government advises against all but essential travel to Awdal, Maroodijeh and Sahil in Somaliland. It advises against all travel to the rest of Somalia, including the rest of Somaliland, because of terrorism and violence.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/somalia",
-      "updated": "2026-06-04",
-      "checked": "2026-12-19"
+      "updated": "2026-12-24",
+      "checked": "2026-12-29"
     },
     "South Sudan": {
       "whole": true,
-      "text": "The UK government warns against all travel to South Sudan because of armed violence and crime.",
+      "text": "The UK government advises against all travel to South Sudan because of armed violence and crime.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/south-sudan",
       "updated": "2026-08-25",
-      "checked": "2026-12-20"
+      "checked": "2026-12-29"
     },
     "Sudan": {
       "whole": true,
-      "text": "The UK government warns against all travel to Sudan because of the war.",
+      "text": "The UK government advises against all travel to Sudan because of the ongoing military conflict in Khartoum and other parts of the country. For the Hala'ib Triangle and Bir Tawil, it advises against all but essential travel.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/sudan",
       "updated": "2026-05-11",
-      "checked": "2026-12-25"
+      "checked": "2026-12-29"
     },
     "Syria": {
       "whole": true,
-      "text": "The UK government warns against all travel to Syria because of unpredictable security and the threat of terrorist attacks.",
+      "text": "The UK government advises against all travel to Syria because of unpredictable security conditions and the threat of terrorist attacks. It cannot give consular help from inside Syria.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/syria",
       "updated": "2026-11-18",
-      "checked": "2026-12-26"
+      "checked": "2026-12-29"
     },
     "Tanzania": {
       "whole": false,
@@ -463,6 +503,14 @@
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/thailand",
       "updated": "2026-12-22",
+      "checked": "2026-12-29"
+    },
+    "Togo": {
+      "whole": false,
+      "text": "The UK government advises against all travel within 30km of the Burkina Faso border, except the city of Dapaong and the N1 highway leading to it from the south, and against all but essential travel to the rest of the Savanes region.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/togo",
+      "updated": "2026-11-04",
       "checked": "2026-12-29"
     },
     "Tunisia": {
@@ -491,27 +539,27 @@
     },
     "Ukraine": {
       "whole": true,
-      "text": "The UK government warns against all travel to most of Ukraine because of the war, with frequent missile and drone attacks. A few western regions, including Lviv, are for essential travel only.",
+      "text": "The UK government advises against all travel to most of Ukraine, including Kyiv. It advises against all but essential travel to Zakarpattia, Ivano-Frankivsk, Ternopil, Chernivtsi and Lviv regions, and to the parts of Volyn, Rivne and Zhytomyr more than 50km from Belarus.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/ukraine",
       "updated": "2026-12-03",
-      "checked": "2026-12-26"
+      "checked": "2026-12-29"
     },
     "Venezuela": {
       "whole": true,
-      "text": "The UK government warns against all travel to areas near the borders, Amazonas and parts of Bolívar and Delta Amacuro, and against all but essential travel to the rest of the country.",
+      "text": "The UK government advises against all travel to areas within 40km of the borders with Colombia, Brazil and Guyana, all of Amazonas state, and parts of Bolívar and Delta Amacuro. It advises against all but essential travel to the rest of Venezuela.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/venezuela",
       "updated": "2026-11-18",
-      "checked": "2026-12-26"
+      "checked": "2026-12-29"
     },
     "Yemen": {
       "whole": true,
-      "text": "The UK government warns against all travel to Yemen, including Socotra Island, because of unpredictable security.",
+      "text": "The UK government advises against all travel to Yemen, including the island of Socotra, because of unpredictable security conditions. It says anyone in Yemen should leave immediately.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/yemen",
       "updated": "2026-12-10",
-      "checked": "2026-12-26"
+      "checked": "2026-12-29"
     }
   }
 }
