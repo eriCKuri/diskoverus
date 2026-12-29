@@ -25,6 +25,14 @@
       "updated": "2026-12-01",
       "checked": "2026-12-25"
     },
+    "Brazil": {
+      "whole": false,
+      "text": "The UK government advises against all but essential travel to parts of Amazonas State: along the Amazon River and its tributaries west of Codajas and east of Belem do Solimoes, along the Itaquai River, along the Japura River and its tributaries, and along the Rio Negro and its tributaries north or west of Barcelos.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/brazil",
+      "updated": "2026-11-17",
+      "checked": "2026-12-29"
+    },
     "Burkina Faso": {
       "whole": true,
       "text": "The UK government warns against all travel to Burkina Faso because of terrorist attacks, kidnapping and an unstable political situation.",
@@ -32,6 +40,14 @@
       "url": "https://www.gov.uk/foreign-travel-advice/burkina-faso",
       "updated": "2026-10-26",
       "checked": "2026-12-13"
+    },
+    "Cambodia": {
+      "whole": false,
+      "text": "The UK government advises against all but essential travel within 20 km of the land border with Thailand. The rest of Cambodia isn't part of that warning. The US and Canada use 50 km. Land crossings with Thailand are closed, and going against the advice could cancel your travel insurance.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/cambodia",
+      "updated": "2026-11-18",
+      "checked": "2026-12-29"
     },
     "Central African Republic": {
       "whole": true,
@@ -49,6 +65,22 @@
       "updated": "2026-12-14",
       "checked": "2026-12-26"
     },
+    "Colombia": {
+      "whole": false,
+      "text": "The UK government advises against all travel to the Catatumbo region of Norte de Santander. It advises against all but essential travel to other parts of the country, mainly near the border with Venezuela, most of the Pacific coast, Cauca except Popayán, and areas in the south and center. Bogotá, Medellín and Cartagena are not on the list.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/colombia",
+      "updated": "2026-12-18",
+      "checked": "2026-12-29"
+    },
+    "Cuba": {
+      "whole": true,
+      "text": "The UK government advises against all but essential travel to Cuba. On 28 December 2026 the US said it had carried out military strikes in Havana, and the UK says the situation could get worse quickly. There are also severe shortages of fuel, power and water, few flights, and foreign bank cards don't work.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/cuba",
+      "updated": "2026-12-28",
+      "checked": "2026-12-29"
+    },
     "Democratic Republic of the Congo": {
       "whole": false,
       "text": "The UK government warns against all travel to parts of the country, including North Kivu (home to Virunga and Goma), South Kivu, Ituri and Haut-Uélé. Armed groups hold Goma and Bukavu, and there is an Ebola outbreak. A few areas in and around Kinshasa have a warning too.",
@@ -57,6 +89,22 @@
       "updated": "2026-10-08",
       "checked": "2026-12-25"
     },
+    "Ecuador": {
+      "whole": false,
+      "text": "The UK government advises against all but essential travel to the coastal provinces of Esmeraldas, Manabí, Santa Elena, Guayas, El Oro, Los Ríos and Santo Domingo de los Tsáchilas, and to most of the area within 20km of the border with Colombia. Changing planes inside Guayaquil airport is not included.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/ecuador",
+      "updated": "2026-12-16",
+      "checked": "2026-12-29"
+    },
+    "Egypt": {
+      "whole": false,
+      "text": "The UK government advises against all travel to North Sinai and within 20 km of the Libya border, and against all but essential travel to parts of South Sinai's inland north, Ismailia east of the Suez Canal, much of the Western Desert and the disputed areas by Sudan. Cairo, Luxor, Aswan and the Red Sea resorts are not included.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/egypt",
+      "updated": "2026-12-04",
+      "checked": "2026-12-29"
+    },
     "Ethiopia": {
       "whole": false,
       "text": "The UK government warns against all travel to parts of the country, including all of Amhara (Lalibela, Gondar and the Simien Mountains), Tigray and Gambela, because of fighting. Many other areas are for essential travel only, including the rest of Afar (the Danakil). Check every stop on your route.",
@@ -64,6 +112,14 @@
       "url": "https://www.gov.uk/foreign-travel-advice/ethiopia",
       "updated": "2026-12-23",
       "checked": "2026-12-26"
+    },
+    "Ghana": {
+      "whole": false,
+      "text": "The UK government advises against all but essential travel to Bawku Municipality in Ghana's Upper East region. The rest of the country isn't covered by this warning.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/ghana",
+      "updated": "2026-12-08",
+      "checked": "2026-12-29"
     },
     "Haiti": {
       "whole": true,
@@ -75,11 +131,11 @@
     },
     "India": {
       "whole": false,
-      "text": "The UK government warns against all travel to Jammu and Kashmir, including Srinagar (flying to Jammu and staying in the city is the exception), and to within 10km of the Pakistan border, except the Wagah-Attari crossing. Manipur is for essential travel only.",
+      "text": "The UK government advises against all travel to Jammu and Kashmir (except flying to and from Jammu city and staying in the city) and to within 10km of the India-Pakistan border, except the Wagah-Attari crossing. It advises against all but essential travel to Manipur, including Imphal.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/india",
       "updated": "2026-10-07",
-      "checked": "2026-12-27"
+      "checked": "2026-12-29"
     },
     "Iran": {
       "whole": true,
@@ -96,6 +152,14 @@
       "url": "https://www.gov.uk/foreign-travel-advice/iraq",
       "updated": "2026-12-22",
       "checked": "2026-12-26"
+    },
+    "Israel": {
+      "whole": false,
+      "text": "The UK government advises against all travel to Gaza and within 500m of it, areas of northern Israel near Lebanon, the edges of the Golan Heights, and the Tulkarm, Jenin and Tubas areas of the West Bank. It advises against all but essential travel to much of the rest of the West Bank, with exceptions like East Jerusalem, Bethlehem, Ramallah and Jericho.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/israel",
+      "updated": "2026-12-01",
+      "checked": "2026-12-29"
     },
     "Ivory Coast": {
       "whole": false,
@@ -137,6 +201,14 @@
       "updated": "2026-07-21",
       "checked": "2026-12-26"
     },
+    "Malaysia": {
+      "whole": false,
+      "text": "The UK government advises against all but essential travel to the islands and dive sites off eastern Sabah, between Sandakan and Tawau, including Lankayan Island. The reason is the threat of kidnapping. The mainland of Sabah is not included.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/malaysia",
+      "updated": "2026-11-18",
+      "checked": "2026-12-29"
+    },
     "Mali": {
       "whole": true,
       "text": "The UK government warns against all travel to Mali because of unpredictable security, kidnapping and blockades on main roads.",
@@ -144,6 +216,14 @@
       "url": "https://www.gov.uk/foreign-travel-advice/mali",
       "updated": "2026-07-10",
       "checked": "2026-12-23"
+    },
+    "Mexico": {
+      "whole": false,
+      "text": "The UK government advises against all but essential travel to all or most of Zacatecas, Colima, Guerrero, Michoacán, Sinaloa, Chihuahua and Tamaulipas, and to parts of Baja California, Guanajuato, Jalisco and Chiapas, with exceptions for some cities and roads. Mexico City, Cancún, Oaxaca and Yucatán are not included.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/mexico",
+      "updated": "2026-11-24",
+      "checked": "2026-12-29"
     },
     "Myanmar": {
       "whole": false,
@@ -195,11 +275,19 @@
     },
     "Peru": {
       "whole": false,
-      "text": "The UK government advises only essential travel to the valley of the Apurímac, Ene and Mantaro rivers (VRAEM), and to within 20km south of the Putumayo River on the Colombian border, with some exceptions such as the Amazon River.",
+      "text": "The UK government advises against all but essential travel to the area within 20 km of the Colombia border in the Loreto region, except the Amazon River and the triple border area, and to the VRAEM valleys. Lima, Cusco and Machu Picchu are not included.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/peru",
       "updated": "2026-11-26",
-      "checked": "2026-12-27"
+      "checked": "2026-12-29"
+    },
+    "Philippines": {
+      "whole": false,
+      "text": "The UK government advises against all travel to western and central Mindanao and the Sulu archipelago, and against all but essential travel to the rest of Mindanao, except Camiguin, Dinagat and Siargao islands. The reason is terrorism and clashes between the military and insurgent groups.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/philippines",
+      "updated": "2026-12-21",
+      "checked": "2026-12-29"
     },
     "Russia": {
       "whole": true,
@@ -256,6 +344,22 @@
       "url": "https://www.gov.uk/foreign-travel-advice/tanzania",
       "updated": "2026-10-30",
       "checked": "2026-12-26"
+    },
+    "Thailand": {
+      "whole": false,
+      "text": "The UK government advises against all but essential travel to areas within 20 km of the land border with Cambodia, to Pattani, Yala, Narathiwat and four districts of southern Songkhla, and on the Hat Yai to Padang Besar train line.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/thailand",
+      "updated": "2026-12-22",
+      "checked": "2026-12-29"
+    },
+    "Turkey": {
+      "whole": false,
+      "text": "The UK government advises against all travel to within 10 km of the border between Turkey and Syria, because of fighting and a heightened risk of terrorism.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkey",
+      "updated": "2026-11-18",
+      "checked": "2026-12-29"
     },
     "Uganda": {
       "whole": false,

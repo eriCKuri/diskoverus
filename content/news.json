@@ -1,6 +1,37 @@
 {
   "items": [
     {
+      "id": "cuba-us-strikes-december-2026",
+      "title": "Cuba: US strikes hit Havana, and the UK advises only essential travel",
+      "topic": "Safety",
+      "area": "Cuba",
+      "countries": [
+        "Cuba"
+      ],
+      "body": [
+        "On 28 December 2026 the US said it had carried out military strikes on sites in Havana. The UK government says the situation is uncertain and could get worse quickly. It advises against all but essential travel to the whole country.",
+        "Cuba was already short of fuel, power and water. Foreign Visa and Mastercard cards don't work there either, so visitors rely on cash."
+      ],
+      "tip": "Have a Cuba trip booked? Talk to your airline and your insurer now. Some policies don't cover travel against official advice.",
+      "sources": [
+        {
+          "name": "UK government: Cuba",
+          "author": "",
+          "published": "2026-12-28",
+          "url": "https://www.gov.uk/foreign-travel-advice/cuba"
+        },
+        {
+          "name": "Government of Canada: Cuba, for cards and shortages",
+          "author": "",
+          "published": "",
+          "url": "https://travel.gc.ca/destinations/cuba"
+        }
+      ],
+      "added": "2026-12-29",
+      "checked": "2026-12-29",
+      "history": []
+    },
+    {
       "id": "saudi-tourist-visa-90-days",
       "title": "Saudi Arabia's single-entry tourist visa now allows 90 days, not 30",
       "topic": "Visas",

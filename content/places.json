@@ -967,7 +967,7 @@
       "faq": [
         {
           "q": "Is Italy safe to visit?",
-          "a": "Yes. Italy is a safe, extremely well-traveled destination with low violent crime against tourists. Pickpocketing on crowded public transport and around major sights in Rome, Florence and Venice is the main practical risk to plan around."
+          "a": "No government I checked advises against going. The things to plan for are pickpockets, a general terrorism alert and transport strikes. The US puts Italy at level 2 of 4, 'exercise increased caution', because of terrorism. Australia uses its lowest level, normal care. The UK says attacks can't be ruled out, and names Christmas markets and large crowds as possible targets. Pickpockets and bag snatchers work city centers, big sights and trains, including the airport trains in Rome. The US says violent crime is rare. Break-ins of rental cars are common. Leave nothing inside that people can see."
         },
         {
           "q": "How much does it cost to visit the Colosseum?",
@@ -979,7 +979,7 @@
         },
         {
           "q": "Do I need a visa for Italy?",
-          "a": "US, UK, Canadian and most other Western passport holders can visit visa-free for up to 90 days within the Schengen Area. Longer stays or nationalities outside the visa-waiver list need a Schengen visa arranged in advance."
+          "a": "US, UK, Canadian and Australian visitors can stay up to 90 days in any 180 days without a visa. That count covers the whole Schengen area. Your passport must be less than 10 years old when you arrive, and good for at least 3 months after you leave the Schengen area. At the border you give fingerprints and a photo for the new EES system. It's free and lasts 3 years. Children under 12 skip the fingerprints. Coming in 2027: ETIAS, a €20 online permit for visa-free visitors. The EU expects it between April and June 2027. You don't need it yet. From Africa, only Mauritius and Seychelles passports are visa-free. Other African passports need a Schengen visa before the trip."
         },
         {
           "q": "What's the best time to visit Italy?",
@@ -1292,11 +1292,11 @@
       "faq": [
         {
           "q": "Is Spain safe to visit?",
-          "a": "Yes. Spain is a safe, well-established destination with low rates of violent crime against tourists. Pickpocketing in busy areas of Barcelona and Madrid, particularly on the metro and around major sights, is the more common issue to guard against."
+          "a": "No government I checked advises against going to Spain. Pickpockets are the everyday problem, and the terrorism alert is high. The US rates Spain level 2 of 4, 'exercise increased caution', for terrorism and protests. Ceuta, the Spanish city in North Africa, is level 3, 'reconsider travel'. Canada says Spain's own terrorism alert is at 4 out of 5. The UK names Christmas markets and big crowds as possible targets. Pickpockets, bag theft and car break-ins are very common. Keep an eye on your bag at airports and car rental desks. Someone waves you down to say your rental car has a problem? The UK warns this is a known trick on highways."
         },
         {
           "q": "How much does it cost to visit Sagrada Familia and the Alhambra?",
-          "a": "A standard Sagrada Familia ticket runs about €26, or €36 with tower access. The Alhambra in Granada caps daily visitor numbers and sells timed tickets around €19, which regularly sell out days or weeks ahead in peak season. Book well before you travel rather than assuming you can buy on arrival."
+          "a": "A standard Sagrada Familia ticket runs about €26, or €36 with tower access. The Alhambra in Granada caps daily visitor numbers and sells timed tickets at €22.27 for the full visit, which regularly sell out days or weeks ahead in peak season. Book well before you travel rather than assuming you can buy on arrival."
         },
         {
           "q": "How many days do you need in Spain?",
@@ -1304,7 +1304,7 @@
         },
         {
           "q": "Do I need a visa for Spain?",
-          "a": "US, UK, Canadian and most other Western passport holders can visit visa-free for up to 90 days within the Schengen Area. Longer stays or nationalities outside the visa-waiver list need a Schengen visa arranged in advance."
+          "a": "US, UK, Canadian and Australian visitors can stay up to 90 days in any 180 days without a visa. That count covers the whole Schengen area. Your passport must be less than 10 years old when you arrive, and good for at least 3 months after you leave the Schengen area. At the border you give fingerprints and a photo for the new EES system. It's free and lasts 3 years. Children under 12 skip the fingerprints. Coming in 2027: ETIAS, a €20 online permit for visa-free visitors. The EU expects it between April and June 2027. You don't need it yet. From Africa, only Mauritius and Seychelles passports are visa-free. Other African passports need a Schengen visa before the trip."
         },
         {
           "q": "What's the best time to visit Spain?",
@@ -1604,13 +1604,13 @@
           "low": 35,
           "high": 95
         },
-        "travelSmart": "Tap water is safe to drink. 5–10% is appreciated, not required."
+        "travelSmart": "Tap water is generally safe in big cities and larger islands. On dry islands, ask first or buy bottled. 5–10% is appreciated, not required."
       },
       "heroImage": "https://images.unsplash.com/photo-1547141749-e5222f8b8646?auto=format&fit=crop&w=1400&q=65",
       "faq": [
         {
           "q": "Is Greece safe to visit?",
-          "a": "Yes. Greece is a safe, well-traveled destination with low rates of violent crime against tourists. Petty theft around crowded tourist areas and ferry ports is the main thing to watch for, along with the usual heat-related precautions in summer."
+          "a": "The US and Canada both give Greece their lowest warning level. Pickpockets, strikes and summer fires are the main things to plan around. The UK says terrorist attacks are likely. Recent ones mostly hit banks, police and politicians, and one person was killed on 1 July 2026. Protests often gather at Syntagma Square in Athens, and police sometimes use tear gas. 1 May, 17 November and 6 December are the usual dates. Pickpockets work the Athens metro and the tourist areas. Wildfire risk is high from April to October. Turn on emergency alerts on your phone."
         },
         {
           "q": "How much does it cost to visit the Acropolis?",
@@ -1622,7 +1622,7 @@
         },
         {
           "q": "Do I need a visa for Greece?",
-          "a": "US, UK, Canadian and most other Western passport holders can visit visa-free for up to 90 days within the Schengen Area. Longer stays or nationalities outside the visa-waiver list need a Schengen visa arranged in advance."
+          "a": "US, UK, Canadian and Australian visitors can stay up to 90 days in any 180 days without a visa. That count covers the whole Schengen area. Your passport must be less than 10 years old when you arrive, and good for at least 3 months after you leave the Schengen area. At the border you give fingerprints and a photo for the new EES system. It's free and lasts 3 years. Children under 12 skip the fingerprints. Coming in 2027: ETIAS, a €20 online permit for visa-free visitors. The EU expects it between April and June 2027. You don't need it yet. From Africa, only Mauritius and Seychelles passports are visa-free. Other African passports need a Schengen visa before the trip."
         },
         {
           "q": "What's the best time to visit Greece?",
@@ -1919,7 +1919,7 @@
       "faq": [
         {
           "q": "Is Portugal safe to visit?",
-          "a": "Yes. Portugal is consistently ranked among the safer countries in Europe for tourists, with low rates of violent crime. Standard precautions around petty theft in busy areas of Lisbon and Porto apply, as they would anywhere."
+          "a": "The US and Canada both give Portugal their lowest warning level. Theft in busy places and the sea are what to watch. The UK says terrorist attacks can't be ruled out, and names Christmas markets and big crowds as possible targets. Pickpockets work trams, stations and tourist sights. Break-ins of rental cars and holiday homes have gone up, says the US. The ocean is strong. A red flag means stay out, a yellow flag means paddling only. Cliffs in the Algarve crumble, so don't sit right under them."
         },
         {
           "q": "How much does it cost to visit Pena Palace in Sintra?",
@@ -1931,7 +1931,7 @@
         },
         {
           "q": "Do I need a visa for Portugal?",
-          "a": "US, UK, Canadian and most other Western passport holders can visit visa-free for up to 90 days within the Schengen Area. Longer stays or nationalities outside the visa-waiver list need a Schengen visa arranged in advance."
+          "a": "US, UK, Canadian and Australian visitors can stay up to 90 days in any 180 days without a visa. That count covers the whole Schengen area. Your passport must be less than 10 years old when you arrive, and good for at least 3 months after you leave the Schengen area. At the border you give fingerprints and a photo for the new EES system. It's free and lasts 3 years. Children under 12 skip the fingerprints. Coming in 2027: ETIAS, a €20 online permit for visa-free visitors. The EU expects it between April and June 2027. You don't need it yet. From Africa, only Mauritius and Seychelles passports are visa-free. Other African passports need a Schengen visa before the trip."
         },
         {
           "q": "What's the best time to visit Portugal?",
@@ -2219,7 +2219,7 @@
           "driving": "left",
           "voltage": "220V / 50Hz (Type A/C/O plug)",
           "timezone": "UTC+7",
-          "emergency": "Varies by country, save the local number on arrival.",
+          "emergency": "191 (police) / 1669 (ambulance) / 1155 (Tourist Police)",
           "capital": "Bangkok",
           "dialingCode": "+66"
         },
@@ -2233,7 +2233,7 @@
       "faq": [
         {
           "q": "Is Thailand safe to visit?",
-          "a": "Yes. Thailand is one of Southeast Asia's most visited and tourist-friendly countries, with well-developed infrastructure for travelers and low rates of violent crime. Standard precautions around scams and road safety apply, and occasional unrest near the far-southern border with Malaysia rarely affects the main tourist circuit."
+          "a": "Bangkok, Chiang Mai, Phuket and Koh Samui are outside the official warning areas. The warnings are about the Cambodia border and the far south. The UK advises only essential travel within 20 km of the land border with Cambodia. After the fighting in 2025, land crossings are closed and there are landmines in the area. The UK says the same for Pattani, Yala, Narathiwat and four districts of southern Songkhla, and the Hat Yai to Padang Besar train. The US lowered Thailand to level 1 of 4 in July 2026, its lowest, with level 2 for the Cambodia border and the three southern provinces. Australia says high caution for the whole country, and 'do not travel' within 50 km of the Cambodia border."
         },
         {
           "q": "How much do Thailand's national parks cost to enter?",
@@ -2245,7 +2245,7 @@
         },
         {
           "q": "Do I need a visa for Thailand?",
-          "a": "Visitors from 60 countries and territories, including the US, can enter visa-free for tourism for up to 30 days. The earlier 60-day stay ended on 15 September 2026, and the country list changed too, so check your passport with a Thai embassy before booking."
+          "a": "Passports from 60 countries and territories get up to 30 days for tourism without a visa. Everyone fills in a free online arrival card first. The list includes the US, UK, Canada, Australia, New Zealand, India, South Africa and most of the EU. It was cut from 60 days to 30 on 15 September 2026. Mauritius and Seychelles get 15 days. South Africa is the only African country on the 30-day list, so other African passports should ask a Thai embassy. Fill in the arrival card (TDAC) within the 3 days before you land. It's free. Your passport needs 6 months left and a blank page."
         },
         {
           "q": "What's the best time to visit Thailand?",
@@ -3497,7 +3497,7 @@
       ],
       "snapshot": {
         "budget": "$",
-        "visa": "e-Visa or visa on arrival, about $30 for most nationalities",
+        "visa": "e-Visa $30 in 2026 (2027 fee not confirmed). On arrival: $33 cash or $39 by card at Cairo from 1 January 2027",
         "currency": "Egyptian pound (EGP)",
         "languages": "Arabic",
         "tripLength": "7-10 days",
@@ -3538,7 +3538,7 @@
       "faq": [
         {
           "q": "Is Egypt safe to visit?",
-          "a": "Yes. Egypt's main tourist areas, Cairo, Luxor, Aswan and the Red Sea resorts, see heavy security and are generally safe for visitors. The Sinai Peninsula outside the main resort zones and areas near the Libyan border carry travel advisories worth checking before you go."
+          "a": "Cairo, Giza, Luxor, Aswan and the Red Sea resorts are outside the UK's warnings. The official warnings are about the border areas, North Sinai and parts of the desert. The UK advises against all travel to North Sinai and to the strip within 20 km of the Libya border. It says only essential travel to the inland north of South Sinai, Ismailia east of the Suez Canal, much of the Western Desert, and the disputed areas by Sudan. Siwa, the White and Black Deserts and the main oasis towns are not part of that, but the Bahariya to Siwa road is. The US puts Egypt at level 2 of 4, 'exercise increased caution'. Its do not travel list covers the Libya and Sudan border regions and central and northern Sinai. The UK says terrorists are likely to try attacks in Egypt. General crime is low, but scammers and touts work the tourist sites."
         },
         {
           "q": "How much does it cost to see the pyramids and take a hot air balloon in Luxor?",
@@ -3550,7 +3550,7 @@
         },
         {
           "q": "Do I need a visa for Egypt?",
-          "a": "Most nationalities need a visa, available as a single-entry e-Visa for about $30 or a multiple-entry e-Visa for about $65, or on arrival at the airport for a similar fee. Apply for the e-Visa in advance where possible, since queues for visa-on-arrival can be long."
+          "a": "Most visitors do. US, UK, EU, Canadian and Australian passports can get one when they land, or some of them online before the trip. The e-visa is on visa2egypt.gov.eg. Apply at least 7 days before you fly. At Cairo airport there's a new digital visa, paid by card, at visaonarrival.gov.eg. It costs $36 in 2026 and $39 from 1 January 2027. The classic visa on arrival is $30 in cash. It goes up to $33 on 1 January 2027. UK, US and EU passports get a free 15-day stamp if they only visit Sharm El Sheikh, Dahab, Nuweiba or Taba."
         },
         {
           "q": "What's the best time to visit Egypt?",
@@ -3811,7 +3811,7 @@
       ],
       "snapshot": {
         "budget": "$",
-        "visa": "E-visa required for most (US); visa-free 45 days for UK",
+        "visa": "E-visa ($25, up to 90 days) for US, Canada, Australia; visa-free 45 days for UK and many EU passports",
         "currency": "Vietnamese đồng (VND)",
         "languages": "Vietnamese",
         "tripLength": "10-14 days",
@@ -3838,7 +3838,7 @@
           "driving": "right",
           "voltage": "220V / 50Hz (Type A/C/G plug)",
           "timezone": "UTC+7",
-          "emergency": "Varies by country. Save the local number on arrival.",
+          "emergency": "115 (ambulance)",
           "capital": "Hanoi",
           "dialingCode": "+84"
         },
@@ -3852,7 +3852,7 @@
       "faq": [
         {
           "q": "Is Vietnam safe to visit?",
-          "a": "Yes. Vietnam has low rates of violent crime against tourists and a well-worn backpacker and package-tour infrastructure running the length of the country. Standard precautions around traffic (crossing the street takes some getting used to) and petty theft in tourist areas apply, but serious incidents are rare."
+          "a": "No part of Vietnam is on the UK's warning list, and the US has it at its lowest level. Bag snatching, traffic and bad alcohol are the things to watch. The US puts Vietnam at level 1 of 4, 'exercise normal precautions'. Thieves on motorbikes grab bags and phones in busy areas. It gets worse around Christmas and Tet, the Lunar New Year. Drinks with methanol have killed people and made others very ill, even from licensed bars, shops and hotels. You can't taste or smell it. Storm season is about May to November. Central Vietnam gets its heavy rain from October to December."
         },
         {
           "q": "How much does it cost to visit Ha Long Bay?",
@@ -3864,7 +3864,7 @@
         },
         {
           "q": "Do I need a visa for Vietnam?",
-          "a": "Many nationalities need a visa. You can get an e-Visa online before you go, for stays of up to 90 days. Some countries get short visa-free stays (45 days for UK passports), so check the current list before booking."
+          "a": "US, Canadian and Australian passports need an e-visa. UK and many EU passports get 45 days free. The e-visa lasts up to 90 days and is open to every nationality. Apply at evisa.gov.vn. It takes about 3 to 5 working days. 45 days with no visa, until 14 March 2028: UK, France, Germany, Italy, Spain, Denmark, Sweden, Norway, Finland, Japan, South Korea and others. 45 days with no visa, until 14 August 2028: Belgium, Netherlands, Poland, Switzerland, Croatia, Czechia, Hungary, Romania and others. No African country is on the free list, so African passports need the e-visa."
         },
         {
           "q": "What's the best time to visit Vietnam?",
@@ -4169,7 +4169,7 @@
       "faq": [
         {
           "q": "Is Peru safe to visit?",
-          "a": "Peru's main tourist circuit, Lima's tourist districts, Cusco, the Sacred Valley and Machu Picchu, is generally safe and well set up for visitors. Standard precautions around petty theft apply in Lima and Cusco, and altitude, not crime, is the more common issue travelers actually run into."
+          "a": "Cusco, the Sacred Valley and Machu Picchu are outside the official warnings. Robbery in the big cities and sudden protests are the main things to plan for. The UK says only essential travel within 20 km of the Colombia border in the Loreto region, with exceptions around the Amazon River, and to the VRAEM valleys. The US puts Peru at level 2 of 4, 'exercise increased caution'. Its do not travel list has the Colombia border area, the VRAEM, and Abancay, Ayacucho, Huancavelica and Huancayo. Street crime is a big problem in Lima, Cusco and Arequipa. British tourists have been robbed by armed people in Miraflores and Barranco too. Fake taxi drivers wait at Lima airport and the bus stations. Use an app or the official taxi desks inside."
         },
         {
           "q": "How much does it cost to visit Machu Picchu?",
@@ -4181,7 +4181,7 @@
         },
         {
           "q": "Do I need a visa for Peru?",
-          "a": "US, UK, EU and most Latin American passport holders can enter Peru visa-free for up to 90 days as tourists. Check the current list for your specific nationality, since a smaller number of countries do require a visa in advance."
+          "a": "US, UK, EU, Canadian and Australian tourists don't. You usually get up to 90 days when you arrive. South Africa is the only African country on Peru's visa-free list. Other African passports need a visa first. Indian and Chinese passports can skip the visa if they hold a US, UK, Canadian, Australian or Schengen visa with 6 months left. At the airport your entry is saved online, so there may be no stamp. You can check your days on the Migraciones website. Coming by land? Ask for the entry stamp. Without it you can't leave the country normally."
         },
         {
           "q": "What's the best time to visit Machu Picchu?",
@@ -4466,7 +4466,7 @@
       "faq": [
         {
           "q": "Is Mexico safe to visit?",
-          "a": "The main tourist areas, Mexico City's central neighborhoods, the Yucatán Peninsula, and the Pacific and Caribbean resort towns, see heavy tourism and are generally safe with normal precautions. Some regions do carry specific travel advisories related to organized crime, so it's worth checking current guidance for the exact areas on your itinerary rather than assuming the whole country carries the same risk level."
+          "a": "It depends on the state. Mexico City, Cancún, the Riviera Maya, Oaxaca and Yucatán are outside the UK's warnings. Several other states are on them. The UK says only essential travel to all or most of Zacatecas, Colima, Guerrero, Michoacán, Sinaloa, Chihuahua and Tamaulipas, and to parts of Baja California, Guanajuato, Jalisco and Chiapas. Some cities and roads are left out, like Mazatlán and Zihuatanejo by air. The US puts Mexico at level 2 of 4, 'exercise increased caution'. Its do not travel states are Colima, Guerrero, Michoacán, Sinaloa, Tamaulipas and Zacatecas. Yucatán and Campeche are at the lowest US level. Street crime is serious in big cities and resorts. Take cash out in the daytime, inside a shop or bank."
         },
         {
           "q": "How much does it cost to visit Chichen Itza?",
@@ -4478,7 +4478,7 @@
         },
         {
           "q": "Do I need a visa for Mexico?",
-          "a": "US, UK, Canadian, EU and most other passport holders can enter visa-free for up to 180 days as tourists. Check the current list for your specific nationality, since a smaller number of countries do need a visa arranged in advance. There's also a federal entry tax, 1,158 pesos (about $58) from 1 January 2027, which airlines normally include in the ticket."
+          "a": "US, UK, EU, Canadian and Australian tourists don't, for up to 180 days. The officer decides how many days you get. Any passport can skip the visa with a valid visa or permanent residence from the US, Canada, the UK, Japan or a Schengen country. No African country is on the visa-free list, so African passports need a visa, or one of those other visas. Your passport must cover the whole stay. You may be asked for a return ticket, a hotel booking and proof of money. Going to Cancún or anywhere else in Quintana Roo? That state has its own visitor tax. You pay online and may show it when you fly out."
         },
         {
           "q": "What's the best time to visit Mexico?",
@@ -4731,7 +4731,7 @@
       ],
       "snapshot": {
         "budget": "$$",
-        "visa": "Visa-free for most US/UK/EU travelers, typically up to 90 days",
+        "visa": "Visa-free up to 180 days for US, UK, Canada and most of the EU (the officer sets the days)",
         "currency": "Costa Rican colón (CRC): USD widely accepted",
         "languages": "Spanish",
         "tripLength": "10-14 days",
@@ -4771,7 +4771,7 @@
       "faq": [
         {
           "q": "Is Costa Rica safe to visit?",
-          "a": "Yes. Costa Rica is one of the safer, most stable countries in Central America and a well-established destination for independent travel. Standard precautions around petty theft in tourist areas and rental car break-ins apply, but violent crime against tourists is rare."
+          "a": "No part of the country is on the UK's warning list. Theft is common, gang violence in cities is up, and the sea can be rough. The US puts Costa Rica at level 2 of 4, 'exercise increased caution', because of crime. It says violent crime affects tourists too. The UK says muggings and theft are a real problem, most of all on the Caribbean side. Gang shootings have become more frequent in urban areas. Rip currents are very common, and many beaches have no lifeguard. About 50 to 60 people drown each year, about a third of them tourists. Crocodiles live along the Pacific coast between Playa Azul and Playa Esterillos."
         },
         {
           "q": "How much do Costa Rica's national parks cost to enter?",
@@ -4783,7 +4783,7 @@
         },
         {
           "q": "Do I need a visa for Costa Rica?",
-          "a": "US, UK, EU, Canadian and most other passport holders can enter visa-free for up to 90 days as tourists. Check the current list for your specific nationality, since a smaller number of countries do need a visa arranged in advance."
+          "a": "US, UK, Canadian and most EU tourists don't, for up to 180 days. The officer decides how many days you get. You need a ticket out of the country. They can ask for it. Some passports, like Bolivia, Guatemala, the Philippines and Turkey, get 30 days with no visa. India, China, Colombia, Ecuador and others need a visa first. Countries that aren't on any list need a special approval. With a multiple-entry US or Canadian visa, or residence there, those passports can usually enter without a Costa Rican one."
         },
         {
           "q": "What's the best time to visit Costa Rica?",
@@ -5059,7 +5059,7 @@
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
           "timezone": "UTC+1 (UTC+2 in summer)",
-          "emergency": "112",
+          "emergency": "112 (police) / 113 (ambulance)",
           "capital": "Oslo",
           "dialingCode": "+47"
         },
@@ -5072,7 +5072,7 @@
       "faq": [
         {
           "q": "Is Norway safe to visit?",
-          "a": "Yes. Norway is one of the safest countries in the world for tourists, with very low crime rates. The main risks travelers actually encounter relate to weather and terrain on hikes and fjord excursions rather than crime, so proper gear and checking conditions matter more than typical safety precautions."
+          "a": "No part of Norway is on the UK's warning list, and the US has it at its lowest level. The weather and the mountains are the bigger risk. The US puts Norway at level 1 of 4, 'exercise normal precautions'. It mentions landslides, avalanches and unstable clay ground. The UK says terrorist attacks can't be ruled out, and that Christmas markets and big gatherings could be targets. There's a small risk of theft at the airport and train stations around Oslo. Winter can last into April, with -25°C or colder and strong wind."
         },
         {
           "q": "How much do Norway's fjord cruises and hikes cost?",
@@ -5084,7 +5084,7 @@
         },
         {
           "q": "Do I need a visa for Norway?",
-          "a": "US, UK, Canadian and most other Western passport holders can visit visa-free for up to 90 days within the Schengen Area, which Norway is part of despite not being an EU member. Longer stays or nationalities outside the visa-waiver list need a Schengen visa arranged in advance."
+          "a": "US, UK, Canadian and Australian passports don't, for up to 90 days in any 180. That count is shared with the whole Schengen area. EU citizens don't need a visa. India, China, Pakistan, the Philippines and others need a Schengen visa. The Norwegian immigration office, UDI, has the full list. At the border you give fingerprints and a photo for the new Entry/Exit System. It's free, but lines can be longer. ETIAS, an online permit for visa-free visitors, isn't running yet. The plan is April to June 2027, for €20."
         },
         {
           "q": "What's the best time to visit Norway?",
@@ -5957,11 +5957,11 @@
       "faq": [
         {
           "q": "Is Croatia safe to visit?",
-          "a": "Yes. Croatia is one of the more low-crime, well-organized countries in Europe to travel through, with reliable infrastructure along the coast and inland. Normal city precautions, like watching your bag in crowded old towns such as Dubrovnik and Split, are enough for most trips."
+          "a": "No part of Croatia is on the UK's warning list, and the US has it at its lowest level. Crime is low. The US puts Croatia at level 1 of 4, 'exercise normal precautions'. Old war mines are still in the ground in some places: Eastern Slavonia, Brod-Posavina, Karlovac, around Zadar County, and remote parts of Plitvice Lakes park. Signs mark many of them, so stay on the paths. Pickpockets work the busy old towns. Some strip clubs have charged tourists thousands of euros and threatened them. There have been sexual assaults in taxis. Share your ride in the app and take a picture of the taxi number."
         },
         {
           "q": "Do I need a visa for Croatia?",
-          "a": "Croatia is in the Schengen area, so US, UK, and EU citizens can enter visa-free for up to 90 days within any 180-day period. Requirements vary by nationality, so check the current rules for your passport before booking."
+          "a": "US, UK, Canadian and Australian passports don't, for up to 90 days in any 180. That count is shared with the whole Schengen area. EU citizens don't need a visa. South African passports need a Schengen visa, and so do most others that aren't on the visa-free list. Croatia's foreign ministry has a checker by country. At the border you may give fingerprints and a photo for the new Entry/Exit System. It's free. ETIAS, an online permit for visa-free visitors, isn't running yet. The plan is April to June 2027, for €20, and it starts with an optional phase."
         },
         {
           "q": "How many days do you need in Croatia?",
@@ -6953,7 +6953,7 @@
       "faq": [
         {
           "q": "Is South Africa safe to visit?",
-          "a": "South Africa has a reputation for higher crime rates than other safari destinations, but the risk is concentrated in specific urban areas rather than the parks and wine country most itineraries focus on. Kruger, the Garden Route and Cape Town's main tourist areas are generally safe with normal precautions. Stick to well-reviewed accommodation and avoid walking alone at night in Johannesburg."
+          "a": "The UK has no warning against visiting. But violent crime is high, and every government we checked says to be careful. The US rates it level 2 of 4, 'exercise increased caution'. Australia and Canada both say 'a high degree of caution'. Most violent crime happens in townships and crowded areas away from the main sights, and the risk goes up after dark. The UK suggests visiting townships only with a reliable guide. In Cape Town, there have been attacks on hikers on Lion's Head and Signal Hill. The UK says to stay on marked trails, in groups of four or more. Driving from Cape Town airport, the UK suggests the N2 and M3 and leaving out the R300. For Kruger, the park authority advises against the Numbi gate because of trouble on the R538."
         },
         {
           "q": "How much does it cost to enter Kruger National Park?",
@@ -6965,7 +6965,7 @@
         },
         {
           "q": "Do I need a visa for South Africa?",
-          "a": "US, UK and most EU passport holders can enter visa-free for up to 90 days. Check the current list before you fly, since South Africa has adjusted its visa-exemption agreements with several countries in recent years."
+          "a": "US, UK, Canadian and Australian passports get up to 90 days without a visa. Everyone also fills in an online traveler declaration. Your passport must be valid for 30 days after you leave, with 2 blank pages. Since 1 July 2026 all travelers fill in an online declaration before they enter or leave. You won't be turned away for missing it, and staff can help you at the border. Passports that need a visa can use the new online ETA, launched in August 2026. It covered 53 countries by October, among them Nigeria, Ghana, Kenya, Uganda, Ethiopia, Egypt, India and China. If you don't need a visa, the ETA is optional."
         },
         {
           "q": "When is the best time for a Kruger safari?",
@@ -7234,7 +7234,7 @@
       "faq": [
         {
           "q": "Is Switzerland safe to visit?",
-          "a": "Yes. Switzerland is one of the safest countries in Europe for tourists, with very low crime rates. The main practical risks relate to mountain weather and altitude on high-elevation excursions like Jungfraujoch, rather than anything related to crime."
+          "a": "The US and Australia both give it their lowest warning level. Watch your bag in stations, and respect the mountains. Serious crime is low. Pickpocketing has gone up in the bigger cities, at Geneva airport and on trains to and from Geneva. The mountains are the bigger risk: avalanches, rockfall, storms and hidden cracks in glaciers. Skiing off the marked runs is very dangerous. The UK says a terrorist attack can't be ruled out, and names busy places like Christmas markets."
         },
         {
           "q": "How much does it cost to visit Jungfraujoch?",
@@ -7246,7 +7246,7 @@
         },
         {
           "q": "Do I need a visa for Switzerland?",
-          "a": "US, UK, Canadian and most other Western passport holders can visit visa-free for up to 90 days within the Schengen Area, which Switzerland is part of despite not being an EU member. Longer stays or nationalities outside the visa-waiver list need a Schengen visa arranged in advance."
+          "a": "US, UK, Canadian and Australian passports can stay 90 days in any 180 without a visa. That counts all Schengen countries together. Your passport must be under 10 years old and valid 3 months after you leave Schengen. The US tells its citizens to have 6 months left. At the border they take your photo and fingerprints for the new Entry/Exit System (EES). It's free, and there's nothing to do before you go. Lines can be long in ski season. ETIAS, the EU's travel permit for visa-free visitors, isn't running yet. The latest plan is to start between April and June 2027. Nobody can apply today, so ignore sites that ask for money. Border staff can ask you to show about 100 francs for each day of your stay."
         },
         {
           "q": "What's the best time to visit Switzerland?",
@@ -7555,7 +7555,7 @@
       "faq": [
         {
           "q": "Is India safe to visit?",
-          "a": "India's major tourist circuits, the Golden Triangle of Delhi-Agra-Jaipur, Goa, Kerala and Rajasthan, are generally safe for visitors who take normal precautions around traffic, food and water, and solo female travelers in particular. Petty theft and scams around major tourist sites are a more common issue than violent crime. Some areas are different: the UK government warns against all travel to Jammu and Kashmir, including Srinagar and its houseboats (flying to Jammu and staying in the city is the exception), and to within 10km of the Pakistan border, apart from the Wagah-Attari crossing. Manipur is for essential travel only."
+          "a": "Most of the country has no UK warning. Kashmir, the Pakistan border and Manipur do. The UK advises against all travel to Jammu and Kashmir, Srinagar, Gulmarg and Pahalgam included, except flying to Jammu city and staying there. It says the same for within 10km of the Pakistan border, except the Wagah-Attari crossing. For Manipur, the UK says essential travel only. Canada adds Assam. The US rates India level 2 of 4, 'exercise increased caution', and rates the northeastern states higher. Women often face harassment, and there have been serious assaults on visitors. The UK suggests keeping away from empty places, beaches included, when alone. The US advises women not to travel alone."
         },
         {
           "q": "How much does it cost to visit the Taj Mahal?",
@@ -7567,7 +7567,7 @@
         },
         {
           "q": "Do I need a visa for India?",
-          "a": "Most nationalities need a visa. The e-Tourist Visa costs about $25 for 30 days for most eligible countries including the US, UK, Canada and EU, with longer one-year and five-year options available for more. India has occasionally offered a discounted off-season e-Visa rate, so it's worth checking current pricing before you apply. You also need to fill in an online e-arrival card, up to 72 hours before you land. It doesn't replace the visa."
+          "a": "Most travelers do. People from about 166 countries can get an e-visa online, including the US, UK, Canada, Australia and most of Europe. The 30-day e-visa opens 30 days before you arrive. The one-year and five-year ones open 120 days before. Apply at least 4 days ahead. South African passports get the 30-day e-visa for free. Kenyan and Rwandan passports pay the standard price. Your passport needs 6 months left and 2 blank pages. Before landing, fill in two free forms: the e-arrival card (up to 72 hours before) and a health self-declaration on Air Suvidha (up to 24 hours before). The health form is there because of Ebola."
         },
         {
           "q": "What's the best time to visit India?",
@@ -7619,7 +7619,7 @@
           "driving": "left",
           "voltage": "230V / 50Hz (Type D/G/M plug)",
           "timezone": "UTC+5:30",
-          "emergency": "112",
+          "emergency": "119 (police) / 1990 (ambulance)",
           "capital": "Colombo",
           "dialingCode": "+94"
         },
@@ -7840,7 +7840,7 @@
       "faq": [
         {
           "q": "Is Sri Lanka safe to visit?",
-          "a": "Yes. Sri Lanka is generally safe for tourists, with a well-developed circuit connecting its beaches, hill country and ancient sites. Standard precautions around road travel and petty theft in busy areas apply, and the years of civil conflict that once affected the north and east ended well over a decade ago."
+          "a": "The UK has no warning against visiting, and says violent crime against foreigners is rare. The US, Canada and Australia ask for extra caution. The US rates it level 2 of 4 because of possible unrest, terrorism and old landmines. The landmines are left from the civil war, mostly in the far north. Stay on well-used roads and paths in the north and east. Heavy rain can bring floods and landslides, and close roads. The tourist hotline, 1912, answers day and night. Fuel is limited: each vehicle gets a weekly amount. Tour companies and hotels have special arrangements."
         },
         {
           "q": "How much does it cost to visit Sigiriya Rock Fortress?",
@@ -7852,7 +7852,7 @@
         },
         {
           "q": "Do I need a visa for Sri Lanka?",
-          "a": "You need an Electronic Travel Authorization (ETA) before you arrive. Since 25 May 2026 it's been free for citizens of 40 countries for stays up to 30 days, including the US, UK, Canada, Australia, India, China, Germany and France. Free doesn't mean automatic: you still have to apply. Not on the list? Check the fee for your passport on Sri Lanka's official ETA site."
+          "a": "Yes, an online ETA before you fly. It's free for 40 countries, including the US, UK, Canada, Australia, India, Germany and France. It covers 30 days, and you can come in twice within those 30 days. To stay longer you pay for an extension. Free doesn't mean automatic. You still have to apply, so carry a copy of the approval. Many European passports are on the free list, but not all. Ireland, Portugal and Greece aren't, for example. Passports from Nigeria, Ghana, Cameroon and Ivory Coast need a sponsor in Sri Lanka who applies for them."
         },
         {
           "q": "What's the best time to visit Sri Lanka?",
@@ -9317,7 +9317,7 @@
       "faq": [
         {
           "q": "Is Australia safe to visit?",
-          "a": "Yes. Australia is a safe, well-developed destination for tourists with low rates of violent crime. The practical risks travelers actually run into relate more to sun exposure, ocean currents and wildlife common sense than to crime."
+          "a": "The UK government has no advice against travel to any part of Australia. Its main notes are about the sea, bushfires, long outback drives and theft in busy areas. In December 2025, 15 people were killed in an antisemitic attack at Bondi Beach in Sydney. The UK lists terrorism as something to be aware of. Rip currents are the main danger when swimming. Snorkeling accidents and dives into shallow water can kill too. Bushfire risk is highest from November to February. Cyclone season is about November to April, mostly in Queensland, the Northern Territory and Western Australia. Crocodiles, jellyfish, sharks, snakes and spiders live in many areas."
         },
         {
           "q": "How much does it cost to visit Uluru?",
@@ -9329,7 +9329,7 @@
         },
         {
           "q": "Do I need a visa for Australia?",
-          "a": "Most visitors, including from the US, UK, Canada and EU, need an Electronic Travel Authority (ETA) or eVisitor visa, both quick, inexpensive online applications rather than a traditional visa process. Apply before you book flights, since approval can occasionally take longer than expected."
+          "a": "Yes, almost everyone does, and you get it online before you fly. For many passports it is the quick ETA or the free eVisitor. ETA: for US, Canadian, UK and most EU passports, plus Japan, Singapore and South Korea. You apply in the official Australian ETA app. eVisitor: for UK and EU passports. It has no fee. Both last 12 months, with stays of up to 3 months each time. Other passports usually need the Visitor visa (subclass 600). New Zealanders normally get their visa on arrival."
         },
         {
           "q": "What's the best time to visit Australia?",
@@ -9389,7 +9389,7 @@
           "low": 20,
           "high": 55
         },
-        "travelSmart": "Bottled water recommended. 10–15% expected, often added as a service charge."
+        "travelSmart": "Tap water is generally fine for cooking, but people in cities usually drink bottled water. 10–15% expected, often added as a service charge."
       },
       "seasons": [
         {
@@ -9610,11 +9610,11 @@
       "faq": [
         {
           "q": "Is Turkey safe to visit?",
-          "a": "Istanbul, Cappadocia, and the Aegean and Mediterranean coasts see heavy tourism and are generally safe with normal precautions. Some southeastern border regions carry travel advisories: check current guidance for those specific areas, which are well outside the standard tourist circuit."
+          "a": "The official warnings are about the strip along the Syrian border, and for the US the Iraqi border too. Istanbul, Cappadocia and the beach towns are not in those areas. The UK advises against all travel within 10 km of the border with Syria, because of fighting and terrorism. The US puts Turkey at level 2 of 4, exercise increased caution. It says do not travel within 10 km of the Syrian and Iraqi borders. The UK says tension in the Middle East could rise suddenly. Flights can be canceled or airspace closed. Pickpocketing and street robbery are common in the main tourist areas of Istanbul. Keep your drink in sight."
         },
         {
           "q": "Do I need a visa for Turkey?",
-          "a": "US, UK, Canadian and most EU passport holders can visit visa-free for up to 90 days in any 180-day period. Some other nationalities need an e-visa, so check the Turkish Ministry of Foreign Affairs list for your passport before booking."
+          "a": "US, UK, Canadian and Australian tourists don't need a visa for up to 90 days in any 180 days. Some other passports can get an e-visa. Germany and France are visa-free for 90 days too, and so is Morocco. South African visitors can get an e-visa online. Egyptian and Indian visitors can get one only if they meet extra conditions. Ordinary passports from Kenya, Nigeria and Rwanda need a visa."
         },
         {
           "q": "How many days do you need in Turkey?",
@@ -9678,7 +9678,7 @@
           "driving": "left",
           "voltage": "230V / 50Hz (Type D/G plug)",
           "timezone": "UTC+2",
-          "emergency": "997 (police) / 998 (ambulance)",
+          "emergency": "999 (police) / 997 (ambulance) / 998 (fire)",
           "capital": "Gaborone",
           "dialingCode": "+267"
         },
@@ -9923,7 +9923,7 @@
       "faq": [
         {
           "q": "Is Botswana safe to visit?",
-          "a": "Yes. Botswana has one of Africa's most stable governments and low crime rates, and its safari industry is built around small, well-run camps. The real risks are the same as anywhere on safari: wildlife encounters, so guides' safety briefings are worth taking seriously."
+          "a": "The UK has no advice against travel to any part of Botswana. The things to plan for are city crime, wild animals and driving at night. The US puts Botswana at level 2 of 4, exercise increased caution, because of crime. Australia says normal safety precautions. The UK says violent crime is rising, mostly in Gaborone, Francistown and Maun. Attacks on tourists are rare. Thieves break windows at traffic lights. Keep the doors locked and your bags out of sight. Rooms have been robbed at some Chobe lodges, mostly the ones on the river."
         },
         {
           "q": "Why is Botswana so much more expensive than Kenya or Tanzania?",
@@ -9935,7 +9935,7 @@
         },
         {
           "q": "Do I need a visa for Botswana?",
-          "a": "Most US, UK, and EU passport holders can enter visa-free for up to 90 days. Confirm the current requirement for your specific nationality before booking, as rules vary by country."
+          "a": "US, UK, EU, Canadian and Australian visitors don't need a visa for up to 90 days. Several African passports don't need one either. A July 2026 list names South Africa, Zimbabwe, Zambia, Namibia, Kenya, Tanzania, Uganda, Malawi, Mozambique, Lesotho, Mauritius, Seychelles and a few more. It does not give the length of stay. Other passports can apply online at evisa.gov.bw. Your passport needs 6 months left after you arrive, and 3 blank pages. Children under 18 need a full birth certificate. With one parent, bring a consent letter from the other."
         },
         {
           "q": "When is the best time to see wildlife in Botswana?",
@@ -10023,7 +10023,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Germany?",
-          "a": "US, UK, Canadian, and Australian passport holders can enter visa-free for up to 90 days within any 180-day period as part of the Schengen Area. Check current requirements before booking, since the EU's ETIAS pre-registration system has been repeatedly delayed and its exact start date keeps shifting."
+          "a": "US, UK, Canadian and Australian visitors don't need a visa for up to 90 days in any 180 days. EU citizens don't need one either. The 90 days count for all Schengen countries together, not only Germany. The new border system, EES, takes your photo and fingerprints the first time. It is free, and the record lasts 3 years. ETIAS, the online permit for visa-free visitors, has not started and there is no date yet. It will cost €20. Your passport must be less than 10 years old and valid 3 months after you leave the Schengen area."
         },
         {
           "q": "Is the German rail network worth relying on instead of a car?",
@@ -10332,7 +10332,7 @@
       "faq": [
         {
           "q": "Do I need a visa or ETA for the UK?",
-          "a": "Most travelers who can visit without a visa, including US, EU, Canadian, and Australian citizens, must apply online for a UK Electronic Travel Authorisation (ETA) before departure. It costs £20 per person, babies and children included, and covers visits of up to 6 months. Irish citizens don't need one. Apply on GOV.UK: other websites may charge more."
+          "a": "US, EU, Canadian and Australian visitors need an ETA, an online permit, and no visa. It costs £20 and covers stays of up to 6 months. Apply on GOV.UK or in the UK ETA app. Most people hear back within a day, but it can take 3 working days. It lasts 2 years, or until your passport expires, and you can visit many times. Mauritius and Seychelles are the only African countries on the ETA list. For other African passports, check if you need a visa. Irish citizens don't need one. If you are also British or Irish, you travel on that passport and can't get an ETA."
         },
         {
           "q": "Is London worth more than a couple of days?",
@@ -10625,7 +10625,7 @@
       "faq": [
         {
           "q": "Do I need a visa for the Netherlands?",
-          "a": "US, UK, Canadian, and Australian passport holders can enter visa-free for up to 90 days within any 180-day period under the Schengen Area rules. The EU's planned ETIAS pre-registration system has faced repeated delays, so check current status before booking."
+          "a": "US, UK, Canadian and Australian visitors don't need a visa for up to 90 days in any 180 days. EU citizens don't need one either. The 90 days count for all Schengen countries together. The new border system, EES, takes your photo and fingerprints the first time. It is free. ETIAS, the online permit for visa-free visitors, has not started and there is no date yet. It will cost €20. Your passport must be less than 10 years old and valid 3 months after you leave the Schengen area."
         },
         {
           "q": "Is Amsterdam worth more than a couple of days?",
@@ -10645,7 +10645,7 @@
         },
         {
           "q": "How much does it cost to visit the Anne Frank House?",
-          "a": "Adult tickets cost €16.50, with reduced rates for ages 10-17 and a nominal €1 for younger children. Tickets are sold exclusively through the museum's own website on a rolling release schedule: there's no buying at the door, so plan ahead."
+          "a": "Adult tickets cost €16.50, and €17 from 2027. Ages 10 to 17 pay €7, and younger children pay €1. Tickets are sold exclusively through the museum's own website on a rolling release schedule: there's no buying at the door, so plan ahead."
         }
       ],
       "activities": [
@@ -10926,7 +10926,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Canada?",
-          "a": "Most visa-exempt foreign nationals arriving by air need an Electronic Travel Authorization (eTA), a quick online application usually approved within minutes. US citizens are exempt from the eTA but still need a valid passport for air travel."
+          "a": "UK, EU and Australian visitors who fly in need an eTA, a C$7 online permit. US citizens need only a passport. Most people get the eTA in minutes. It lasts up to 5 years, or until your passport expires. You don't need it if you arrive by car, bus, train or boat. Brazil, Mexico, Morocco, Argentina, the Philippines, Seychelles and 11 other countries can use an eTA for flights, but only with a Canadian visa in the last 10 years or a valid US visa. Other passports need a visitor visa. The official site has a tool to check yours."
         },
         {
           "q": "Can I see the Rockies without a car?",
@@ -10946,7 +10946,7 @@
         },
         {
           "q": "How much does a Parks Canada pass cost?",
-          "a": "A Parks Canada Discovery Pass, which covers entry to national parks and historic sites for a year, runs roughly CAD 75 per adult or around CAD 145 for a group/family rate, cheaper than paying single-day entry fees (typically CAD 8-11 per park) if you're visiting more than a handful of parks. Confirm current pricing before your trip, since rates are reviewed periodically."
+          "a": "A Parks Canada Discovery Pass, which covers entry to national parks and historic sites for a year, costs CAD 83.50 per adult or CAD 167.50 for a family or group (2026 prices), cheaper than paying single-day entry (CAD 12.25 per adult in Banff) if you're visiting more than a handful of parks. Confirm current pricing before your trip, since rates are reviewed periodically."
         }
       ],
       "activities": [
@@ -11215,7 +11215,7 @@
         },
         {
           "q": "Is Brazil safe for tourists?",
-          "a": "Millions of tourists visit safely every year, mostly by sticking to well-touristed areas of Rio, Salvador, and the Amazon lodges, avoiding flashing valuables, and using registered taxis or rideshare at night. Petty theft is the main risk in cities, not violent crime against tourists specifically."
+          "a": "The UK warning is about some remote rivers in the Amazon, not Rio, Sao Paulo or Iguazu. In the cities, phone theft and robbery are the real problem. In Amazonas State, the UK advises only essential travel along parts of the Amazon, Japura and Rio Negro rivers, and all along the Itaquai. The US puts Brazil at level 2 of 4, exercise increased caution. It says do not travel to favelas or near the land borders. Tourists have been shot after driving into a favela by mistake. The UK also advises against favela tours. Phones are stolen most between 16:00 and 21:00. Robberies are common on buses."
         },
         {
           "q": "Should I visit the Amazon or the Pantanal for wildlife?",
@@ -11796,7 +11796,7 @@
           "driving": "right",
           "voltage": "220V / 60Hz (Type A/B plug)",
           "timezone": "UTC+8",
-          "emergency": "Varies by country. Save the local number on arrival.",
+          "emergency": "911",
           "capital": "Manila",
           "dialingCode": "+63"
         },
@@ -11809,7 +11809,7 @@
       "faq": [
         {
           "q": "Do I need a visa for the Philippines?",
-          "a": "Most Western passport holders, including US, UK, EU, Canadian, and Australian citizens, can enter visa-free for up to 30 days, extendable at immigration offices for longer stays."
+          "a": "Most visitors don't, for up to 30 days. That includes US, UK, Canadian, Australian and most EU passports. It also covers most of Africa, with Kenya, Rwanda, Ghana, South Africa and Ethiopia on the list. Nigeria, Egypt and Algeria are not on it. Your passport needs 6 months left. You also need a return or onward ticket. Everyone registers on eTravel in the 72 hours before landing. It's free, and it gives you a QR code. Some airlines won't let you board without it. You can extend your stay while you're there."
         },
         {
           "q": "Is it easy to island-hop in the Philippines?",
@@ -11817,7 +11817,7 @@
         },
         {
           "q": "When should I avoid visiting because of typhoons?",
-          "a": "July through November carries the highest typhoon risk, especially in Luzon and the Visayas; Palawan and Mindanao in the south are somewhat more sheltered. December through May is the safer, drier window."
+          "a": "July through November carries the highest typhoon risk, especially in Luzon and the Visayas; Palawan in the southwest is somewhat more sheltered. Mindanao is too, but the UK advises against all travel to its west and center and only essential travel to the rest, except Siargao, Camiguin and Dinagat. December through May is the safer, drier window."
         },
         {
           "q": "Is diving in the Philippines really world-class?",
@@ -12085,12 +12085,12 @@
           "low": 70,
           "high": 190
         },
-        "travelSmart": "Bottled water recommended. 10–15% expected, often added as a service charge."
+        "travelSmart": "Tap water is generally safe to drink. 10–15% expected, often added as a service charge."
       },
       "faq": [
         {
           "q": "Do I need a visa for the UAE?",
-          "a": "Most Western passport holders, including US, UK, EU, Canadian, and Australian citizens, receive visa-free or visa-on-arrival entry for 30 to 90 days depending on nationality. Check the specific allowance for your passport before booking."
+          "a": "US, UK, Canadian, Australian and most EU passports get in free on arrival for up to 90 days in any 180. Irish passports get 30 days, not 90. So do Malaysia, Mauritius, Kazakhstan and Hong Kong, among others. Kenyan, South African, Indian and Philippine passports can get a visa on arrival only with a valid residence permit from places like the US, UK, EU or Canada. Many other countries need a visa before they fly. The list changes, so check with the UAE embassy. Your passport needs 6 months left. Emergency passports from the US and Australia aren't accepted."
         },
         {
           "q": "Are there cultural rules I should know before visiting?",
@@ -12102,7 +12102,7 @@
         },
         {
           "q": "Is the UAE walkable or do I need to rent a car?",
-          "a": "Dubai and Abu Dhabi are heavily car-oriented and built around highways, though both have metro systems covering key tourist areas. Taxis and rideshare are cheap and easy, so a rental car isn't essential for most visitors."
+          "a": "Dubai and Abu Dhabi are heavily car-oriented and built around highways, and only Dubai has a metro. It covers key tourist areas. In Abu Dhabi you use buses and taxis. Taxis and rideshare are cheap and easy, so a rental car isn't essential for most visitors."
         },
         {
           "q": "Is the UAE worth visiting outside of winter?",
@@ -12327,11 +12327,11 @@
       ],
       "snapshot": {
         "budget": "$",
-        "visa": "Citizens of 49 countries, including the UK, Canada, Australia, and most of Europe, can enter visa-free for up to 30 days until 31 December 2028. US citizens aren't on that list but can use China's 240-hour visa-free transit policy in eligible cities without a full tourist visa.",
+        "visa": "Citizens of 49 countries, including the UK, Canada, Australia, and most of Europe, can enter visa-free for up to 30 days until 31 December 2028. US citizens aren't on that list but can use China's 240-hour visa-free transit in eligible areas, if they hold a booked ticket on to a third country.",
         "currency": "Chinese yuan / renminbi (CNY)",
         "languages": "Mandarin Chinese (English limited outside major cities)",
         "tripLength": "10-14 days",
-        "internet": "Restricted, Google, WhatsApp, and Instagram are blocked; a VPN installed before arrival is standard practice",
+        "internet": "Restricted, Google, WhatsApp, and Instagram are blocked; many visitors use a VPN, but the US says that's illegal in most cases",
         "ratings": [
           {
             "category": "Culture",
@@ -12367,11 +12367,11 @@
       "faq": [
         {
           "q": "Do I need a visa for China?",
-          "a": "Citizens of 49 countries, including the UK, Canada, Australia, and most of the EU, can enter visa-free for up to 30 days until 31 December 2028. US citizens still need a visa for a standard tourist trip, though a 240-hour visa-free transit policy covers short stopovers in eligible cities."
+          "a": "Passports from 49 countries get 30 days with no visa until the end of 2028. The US is not one of them. On the list: the UK, Canada, Australia, New Zealand, Japan, South Korea and most of the EU. Czechia and Lithuania are not on it. US passports need a visa for a normal trip. The other way is the 240-hour visa-free transit: you must be on your way to a third country, with the ticket already booked. 57 countries can use that transit, through 65 entry points. You can visit 24 provinces and regions. Hainan island has its own 30-day visa-free entry, for 61 countries."
         },
         {
           "q": "Do I need a VPN in China?",
-          "a": "Yes for most travelers: Google, Gmail, WhatsApp, Instagram, and most Western social media and news sites are blocked. Install and test a VPN before you arrive, since VPN provider websites are often blocked too."
+          "a": "Google, WhatsApp, Instagram, YouTube and many Western sites are blocked. Many visitors use a VPN or a travel eSIM that connects through another country. Know the rule first: the UK says VPNs must be licensed by the Chinese government, and the US says using one is illegal in most cases."
         },
         {
           "q": "Which Great Wall section should I visit?",
@@ -12379,7 +12379,7 @@
         },
         {
           "q": "Is China safe for tourists?",
-          "a": "Yes, generally, violent crime against tourists is rare and petty theft is low by global standards. As with any destination, check current travel advisories for specific regions before booking, particularly around Tibet and Xinjiang, which have additional travel permit requirements."
+          "a": "Serious crime against foreigners is rare, says the UK. What governments warn about most is the law, and how it can be used. The US rates mainland China level 2 of 4. It points to local laws being used unfairly, and to exit bans that can stop people from leaving. The UK doesn't advise against travel to China. National security laws are broad. Things you post online, even outside China, can count. Tibet and Xinjiang have extra security. You need a special permit for Tibet."
         },
         {
           "q": "How do you get around a country this large?",
@@ -12612,7 +12612,7 @@
       ],
       "snapshot": {
         "budget": "$",
-        "visa": "Schengen visa-free up to 90 days in any 180-day period for US/UK/Canada/Australia passport holders; ETIAS pre-registration is expected for visa-exempt visitors but was not yet live as of mid-2026.",
+        "visa": "Schengen visa-free up to 90 days in any 180-day period for US/UK/Canada/Australia passport holders; ETIAS isn't live yet. The EU plans to start it between April and June 2027. The Entry/Exit System (fingerprints and photo at the border) is already running.",
         "currency": "Polish złoty (PLN): not the euro",
         "languages": "Polish",
         "tripLength": "6-9 days",
@@ -12652,7 +12652,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Poland?",
-          "a": "US, UK, Canadian, and Australian passport holders can enter visa-free for up to 90 days within any 180-day period under Schengen rules. Note Poland uses the złoty, not the euro, despite being in the Schengen Area."
+          "a": "US, UK, Canadian and Australian passports get 90 days in any 180 with no visa. EU citizens don't need one. The 90 days count for the whole Schengen area, not only Poland. At the border you register once in the EU's new Entry/Exit System, with your fingerprints and a photo. It's free and lasts 3 years. Your passport must be under 10 years old when you arrive, and valid for 3 months after you leave the Schengen area. ETIAS, an online permit for visa-free visitors, isn't running yet. The EU now plans it for April to June 2027. It will cost 20 euros and be optional for the first months."
         },
         {
           "q": "Is visiting Auschwitz appropriate for a general trip?",
@@ -12672,7 +12672,7 @@
         },
         {
           "q": "How much does it cost to visit Auschwitz-Birkenau and the Wieliczka Salt Mine?",
-          "a": "Entry to the Auschwitz-Birkenau memorial site itself is free, though most visitors pay for a guided tour, which is mandatory during peak hours and typically costs around €25-30. The Wieliczka Salt Mine near Krakow charges a separate entrance fee, typically €30-35 for the standard tourist route with a guide, which is required."
+          "a": "Entry to Auschwitz-Birkenau is free, but you must book a pass with your name at visit.auschwitz.org, at least 7 days before if you go without a guide. Guided tours cost extra, and the price is on the booking page. The Wieliczka Salt Mine near Krakow charges a separate entrance fee, typically €30-35 for the standard tourist route with a guide, which is required."
         }
       ],
       "activities": [
@@ -12897,7 +12897,7 @@
       ],
       "snapshot": {
         "budget": "$",
-        "visa": "Schengen visa-free up to 90 days in any 180-day period for US/UK/Canada/Australia passport holders; ETIAS pre-registration is expected for visa-exempt visitors but was not yet live as of mid-2026.",
+        "visa": "Schengen visa-free up to 90 days in any 180-day period for US/UK/Canada/Australia passport holders; ETIAS isn't live yet. The EU plans to start it between April and June 2027. The Entry/Exit System (fingerprints and photo at the border) is already running.",
         "currency": "Czech koruna (CZK): not the euro",
         "languages": "Czech",
         "tripLength": "5-8 days",
@@ -12937,7 +12937,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Czechia?",
-          "a": "US, UK, Canadian, and Australian passport holders can enter visa-free for up to 90 days within any 180-day period under Schengen rules. Czechia uses the koruna, not the euro, despite being in the Schengen Area."
+          "a": "US and UK passports get 90 days in any 180 with no visa. EU citizens don't need one. The 90 days count for the whole Schengen area, not only Czechia. At the border you register once in the EU's new Entry/Exit System, with your fingerprints and a photo. It's free and lasts 3 years. Your passport must be under 10 years old when you arrive, and valid for 3 months after you leave the Schengen area. ETIAS, an online permit for visa-free visitors, isn't running yet. The EU now plans it for April to June 2027. It will cost 20 euros and be optional for the first months."
         },
         {
           "q": "Is Prague overcrowded?",
@@ -12957,7 +12957,7 @@
         },
         {
           "q": "How much does it cost to visit Prague Castle?",
-          "a": "A basic circuit ticket covering the main courtyards and St. Vitus Cathedral costs around 250 CZK (about $11), with a more comprehensive circuit ticket closer to 450 CZK (about $20). Many of the castle's outdoor areas and courtyards are free to walk through without any ticket at all."
+          "a": "The main ticket costs 450 CZK for an adult and is valid for 2 days. The cathedral tower is a separate 200 CZK. Many of the castle's outdoor areas and courtyards are free to walk through without any ticket at all."
         }
       ],
       "activities": [
@@ -13198,7 +13198,7 @@
       ],
       "snapshot": {
         "budget": "$$",
-        "visa": "Schengen visa-free up to 90 days in any 180-day period for US/UK/Canada/Australia passport holders; ETIAS pre-registration is expected for visa-exempt visitors but was not yet live as of mid-2026.",
+        "visa": "Schengen visa-free up to 90 days in any 180-day period for US/UK/Canada/Australia passport holders; ETIAS isn't live yet. The EU plans to start it between April and June 2027. The Entry/Exit System (fingerprints and photo at the border) is already running.",
         "currency": "Euro (EUR)",
         "languages": "German",
         "tripLength": "6-9 days",
@@ -13238,7 +13238,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Austria?",
-          "a": "US, UK, Canadian, and Australian passport holders can enter visa-free for up to 90 days within any 180-day period under Schengen rules. The EU's planned ETIAS system has faced repeated delays, so check current status before booking."
+          "a": "US, UK, Canadian and Australian passports get 90 days in any 180 with no visa. EU citizens don't need one. The 90 days count for the whole Schengen area, not only Austria. At the border you register once in the EU's new Entry/Exit System, with your fingerprints and a photo. The US says your passport needs 3 months left after you leave, and 2 blank pages. ETIAS, an online permit for visa-free visitors, isn't running yet. The EU now plans it for April to June 2027. It will cost 20 euros and be optional for the first months."
         },
         {
           "q": "Is Vienna or Salzburg better for a short trip?",
@@ -13258,7 +13258,7 @@
         },
         {
           "q": "How much does it cost to visit Schönbrunn Palace?",
-          "a": "A basic tour of the imperial apartments runs about €26, with more comprehensive tickets that add the gardens, maze and gloriette costing more, closer to €40. The palace grounds themselves are free to walk if you skip the interior tour."
+          "a": "The State Apartments ticket is €30, and the Palace Ticket, with all the open rooms, is €42. Book online, because you enter at a set time. The palace grounds themselves are free to walk if you skip the interior tour."
         }
       ],
       "activities": [
@@ -13531,7 +13531,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Ireland?",
-          "a": "US, UK, Canadian, and Australian passport holders can enter visa-free for up to 90 days. Ireland sits outside the Schengen Area, so it has its own separate entry rules rather than the EU's shared system."
+          "a": "US and Australian passports get up to 90 days with no visa. Ireland isn't in Schengen. A Schengen visa doesn't get you in, and your days here don't use up your 90 Schengen days. It isn't one of the 30 countries in the EU's coming ETIAS permit system either. The US says to bring proof of money and a return ticket. A UK visa works only for some people, under special programs. Check on Ireland's immigration site."
         },
         {
           "q": "Is renting a car necessary to see the coast?",
@@ -13788,7 +13788,7 @@
       ],
       "snapshot": {
         "budget": "$$$",
-        "visa": "Visa-free entry for up to 90 days for US, UK, EU, Canadian, and Australian passport holders.",
+        "visa": "No visa needed for US passports (up to 90 days) or UK passports (normally 30 to 90 days, the officer decides). Everyone submits the free SG Arrival Card online within 3 days before arrival.",
         "currency": "Singapore dollar (SGD)",
         "languages": "English, Mandarin, Malay, and Tamil (all official; English is the common language)",
         "tripLength": "3-5 days",
@@ -13823,12 +13823,12 @@
           "low": 60,
           "high": 155
         },
-        "travelSmart": "Bottled or purified water only. Not customary. Rounding up is common."
+        "travelSmart": "Tap water is safe to drink. Not customary. Rounding up is common."
       },
       "faq": [
         {
           "q": "Do I need a visa for Singapore?",
-          "a": "Most Western passport holders, including US, UK, EU, Canadian, and Australian citizens, can enter visa-free for up to 90 days. An electronic arrival card (SG Arrival Card) must be submitted online within three days before arrival."
+          "a": "UK and US passports don't need one for a normal visit. Everyone fills in the free SG Arrival Card online in the 3 days before landing. US passports: no visa for stays of 90 days or less. UK passports: no visa. The officer decides how long you get, normally 30 to 90 days. 34 nationalities need a visa first. The African ones on the December 2026 list are Algeria, Egypt, Libya, Mali, Morocco, Nigeria, Somalia, South Sudan, Sudan and Tunisia. India and Pakistan are on it too. Your passport needs at least 6 months left."
         },
         {
           "q": "How many days does Singapore need?",
@@ -13848,7 +13848,7 @@
         },
         {
           "q": "How much does it cost to visit Gardens by the Bay?",
-          "a": "The outdoor Supertree Grove and gardens themselves are free to walk through; the paid conservatories (Flower Dome and Cloud Forest) run around SGD 32 combined, and the Supertree observation walkway is a separate ticket, typically SGD 14 or so. Evening light shows in the outdoor gardens are free."
+          "a": "The outdoor Supertree Grove and gardens themselves are free to walk through; the paid conservatories (Flower Dome and Cloud Forest) cost SGD 46 together for visiting adults and SGD 32 for children 3 to 12, and the Supertree observation walkway is a separate ticket, typically SGD 14 or so. Evening light shows in the outdoor gardens are free."
         }
       ],
       "activities": [
@@ -14116,7 +14116,7 @@
           "driving": "left",
           "voltage": "240V / 50Hz (Type G plug)",
           "timezone": "UTC+8",
-          "emergency": "Varies by country. Save the local number on arrival.",
+          "emergency": "999 (police, ambulance, fire)",
           "capital": "Kuala Lumpur",
           "dialingCode": "+60"
         },
@@ -14129,7 +14129,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Malaysia?",
-          "a": "Most Western passport holders, including US, UK, most EU, Canadian, and Australian citizens, can enter visa-free for up to 90 days for tourism. You also need to fill in Malaysia's digital arrival card online before you travel."
+          "a": "UK and US passports get up to 90 days without a visa. Almost everyone fills in the free digital arrival card first. The Malaysia Digital Arrival Card (MDAC) is free. Send it in the 3 days before you land. Malaysia's immigration site lists Canada, Australia, South Africa, Kenya, Tanzania, Uganda, Zambia and Zimbabwe, among others, as not needing a visa. It doesn't show the number of days. It lists Nigeria, Ghana, Rwanda, Ethiopia, Cameroon and Ivory Coast, among others, as needing one. Indians can visit without a visa until 31 December 2026. Traveling in 2027? Check the official visa site before you book."
         },
         {
           "q": "Should I visit Peninsular Malaysia or Borneo?",
@@ -14141,7 +14141,7 @@
         },
         {
           "q": "Is it safe to travel around Malaysia?",
-          "a": "Generally yes, particularly in tourist areas and Peninsular Malaysia's west coast, though standard precautions apply in some parts of eastern Sabah near the Philippines border. Check current advisories for that specific region."
+          "a": "Governments rate most of Malaysia at normal care. The exception is the islands off eastern Sabah, because of a kidnapping risk. The US rates Malaysia level 1 of 4, its lowest level, and level 2 for the islands and sea off eastern Sabah, including Sipadan and Mabul. The UK advises only essential travel to the islands and dive sites off eastern Sabah, between Sandakan and Tawau. The Sabah mainland is not part of that. Bag snatching from motorbikes is common in big cities, and people have been hurt by it. Drinks have been spiked, even in good bars. Bad alcohol with methanol in it can kill, and you can't taste it."
         },
         {
           "q": "When's the best time for island-hopping on the east coast?",
@@ -14426,11 +14426,11 @@
       "faq": [
         {
           "q": "Do I need a visa for Israel?",
-          "a": "Citizens of around 96 visa-exempt countries, including the US, UK, EU, Canada, and Australia, still need to apply for an ETA-IL electronic travel authorization online before flying, ideally at least 72 hours ahead: it's a quick digital process, not a traditional visa."
+          "a": "US and UK passports don't need a visa, but they do need an ETA-IL. You apply online before you fly and it costs 25 shekels. The ETA-IL is for every country that doesn't need a visa, children included. It allows stays of up to 90 days. It's valid for 2 years, or until your passport runs out. Your passport needs at least 90 days left when you arrive. You get a small entry card at Ben Gurion airport, not a stamp. Keep it until you leave."
         },
         {
           "q": "Is it safe to travel to Israel right now?",
-          "a": "Conditions can change, and different regions carry different risk levels at different times, so check your government's current travel advisory close to your departure date rather than relying on older information, and stay flexible with your itinerary."
+          "a": "There are ceasefires, but the UK says fighting could start again with little warning. Several governments warn against parts of the country. The US rates Israel level 3 of 4, 'reconsider travel' (October 2026), because of terrorism and unrest. The UK advises against all travel to Gaza, the area close to it, parts of the north near Lebanon and Syria, and parts of the West Bank. It has no such warning for Tel Aviv, Jerusalem or Eilat. Ceasefires: Gaza since October 2025, Iran and Lebanon since April 2026. The UK says fighting with Hizballah in Lebanon continues in places, and that missiles and drones from Yemen are still a risk. The UK calls the threat of terrorist attacks high. Places named include Jerusalem's Old City, buses and crowded spots."
         },
         {
           "q": "How many days does Jerusalem's Old City need?",
@@ -14731,11 +14731,11 @@
       "faq": [
         {
           "q": "Do I need a visa for Colombia?",
-          "a": "Most Western passport holders, including US, UK, EU, Canadian, and Australian citizens, can enter visa-free for up to 90 days for tourism."
+          "a": "US and UK passports get up to 90 days without a visa. Most African passports need one. The officer at the border decides your days. Have a return or onward ticket ready. Morocco is the only African country on Colombia's visa-free list, according to a July 2026 report. Nigeria, Ghana, Kenya, South Africa and Egypt need a visa. Fill in Check-Mig, the free online form, in the 72 hours before you fly. The US says to do it, the UK calls it optional. Have 6 months left on your passport. It's recommended, not a fixed rule."
         },
         {
           "q": "Is Colombia safe to visit now?",
-          "a": "Tourism has grown enormously as security has improved over the past two decades, and major cities and tourist routes (Bogotá, Medellín, Cartagena, the coffee region) see millions of safe visits yearly. Standard precautions apply, and it's worth checking current advisories for specific rural regions before venturing off the main tourist trail."
+          "a": "Bogotá, Medellín, Cartagena and the coffee region are outside the UK's warning areas. Some border and rural regions are inside them, and robbery is common in big cities. The US rates the whole country level 3 of 4, 'reconsider travel' (March 2026), for crime, terrorism and kidnapping. The UK warns about regions, not the whole country: mainly the border with Venezuela, most of the Pacific coast, Cauca except Popayán, and parts of the south. Phones and bags get snatched in the street, sometimes with a weapon. Don't fight back. Watch for drugged drinks. Thieves use scopolamine, often after meeting people on dating apps."
         },
         {
           "q": "Medellín or Bogotá, which is the better base?",
@@ -14751,7 +14751,7 @@
         },
         {
           "q": "How much does it cost to visit Tayrona National Park?",
-          "a": "Foreign visitor entry runs around COP 77,500 (roughly $18-20) in high season, dropping in the low season, plus a separate small insurance fee collected at the gate. The park closes for about a month early in the year for ecological rest, so check dates before planning around it."
+          "a": "Foreign visitors paid COP 81,000 in low season and COP 96,500 in high season in 2026. The park closes three times a year for Indigenous ceremonies, in 2026 from 1 to 15 February, 1 to 15 June and 19 October to 2 November."
         }
       ],
       "activities": [
@@ -15019,12 +15019,12 @@
           "low": 15,
           "high": 40
         },
-        "travelSmart": "Bottled or filtered water recommended. 10% at restaurants is common."
+        "travelSmart": "Bottled or filtered water recommended. Restaurant bills may add a 10% service charge, so check before you tip."
       },
       "faq": [
         {
           "q": "Do I need a visa for Ecuador?",
-          "a": "Most Western passport holders, including US, UK, EU, Canadian, and Australian citizens, can enter visa-free for up to 90 days. Ecuador uses the US dollar as its official currency, which simplifies budgeting for American travelers."
+          "a": "US and UK passports get up to 90 days in any 12 months without a visa. Many African passports need one. On the 2026 list of countries that need a visa: Nigeria, Ghana, Kenya, Ethiopia, Egypt, Senegal, Cameroon, DR Congo, India and others. Your passport needs 6 months left when you arrive. You may be asked for a return or onward ticket. Coming by land from Peru or Colombia? You may be asked for a criminal record certificate with an apostille. Without one, you can ask the officers to check their own system. This doesn't apply if you fly in."
         },
         {
           "q": "Is a Galápagos trip worth the extra cost?",
@@ -15324,7 +15324,7 @@
           "driving": "left",
           "voltage": "230V / 50Hz (Type C/D/M plug)",
           "timezone": "UTC+5:45",
-          "emergency": "112",
+          "emergency": "100 (police) / 102 (ambulance) / 1144 (tourist police)",
           "capital": "Kathmandu",
           "dialingCode": "+977"
         },
@@ -15337,7 +15337,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Nepal?",
-          "a": "Most nationalities, including US, UK, EU, Canadian, and Australian citizens, can get a visa on arrival at Kathmandu's airport or major land borders, paid in cash or card for 15, 30, or 90-day durations."
+          "a": "Most visitors need a visa and can get it when they land. It's $30, $50 or $125, depending on how long you stay. US, UK and other European passports can still get it on arrival. Applying online first saves time in line. You can also apply and pay online for an ETA. It takes about 3 days, and an extra 3.5% for the card. These passports can't get it on arrival and must apply before: Nigeria, Ghana, Ethiopia, Cameroon, Zimbabwe, Liberia, Eswatini, Somalia, Afghanistan, Iraq, Syria and Palestine. Children under 10 don't pay, except US citizens."
         },
         {
           "q": "Do I need to be an expert climber to trek in Nepal?",
@@ -15345,7 +15345,7 @@
         },
         {
           "q": "Do I need a guide or porter for trekking?",
-          "a": "It's not always legally required depending on the region, but strongly recommended for safety, altitude monitoring, and supporting the local trekking economy, many popular routes now mandate a licensed guide."
+          "a": "Yes. Foreign trekkers must use a local guide or porter in national parks and protected areas. You also need permits. Breaking the rule can mean a fine or being sent out of the park."
         },
         {
           "q": "What's the biggest risk on a high-altitude trek?",
@@ -15626,7 +15626,7 @@
       "faq": [
         {
           "q": "Do I need a visa for the Maldives?",
-          "a": "No. Every nationality receives a free 30-day visa on arrival, provided you have proof of onward travel and a confirmed place to stay."
+          "a": "Every nationality gets a free 30-day visa on arrival. You need a booked place to stay, a return ticket and the free IMUGA form. Fill in the IMUGA traveler declaration within 96 hours before your flight. It's free, and fake sites charge for it. Have a paid, confirmed booking at a registered hotel or guesthouse, your return ticket, and enough money for the stay. The Maldives asks for at least 1 month left on your passport. The US tells its citizens to have 6 months. Coming from a country with yellow fever? Bring the vaccine certificate."
         },
         {
           "q": "Is the Maldives only for luxury travelers?",
@@ -16212,7 +16212,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Denmark?",
-          "a": "US, UK, Canadian, and Australian passport holders can enter visa-free for up to 90 days within any 180-day period under Schengen rules. Denmark uses the krone, not the euro, despite being in the Schengen Area."
+          "a": "US, UK, Canadian and Australian passports don't need a visa for up to 90 days in any 180 days. That limit covers the whole Schengen area together. In Africa, only Mauritius and Seychelles are on the EU's visa-free list. Other African passports need a Schengen visa for a short stay. UK rules say your passport must be less than 10 years old when you arrive, and have at least 3 months left after you leave the Schengen area. The border now uses the EU's Entry/Exit System. It takes your photo and fingerprints, it's free, and the record lasts 3 years. Lines can be longer. ETIAS, the online permit for visa-free visitors, has not started. It was postponed again and has no new date, so don't pay a website that sells it."
         },
         {
           "q": "Is Copenhagen expensive?",
@@ -16501,7 +16501,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Finland?",
-          "a": "US, UK, Canadian, and Australian passport holders can enter visa-free for up to 90 days within any 180-day period under Schengen rules."
+          "a": "US, UK, Canadian and Australian passports don't need a visa for up to 90 days in any 180 days. That limit covers the whole Schengen area together. In Africa, only Mauritius and Seychelles are on the EU's visa-free list. Other African passports need a Schengen visa for a short stay. UK rules say your passport must be less than 10 years old when you arrive, and have at least 3 months left after you leave the Schengen area. The border now uses the EU's Entry/Exit System. It takes your photo and fingerprints, it's free, and the record lasts 3 years. Lines can be longer. ETIAS, the online permit for visa-free visitors, has not started. It was postponed again and has no new date, so don't pay a website that sells it."
         },
         {
           "q": "Is sauna etiquette something I should know before going?",
@@ -16778,11 +16778,11 @@
       "faq": [
         {
           "q": "Do I need a visa for Hungary?",
-          "a": "US, UK, Canadian, and Australian passport holders can enter visa-free for up to 90 days within any 180-day period under Schengen rules. Hungary uses the forint, not the euro, despite being in the Schengen Area."
+          "a": "US, UK, Canadian and Australian passports don't need a visa for up to 90 days in any 180 days. That limit covers the whole Schengen area together. In Africa, only Mauritius and Seychelles are on the EU's visa-free list. Other African passports need a Schengen visa for a short stay. UK rules say your passport must be less than 10 years old when you arrive, and have at least 3 months left after you leave the Schengen area. The border now uses the EU's Entry/Exit System. It takes your photo and fingerprints, it's free, and the record lasts 3 years. Lines can be longer. ETIAS, the online permit for visa-free visitors, has not started. It was postponed again and has no new date, so don't pay a website that sells it."
         },
         {
           "q": "What should I know before visiting a Budapest thermal bath?",
-          "a": "Széchenyi and Gellért are the classic tourist-friendly choices, with swimsuits required (unlike Finnish sauna culture) and rentable if you don't bring one. Go on a weekday morning to avoid the heaviest crowds."
+          "a": "Széchenyi is the classic choice. Gellért closed on 30 September 2025 and is expected to stay closed until 2028. Bring your own swimsuit and slippers, because Széchenyi doesn't rent them. Children under 14 can't enter Széchenyi without approved medical papers. Go on a weekday morning to avoid the heaviest crowds."
         },
         {
           "q": "How many days does Budapest need?",
@@ -16798,7 +16798,7 @@
         },
         {
           "q": "How much does it cost to visit Széchenyi Thermal Bath?",
-          "a": "A standard day ticket runs roughly HUF 8,000-12,000 (about $22-33) depending on the day and cabin type, with locker versus private cabin access priced differently. Weekday visits are typically cheaper and less crowded than weekends."
+          "a": "In 2026 a day ticket with a locker costs HUF 13,200 from Monday to Thursday, HUF 14,800 from Friday to Sunday, and HUF 15,800 on holidays and peak days (about $41 to $49). New prices start on 7 January 2027. Weekday visits are typically cheaper and less crowded than weekends."
         }
       ],
       "activities": [
@@ -17063,7 +17063,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Belgium?",
-          "a": "US, UK, Canadian, and Australian passport holders can enter visa-free for up to 90 days within any 180-day period under Schengen rules."
+          "a": "US, UK, Canadian and Australian passports don't need a visa for up to 90 days in any 180 days. That limit covers the whole Schengen area together. In Africa, only Mauritius and Seychelles are on the EU's visa-free list. Other African passports need a Schengen visa for a short stay. UK rules say your passport must be less than 10 years old when you arrive, and have at least 3 months left after you leave the Schengen area. The border now uses the EU's Entry/Exit System. It takes your photo and fingerprints, it's free, and the record lasts 3 years. Lines can be longer. ETIAS, the online permit for visa-free visitors, has not started. It was postponed again and has no new date, so don't pay a website that sells it."
         },
         {
           "q": "Is Bruges or Ghent the better day trip from Brussels?",
@@ -17083,7 +17083,7 @@
         },
         {
           "q": "How much does it cost to visit the Atomium?",
-          "a": "Adult admission is about €22, covering the panoramic top sphere and permanent exhibitions. It's one of Brussels' pricier single attractions relative to its size, so combination tickets with nearby Mini-Europe can offer better value if you're visiting both."
+          "a": "An adult ticket is €17. Children taller than 115 cm, up to age 17, pay €9, and smaller children are free. A joint ticket with Mini-Europe is €35 for adults. It's one of Brussels' pricier single attractions relative to its size, so combination tickets with nearby Mini-Europe can offer better value if you're visiting both."
         }
       ],
       "activities": [
@@ -17312,7 +17312,7 @@
         "currency": "Cuban peso (CUP); US dollars and euros widely used informally",
         "languages": "Spanish",
         "tripLength": "7-10 days",
-        "internet": "Limited and slow by international standards, improving but still inconsistent outside Havana",
+        "internet": "Limited and slow. It often drops during power cuts, and social media can be blocked",
         "ratings": [
           {
             "category": "Culture",
@@ -17356,7 +17356,7 @@
         },
         {
           "q": "Can I use US credit or debit cards in Cuba?",
-          "a": "No. Due to the embargo, US-issued cards don't work in Cuba. Bring sufficient cash (euros or Canadian dollars often exchange more favorably than US dollars) for your entire trip."
+          "a": "No, and since June 2026 Visa and Mastercard from any country don't work either, in shops or at cash machines. Bring enough US dollars or euros in cash for the whole trip. Canadian dollars are not widely accepted."
         },
         {
           "q": "Is internet access reliable in Cuba?",
@@ -17364,11 +17364,11 @@
         },
         {
           "q": "Is Cuba safe for tourists?",
-          "a": "Violent crime against tourists is rare, and most visits to Havana, Varadero, and Trinidad are trouble-free with normal precautions against petty theft and scams."
+          "a": "The situation is serious and changing fast. The US struck military sites in Havana on 28 December 2026, and the UK advises against all but essential travel. The US says it hit a military site and naval shipyard in the port of Havana. Cuba reported one person wounded. The US president warned of a bigger attack if Cuba responds. If you're there now, the UK says to stay away from military sites and large gatherings, follow local authorities, and think about whether you need to stay. The country is also short of fuel, power, water, food and medicine. The whole power grid has failed several times, and outages can pass 24 hours. Canada says to avoid non-essential travel. The US is at level 3 of 4, 'reconsider travel', issued on 28 December. Muggings and break-ins have gone up too."
         },
         {
           "q": "How much do museums and attractions cost in Cuba?",
-          "a": "Most state museums charge foreign visitors in the range of $5-10 USD equivalent, noticeably more than the token amount locals pay in Cuban pesos, a two-tier pricing structure common across the country given its dual-currency history. Carrying small USD or euro cash is worth it since card acceptance remains limited."
+          "a": "Most state museums charge foreign visitors in the range of $5-10 USD equivalent, noticeably more than the token amount locals pay in Cuban pesos, a two-tier pricing structure common across the country given its dual-currency history. Bring small US dollar or euro notes, because Visa and Mastercard are not accepted in Cuba."
         }
       ],
       "activities": [
@@ -17636,16 +17636,16 @@
           "low": 30,
           "high": 90
         },
-        "travelSmart": "Stick to bottled or filtered water. 10–15% at restaurants is standard; often added automatically."
+        "travelSmart": "Tap water is generally safe, but not in some rural areas. Since Hurricane Melissa, ask locally in the west. 10–15% at restaurants is standard; often added automatically."
       },
       "faq": [
         {
           "q": "Do I need a visa for Jamaica?",
-          "a": "Most Western passport holders, including US, UK, EU, Canadian, and Australian citizens, can enter visa-free for up to 90 days for tourism."
+          "a": "US, UK and Canadian passports don't need a visa for up to 90 days. You fill in the online C5 form before you travel. The C5 is the entry and customs form. Do it online before you fly. Your passport must be valid for your whole stay. The UK says to have 2 blank pages. Have your return ticket and proof of money ready in case they ask. A yellow fever certificate is needed if you come from a country where it spreads. The US names some in Africa and in South and Central America."
         },
         {
           "q": "Is it safe to leave resort areas in Jamaica?",
-          "a": "Most visitors safely explore beyond resorts, particularly with organized tours to falls, coffee farms, and Kingston's music history sites: as with any destination, avoid isolated areas at night and use licensed tour operators or trusted taxis."
+          "a": "Many places outside the resorts can be visited with a licensed driver or tour. But crime is high in some areas. The US is at level 2 of 4 and says to reconsider travel to parts of 10 parishes, including parts of Kingston, Montego Bay's parish and Westmoreland. The UK says gang violence doesn't usually reach tourist areas. Travel in daylight and ask your hotel about the area first."
         },
         {
           "q": "Is Jamaica just beaches, or is there real cultural depth to explore?",
@@ -17925,12 +17925,12 @@
           "low": 25,
           "high": 80
         },
-        "travelSmart": "Bottled or filtered water recommended. 10% at restaurants is common."
+        "travelSmart": "Tap water is generally safe in cities. Use bottled or treated water in rural areas and on islands. 10% at restaurants is common."
       },
       "faq": [
         {
           "q": "Do I need a visa for Panama?",
-          "a": "Most Western passport holders, including US, Canadian, most EU, UK, and Australian citizens, can enter visa-free, with the US and Canada receiving up to 180 days."
+          "a": "US and Canadian passports get up to 180 days without a visa. UK passports get up to 3 months. You need a ticket out of Panama. The US says this is strictly checked. Bring proof of money, or a credit card. The US and Canada say $500, and the UK says at least $1,000. Passport time left differs by country. The UK says 6 months after you leave, and the US says 3 months after you arrive. Make sure you get the entry stamp. Without it, Canada says you can be fined $1,000."
         },
         {
           "q": "Is the Panama Canal worth visiting if I'm not a ship enthusiast?",
@@ -17946,7 +17946,7 @@
         },
         {
           "q": "Is Panama City safe to explore on foot?",
-          "a": "Casco Viejo (the old town) and the modern financial district are generally safe with normal precautions; as in most Latin American capitals, avoid poorly lit or unfamiliar areas at night."
+          "a": "The UK lists Casco Viejo among the places with a mugging risk, with Via España, Calidonia and Albrook Mall. El Chorrillo, San Miguelito and Santa Ana have more crime. Outside the city, the US says do not travel to the Mosquito Gulf coast and parts of the Darién near Colombia."
         },
         {
           "q": "How much does it cost to visit the Panama Canal?",
@@ -18175,7 +18175,7 @@
       ],
       "snapshot": {
         "budget": "$",
-        "visa": "E-visa available online for most nationalities including US, UK, EU, Canadian, and Australian passport holders, valid for a 30-day stay; visa on arrival is also available at major entry points.",
+        "visa": "E-visa available online for most nationalities including US, UK, EU, Canadian, and Australian passport holders, valid for a 30-day stay; visa on arrival is also available at major entry points, but land crossings with Thailand are closed. Air passengers also need the free e-Arrival Card.",
         "currency": "Cambodian riel (KHR); US dollars used interchangeably and often preferred",
         "languages": "Khmer",
         "tripLength": "7-10 days",
@@ -18202,7 +18202,7 @@
           "driving": "right",
           "voltage": "230V / 50Hz (Type A/C/G plug)",
           "timezone": "UTC+7",
-          "emergency": "Varies by country. Save the local number on arrival.",
+          "emergency": "117 (police) / 119 (ambulance) / 118 (fire)",
           "capital": "Phnom Penh",
           "dialingCode": "+855"
         },
@@ -18215,7 +18215,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Cambodia?",
-          "a": "Most nationalities, including US, UK, EU, Canadian, and Australian citizens, can apply for an e-visa online before arrival, valid for a 30-day stay; visa on arrival is also available at major airports and land borders."
+          "a": "US, UK and Canadian travelers do. Get a tourist e-visa online or a visa on arrival. Both cost $30 and give you 30 days. The UK says to apply for the e-visa at least 4 days before you travel, and the US says 7. Flying in? You also need the e-Arrival Card. It's free, and you send it within 7 days before you land. For a visa on arrival, bring a photo and clean dollar notes. Torn or marked ones can be refused. Your passport needs at least 6 months left."
         },
         {
           "q": "How many days does Angkor need?",
@@ -18460,7 +18460,7 @@
       ],
       "snapshot": {
         "budget": "$",
-        "visa": "Visa-free for up to 30 days for citizens of 34 countries, including most of Europe and Australia, but only until the end of 2026: no extension found as of 27 December 2026. US and Canadian citizens are covered by separate visa-free arrangements.",
+        "visa": "Visa-free for up to 30 days for citizens of 34 countries, including most of Europe and Australia, but only until the end of 2026: no extension found as of 27 December 2026. US citizens can stay up to 90 days and Canadian citizens up to 30 days without a visa.",
         "currency": "Mongolian tögrög (MNT)",
         "languages": "Mongolian (Khalkha)",
         "tripLength": "10-14 days",
@@ -18500,7 +18500,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Mongolia?",
-          "a": "It's about to change. The 30-day visa-free entry for 34 countries, including most of Europe and Australia, runs out at the end of 2026, and I found no extension as of 27 December 2026. US and Canadian citizens are covered by separate visa-free arrangements. Check with a Mongolian embassy before booking a 2027 trip."
+          "a": "US citizens can stay 90 days and Canadians 30 days without a visa. For the UK, Australia and most of Europe, the 30-day visa-free deal ends on 31 December 2026. That deal covers 34 countries: the UK, Australia, New Zealand and 31 European ones. We found no news of an extension as of 29 December 2026. Germany isn't on the list of 34, so German travelers need to check their own rule. Mongolia has separate visa-free deals with about 30 more countries, for 14 to 90 days. African and other passports should check with a Mongolian embassy. Your passport needs 6 months left from the day you arrive."
         },
         {
           "q": "Is a guide necessary to travel Mongolia's countryside?",
@@ -18773,7 +18773,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Qatar?",
-          "a": "Citizens of over 100 countries, including the US, UK, EU, Canada, and Australia, can enter visa-free or via an automatic visa waiver, with permitted stays ranging from 30 to 90 days depending on nationality."
+          "a": "Often not in advance. Passports from 102 countries get in without applying first, and others can ask for a tourist e-visa for 100 riyals. UK citizens get a tourist visa on arrival for up to 30 days. US citizens get theirs on arrival too. The US State Department says it lasts 90 days and costs $21. Canadians don't need a tourist visa. Australians get one on arrival. Other passports, African and EU ones included, should check the Visit Qatar tool, because the days differ by country. Your passport needs 6 months left. Bring a return ticket and the address where you're staying."
         },
         {
           "q": "Are there cultural rules I should know before visiting?",
@@ -18793,7 +18793,7 @@
         },
         {
           "q": "How much does it cost to visit the National Museum of Qatar?",
-          "a": "Non-GCC foreign visitors typically pay around QAR 50 (about $14), while Qatari and GCC citizens enter free, a nationality-based pricing split similar to what you'll see at museums and sites elsewhere in the Gulf. The neighboring Museum of Islamic Art, by contrast, is free for everyone."
+          "a": "Adults who don't live in Qatar pay about QAR 25 at the National Museum and QAR 50 at the Museum of Islamic Art. Children 16 and under get in free. A QAR 70 pass covers both, plus the sports museum, for five days. (Source is a local guide from October 2026, not the museum site itself.)"
         }
       ],
       "activities": [
@@ -19058,7 +19058,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Ghana?",
-          "a": "Most nationalities, including US, UK, EU, Canadian, and Australian citizens, need a visa before they travel. You can apply online on the Ghana Immigration Service e-visa site, where the standard e-visa costs $260 and takes up to 96 hours, or through a Ghanaian embassy or high commission. Compare the price and waiting time of both before you apply."
+          "a": "US, UK, Canadian and most other visitors need one before they fly. You can apply online since May 2026. The official site is evisa.immigration.gov.gh. A single entry visa starts at $260, and takes 3 to 5 working days. You can also apply at a Ghanaian embassy. In London it takes 10 to 15 days, or about 3 with the express service. African passports: no visa fee for tourism or business since 25 May 2026, but you still need a free travel permit from the same site before you leave. EU and Australian travelers should check their own rule on that site."
         },
         {
           "q": "Is Ghana a good first stop for West Africa?",
@@ -19078,7 +19078,7 @@
         },
         {
           "q": "How much does it cost to visit Cape Coast Castle?",
-          "a": "Foreign adult entry runs roughly GHS 60-80 (about $4-5), covering a guided tour through the former slave-trading fort, a modest fee for one of West Africa's most historically significant sites. Ghanaian citizens and residents pay a separately reduced local rate."
+          "a": "Foreign adult entry was GHS 80 before a recent price change, so the new price may be higher, covering a guided tour through the former slave-trading fort, a modest fee for one of West Africa's most historically significant sites. Ghanaian citizens and residents pay a separately reduced local rate."
         }
       ],
       "activities": [
@@ -19342,7 +19342,7 @@
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/E plug)",
           "timezone": "UTC+3",
-          "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
+          "emergency": "Police 119, fire 118, ambulance 124",
           "capital": "Antananarivo",
           "dialingCode": "+261"
         },
@@ -19355,7 +19355,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Madagascar?",
-          "a": "For stays up to 15 days you don't need a paid visa, just a €10 fee on arrival and a return or onward ticket. For longer trips you can get a visa on arrival, about €35 for 30 days or €40 for 60 days. You can't buy 90 days at the airport, so for that you have to ask for an extension once you're in the country. Prices could change in 2027, so check with a Madagascar embassy before you go."
+          "a": "You can get one when you land. Up to 15 days it's just a 10 euro fee, and longer stays need a 30 or 60-day visa. That's the rule the UK gives for its citizens, with a return or onward ticket. US citizens also need a visa and can get it on arrival. Other passports, African ones included, should check with a Malagasy embassy. The online e-visa costs more for a short trip: 30 euros for up to 15 days since February 2026. You can pay on arrival in euros, dollars or ariary. Visas can be extended to 90 days in total. Your passport needs 6 months left. The UK says 2 blank pages, the US says 3."
         },
         {
           "q": "How difficult is getting around Madagascar?",
@@ -19375,7 +19375,7 @@
         },
         {
           "q": "How much does it cost to visit Andasibe-Mantadia National Park?",
-          "a": "Entry plus a mandatory guide typically runs around $45 USD per person, reflecting Madagascar's guide-required system at most national parks. Guides are non-negotiable at nearly every reserve in the country, so factor that into your budget rather than treating it as optional."
+          "a": "Entry is about 90,000 ariary (about $20) a day since November 2026, plus 25,000 to 40,000 ariary for the mandatory guide (secondary source, not the park authority), reflecting Madagascar's guide-required system at most national parks. Guides are non-negotiable at nearly every reserve in the country, so factor that into your budget rather than treating it as optional."
         }
       ],
       "activities": [
@@ -19631,7 +19631,7 @@
           "driving": "left",
           "voltage": "230V / 50Hz (Type I plug)",
           "timezone": "UTC+12",
-          "emergency": "911",
+          "emergency": "Ambulance 911, police 917, fire 910",
           "capital": "Suva",
           "dialingCode": "+679"
         },
@@ -19639,12 +19639,12 @@
           "low": 40,
           "high": 110
         },
-        "travelSmart": "Tap water is safe to drink in main towns. Not customary."
+        "travelSmart": "Tap water is treated in the big towns, but the US government suggests filtered or bottled water. Rural water is often untreated. Not customary."
       },
       "faq": [
         {
           "q": "Do I need a visa for Fiji?",
-          "a": "Most Western passport holders, including US, UK, EU, Canadian, and Australian citizens, can enter visa-free for up to 4 months for tourism."
+          "a": "US, UK, Canadian, Australian and all EU passports get a visitor permit on arrival, for up to 4 months. 17 African countries are on the same list, among them Ghana, Kenya, Nigeria, South Africa, Tanzania, Uganda and Zambia. The list we read is from 2023, so check yours again. Other passports need a visa approved before the trip. You apply on the Fiji Immigration site. You'll need a return or onward ticket, an address in Fiji, and a passport with 6 months left after your stay. You can extend once, for two more months."
         },
         {
           "q": "Should I stay on the main island or an outer island?",
@@ -19917,7 +19917,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Slovenia?",
-          "a": "US, UK, Canadian, and Australian passport holders can enter visa-free for up to 90 days within any 180-day period under Schengen rules."
+          "a": "US, UK, Canadian and Australian visitors don't, for up to 90 days in any 180. The 90 days count for all Schengen countries together, not only Slovenia. The new EES border check takes your photo and fingerprints the first time. It's free, and the lines can be longer. ETIAS, the online travel permit for visa-free visitors, isn't running yet. The EU hasn't given a start date on its page. It will cost 20 euros. The UK rule for passports: less than 10 years old when you arrive, and valid for 3 months after you leave."
         },
         {
           "q": "How many days does Slovenia need?",
@@ -19937,7 +19937,7 @@
         },
         {
           "q": "How much does it cost to visit Lake Bled and Postojna Cave?",
-          "a": "Walking around Lake Bled itself is free, but the traditional pletna boat trip to Bled Island runs about €18-20 round trip. Postojna Cave, one of Europe's largest show caves, charges around €28-32 for the standard guided tour."
+          "a": "Walking around Lake Bled itself is free, but the traditional pletna boat trip to Bled Island runs about €18-20 round trip. Postojna Cave, one of Europe's largest show caves, costs €34.90 for the standard guided tour, or €49.90 with Predjama Castle."
         }
       ],
       "activities": [

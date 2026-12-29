@@ -8,7 +8,7 @@ from build_layout import day
 e = lambda s: html.escape(str(s or ''), quote=True)
 TOPICS = [('safe', 'Safety'), ('visa', 'Visa'), ('cost', 'Prices'), ('arrive', 'Airport'), ('around', 'Getting around'), ('phone', 'SIM and eSIM'),
           ('money', 'Cards and cash'), ('health', 'Health'), ('stay', 'Where to stay'), ('book', 'Booking ahead'), ('manners', 'Local rules')]
-SAME = {'safe': r'\bsafe\b', 'visa': r'\bvisa\b|\beta\b', 'cost': r'^is .* expensive', 'book': r'gorilla trekking cost|cost to visit the eiffel'}
+SAME = {'safe': r"^is (?:it safe to (?:visit|travel)|.+ safe (?:to visit|for tourists|right now|now))", 'visa': r'^do i need an? (?:e-?)?visa|\beta\b', 'cost': r'^is .* expensive', 'book': r'gorilla trekking cost|cost to visit the eiffel'}
 slugify = lambda s: re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
 
 
@@ -39,8 +39,19 @@ def jump(c):
     return '<nav class="pa-jump" aria-label="Quick answers"><b>Quick answers</b><div>%s</div></nav>' % ''.join('<a href="#answer-%s">%s</a>' % (t['id'], names[t['id']]) for t in c['topics'])
 
 
-def page(f, name, c, faq):
+def facts(s, snap):
+    """The key facts on the page always say what content/places.json says."""
+    pr = snap.get('practical') or {}
+    for label, v in (('Internet', snap.get('internet')), ('Emergency number', pr.get('emergency'))):
+        if v: s = re.sub(r'(<div class="pc-snap-item"><span>%s</span><b>).*?(</b>)' % label, lambda m: m[1] + e(v) + m[2], s, count=1, flags=re.S)
+    if snap.get('visa'): s = re.sub(r'(<div class="pc-visa"><span>Visa</span><b>).*?(</b>)', lambda m: m[1] + e(snap['visa']) + m[2], s, count=1, flags=re.S)
+    if snap.get('travelSmart'): s = re.sub(r'(<span class="pc-smart-label">Travel smart</span><p>).*?(</p>)', lambda m: m[1] + e(snap['travelSmart']) + m[2], s, count=1, flags=re.S)
+    return s
+
+
+def page(f, name, c, faq, snap):
     s = o = open(f, encoding='utf-8').read()
+    s = facts(s, snap)
     s = re.sub(r'<!--ans-->.*?<!--/ans-->|<!--ajump-->.*?<!--/ajump-->', '', s, flags=re.S)
     if c:
         have = {t['id'] for t in c['topics']}
@@ -66,7 +77,7 @@ def main():
     for n, c in A.items(): check(n, c)
     os.makedirs('content/answers', exist_ok=True)      # made from answers.json: Ask Diskover opens only the country it needs
     for n, c in A.items(): json.dump(c, open('content/answers/%s.json' % slugify(n), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    k = sum(page('places/%s.html' % slugify(n), n, c, P[n]['faq']) for n, c in A.items())
+    k = sum(page('places/%s.html' % slugify(n), n, c, P[n]['faq'], P[n]['snapshot']) for n, c in A.items())
     print('traveler answers: %d countries, %d pages changed' % (len(A), k))
 
 
