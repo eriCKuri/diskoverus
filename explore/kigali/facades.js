@@ -6,7 +6,7 @@ const FAC=[[4.0,1,1,0,0,0,0],[4.0,1,1,0,0,0,0],[4.7,1,1,0,0,0,0],[4.3,1,1,.127,.
  [4.5,1,0,.28,.715,.725,.885],[4.5,1,0,0,0,0,0],[4.5,1,0,.283,.69,.725,.875],[4.5,1,0,.268,.685,.73,.885],[4.5,1,0,0,0,0,0],[4.5,1,0,0,0,0,0],[4.5,1,0,.287,.72,.73,.885],[4.5,1,0,0,0,0,0],[4.5,1,0,.365,.785,.735,.885],
  [14,4,0,0,0,0,0],[14.5,4,0,0,0,0,0],[14.5,4,0,0,0,0,0],[14.5,4,0,0,0,0,0],[13.5,4,0,0,0,0,0],[14,4,0,0,0,0,0],[14,4,0,0,0,0,0],[14.5,4,0,0,0,0,0],[14.5,4,0,0,0,0,0]];
 const PIC={};let FACT=null;
-const pic=n=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(PIC[n.split('.')[0]]=i);i.onerror=()=>no(Error('A picture didn’t download. Reload to try again.'));i.src=n});
+const pic=n=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(PIC[n.split('.')[0]]=i);i.onerror=()=>no(Error('A picture didn’t download. Reload to try again.'));i.src=n+'?v=7'});
 const PICS=['walls.jpg','roof.jpg','plaster.jpg','stone.jpg','fabric.jpg','dusk.jpg','leaf.webp','leaf2.webp','sky.webp','grey.webp','d_road.jpg','d_grass.jpg','pave.jpg','pave_n.jpg','glass1.jpg','glass2.jpg','tower.jpg','tiles.jpg','brick.jpg','crowd.jpg','raceasph.jpg','rubber.jpg','garage.jpg','tyrewall.jpg','apron.jpg','grass.jpg','art.jpg','wallp.jpg','hotel.jpg','walls2.jpg','lawn.jpg','lawn2.jpg','hedge.jpg','gates.jpg','goods.webp','dry.jpg','conc.jpg'];
 const picTex=(n,rep=1,mip=1)=>{const t=new T.Texture(PIC[n]);if(rep)t.wrapS=t.wrapT=T.RepeatWrapping;t.anisotropy=Q?8:2;if(!mip){t.minFilter=T.LinearFilter;t.generateMipmaps=false;t.wrapT=T.ClampToEdgeWrapping}t.needsUpdate=true;return t};
 const colTex=n=>{const t=picTex(n);t.encoding=T.sRGBEncoding;return t};
