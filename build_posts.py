@@ -84,7 +84,7 @@ def page(p, posts, shell):
     video = ('<h2>Watch it</h2><div class="jr-video"><iframe src="https://www.youtube-nocookie.com/embed/%s" title="%s" loading="lazy" allowfullscreen allow="encrypted-media; picture-in-picture"></iframe></div>' % (e(p['youtube']), e(p['title']))) if p.get('youtube') else ''
     src = ('<div class="jr-src"><h2>Sources</h2><ul>%s</ul></div>' % ''.join('<li><a href="%s" target="_blank" rel="noopener">%s</a></li>' % (e(s['url']), e(s['name'])) for s in p['sources'])) if p.get('sources') else ''
     cta = ('<p class="jr-cta"><a href="../places/%s.html">See more things to do in %s →</a></p>' % (slugify(cs[0]), e(cs[0]))) if cs else '<p class="jr-cta"><a href="../index.html">Pick your next place on the map →</a></p>'
-    author = ('<aside class="jr-author"><img src="../assets/logo.png" alt="" width="56" height="56" loading="lazy"><div><b>Written by Kuri</b><p>I\'m a filmmaker in Kigali, Rwanda. I\'ve filmed the wildlife in Akagera, the green hills of Bigogwe and the boats on Lake Ruhondo, and I built Diskover Us to make your next trip easier to plan.</p>'
+    author = ('<aside class="jr-author"><img src="../assets/logo.png" alt="" width="56" height="56" loading="lazy"><div><b>Written by Kuri</b>'
               '<p>%s</p>' % ('The sources for this guide are listed above, so you can open them and check for yourself.' if p.get('sources') else 'Prices and rules change, so check them again before you book.') + '<a href="../index.html#about">About me</a> · <a href="https://www.youtube.com/@Diskover-Us" target="_blank" rel="noopener">Watch my films</a></div></aside>')
     rest = sorted((o for o in posts if o is not p), key=lambda o: -len(set(cs) & set(o.get('countries') or [])))[:3]
     return '''%s
