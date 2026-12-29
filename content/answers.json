@@ -1,5 +1,5 @@
 {
-  "note": "The questions every traveler asks, answered country by country with sources. Shown on the country page (build_answers.py), in Ask Diskover and in search. Topics keep the same ids everywhere: safe, visa, cost, arrive, around, phone, money, health, stay, book, manners. Only facts from a page that was opened; 'checked' is the date it was read. No answer yet? Leave the topic out, never guess.",
+  "note": "The questions every traveler asks, answered country by country with sources. Shown on the country page (build_answers.py), in Ask Diskover and in search. Topics keep the same ids everywhere: safe, visa, cost, arrive, around, phone, money, health, stay, book, manners. Only facts from a page that was opened; 'checked' is the date it was read. No answer yet? Leave the topic out, never guess. Tone: say what is going on and who says so, then let the traveler decide. Never order people around ('do not go'). Keep the official warning, its source and the insurance point.",
   "countries": {
     "Rwanda": {
       "checked": "2026-12-29",
@@ -8,12 +8,14 @@
         {
           "id": "safe",
           "q": "Is Rwanda safe right now?",
-          "short": "Kigali and the main parks see little crime, but stay away from the border with DR Congo.",
+          "short": "Kigali, the parks and Lake Kivu towns like Gisenyi are open and people visit them. The thing to know about is the border with DR Congo.",
           "points": [
-            "The UK advises only essential travel to parts of Rusizi within 10km of the DR Congo border, including Kamembe Airport and the Rwandan islands in Lake Kivu.",
-            "Australia goes further and says not to travel to Rubavu district, which includes Gisenyi. The US puts all of Rwanda at level 3 of 4, 'reconsider travel'.",
-            "Crime is relatively low, but bags and phones do get snatched in Kigali. Take a car at night instead of walking.",
-            "The land border with Burundi has been closed since January 2024."
+            "Rwanda counted 1.49 million visitor arrivals in 2025, 9% more than the year before.",
+            "Gisenyi (Rubavu) sits right next to Goma in DR Congo. In January 2025, when M23 fighters took Goma, shells landed on the Rwandan side and the town closed for a short time. About a week later shops were open and the border crossing was back to normal.",
+            "Governments see the area differently. The UK has no warning for Gisenyi, but advises only essential travel to parts of Rusizi within 10km of the border. Australia warns against Rubavu, and the US against anywhere within 10km of the border.",
+            "The US rates Rwanda level 3 of 4, 'reconsider travel'. Australia rates most of the country at its lowest level, normal care.",
+            "The crossings into DR Congo are closed to most travelers because of Ebola. Gisenyi itself is on the Rwandan side. The border with Burundi has been closed since January 2024.",
+            "Crime is relatively low. Phones and bags do get snatched in Kigali, so take a car at night."
           ],
           "table": [
             [
@@ -29,7 +31,7 @@
               "111"
             ]
           ],
-          "tip": "Going to Lake Kivu? Look at Karongi first, and ask your insurer which areas they cover.",
+          "tip": "Going to Gisenyi or Rusizi? Ask your hotel how things are that week, and check that your insurance covers the border area. Some policies follow government warnings.",
           "sources": [
             {
               "name": "UK government: Rwanda",
@@ -46,6 +48,18 @@
             {
               "name": "UN event guide for Kigali 2026 (numbers)",
               "url": "https://unfccc.int/sites/default/files/resource/NAP_Expo_2026_Information_for_participants.pdf"
+            },
+            {
+              "name": "Igihe: visitor numbers for 2025",
+              "url": "https://en.igihe.com/tourism/article/rwanda-tourism-revenue-grows-6-to-reach-685-million"
+            },
+            {
+              "name": "The New Times: Rubavu, January 2025",
+              "url": "https://www.newtimes.co.rw/article/23580/news/africa/rubavu-schools-businesses-close-as-dr-congo-shells-into-rwanda"
+            },
+            {
+              "name": "allAfrica: Rubavu crossing back to normal, February 2025",
+              "url": "https://allafrica.com/stories/202502050077.html"
             }
           ]
         },
@@ -208,7 +222,7 @@
           "short": "Motos and app cars in Kigali, buses between towns, and a 4x4 for the parks.",
           "points": [
             "Yego and Move are the ride apps to download. Yego takes cash or Mobile Money. There's no Uber.",
-            "Motos are everywhere. A short ride in Kigali is around 1,000 francs and goes up with the distance, so agree first. Accidents do happen on them: Australia advises visitors not to use them, and US embassy staff aren't allowed to.",
+            "Motos are everywhere, and it's how most people get around. A short ride in Kigali is around 1,000 francs and goes up with the distance, so agree first. Wear the helmet: accidents do happen, and some governments advise against motos.",
             "City buses take a Tap&Go card, which you buy and top up at the bus stations. The official rate since April 2026 is 59.28 francs per km.",
             "Buses to other towns leave from Nyabugogo station.",
             "To drive yourself you need an international driving permit with your own license. People drive on the right."
@@ -365,7 +379,7 @@
             "Hepatitis A and typhoid vaccines are recommended for most travelers.",
             "You only need a yellow fever certificate if you come from a country where it spreads.",
             "Rwanda reported no Ebola cases in its notice of May 2026, but checks travelers because of the outbreak in DR Congo.",
-            "Don't swim in lakes and rivers without asking a doctor first: some fresh water carries bilharzia.",
+            "People do swim in Lake Kivu. Health agencies advise against swimming in fresh water in Rwanda because of bilharzia, a parasite. If you swim, ask a doctor about a test afterward.",
             "Hospitals are limited outside Kigali. Get insurance that pays for a medical flight."
           ],
           "table": [
@@ -404,27 +418,40 @@
         },
         {
           "id": "stay",
-          "q": "Where should I stay in Kigali?",
-          "short": "Kiyovu for a quiet, central first visit. Remera if you have an early flight.",
+          "q": "Where should I stay in Kigali and Gisenyi?",
+          "short": "In Kigali, Kiyovu is quiet and central, and Remera is close to the airport. In Gisenyi, stay near the Lake Kivu waterfront.",
           "points": [
             "Kiyovu: green, calm and close to downtown.",
             "Kimihurura: restaurants, cafés and nights out.",
             "Remera: good value, close to the airport and the stadium.",
             "Nyarutarama: quiet streets around the golf course.",
-            "Nyamirambo: lively, local and cheap."
+            "Nyamirambo: lively, local and cheap.",
+            "Gisenyi: hotels along Lake Kivu, from small guesthouses to big resorts. It's about 150 km from Kigali, 3 to 4 hours by road."
           ],
           "table": [
             [
-              "Guesthouse",
+              "Kigali, guesthouse",
               "from about $11 to $40"
             ],
             [
-              "Mid-range hotel",
+              "Kigali, mid-range hotel",
               "about $60 to $150"
             ],
             [
-              "Top hotel",
+              "Kigali, top hotel",
               "from about $145 to $400"
+            ],
+            [
+              "Gisenyi, simple room",
+              "about $20 to $50"
+            ],
+            [
+              "Gisenyi, mid-range hotel",
+              "about $75 to $120"
+            ],
+            [
+              "Gisenyi, top hotel",
+              "from about $190 to $340"
             ]
           ],
           "tip": "For the gorillas, book your bed in Musanze or Kinigi as soon as you have the permit.",
@@ -436,6 +463,14 @@
             {
               "name": "JetMeAway: Kigali hotels, July 2026",
               "url": "https://jetmeaway.co.uk/blog/best-hotels-kigali-2026"
+            },
+            {
+              "name": "Expedia: Gisenyi hotels, January 2027 prices",
+              "url": "https://www.expedia.com/Gisenyi-Hotels.d1415.Travel-Guide-Hotels"
+            },
+            {
+              "name": "East Africa Gorilla Safaris: Gisenyi guide, November 2026",
+              "url": "https://eastafricagorillasafaris.com/rubavu-and-gisenyi-travel-guide/"
             }
           ]
         },
@@ -509,14 +544,14 @@
         {
           "id": "safe",
           "q": "Is Uganda safe right now?",
-          "short": "Governments disagree. The US says 'do not travel', while Australia says to be very careful and to avoid the border areas.",
+          "short": "Many people visit Uganda, and the big parks are open. Governments disagree about the risk, so here is what each one says.",
           "points": [
-            "The US puts all of Uganda at level 4 of 4, its highest warning, because of crime, health, terrorism and unrest.",
-            "Australia says not to travel within 50 km of the South Sudan border, and to reconsider travel within 50 km of the DR Congo border.",
-            "Several famous parks are near DR Congo. Two tourists and their driver were killed in Queen Elizabeth National Park in October 2023. Use a registered tour operator.",
-            "The UK says terrorist attacks are very likely. Stay away from protests and rallies too.",
-            "Don't walk after dark, and never accept food or drinks from strangers. Visitors have been drugged and robbed on buses and in bars.",
-            "Outside the main towns, don't travel by road at night."
+            "Uganda counted 793,815 foreign arrivals from January to June 2026, a bit more than the year before. About 20,600 came from the US and 49,100 from Europe. The national parks had about 167,000 visitors in that time.",
+            "The US has Uganda at level 4 of 4, its highest warning, for crime, health, terrorism and unrest. It went up in May 2026, when Ebola broke out in DR Congo.",
+            "The UK has no 'don't travel' area in Uganda, but says terrorist attacks are very likely. Australia asks for a high degree of caution, with stronger warnings near the borders with South Sudan and DR Congo.",
+            "Some famous parks are near DR Congo. In October 2023 two tourists and their driver were killed in Queen Elizabeth National Park. A registered tour operator knows which roads and areas to use.",
+            "In Kampala the everyday risks are bag snatching, and drinks or snacks from strangers that turn out to be drugged.",
+            "Outside the main towns, night roads are the bigger danger, so plan your drives for the daytime."
           ],
           "table": [
             [
@@ -528,7 +563,7 @@
               "112"
             ]
           ],
-          "tip": "Ask your insurer in writing if they cover a country with a US level 4 warning, and the parks near DR Congo.",
+          "tip": "Coming from the US? Ask your insurer in writing if they cover a level 4 country. Some policies don't.",
           "sources": [
             {
               "name": "US State Department",
@@ -545,6 +580,10 @@
             {
               "name": "Smartraveller (Australia)",
               "url": "https://www.smartraveller.gov.au/destinations/africa/uganda"
+            },
+            {
+              "name": "Uganda Ministry of Tourism: January to June 2026",
+              "url": "https://www.tourism.go.ug/wp-content/uploads/publications/statistics-performance-report-jan-june-2026.pdf"
             }
           ]
         },
@@ -702,7 +741,7 @@
           "short": "Uber, Bolt and SafeBoda in Kampala, buses between towns, and a 4x4 with a driver for the parks.",
           "points": [
             "SafeBoda started with motorcycle taxis and now has cars too. Load its wallet with mobile money or a card, or through a driver. Faras is another local ride app.",
-            "Boda-bodas (motorcycle taxis) are everywhere, but accidents are common and some passengers have been mugged. Australia advises against them.",
+            "Boda-bodas (motorcycle taxis) are everywhere and quick in traffic. Accidents are common and some passengers have been mugged, so some governments advise against them.",
             "Matatus are the shared minibuses. They're cheap, and the UK warns they don't meet its safety standards.",
             "Skip overnight buses. Some have been robbed.",
             "You can drive on a UK license for up to 3 months. From elsewhere, bring an international driving permit with your own license. People drive on the left."
@@ -1043,13 +1082,13 @@
         {
           "id": "safe",
           "q": "Is Kenya safe right now?",
-          "short": "Parts of Kenya are fine to plan a trip around, but governments warn against the Somalia border area and some of the coast north of Malindi.",
+          "short": "The safari parks, Nairobi and the main beach towns are open to visitors. The official warnings are about the Somalia border side and part of the north coast.",
           "points": [
-            "The UK says no travel at all to Mandera County, most of Garissa County, parts of Wajir County, and Lamu County except Lamu and Manda islands.",
+            "The UK warns against all travel to Mandera County, most of Garissa County, parts of Wajir County, and Lamu County. Lamu and Manda islands are not part of that warning.",
             "The UK also says only essential travel to Garissa Town, Moyale, part of Tana River County, and the coast strip between the Tana and Galana rivers.",
             "The US puts all of Kenya at level 3 of 4, 'reconsider travel'. Its do not travel list includes all of Lamu County, the coast north of Malindi, and Eastleigh and Kibera in Nairobi.",
-            "Muggings, armed robbery and carjacking happen, mostly in big cities and on highways. Don't walk or drive at night.",
-            "Protests are common in Nairobi and can turn violent. Stay away from political crowds.",
+            "Muggings, armed robbery and carjacking happen, mostly in big cities and on highways, and more at night. After dark, an app car is the easy choice.",
+            "Protests are common in Nairobi and can turn violent. If you see a political crowd, take another street.",
             "The next general election is on 10 August 2027, with campaigns from 29 May."
           ],
           "table": [
@@ -1441,7 +1480,7 @@
             "Hepatitis A, typhoid and tetanus vaccines are recommended for most travelers.",
             "You need a yellow fever certificate if you come from a country where it spreads. The vaccine is also advised for some game reserves.",
             "Kenya declared its Ebola outbreak over on 23 December 2026. Extra checks go on for 90 days, and some countries may screen people arriving from Kenya.",
-            "Don't swim or wade in lakes and rivers. Some fresh water carries bilharzia.",
+            "Some lakes and rivers carry bilharzia, a parasite, so health agencies advise against swimming in fresh water. The sea is fine for that.",
             "Good care is mainly in Nairobi, Mombasa and Kisumu, and hospitals often want payment first. Get insurance that pays for a medical flight."
           ],
           "table": [
@@ -1631,10 +1670,10 @@
         {
           "id": "safe",
           "q": "Is Tanzania safe right now?",
-          "short": "Most trips go fine with normal care, but stay away from the border with Mozambique. The US puts Tanzania at level 2 of 4, 'exercise increased caution'.",
+          "short": "Most trips go fine with normal care. The official warnings are about the far south, near the border with Mozambique. The US rates Tanzania level 2 of 4, 'exercise increased caution'.",
           "points": [
             "The US lowered its warning from level 3 in October 2026. It still says to reconsider travel to the Mtwara region in the south, because of terrorism.",
-            "Canada says to avoid all travel within 10 km of the Mozambique border in Mtwara.",
+            "The UK and Canada warn about the strip along the Mozambique border: 20 km for the UK, 10 km for Canada. The safari parks, Kilimanjaro and Zanzibar are far from there.",
             "Protests can start with little notice and turn violent, and the internet can go down. Keep away from crowds.",
             "Bag snatching and robbery happen, above all in Dar es Salaam. Don't fight back.",
             "Fake taxi drivers have kidnapped visitors to make them empty their bank account. Use an app car or a taxi your hotel calls, and check the plate."
@@ -1666,6 +1705,10 @@
             {
               "name": "Smartraveller (Australia)",
               "url": "https://www.smartraveller.gov.au/destinations/africa/tanzania"
+            },
+            {
+              "name": "UK government: Tanzania",
+              "url": "https://www.gov.uk/foreign-travel-advice/tanzania"
             }
           ]
         },
@@ -2057,7 +2100,7 @@
             "Hepatitis A and typhoid vaccines are recommended for most travelers.",
             "You need a yellow fever certificate if you come from a country where it spreads, or spent more than 12 hours in an airport there. Not if you fly straight from the US.",
             "Tanzania checks travelers for Ebola, because of outbreaks in DR Congo and Uganda.",
-            "Don't swim in lakes and rivers: some fresh water carries bilharzia.",
+            "Some lakes and rivers carry bilharzia, a parasite, so health agencies advise against swimming in fresh water. The sea is fine for that.",
             "Climbing Kilimanjaro? Ask your doctor about altitude sickness."
           ],
           "table": [],

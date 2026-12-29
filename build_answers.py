@@ -64,6 +64,8 @@ def main():
     P = {c['name']: c for c in json.load(open('content/places.json', encoding='utf-8'))['countries']}
     assert not set(A) - set(P), 'unknown country in answers.json'
     for n, c in A.items(): check(n, c)
+    os.makedirs('content/answers', exist_ok=True)      # made from answers.json: Ask Diskover opens only the country it needs
+    for n, c in A.items(): json.dump(c, open('content/answers/%s.json' % slugify(n), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     k = sum(page('places/%s.html' % slugify(n), n, c, P[n]['faq']) for n, c in A.items())
     print('traveler answers: %d countries, %d pages changed' % (len(A), k))
 
