@@ -64,7 +64,9 @@ def search_file(countries, posts, gallery):
     J = [[p['title'], p.get('excerpt') or '', p['slug'], ' '.join(p.get('countries') or []), p.get('postDate') or ''] for p in posts if p.get('title') and p.get('slug')]
     P = [[g.get('place') or g.get('country') or 'Photo', g.get('country') or '', g.get('caption') or '', os.path.splitext(os.path.basename(((g.get('images') or [g.get('image')])[0]) or ''))[0]] for g in gallery]
     F = [[v['title'].strip(' |'), v['country'], re.search(r'(?:youtu\.be/|v=|shorts/|embed/)([\w-]{11})', v['youtube'])[1]] for v in json.load(open('content/videos.json', encoding='utf-8'))['items'] if v.get('youtube')]
-    json.dump({'c': C, 'a': A, 'th': themes, 'j': J, 'p': P, 'f': F}, open('content/search.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    ans = json.load(open('content/answers.json', encoding='utf-8'))['countries']; at = {c['name']: n for n, c in enumerate(countries)}
+    Q = [[at[k], t['id'], t['q'], t['short']] for k, v in ans.items() for t in v['topics']]
+    json.dump({'q': Q, 'c': C, 'a': A, 'th': themes, 'j': J, 'p': P, 'f': F}, open('content/search.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 
 
 def main():

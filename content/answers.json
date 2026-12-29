@@ -1,0 +1,3453 @@
+{
+  "note": "The questions every traveler asks, answered country by country with sources. Shown on the country page (build_answers.py), in Ask Diskover and in search. Topics keep the same ids everywhere: safe, visa, cost, arrive, around, phone, money, health, stay, book, manners. Only facts from a page that was opened; 'checked' is the date it was read. No answer yet? Leave the topic out, never guess. Tone: say what is going on and who says so, then let the traveler decide. Never order people around ('do not go'). Keep the official warning, its source and the insurance point.",
+  "countries": {
+    "Rwanda": {
+      "checked": "2026-12-29",
+      "rate": "US$1 was about 1,475 francs on 29 December 2026.",
+      "topics": [
+        {
+          "id": "safe",
+          "q": "Is Rwanda safe right now?",
+          "short": "Kigali, the parks and Lake Kivu towns like Gisenyi are open and people visit them. The thing to know about is the border with DR Congo.",
+          "points": [
+            "Rwanda counted 1.49 million visitor arrivals in 2025, 9% more than the year before.",
+            "Gisenyi (Rubavu) sits right next to Goma in DR Congo. In January 2025, when M23 fighters took Goma, shells landed on the Rwandan side and the town closed for a short time. About a week later shops were open and the border crossing was back to normal.",
+            "Governments see the area differently. The UK has no warning for Gisenyi, but advises only essential travel to parts of Rusizi within 10km of the border. Australia warns against Rubavu, and the US against anywhere within 10km of the border.",
+            "The US rates Rwanda level 3 of 4, 'reconsider travel'. Australia rates most of the country at its lowest level, normal care.",
+            "The crossings into DR Congo are closed to most travelers because of Ebola. Gisenyi itself is on the Rwandan side. The border with Burundi has been closed since January 2024.",
+            "Crime is relatively low. Phones and bags do get snatched in Kigali, so take a car at night."
+          ],
+          "table": [
+            [
+              "Any emergency",
+              "112"
+            ],
+            [
+              "Ambulance",
+              "912"
+            ],
+            [
+              "Fire",
+              "111"
+            ]
+          ],
+          "tip": "Going to Gisenyi or Rusizi? Ask your hotel how things are that week, and check that your insurance covers the border area. Some policies follow government warnings.",
+          "sources": [
+            {
+              "name": "UK government: Rwanda",
+              "url": "https://www.gov.uk/foreign-travel-advice/rwanda"
+            },
+            {
+              "name": "Smartraveller (Australia)",
+              "url": "https://www.smartraveller.gov.au/destinations/africa/rwanda"
+            },
+            {
+              "name": "US State Department",
+              "url": "https://travel.state.gov/en/international-travel/travel-advisories/rwanda.html"
+            },
+            {
+              "name": "UN event guide for Kigali 2026 (numbers)",
+              "url": "https://unfccc.int/sites/default/files/resource/NAP_Expo_2026_Information_for_participants.pdf"
+            },
+            {
+              "name": "Igihe: visitor numbers for 2025",
+              "url": "https://en.igihe.com/tourism/article/rwanda-tourism-revenue-grows-6-to-reach-685-million"
+            },
+            {
+              "name": "The New Times: Rubavu, January 2025",
+              "url": "https://www.newtimes.co.rw/article/23580/news/africa/rubavu-schools-businesses-close-as-dr-congo-shells-into-rwanda"
+            },
+            {
+              "name": "allAfrica: Rubavu crossing back to normal, February 2025",
+              "url": "https://allafrica.com/stories/202502050077.html"
+            }
+          ]
+        },
+        {
+          "id": "visa",
+          "q": "Do I need a visa for Rwanda?",
+          "short": "Everyone can get a visa on arrival. It's $50, or free for many passports.",
+          "points": [
+            "Free for 30 days: citizens of African Union, Commonwealth and Francophonie countries.",
+            "Free for 90 days: 19 countries, among them Ghana, Senegal, Singapore, Qatar, Indonesia and the Philippines.",
+            "East African Community citizens enter free for up to six months.",
+            "Your passport needs 6 months left and one blank page.",
+            "Been in DR Congo in the last 30 days, even in transit? Foreign visitors are refused entry, because of Ebola."
+          ],
+          "table": [
+            [
+              "Single entry, 30 days",
+              "$50"
+            ],
+            [
+              "Multiple entry, 90 days",
+              "$70"
+            ],
+            [
+              "East Africa visa (Rwanda, Uganda, Kenya)",
+              "$100"
+            ]
+          ],
+          "tip": "Visiting Uganda or Kenya too? Compare the $100 East Africa visa with paying for each country.",
+          "sources": [
+            {
+              "name": "Rwanda immigration: visa on arrival",
+              "url": "https://www.migration.gov.rw/visa-on-arrival"
+            },
+            {
+              "name": "Rwanda immigration: visitor visas",
+              "url": "https://www.migration.gov.rw/visa/visitors-visa"
+            },
+            {
+              "name": "Rwanda Biomedical Centre: travelers",
+              "url": "https://rbc.gov.rw/info-note-for-travelers"
+            }
+          ]
+        },
+        {
+          "id": "cost",
+          "q": "What do things cost in Rwanda?",
+          "short": "Daily life is cheap. The gorillas are what makes a trip expensive.",
+          "points": [
+            "Prices move with the season and with who you ask, so use these as a guide."
+          ],
+          "table": [
+            [
+              "Simple local meal",
+              "2,000 to 8,000 RWF"
+            ],
+            [
+              "Dinner for two, mid-range",
+              "30,000 to 80,000 RWF"
+            ],
+            [
+              "Cappuccino",
+              "2,000 to 7,000 RWF"
+            ],
+            [
+              "Local beer",
+              "1,000 to 2,000 RWF"
+            ],
+            [
+              "Gorilla permit",
+              "$1,500"
+            ],
+            [
+              "Golden monkeys",
+              "$100"
+            ],
+            [
+              "Akagera park entry",
+              "$100"
+            ],
+            [
+              "Nyungwe canopy walk",
+              "$40"
+            ]
+          ],
+          "tip": "Not doing the gorillas? Golden monkeys, Nyungwe and Lake Kivu give you a full trip for much less.",
+          "sources": [
+            {
+              "name": "Numbeo: Kigali prices, reported by residents",
+              "url": "https://www.numbeo.com/cost-of-living/in/Kigali"
+            },
+            {
+              "name": "Rwanda Development Board: gorilla permits",
+              "url": "https://visitrwandabookings.rdb.rw/rdbportal/mountain-gorilla-tracking"
+            },
+            {
+              "name": "Akagera prices",
+              "url": "https://www.africanparks.org/sites/default/files/Akagera%20NP%20Pricing%202025.pdf"
+            },
+            {
+              "name": "Nyungwe prices",
+              "url": "https://visitnyungwe.org/wp-content/uploads/sites/5/2025/07/Nyungwe-Pricing-Scheme-Rates-2025_2026.pdf"
+            }
+          ]
+        },
+        {
+          "id": "arrive",
+          "q": "How do I get to Kigali, and from the airport into town?",
+          "short": "Kigali airport is about 10 km from the center, 15 to 30 minutes by car.",
+          "points": [
+            "Direct flights include London, Paris, Brussels, Amsterdam, Istanbul, Doha, Dubai, Addis Ababa, Nairobi, Entebbe and Johannesburg.",
+            "The app cars show the price before you book. With a normal taxi, agree on it before your bags go in.",
+            "The bus is the cheapest way, but you need a Tap&Go card and a short walk to the stop."
+          ],
+          "table": [
+            [
+              "Bus",
+              "about 1,000 RWF"
+            ],
+            [
+              "Moto (one small bag)",
+              "2,000 to 3,000 RWF"
+            ],
+            [
+              "Yego or Move car",
+              "about 4,000 to 15,000 RWF"
+            ],
+            [
+              "Airport taxi",
+              "about 10,000 to 30,000 RWF"
+            ],
+            [
+              "Hotel pick-up",
+              "from about $20"
+            ]
+          ],
+          "tip": "Landing late? Ask your hotel to pick you up. It costs more, but someone is waiting for you.",
+          "sources": [
+            {
+              "name": "FlightConnections: Kigali",
+              "url": "https://www.flightconnections.com/flights-to-kigali-kgl"
+            },
+            {
+              "name": "Travel Radio: airport to city, 2026",
+              "url": "https://travelradio.live/kigali-airport-to-city-centre/"
+            },
+            {
+              "name": "RwandaTrip: transport, 2026",
+              "url": "https://www.rwandatrip.com/transport-in-rwanda/"
+            },
+            {
+              "name": "Travel with Hello, 2026",
+              "url": "https://www.travelwithhello.com/blog/rwanda-transport-guide"
+            }
+          ]
+        },
+        {
+          "id": "around",
+          "q": "How do I get around Rwanda?",
+          "short": "Motos and app cars in Kigali, buses between towns, and a 4x4 for the parks.",
+          "points": [
+            "Yego and Move are the ride apps to download. Yego takes cash or Mobile Money. There's no Uber.",
+            "Motos are everywhere, and it's how most people get around. A short ride in Kigali is around 1,000 francs and goes up with the distance, so agree first. Wear the helmet: accidents do happen, and some governments advise against motos.",
+            "City buses take a Tap&Go card, which you buy and top up at the bus stations. The official rate since April 2026 is 59.28 francs per km.",
+            "Buses to other towns leave from Nyabugogo station.",
+            "To drive yourself you need an international driving permit with your own license. People drive on the right."
+          ],
+          "table": [
+            [
+              "Moto, short ride",
+              "500 to 1,500 RWF"
+            ],
+            [
+              "App car, about 5 km",
+              "about 2,500 RWF"
+            ],
+            [
+              "Bus Kigali to Musanze",
+              "about 3,800 RWF"
+            ],
+            [
+              "Bus Kigali to Huye",
+              "about 5,100 RWF"
+            ],
+            [
+              "Small rental car",
+              "$35 to $80 a day"
+            ],
+            [
+              "4x4 with a driver",
+              "$80 to $150 a day"
+            ]
+          ],
+          "tip": "Gorilla trekking starts at 7:00 in Kinigi. Sleep in Musanze or Kinigi the night before, and book a car: the bus won't get you there in time.",
+          "sources": [
+            {
+              "name": "Travel with Hello: transport guide, 2026",
+              "url": "https://www.travelwithhello.com/blog/rwanda-transport-guide"
+            },
+            {
+              "name": "RwandaTrip: transport, 2026",
+              "url": "https://www.rwandatrip.com/transport-in-rwanda/"
+            },
+            {
+              "name": "Rwanda's transport fares, April 2026 (AfroCareers)",
+              "url": "https://www.afrocareers.com/2026/04/rura-new-intercity-public-transport.html"
+            },
+            {
+              "name": "Yego app",
+              "url": "https://play.google.com/store/apps/details?id=com.yego.passenger&hl=en_US"
+            },
+            {
+              "name": "UK government: driving and motos",
+              "url": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security"
+            }
+          ]
+        },
+        {
+          "id": "phone",
+          "q": "Which SIM card or eSIM works in Rwanda?",
+          "short": "MTN has the widest coverage. Buy a SIM for about 500 francs, or set up its eSIM before you fly.",
+          "points": [
+            "MTN and Airtel are the two networks. Airtel is fine in Kigali but weaker in the countryside and the parks.",
+            "Both have a kiosk just outside arrivals at Kigali airport. Bring your real passport, a copy isn't enough.",
+            "MTN sells a travel eSIM online. It's data only, with no phone number.",
+            "Staying longer? A local MTN eSIM costs 500 francs at an MTN service center, with your passport. Local data is much cheaper than the travel eSIM.",
+            "Inside the forests of Nyungwe and Volcanoes the signal drops, so save your maps first."
+          ],
+          "table": [
+            [
+              "Local MTN, 10 GB for 7 days",
+              "1,500 RWF"
+            ],
+            [
+              "Local MTN, 7 GB for 30 days",
+              "5,000 RWF"
+            ],
+            [
+              "Local MTN, 30 GB for 30 days",
+              "10,000 RWF"
+            ],
+            [
+              "MTN travel eSIM, 1 GB for 5 days",
+              "$7"
+            ],
+            [
+              "MTN travel eSIM, 5 GB for 10 days",
+              "$28"
+            ],
+            [
+              "MTN travel eSIM, 10 GB for 30 days",
+              "$45"
+            ]
+          ],
+          "tip": "Dial *#06# on your phone. If you see an EID number, it can use an eSIM.",
+          "sources": [
+            {
+              "name": "MTN Rwanda travel eSIM",
+              "url": "https://travelesim.mtn.co.rw/rwanda-esim"
+            },
+            {
+              "name": "MTN Rwanda: data bundles",
+              "url": "https://www.mtn.co.rw/data-bundles-2/"
+            },
+            {
+              "name": "MTN Rwanda: eSIM",
+              "url": "https://www.mtn.co.rw/helppersonal/what-are-the-benefits-of-the-e-sim/"
+            },
+            {
+              "name": "NoveSIM: airport kiosks, 2026",
+              "url": "https://novesim.com/sim-card-kigali-airport/"
+            },
+            {
+              "name": "RwandaTrip: SIM and eSIM guide",
+              "url": "https://www.rwandatrip.com/stay-connected-rwanda-sim-esim-guide/"
+            }
+          ]
+        },
+        {
+          "id": "money",
+          "q": "Can I pay by card in Rwanda?",
+          "short": "In hotels and bigger places, yes. For motos, markets and small towns, carry francs.",
+          "points": [
+            "Visa works in more places than Mastercard.",
+            "Take out cash in Kigali. Outside the city there are fewer machines, and not every one takes foreign cards.",
+            "Bringing dollars? Take clean notes printed after 2009.",
+            "Locals pay with MTN Mobile Money (MoMo).",
+            "Prices should be in francs. Licensed tour companies may also show them in dollars."
+          ],
+          "table": [],
+          "tip": "Bring two cards from different banks, and some cash as a backup.",
+          "sources": [
+            {
+              "name": "Rwanda High Commission, New Delhi",
+              "url": "https://www.rwandainindia.gov.rw/actualites/info-pratique"
+            },
+            {
+              "name": "US State Department",
+              "url": "https://travel.state.gov/en/international-travel/travel-advisories/rwanda.html"
+            },
+            {
+              "name": "Smartraveller (Australia)",
+              "url": "https://www.smartraveller.gov.au/destinations/africa/rwanda"
+            },
+            {
+              "name": "KT Press: foreign currency rules",
+              "url": "https://www.ktpress.rw/2025/09/new-bnr-directive-clarifies-who-can-legally-use-foreign-currency/"
+            }
+          ]
+        },
+        {
+          "id": "health",
+          "q": "What about vaccines, malaria and tap water?",
+          "short": "There's malaria all over Rwanda, and the tap water isn't safe to drink. See a travel clinic 8 weeks before.",
+          "points": [
+            "The US health agency (CDC) recommends malaria tablets for the whole country, Kigali included.",
+            "Hepatitis A and typhoid vaccines are recommended for most travelers.",
+            "You only need a yellow fever certificate if you come from a country where it spreads.",
+            "Rwanda reported no Ebola cases in its notice of May 2026, but checks travelers because of the outbreak in DR Congo.",
+            "People do swim in Lake Kivu. Health agencies advise against swimming in fresh water in Rwanda because of bilharzia, a parasite. If you swim, ask a doctor about a test afterward.",
+            "Hospitals are limited outside Kigali. Get insurance that pays for a medical flight."
+          ],
+          "table": [
+            [
+              "King Faisal Hospital, Kigali",
+              "+250 252 588 888"
+            ],
+            [
+              "CHUK hospital, Kigali",
+              "+250 252 574 444"
+            ],
+            [
+              "Health hotline",
+              "114"
+            ]
+          ],
+          "tip": "This is general information, not medical advice. A doctor who knows your health should decide.",
+          "sources": [
+            {
+              "name": "CDC: Rwanda",
+              "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/rwanda"
+            },
+            {
+              "name": "TravelHealthPro (UK)",
+              "url": "https://travelhealthpro.org.uk/country/187/rwanda"
+            },
+            {
+              "name": "UK government: health",
+              "url": "https://www.gov.uk/foreign-travel-advice/rwanda/health"
+            },
+            {
+              "name": "Rwanda Biomedical Centre",
+              "url": "https://rbc.gov.rw/info-note-for-travelers"
+            }
+          ]
+        },
+        {
+          "id": "stay",
+          "q": "Where should I stay in Kigali and Gisenyi?",
+          "short": "In Kigali, Kiyovu is quiet and central, and Remera is close to the airport. In Gisenyi, stay near the Lake Kivu waterfront.",
+          "points": [
+            "Kiyovu: green, calm and close to downtown.",
+            "Kimihurura: restaurants, cafés and nights out.",
+            "Remera: good value, close to the airport and the stadium.",
+            "Nyarutarama: quiet streets around the golf course.",
+            "Nyamirambo: lively, local and cheap.",
+            "Gisenyi: hotels along Lake Kivu, from small guesthouses to big resorts. It's about 150 km from Kigali, 3 to 4 hours by road."
+          ],
+          "table": [
+            [
+              "Kigali, guesthouse",
+              "from about $11 to $40"
+            ],
+            [
+              "Kigali, mid-range hotel",
+              "about $60 to $150"
+            ],
+            [
+              "Kigali, top hotel",
+              "from about $145 to $400"
+            ],
+            [
+              "Gisenyi, simple room",
+              "about $20 to $50"
+            ],
+            [
+              "Gisenyi, mid-range hotel",
+              "about $75 to $120"
+            ],
+            [
+              "Gisenyi, top hotel",
+              "from about $190 to $340"
+            ]
+          ],
+          "tip": "For the gorillas, book your bed in Musanze or Kinigi as soon as you have the permit.",
+          "sources": [
+            {
+              "name": "Things to do in Kigali: areas and hotels, 2026",
+              "url": "https://thingstodoinkigali.com/where-to-stay/"
+            },
+            {
+              "name": "JetMeAway: Kigali hotels, July 2026",
+              "url": "https://jetmeaway.co.uk/blog/best-hotels-kigali-2026"
+            },
+            {
+              "name": "Expedia: Gisenyi hotels, January 2027 prices",
+              "url": "https://www.expedia.com/Gisenyi-Hotels.d1415.Travel-Guide-Hotels"
+            },
+            {
+              "name": "East Africa Gorilla Safaris: Gisenyi guide, November 2026",
+              "url": "https://eastafricagorillasafaris.com/rubavu-and-gisenyi-travel-guide/"
+            }
+          ]
+        },
+        {
+          "id": "book",
+          "q": "How do I book the gorillas?",
+          "short": "On the Rwanda Development Board's own site, as early as you can. It's $1,500 for most visitors.",
+          "points": [
+            "Pick a free day, fill in the passport details and pay. The permit comes by itself, first come, first served.",
+            "You must be 15 or older.",
+            "Be at the park office in Kinigi at 7:00. If you're late, there's no refund.",
+            "If you trek all day and never meet the family, you get 75% back.",
+            "Lower prices for Africans and residents are only announced until 31 December 2026."
+          ],
+          "table": [
+            [
+              "Most visitors",
+              "$1,500"
+            ],
+            [
+              "African citizens and residents of Africa",
+              "$500"
+            ],
+            [
+              "Rwandans and East Africans",
+              "$200"
+            ]
+          ],
+          "tip": "Use the official site or a tour company you trust, and ask to see the permit in your name.",
+          "sources": [
+            {
+              "name": "Rwanda Development Board: gorilla permits",
+              "url": "https://visitrwandabookings.rdb.rw/rdbportal/mountain-gorilla-tracking"
+            }
+          ]
+        },
+        {
+          "id": "manners",
+          "q": "Which rules surprise visitors in Rwanda?",
+          "short": "No plastic bags, no vapes, and the country pauses one Saturday morning a month.",
+          "points": [
+            "Plastic bags are banned. They're taken from you at the airport.",
+            "Vapes and e-cigarettes are banned too, even for your own use, and you can be fined.",
+            "Umuganda: on the last Saturday of the month people do community work, and most services close from 7:00 to 11:00.",
+            "Don't photograph government buildings, military places or the airport.",
+            "Drones need a permit from the aviation authority, which takes about 2 to 4 weeks. Declare a drone when you land."
+          ],
+          "table": [],
+          "tip": "Pack with cloth or paper bags, and don't plan a transfer on the last Saturday morning.",
+          "sources": [
+            {
+              "name": "UK government: Rwanda laws",
+              "url": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security"
+            },
+            {
+              "name": "Visit Rwanda: drones",
+              "url": "https://www.visitrwanda.com/facts/drones/"
+            },
+            {
+              "name": "US State Department",
+              "url": "https://travel.state.gov/en/international-travel/travel-advisories/rwanda.html"
+            }
+          ]
+        }
+      ]
+    },
+    "Uganda": {
+      "checked": "2026-12-29",
+      "rate": "US$1 was about 4,315 shillings on 29 December 2026.",
+      "topics": [
+        {
+          "id": "safe",
+          "q": "Is Uganda safe right now?",
+          "short": "Many people visit Uganda, and the big parks are open. Governments disagree about the risk, so here is what each one says.",
+          "points": [
+            "Uganda counted 793,815 foreign arrivals from January to June 2026, a bit more than the year before. About 20,600 came from the US and 49,100 from Europe. The national parks had about 167,000 visitors in that time.",
+            "The US has Uganda at level 4 of 4, its highest warning, for crime, health, terrorism and unrest. It went up in May 2026, when Ebola broke out in DR Congo.",
+            "The UK has no 'don't travel' area in Uganda, but says terrorist attacks are very likely. Australia asks for a high degree of caution, with stronger warnings near the borders with South Sudan and DR Congo.",
+            "Some famous parks are near DR Congo. In October 2023 two tourists and their driver were killed in Queen Elizabeth National Park. A registered tour operator knows which roads and areas to use.",
+            "In Kampala the everyday risks are bag snatching, and drinks or snacks from strangers that turn out to be drugged.",
+            "Outside the main towns, night roads are the bigger danger, so plan your drives for the daytime."
+          ],
+          "table": [
+            [
+              "Any emergency",
+              "999"
+            ],
+            [
+              "Police, second number",
+              "112"
+            ]
+          ],
+          "tip": "Coming from the US? Ask your insurer in writing if they cover a level 4 country. Some policies don't.",
+          "sources": [
+            {
+              "name": "US State Department",
+              "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.uga.html"
+            },
+            {
+              "name": "UK government: safety and laws",
+              "url": "https://www.gov.uk/foreign-travel-advice/uganda/safety-and-security"
+            },
+            {
+              "name": "UK government: regional risks",
+              "url": "https://www.gov.uk/foreign-travel-advice/uganda/regional-risks"
+            },
+            {
+              "name": "Smartraveller (Australia)",
+              "url": "https://www.smartraveller.gov.au/destinations/africa/uganda"
+            },
+            {
+              "name": "Uganda Ministry of Tourism: January to June 2026",
+              "url": "https://www.tourism.go.ug/wp-content/uploads/publications/statistics-performance-report-jan-june-2026.pdf"
+            }
+          ]
+        },
+        {
+          "id": "visa",
+          "q": "Do I need a visa for Uganda?",
+          "short": "Most visitors do. Apply online before you fly. A single-entry tourist visa is $50.",
+          "points": [
+            "Use only the official site, visas.immigration.go.ug. Many lookalike sites add their own fees.",
+            "You upload a passport copy, a photo, your travel plan and a hotel booking.",
+            "An answer usually takes 2 to 3 working days, but immigration asks you to apply at least 10 days before.",
+            "The approval is valid for 90 days. Print the letter with the barcode and show it when you land.",
+            "Your passport needs 6 months left and one blank page.",
+            "Citizens of Kenya, Rwanda, Tanzania, Zambia, Singapore, Malta and some other countries don't need a visa."
+          ],
+          "table": [
+            [
+              "Single entry, up to 3 months",
+              "$50 plus bank charge"
+            ],
+            [
+              "East Africa visa (Uganda, Rwanda, Kenya), 90 days",
+              "$100"
+            ]
+          ],
+          "tip": "Visiting Rwanda or Kenya too? The $100 East Africa visa lets you go in and out of all three countries for 90 days.",
+          "sources": [
+            {
+              "name": "Uganda immigration: tourist visa",
+              "url": "https://www.immigration.go.ug/services/tourist-visa"
+            },
+            {
+              "name": "Uganda immigration: online visa rules",
+              "url": "https://immigration.go.ug/mandatory-online-visa-applications-all-visa-prone-travellers-uganda"
+            },
+            {
+              "name": "Uganda Embassy, Washington",
+              "url": "https://washington.mofa.go.ug/node/18"
+            },
+            {
+              "name": "UK government: entry rules",
+              "url": "https://gov.uk/foreign-travel-advice/uganda/entry-requirements"
+            },
+            {
+              "name": "US State Department",
+              "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.uga.html"
+            }
+          ]
+        },
+        {
+          "id": "cost",
+          "q": "What do things cost in Uganda?",
+          "short": "Food and local transport are cheap. Permits, park fees and a car with a driver take most of the budget.",
+          "points": [
+            "Prices move with the season and with who you ask, so use these as a guide.",
+            "Park entry is per person and covers 24 hours. Stay longer and you pay another day."
+          ],
+          "table": [
+            [
+              "Simple local meal",
+              "8,000 to 20,000 UGX"
+            ],
+            [
+              "Dinner for two, mid-range",
+              "55,000 to 140,000 UGX"
+            ],
+            [
+              "Cappuccino",
+              "7,000 to 20,000 UGX"
+            ],
+            [
+              "Local beer",
+              "3,500 to 10,000 UGX"
+            ],
+            [
+              "Gorilla permit",
+              "$800, or $600 in low season"
+            ],
+            [
+              "Murchison Falls park entry",
+              "$45 a day"
+            ],
+            [
+              "Queen Elizabeth park entry",
+              "$40 a day"
+            ],
+            [
+              "Boat trip in either park",
+              "$30"
+            ]
+          ],
+          "tip": "Going in April, May or November? Gorilla permits are $200 cheaper in those months.",
+          "sources": [
+            {
+              "name": "Numbeo: Kampala prices, reported by residents",
+              "url": "https://www.numbeo.com/cost-of-living/in/Kampala"
+            },
+            {
+              "name": "Uganda Wildlife Authority: tariff July 2026 to June 2028 (copy on Muzungu Blog)",
+              "url": "https://www.muzungubloguganda.com/wp-content/uploads/2026/12/Uganda-Wildlife-Authority-permit-and-park-entry-fees.-UWA-Conservation-Tariff-July-2026-June-2028.pdf"
+            }
+          ]
+        },
+        {
+          "id": "arrive",
+          "q": "How do I get to Uganda, and from Entebbe airport to Kampala?",
+          "short": "You land in Entebbe, not Kampala. The drive into the city takes about 45 to 90 minutes, depending on traffic.",
+          "points": [
+            "Direct flights include London Gatwick, Amsterdam, Brussels, Istanbul, Dubai, Doha, Addis Ababa, Nairobi, Kigali and Johannesburg.",
+            "Uber and Bolt show the price before you book. With an airport taxi, agree on the price first and ask if the expressway toll is included.",
+            "The minibus is the cheapest way, but you change in Entebbe town.",
+            "Expect a health check when you land, because of Ebola in DR Congo."
+          ],
+          "table": [
+            [
+              "Public minibus, two rides",
+              "about 7,000 UGX"
+            ],
+            [
+              "Uber or Bolt",
+              "about 80,000 to 120,000 UGX"
+            ],
+            [
+              "Airport taxi",
+              "about 100,000 UGX"
+            ],
+            [
+              "Private transfer",
+              "about $35 to $50"
+            ]
+          ],
+          "tip": "Landing late, or leaving early? Sleep in Entebbe and skip the Kampala traffic.",
+          "sources": [
+            {
+              "name": "FlightConnections: Entebbe",
+              "url": "https://www.flightconnections.com/flights-to-entebbe-ebb"
+            },
+            {
+              "name": "Travel with Hello: transport guide, 2026",
+              "url": "https://www.travelwithhello.com/blog/uganda-transport-guide"
+            },
+            {
+              "name": "Airport Transfer Portal, December 2026",
+              "url": "https://www.airporttransferportal.com/de/airport-guides/ebb/cost-to-city"
+            },
+            {
+              "name": "UK government: health",
+              "url": "https://www.gov.uk/foreign-travel-advice/uganda/health"
+            }
+          ]
+        },
+        {
+          "id": "around",
+          "q": "How do I get around Uganda?",
+          "short": "Uber, Bolt and SafeBoda in Kampala, buses between towns, and a 4x4 with a driver for the parks.",
+          "points": [
+            "SafeBoda started with motorcycle taxis and now has cars too. Load its wallet with mobile money or a card, or through a driver. Faras is another local ride app.",
+            "Boda-bodas (motorcycle taxis) are everywhere and quick in traffic. Accidents are common and some passengers have been mugged, so some governments advise against them.",
+            "Matatus are the shared minibuses. They're cheap, and the UK warns they don't meet its safety standards.",
+            "Skip overnight buses. Some have been robbed.",
+            "You can drive on a UK license for up to 3 months. From elsewhere, bring an international driving permit with your own license. People drive on the left."
+          ],
+          "table": [
+            [
+              "Boda-boda ride",
+              "about 3,000 to 15,000 UGX"
+            ],
+            [
+              "App car in Kampala",
+              "about 8,000 to 25,000 UGX"
+            ],
+            [
+              "Matatu, short trip",
+              "about 2,000 to 5,000 UGX"
+            ],
+            [
+              "Bus Kampala to Jinja",
+              "about 15,000 to 30,000 UGX"
+            ],
+            [
+              "Rental car, no driver",
+              "about $40 to $80 a day"
+            ]
+          ],
+          "tip": "Order your boda in an app instead of on the street. You see the driver's name and the price first.",
+          "sources": [
+            {
+              "name": "Travel with Hello: transport guide, 2026",
+              "url": "https://www.travelwithhello.com/blog/uganda-transport-guide"
+            },
+            {
+              "name": "SafeBoda app",
+              "url": "https://apps.apple.com/ug/app/safeboda/id1274389246"
+            },
+            {
+              "name": "allAfrica: Faras app",
+              "url": "https://allafrica.com/stories/202509030283.html"
+            },
+            {
+              "name": "UK government: safety and laws",
+              "url": "https://www.gov.uk/foreign-travel-advice/uganda/safety-and-security"
+            },
+            {
+              "name": "Smartraveller (Australia)",
+              "url": "https://www.smartraveller.gov.au/destinations/africa/uganda"
+            }
+          ]
+        },
+        {
+          "id": "phone",
+          "q": "Which SIM card or eSIM works in Uganda?",
+          "short": "MTN and Airtel are the two big networks. MTN gives visitors a free tourist SIM at Entebbe airport, and you only pay for the bundle.",
+          "points": [
+            "Bring your passport and your visa to the MTN service center at the airport. An agent registers the SIM for you.",
+            "The tourist SIM works until your visa ends. It's one free SIM per stay.",
+            "Want MTN on an eSIM? Get the tourist SIM first, then ask an MTN service center to move it to an eSIM.",
+            "Airtel has offered eSIMs in its shops since 2023. Bring your passport.",
+            "Want data before you land? Airalo sells a Uganda eSIM that uses the Airtel network. It costs a lot more per GB."
+          ],
+          "table": [
+            [
+              "MTN tourist, 10 GB and 150 minutes, 30 days",
+              "30,000 UGX"
+            ],
+            [
+              "MTN tourist, 30 GB and 450 minutes, 30 days",
+              "85,000 UGX"
+            ],
+            [
+              "MTN tourist, 50 GB and 1,000 minutes, 30 days",
+              "140,000 UGX"
+            ],
+            [
+              "Airalo eSIM, 1 GB for 3 days",
+              "€7"
+            ],
+            [
+              "Airalo eSIM, 5 GB for 7 days",
+              "€24.50"
+            ],
+            [
+              "Airalo eSIM, 10 GB for 30 days",
+              "€47.50"
+            ]
+          ],
+          "tip": "Dial *#06# on your phone. If you see an EID number, it can use an eSIM.",
+          "sources": [
+            {
+              "name": "MTN Uganda: tourist SIM",
+              "url": "https://www.mtn.co.ug/helppersonal/tourist-sim-registration/"
+            },
+            {
+              "name": "eSIM.net: Uganda SIM guide, 2026",
+              "url": "https://www.esim.net/guides/uganda-sim-card-guide"
+            },
+            {
+              "name": "Uganda Standard: Airtel eSIM",
+              "url": "https://www.ugstandard.com/how-to-obtain-airtel-esim-cards-in-uganda"
+            },
+            {
+              "name": "Airalo: Uganda",
+              "url": "https://www.airalo.com/uk/uganda-esim"
+            }
+          ]
+        },
+        {
+          "id": "money",
+          "q": "Can I pay by card in Uganda?",
+          "short": "In bigger hotels, restaurants and supermarkets, yes. For markets, transport and small towns, carry shillings.",
+          "points": [
+            "Take out cash in Kampala, Entebbe or Jinja. Many machines only work for that bank's own customers, and they can run empty.",
+            "Bringing dollars? Take clean notes printed after 2009. Old, torn or marked ones get refused.",
+            "Dollars are useful for lodges and permits.",
+            "Locals pay with MTN Mobile Money and Airtel Money. You need a local SIM and an account for that.",
+            "If a card machine asks, choose to pay in shillings.",
+            "Change money only at a bank or an exchange bureau."
+          ],
+          "table": [
+            [
+              "Tip in a restaurant",
+              "about 5 to 10%"
+            ],
+            [
+              "Tip for a safari guide",
+              "about 30,000 to 75,000 UGX a day"
+            ],
+            [
+              "Tip for a hotel porter",
+              "about 5,000 to 10,000 UGX a bag"
+            ]
+          ],
+          "tip": "Get enough cash before you leave for the parks, and use ATMs that are indoors.",
+          "sources": [
+            {
+              "name": "US State Department",
+              "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.uga.html"
+            },
+            {
+              "name": "Travel with Hello: money guide, 2026",
+              "url": "https://www.travelwithhello.com/blog/uganda-currency-money-guide"
+            },
+            {
+              "name": "Smartraveller (Australia)",
+              "url": "https://www.smartraveller.gov.au/destinations/africa/uganda"
+            },
+            {
+              "name": "UK government: safety and laws",
+              "url": "https://www.gov.uk/foreign-travel-advice/uganda/safety-and-security"
+            }
+          ]
+        },
+        {
+          "id": "health",
+          "q": "What about Ebola, vaccines and malaria in Uganda?",
+          "short": "Uganda's Ebola outbreak is over, but the one next door in DR Congo is not. Malaria is a high risk all over the country.",
+          "points": [
+            "The World Health Organization declared Uganda's outbreak over on 27 August 2026. You'll still be checked at the airport and the borders.",
+            "Some countries kept rules for people coming from Uganda. The US health agency (CDC) sends Americans who were there in the last 21 days through certain airports, and Canada has limits for residents of Uganda. Check before you fly home.",
+            "Since October 2026 immigration says a yellow fever certificate is no longer required to enter. The vaccine is still recommended from 9 months old, and other countries may ask for the certificate afterward.",
+            "Malaria tablets are advised for the whole country. Hepatitis A, typhoid and tetanus vaccines are recommended for most travelers.",
+            "Drink only boiled or bottled water, and skip the ice.",
+            "Lakes and rivers can carry bilharzia. The safe advice is not to swim or wade."
+          ],
+          "table": [
+            [
+              "Ambulance",
+              "999"
+            ]
+          ],
+          "tip": "See a travel clinic 8 weeks before, and get insurance that pays for a medical flight. This is general information, not medical advice.",
+          "sources": [
+            {
+              "name": "UK government: health",
+              "url": "https://www.gov.uk/foreign-travel-advice/uganda/health"
+            },
+            {
+              "name": "TravelHealthPro (UK)",
+              "url": "https://travelhealthpro.org.uk/country/231/uganda"
+            },
+            {
+              "name": "Uganda immigration: online visa rules",
+              "url": "https://immigration.go.ug/mandatory-online-visa-applications-all-visa-prone-travellers-uganda"
+            },
+            {
+              "name": "CDC: Ebola notice",
+              "url": "https://wwwnc.cdc.gov/travel/notices/level1/ebola-uganda"
+            },
+            {
+              "name": "allAfrica: travel limits, December 2026",
+              "url": "https://allafrica.com/stories/202612220061.html"
+            },
+            {
+              "name": "Smartraveller (Australia)",
+              "url": "https://www.smartraveller.gov.au/destinations/africa/uganda"
+            }
+          ]
+        },
+        {
+          "id": "stay",
+          "q": "Where should I stay in Kampala?",
+          "short": "Kololo for a first visit: calm, central and close to restaurants.",
+          "points": [
+            "Kololo: quiet streets, with restaurants and bars along Acacia Avenue.",
+            "Nakasero and the center: markets and offices, busy by day and quiet at night.",
+            "Kabalagala and Kansanga: bars, street food and late nights.",
+            "Bugolobi and Ntinda: malls and calmer streets, good for a longer stay.",
+            "Namirembe and Mengo: history and views, with a few guesthouses."
+          ],
+          "table": [
+            [
+              "Hostel bed",
+              "from about €9 to €21"
+            ],
+            [
+              "Mid-range hotel",
+              "about $45 to $105"
+            ],
+            [
+              "Top hotel",
+              "about $130 to $200"
+            ]
+          ],
+          "tip": "For the gorillas, wait for your permit before you book the lodge. The forest has several starting points, and yours decides where you should sleep.",
+          "sources": [
+            {
+              "name": "Hostelworld: Kampala areas and hostels, October 2026",
+              "url": "https://www.hostelworld.com/blog/?p=1311757"
+            },
+            {
+              "name": "Expedia: Kampala hotel prices",
+              "url": "https://www.expedia.com/Kampala.dx1091"
+            },
+            {
+              "name": "4x4 Uganda: permits by sector",
+              "url": "https://www.4x4uganda.com/?p=4718"
+            }
+          ]
+        },
+        {
+          "id": "book",
+          "q": "How do I book gorilla trekking in Uganda?",
+          "short": "Through a registered Ugandan tour operator. The permit is $800, or $600 in April, May and November.",
+          "points": [
+            "Visitors from abroad can't buy the permit themselves. The operator pays, and the Uganda Wildlife Authority emails the permit to them.",
+            "For June to October and for Christmas, book 6 to 12 months ahead.",
+            "The price includes the guide and park entry for that day. You get one hour with the gorillas.",
+            "You must be 15 or older for gorillas, and 12 for chimpanzees. If you're sick, you can't go.",
+            "Changing the date late costs 25% of the permit. The cheaper low-season permits can't be moved.",
+            "Some sites say gorillas go up to $1,000 in January 2027. The current official price list still says $800."
+          ],
+          "table": [
+            [
+              "Gorillas, most visitors",
+              "$800"
+            ],
+            [
+              "Gorillas in April, May and November",
+              "$600"
+            ],
+            [
+              "Gorillas, foreigners living in Uganda",
+              "$700"
+            ],
+            [
+              "Gorillas, other African citizens",
+              "$500"
+            ],
+            [
+              "Longer gorilla visit (habituation)",
+              "$1,800 from January 2027"
+            ],
+            [
+              "Chimpanzees in Kibale",
+              "$250, or $300 from January 2027 in newer lists"
+            ],
+            [
+              "Golden monkeys, Mgahinga",
+              "$60 plus park entry"
+            ]
+          ],
+          "tip": "Ask your operator for the permit itself and the refund rules in writing before you pay.",
+          "sources": [
+            {
+              "name": "Uganda Wildlife Authority: tariff July 2026 to June 2028 (copy on Muzungu Blog)",
+              "url": "https://www.muzungubloguganda.com/wp-content/uploads/2026/12/Uganda-Wildlife-Authority-permit-and-park-entry-fees.-UWA-Conservation-Tariff-July-2026-June-2028.pdf"
+            },
+            {
+              "name": "Muzungu Blog: how to buy a permit",
+              "url": "https://www.muzungubloguganda.com/?p=11107"
+            },
+            {
+              "name": "allAfrica: permits now sent by email",
+              "url": "https://allafrica.com/stories/202601260615.html"
+            },
+            {
+              "name": "Eclipse Travel: 2027 permit prices",
+              "url": "https://eclipsetravel.co.nz/uganda-primate-permit-update/"
+            },
+            {
+              "name": "Dusk2Dawn Explorers: 2027 fees",
+              "url": "https://www.dusk2dawnexplorers.com/wp-content/uploads/2026/12/uganda-park-fees-guide-2027-2028.pdf"
+            }
+          ]
+        },
+        {
+          "id": "manners",
+          "q": "Which laws surprise visitors in Uganda?",
+          "short": "No camouflage clothes, no photos of official places, and very harsh laws against LGBT+ people.",
+          "points": [
+            "Same-sex relations are illegal, with penalties up to life in prison and in some cases death. Showing support can also bring a prison sentence. The law applies to visitors.",
+            "Leave anything that looks military at home: camouflage, badges and red berets. It's illegal to wear, even for children.",
+            "Don't photograph military, official or diplomatic places. That includes Owen Falls Dam near Jinja.",
+            "Red and yellow are the colors of political parties. Avoid them around political events.",
+            "Drones need government approval, and people have been arrested for flying one.",
+            "Ask before you take someone's photo."
+          ],
+          "table": [],
+          "tip": "Staying past your visa costs about $30 a day, and you can be held until you pay. Check the date in your passport.",
+          "sources": [
+            {
+              "name": "UK government: safety and laws",
+              "url": "https://www.gov.uk/foreign-travel-advice/uganda/safety-and-security"
+            },
+            {
+              "name": "US State Department",
+              "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.uga.html"
+            }
+          ]
+        }
+      ]
+    },
+    "Kenya": {
+      "checked": "2026-12-29",
+      "rate": "US$1 was about 130 shillings (KSh) on 17 December 2026.",
+      "topics": [
+        {
+          "id": "safe",
+          "q": "Is Kenya safe right now?",
+          "short": "The safari parks, Nairobi and the main beach towns are open to visitors. The official warnings are about the Somalia border side and part of the north coast.",
+          "points": [
+            "The UK warns against all travel to Mandera County, most of Garissa County, parts of Wajir County, and Lamu County. Lamu and Manda islands are not part of that warning.",
+            "The UK also says only essential travel to Garissa Town, Moyale, part of Tana River County, and the coast strip between the Tana and Galana rivers.",
+            "The US puts all of Kenya at level 3 of 4, 'reconsider travel'. Its do not travel list includes all of Lamu County, the coast north of Malindi, and Eastleigh and Kibera in Nairobi.",
+            "Muggings, armed robbery and carjacking happen, mostly in big cities and on highways, and more at night. After dark, an app car is the easy choice.",
+            "Protests are common in Nairobi and can turn violent. If you see a political crowd, take another street.",
+            "The next general election is on 10 August 2027, with campaigns from 29 May."
+          ],
+          "table": [
+            [
+              "Emergency",
+              "999"
+            ]
+          ],
+          "tip": "Someone says they're police or security? Ask for ID first. The UK warns that thieves pretend to be both.",
+          "sources": [
+            {
+              "name": "UK government: Kenya",
+              "url": "https://www.gov.uk/foreign-travel-advice/kenya"
+            },
+            {
+              "name": "UK government: safety and laws",
+              "url": "https://www.gov.uk/foreign-travel-advice/kenya/safety-and-security"
+            },
+            {
+              "name": "US State Department",
+              "url": "https://travel.state.gov/en/international-travel/travel-advisories/kenya.html"
+            },
+            {
+              "name": "The Standard: 2027 election date",
+              "url": "https://www.standardmedia.co.ke/counties/article/2001551158/iebc-sets-august-10-2027-as-general-election-date"
+            }
+          ]
+        },
+        {
+          "id": "visa",
+          "q": "Do I need a visa for Kenya?",
+          "short": "Most visitors need an online travel permit called the eTA before they fly, and Kenya's own travel health insurance.",
+          "points": [
+            "Apply at etakenya.go.ke. It usually takes 3 working days, but the UK advises applying at least 2 weeks before.",
+            "US, UK, Canadian, Australian and German passports need the eTA. South Africa, Ghana, Singapore, Malaysia, Jamaica and some others don't for up to 90 days.",
+            "Citizens of Uganda, Rwanda, Tanzania, Burundi, DR Congo and South Sudan don't need it for up to 180 days.",
+            "Since 5 October 2026 most visitors must buy the Kenyan health insurance. Your own policy from home doesn't count. It lasts 90 days.",
+            "No eTA needed for your passport? You may still need the insurance. It's sold separately on eCitizen.",
+            "Your passport needs 6 months left and 2 blank pages. Travel within 90 days of getting the eTA."
+          ],
+          "table": [
+            [
+              "eTA, normal",
+              "from $30"
+            ],
+            [
+              "eTA, fast track",
+              "$100 extra"
+            ],
+            [
+              "Health insurance, adult",
+              "about $48 with fees"
+            ],
+            [
+              "Health insurance, child",
+              "about $25"
+            ]
+          ],
+          "tip": "Have your flight details, a hotel booking and a passport photo ready before you start the form.",
+          "sources": [
+            {
+              "name": "Kenya eTA: questions and fees",
+              "url": "https://etakenya.go.ke/faqs"
+            },
+            {
+              "name": "Kenya eTA: who needs it",
+              "url": "https://www.etakenya.go.ke/how-to-apply"
+            },
+            {
+              "name": "UK government: entry rules",
+              "url": "https://www.gov.uk/foreign-travel-advice/kenya/entry-requirements"
+            },
+            {
+              "name": "Kenya Embassy, Washington DC",
+              "url": "https://kenyaembassydc.org/eta/"
+            },
+            {
+              "name": "VisasNews: the insurance explained",
+              "url": "https://visasnews.com/en/kenyas-mandatory-travel-insurance-what-visitors-need-to-know/"
+            }
+          ]
+        },
+        {
+          "id": "cost",
+          "q": "What do things cost in Kenya?",
+          "short": "City life is affordable. Park fees and safari lodges are what make a trip expensive.",
+          "points": [
+            "The city prices are typical for Nairobi. They move with the area and the season, so use them as a guide.",
+            "Park fees are per adult per day, for visitors who don't live in Africa. Children pay about half in most parks."
+          ],
+          "table": [
+            [
+              "Simple meal",
+              "about 875 KSh"
+            ],
+            [
+              "Dinner for two, mid-range",
+              "about 4,500 KSh"
+            ],
+            [
+              "Cappuccino",
+              "about 330 KSh"
+            ],
+            [
+              "Local beer",
+              "about 300 KSh"
+            ],
+            [
+              "Nairobi National Park",
+              "$80"
+            ],
+            [
+              "Amboseli or Lake Nakuru",
+              "$90"
+            ],
+            [
+              "Maasai Mara, January to June",
+              "$100"
+            ],
+            [
+              "Maasai Mara, July to December",
+              "$200"
+            ]
+          ],
+          "tip": "Comparing safaris? Ask each company if the park fees are inside the price. That can change the total a lot.",
+          "sources": [
+            {
+              "name": "CityCost: Nairobi prices, December 2026",
+              "url": "https://citycost.org/nairobi/"
+            },
+            {
+              "name": "Kenya Wildlife Service: park fees",
+              "url": "https://kws.go.ke/wp-content/uploads/2026/05/KWS-Conservation-Fee-October-2025.pdf"
+            },
+            {
+              "name": "PaybillKe: Maasai Mara fees, October 2026",
+              "url": "https://paybillke.com/guides/maasai-mara-entry-fees-2026"
+            }
+          ]
+        },
+        {
+          "id": "arrive",
+          "q": "How do I get to Nairobi, and from the airport into town?",
+          "short": "Nairobi's main airport (NBO) is about 15 km from the center, 25 to 35 minutes when traffic is light.",
+          "points": [
+            "Direct flights include London, Paris, Amsterdam, Brussels, Frankfurt, Istanbul, Dubai, Doha, New York, Mumbai, Addis Ababa, Kigali and Johannesburg.",
+            "At rush hour, about 7:00 to 9:00 and 16:00 to 19:00, allow 60 to 80 minutes.",
+            "Uber and Bolt both pick up at the airport. Follow the pickup point in the app. It can be a 2 to 5 minute walk from the doors.",
+            "The expressway has a toll. Drivers may skip it unless you agree to pay.",
+            "There's a cheap city bus too, but it takes 40 to 70 minutes."
+          ],
+          "table": [
+            [
+              "Airport bus",
+              "about 100 to 200 KSh"
+            ],
+            [
+              "Uber or Bolt to the center or Westlands",
+              "about 1,600 to 3,000 KSh"
+            ],
+            [
+              "Official airport taxi",
+              "about 2,500 to 3,000 KSh"
+            ],
+            [
+              "Hotel pick-up",
+              "about 4,000 to 6,000 KSh"
+            ]
+          ],
+          "tip": "Landing at night? Book a hotel pick-up or an app car. The US advises against unlicensed taxis from the roadside.",
+          "sources": [
+            {
+              "name": "FlightConnections: Nairobi",
+              "url": "https://www.flightconnections.com/flights-to-nairobi-nbo"
+            },
+            {
+              "name": "The Traveler: airport rides, 2026",
+              "url": "https://www.thetraveler.org/nairobi-jkia-uber-bolt-pickup-guide-zones-prices-tips/"
+            },
+            {
+              "name": "AirConnect: Nairobi airport transport",
+              "url": "https://airconnect.live/en/airports/nairobi-airport-transport-guide"
+            },
+            {
+              "name": "Travel with Hello: Kenya transport, 2026",
+              "url": "https://www.travelwithhello.com/blog/kenya-transport-guide"
+            },
+            {
+              "name": "US State Department",
+              "url": "https://travel.state.gov/en/international-travel/travel-advisories/kenya.html"
+            }
+          ]
+        },
+        {
+          "id": "around",
+          "q": "How do I get around Kenya?",
+          "short": "Uber and Bolt in Nairobi and Mombasa, the train between them, and a safari car or small plane for the parks.",
+          "points": [
+            "Uber and Bolt are the apps to download. They thin out in small towns and safari areas. Uber's lowest fare in Nairobi is 220 shillings.",
+            "Matatus are the shared minibuses. They're cheap, but the UK warns about serious accidents and robberies on them.",
+            "The Madaraka Express train links Nairobi and Mombasa. Trains leave both ends at 8:00, 15:00 and 22:00. Check again before you pay.",
+            "The Nairobi station is in Syokimau, outside the center. Be there an hour early, with your passport.",
+            "Small planes fly from Nairobi to Mombasa, Malindi and the safari airstrips.",
+            "People drive on the left. The UK says to avoid driving at night."
+          ],
+          "table": [
+            [
+              "Matatu, short trip",
+              "50 to 200 KSh"
+            ],
+            [
+              "App car in the city",
+              "about 300 to 1,500 KSh"
+            ],
+            [
+              "Train to Mombasa, economy",
+              "1,500 KSh"
+            ],
+            [
+              "Train to Mombasa, first class",
+              "4,500 KSh"
+            ],
+            [
+              "Train to Mombasa, premium",
+              "12,000 KSh"
+            ],
+            [
+              "Bus Nairobi to Mombasa",
+              "about 1,000 to 3,500 KSh"
+            ],
+            [
+              "Small rental car",
+              "from about 4,000 KSh a day"
+            ]
+          ],
+          "tip": "Train tickets open 60 days ahead. The site asks for M-Pesa, so set that up first or buy at the station.",
+          "sources": [
+            {
+              "name": "Kenya Railways: ticket questions",
+              "url": "https://metickets.krc.co.ke/faqs.php"
+            },
+            {
+              "name": "Kenyans.co.ke: train fares, December 2026",
+              "url": "https://kenyans.co.ke/news/130404-kenya-train-travel-guide-sgr-commuter-fares-classes-and-services"
+            },
+            {
+              "name": "PaybillKe: train times, September 2026",
+              "url": "https://paybillke.com/sgr/schedule-and-stations"
+            },
+            {
+              "name": "Travel with Hello: Kenya transport, 2026",
+              "url": "https://www.travelwithhello.com/blog/kenya-transport-guide"
+            },
+            {
+              "name": "TechEconomy: Uber fares, December 2026",
+              "url": "https://techeconomy.ng/uber-nairobi-fares-bolt-kenya-minimum-prices"
+            },
+            {
+              "name": "UK government: safety and laws",
+              "url": "https://www.gov.uk/foreign-travel-advice/kenya/safety-and-security"
+            }
+          ]
+        },
+        {
+          "id": "phone",
+          "q": "Which SIM card or eSIM works in Kenya?",
+          "short": "Safaricom has the widest coverage, safari areas included. A SIM costs about 100 shillings plus data.",
+          "points": [
+            "Safaricom and Airtel are the two main networks. Airtel is cheaper, but it can be weaker in the parks.",
+            "Both have shops at Nairobi airport. Bring your real passport. They scan it and take your photo.",
+            "Both do eSIMs too, set up in their own shops. Safaricom lists its eSIM at 150 to 250 shillings.",
+            "A travel eSIM bought online works when you land, but it's data only, with no Kenyan number.",
+            "You need a Kenyan number for M-Pesa, the phone money everyone uses.",
+            "There may be no signal deep inside the parks, so save your maps first."
+          ],
+          "table": [
+            [
+              "Safaricom, 2.5 GB for 7 days",
+              "about 200 KSh"
+            ],
+            [
+              "Safaricom, 7 GB for 30 days",
+              "about 500 KSh"
+            ],
+            [
+              "Safaricom, 15 GB for 30 days",
+              "about 1,000 KSh"
+            ],
+            [
+              "Airtel, 5 GB for 7 days",
+              "about 250 KSh"
+            ],
+            [
+              "Airtel, 25 GB for 30 days",
+              "about 1,000 KSh"
+            ],
+            [
+              "Kwetu travel eSIM, 5 GB for 30 days",
+              "$22.80"
+            ]
+          ],
+          "tip": "Dial *#06# on your phone. If you see an EID number, it can use an eSIM.",
+          "sources": [
+            {
+              "name": "Safaricom: eSIM questions",
+              "url": "https://www.safaricom.co.ke/media-center-landing/frequently-asked-questions/safaricom-esim"
+            },
+            {
+              "name": "Airtel Kenya: eSIM",
+              "url": "https://www.airtelkenya.com/ke/personal/esim"
+            },
+            {
+              "name": "Too Many Adapters: SIM cards in Kenya",
+              "url": "https://toomanyadapters.com/buying-sim-card-kenya/"
+            },
+            {
+              "name": "PaybillKe: SIM or eSIM, 2026",
+              "url": "https://paybillke.com/guides/tourist-sim-vs-esim-kenya-2026"
+            },
+            {
+              "name": "Shopika: Safaricom bundles, May 2026",
+              "url": "https://shopika.com/blog/best-safaricom-bundles-kenya"
+            },
+            {
+              "name": "Kenyans.co.ke: Airtel bundles, July 2026",
+              "url": "https://www.kenyans.co.ke/featured/125692-airtel-kenya-increases-data-offers-customers-get-more-gbs-same-prices"
+            }
+          ]
+        },
+        {
+          "id": "money",
+          "q": "Can I pay by card in Kenya?",
+          "short": "In bigger hotels, malls and restaurants, yes. For markets and small shops, use M-Pesa or cash.",
+          "points": [
+            "M-Pesa is money on your phone. Visitors can sign up with a passport and a Safaricom SIM. It takes about 20 minutes.",
+            "Load it with cash at any M-Pesa agent. Putting money in is free.",
+            "Some hotels and lodges add 3 to 5% when you pay by card.",
+            "The national parks don't take cash. You pay online by M-Pesa or Visa.",
+            "Bringing dollars? Take clean, newer notes. Old ones are often refused."
+          ],
+          "table": [
+            [
+              "Taking 5,000 KSh out of M-Pesa",
+              "69 KSh"
+            ],
+            [
+              "Restaurant tip",
+              "about 10% if no service charge"
+            ],
+            [
+              "Driver-guide tip, group safari",
+              "$10 to $20 per person a day"
+            ],
+            [
+              "Camp staff tip",
+              "about $5 to $15 per person a night"
+            ]
+          ],
+          "tip": "Bring two cards and keep them in different places, with some cash as a backup.",
+          "sources": [
+            {
+              "name": "PaybillKe: M-Pesa for tourists, 2026",
+              "url": "https://paybillke.com/guides/mpesa-for-tourists"
+            },
+            {
+              "name": "PaybillKe: money and phone guide, 2026",
+              "url": "https://paybillke.com/guides/kenya-for-tourists-connectivity-and-money-2026"
+            },
+            {
+              "name": "SafariFind: money and tips, September 2026",
+              "url": "https://safarifind.com/blog/money-in-kenya-currency-cards-atms-tipping-2026"
+            },
+            {
+              "name": "Kenya Wildlife Service: how to pay",
+              "url": "https://kws.go.ke/faqs/"
+            },
+            {
+              "name": "The Kenya Times: exchange rate, December 2026",
+              "url": "https://thekenyatimes.com/business/kenyan-shilling-weakens-against-us-dollar-as-cbk-reveals-latest-exchange-rate/"
+            }
+          ]
+        },
+        {
+          "id": "health",
+          "q": "What about vaccines, malaria and tap water in Kenya?",
+          "short": "Malaria risk is high in most of Kenya, but very low in Nairobi. Drink bottled, boiled or filtered water, and see a travel clinic 8 weeks before.",
+          "points": [
+            "UK health advice recommends malaria tablets for most of the country. In Nairobi and above 2,500 m, avoiding bites is enough.",
+            "Hepatitis A, typhoid and tetanus vaccines are recommended for most travelers.",
+            "You need a yellow fever certificate if you come from a country where it spreads. The vaccine is also advised for some game reserves.",
+            "Kenya declared its Ebola outbreak over on 23 December 2026. Extra checks go on for 90 days, and some countries may screen people arriving from Kenya.",
+            "Some lakes and rivers carry bilharzia, a parasite, so health agencies advise against swimming in fresh water. The sea is fine for that.",
+            "Good care is mainly in Nairobi, Mombasa and Kisumu, and hospitals often want payment first. Get insurance that pays for a medical flight."
+          ],
+          "table": [
+            [
+              "Ambulance",
+              "999"
+            ],
+            [
+              "Aga Khan University Hospital, Nairobi (24 hours)",
+              "+254 20 366 2021"
+            ]
+          ],
+          "tip": "This is general information, not medical advice. A doctor who knows your health should decide.",
+          "sources": [
+            {
+              "name": "TravelHealthPro (UK)",
+              "url": "https://www.travelhealthpro.org.uk/country/117/kenya"
+            },
+            {
+              "name": "UK government: health",
+              "url": "https://www.gov.uk/foreign-travel-advice/kenya/health"
+            },
+            {
+              "name": "US State Department",
+              "url": "https://travel.state.gov/en/international-travel/travel-advisories/kenya.html"
+            },
+            {
+              "name": "Aga Khan University Hospital: emergency",
+              "url": "https://hospitals.aku.edu/nairobi/Departments/Pages/emergency.aspx"
+            }
+          ]
+        },
+        {
+          "id": "stay",
+          "q": "Where should I stay in Nairobi?",
+          "short": "Westlands for restaurants and malls on a first visit. Karen if you're here for the animals and the quiet.",
+          "points": [
+            "Westlands: restaurants, shopping and nights out, about 20 minutes from the center.",
+            "Karen and Lang'ata: green and calm, near the Giraffe Centre and Nairobi National Park. You need a car.",
+            "Kilimani: leafy streets and local places to eat, about 15 minutes from the center.",
+            "Gigiri: the UN area. Forest walks in Karura, but expensive.",
+            "City center: cheapest and close to transport, but noisy. Don't walk there after dark."
+          ],
+          "table": [
+            [
+              "Budget room",
+              "about $27 to $64"
+            ],
+            [
+              "Mid-range hotel",
+              "about $75 to $160"
+            ],
+            [
+              "Top hotel",
+              "from about $190 to $480"
+            ]
+          ],
+          "tip": "Nairobi traffic is slow. Pick the area closest to what you want to see, or to your next flight.",
+          "sources": [
+            {
+              "name": "GoTripzi: Nairobi areas and prices, 2026",
+              "url": "https://gotripzi.com/destinations/nairobi-ke/where-to-stay"
+            },
+            {
+              "name": "Accor: best areas in Nairobi",
+              "url": "https://all.accor.com/a/en/limitless/thematics/travel-tips-guides/best-areas-in-nairobi.html"
+            },
+            {
+              "name": "UK government: safety and laws",
+              "url": "https://www.gov.uk/foreign-travel-advice/kenya/safety-and-security"
+            }
+          ]
+        },
+        {
+          "id": "book",
+          "q": "How do I book and pay for Kenya's parks and the Maasai Mara?",
+          "short": "National parks are paid online at KWSPay. The Maasai Mara is run by the county, so it has its own tickets.",
+          "points": [
+            "For Nairobi, Amboseli, Tsavo and Lake Nakuru, pay on kwspay.ecitizen.go.ke by M-Pesa or Visa. One entry, up to 24 hours. Tour companies have reported a 5% fee added at checkout.",
+            "A Mara ticket runs from 6:00 to 18:00. Stay the night inside the reserve and you pay again for the next day.",
+            "The west side, called the Mara Triangle, takes no cash. Pay by card or M-Pesa. For other gates, ask your lodge how to pay.",
+            "Mara children aged 9 to 17 pay $50. Age 8 and under is free.",
+            "I found no Mara prices announced for 2027 yet, so check before you pay.",
+            "The baby elephants at Sheldrick in Nairobi open from 11:00 to 12:00. No same-day booking, and you pay the Nairobi park fee on top."
+          ],
+          "table": [
+            [
+              "Maasai Mara, January to June",
+              "$100 a day"
+            ],
+            [
+              "Maasai Mara, July to December",
+              "$200 a day"
+            ],
+            [
+              "Amboseli or Lake Nakuru",
+              "$90"
+            ],
+            [
+              "Nairobi, Tsavo East or Tsavo West",
+              "$80"
+            ],
+            [
+              "Hell's Gate",
+              "$50"
+            ],
+            [
+              "Watamu, Malindi or Kisite marine parks",
+              "$25"
+            ],
+            [
+              "Sheldrick elephants",
+              "$20"
+            ]
+          ],
+          "tip": "Seeing more than one park? The Tsavo West and Amboseli package is $150, against $170 for the two apart.",
+          "sources": [
+            {
+              "name": "Kenya Wildlife Service: park fees",
+              "url": "https://kws.go.ke/wp-content/uploads/2026/05/KWS-Conservation-Fee-October-2025.pdf"
+            },
+            {
+              "name": "Kenya Wildlife Service: how to pay",
+              "url": "https://kws.go.ke/faqs/"
+            },
+            {
+              "name": "PaybillKe: Maasai Mara fees, October 2026",
+              "url": "https://paybillke.com/guides/maasai-mara-entry-fees-2026"
+            },
+            {
+              "name": "Mara Triangle: tickets",
+              "url": "https://www.maratriangle.org/conservation-fees-1"
+            },
+            {
+              "name": "Sheldrick Wildlife Trust: nursery visit",
+              "url": "https://www.sheldrickwildlifetrust.org/nursery-visit"
+            },
+            {
+              "name": "AllAfrica: the 5% payment fee",
+              "url": "https://allafrica.com/stories/202511030696.html"
+            }
+          ]
+        },
+        {
+          "id": "manners",
+          "q": "Which rules surprise visitors in Kenya?",
+          "short": "No plastic bags, no smoking in most public places, and no photos of official buildings.",
+          "points": [
+            "Plastic carrier bags are banned, for visitors too. Duty-free bags are often taken at the airport.",
+            "In parks, forests and on beaches, throwaway plastic bottles, cups, plates, straws and cutlery are banned as well.",
+            "Don't photograph official buildings, embassies or airports. It's illegal.",
+            "Bringing a drone in needs approval from the Kenya Civil Aviation Authority first.",
+            "Same-sex relations are illegal, and showing affection in public can lead to arrest.",
+            "Carry ID. A copy of your passport is usually fine. On the coast, dress modestly away from the resorts."
+          ],
+          "table": [],
+          "tip": "Pack a refillable bottle and a cloth bag. They solve most of the plastic rules.",
+          "sources": [
+            {
+              "name": "UK government: safety and laws",
+              "url": "https://www.gov.uk/foreign-travel-advice/kenya/safety-and-security"
+            },
+            {
+              "name": "UK government: entry rules",
+              "url": "https://www.gov.uk/foreign-travel-advice/kenya/entry-requirements"
+            },
+            {
+              "name": "NEMA Kenya: plastic rules",
+              "url": "https://nema.go.ke/wp-content/uploads/2025/11/Bronchure-on-Plastic-management-in-Kenya.pdf"
+            },
+            {
+              "name": "Deep Arrival: plastic bags at the airport",
+              "url": "https://deeparrival.com/insights/travel-explained/kenya-plastic-bag-ban-airport-duty-free/"
+            },
+            {
+              "name": "Nation: plastic ban in parks",
+              "url": "https://nation.africa/news/Kenya-bans-single-use-plastic-products-in-parks/1056-5146594-p59agz/index.html"
+            }
+          ]
+        }
+      ]
+    },
+    "Tanzania": {
+      "checked": "2026-12-29",
+      "rate": "US$1 was about 2,790 shillings on 29 December 2026.",
+      "topics": [
+        {
+          "id": "safe",
+          "q": "Is Tanzania safe right now?",
+          "short": "Most trips go fine with normal care. The official warnings are about the far south, near the border with Mozambique. The US rates Tanzania level 2 of 4, 'exercise increased caution'.",
+          "points": [
+            "The US lowered its warning from level 3 in October 2026. It still says to reconsider travel to the Mtwara region in the south, because of terrorism.",
+            "The UK and Canada warn about the strip along the Mozambique border: 20 km for the UK, 10 km for Canada. The safari parks, Kilimanjaro and Zanzibar are far from there.",
+            "Protests can start with little notice and turn violent, and the internet can go down. Keep away from crowds.",
+            "Bag snatching and robbery happen, above all in Dar es Salaam. Don't fight back.",
+            "Fake taxi drivers have kidnapped visitors to make them empty their bank account. Use an app car or a taxi your hotel calls, and check the plate."
+          ],
+          "table": [
+            [
+              "Police",
+              "112"
+            ],
+            [
+              "Fire",
+              "114"
+            ],
+            [
+              "Ambulance",
+              "115"
+            ]
+          ],
+          "tip": "Ambulances aren't reliable. Save the number of your hotel and your insurer too.",
+          "sources": [
+            {
+              "name": "US State Department",
+              "url": "https://travel.state.gov/en/international-travel/travel-advisories/tanzania.html"
+            },
+            {
+              "name": "Government of Canada: Tanzania",
+              "url": "https://travel.gc.ca/destinations/tanzania"
+            },
+            {
+              "name": "Smartraveller (Australia)",
+              "url": "https://www.smartraveller.gov.au/destinations/africa/tanzania"
+            },
+            {
+              "name": "UK government: Tanzania",
+              "url": "https://www.gov.uk/foreign-travel-advice/tanzania"
+            }
+          ]
+        },
+        {
+          "id": "visa",
+          "q": "Do I need a visa for Tanzania and Zanzibar?",
+          "short": "Many visitors do. It's $50 for most passports and $100 for Americans, online or on arrival, plus a $44 government insurance.",
+          "points": [
+            "US passport holders have to take the $100 multiple entry visa, even for one trip. The embassy lists $100 for Irish citizens too.",
+            "Apply on the immigration website. It can take up to 10 days. Some nationalities can't get a visa on arrival and should apply two months ahead.",
+            "Your passport needs 6 months left and a blank page. You also have to show a return ticket.",
+            "The insurance has been required on the mainland since October 2026, and in Zanzibar since 2024. Your own travel insurance doesn't replace it.",
+            "Going to both? Buy the insurance for the place where you land first. That one policy covers the whole trip, for up to 92 days."
+          ],
+          "table": [
+            [
+              "Single entry, up to 90 days",
+              "$50"
+            ],
+            [
+              "Multiple entry, one year (up to 90 days a visit)",
+              "$100"
+            ],
+            [
+              "Transit, up to 7 days",
+              "$30"
+            ],
+            [
+              "Insurance, adult",
+              "$44"
+            ],
+            [
+              "Insurance, child 3 to 17",
+              "$22"
+            ]
+          ],
+          "tip": "Buy the insurance online before you fly: inbound.nicinsurance.co.tz if you land on the mainland, inbound.visitzanzibar.go.tz if you land in Zanzibar.",
+          "sources": [
+            {
+              "name": "Tanzania immigration: visa guidelines",
+              "url": "https://visa.immigration.go.tz/guidelines"
+            },
+            {
+              "name": "Tanzania Embassy in the US: visas",
+              "url": "https://www.us.tzembassy.go.tz/services/type-of-visa"
+            },
+            {
+              "name": "US State Department",
+              "url": "https://travel.state.gov/en/international-travel/travel-advisories/tanzania.html"
+            },
+            {
+              "name": "ATTA: mandatory insurance update, 2026",
+              "url": "https://atta.travel/resource/tanzania-s-mandatory-travel-insurance-implementation-update.html"
+            },
+            {
+              "name": "Wego: Tanzania travel insurance, 2026",
+              "url": "https://blog.wego.com/tanzania-travel-insurance/"
+            }
+          ]
+        },
+        {
+          "id": "cost",
+          "q": "How much does a trip to Tanzania cost?",
+          "short": "Food and buses are cheap. The parks and Kilimanjaro are what make a trip expensive.",
+          "points": [
+            "Backpackers get by on about $35 a day, without safaris.",
+            "Park fees count for 24 hours from the moment you enter, per person.",
+            "Sleeping inside the Serengeti adds a fee of about $59 to $71 a night. Some camps include it in their price, so ask."
+          ],
+          "table": [
+            [
+              "Simple lunch in Dar es Salaam",
+              "about $3"
+            ],
+            [
+              "Cappuccino",
+              "about $2"
+            ],
+            [
+              "Beer in a pub",
+              "about $1"
+            ],
+            [
+              "Serengeti, 24 hours",
+              "about $71 low season, $83 peak"
+            ],
+            [
+              "Ngorongoro, 24 hours",
+              "about $71"
+            ],
+            [
+              "Driving down into the crater",
+              "$295 per car"
+            ],
+            [
+              "Tarangire or Lake Manyara, 24 hours",
+              "about $59"
+            ],
+            [
+              "Kilimanjaro park fees, 7 days",
+              "about $956"
+            ]
+          ],
+          "tip": "Compare safari prices line by line: park fees, crater fee, sleeping fee and tips. A cheap quote often leaves one out.",
+          "sources": [
+            {
+              "name": "Living Cost: Dar es Salaam, June 2026",
+              "url": "https://livingcost.org/cost/tanzania/dar-es-salaam"
+            },
+            {
+              "name": "Hostelz: Tanzania budget, December 2026",
+              "url": "https://www.hostelz.com/en/backpacker-budget/tanzania"
+            },
+            {
+              "name": "Jaynevy Tours: safari park fees, 2026",
+              "url": "https://www.jaynevytours.com/tanzania-safari-park-fees.html"
+            },
+            {
+              "name": "Serengeti park fees 2025 to 2026 (tour company)",
+              "url": "https://www.serengetiparktanzania.com/information/2025-2026-serengeti-national-park-entrance-fees"
+            },
+            {
+              "name": "Jaynevy Tours: Kilimanjaro park fees",
+              "url": "https://www.jaynevytours.com/kilimanjaro-park-fees.html"
+            }
+          ]
+        },
+        {
+          "id": "arrive",
+          "q": "Which airport should I fly into for Tanzania?",
+          "short": "Kilimanjaro (JRO) for safaris and the mountain, Dar es Salaam (DAR) for the coast and the train, Zanzibar (ZNZ) for the beach.",
+          "points": [
+            "Direct flights to Kilimanjaro include Amsterdam, Paris, Brussels, London Gatwick, Istanbul, Doha, Addis Ababa and Nairobi.",
+            "Direct flights to Dar es Salaam include Amsterdam, Istanbul, Dubai, Doha, Mumbai, Johannesburg and Nairobi.",
+            "Kilimanjaro airport also has direct flights to Zanzibar, so safari first and beach after is easy.",
+            "Dar es Salaam airport is about 12 km from the center. With traffic that takes 25 to 90 minutes.",
+            "Taxis have no meter. Agree on the price before your bags go in."
+          ],
+          "table": [
+            [
+              "Dar airport to town, Bolt or Uber",
+              "about 15,000 to 30,000 TZS"
+            ],
+            [
+              "Dar airport to town, taxi",
+              "about 40,000 to 70,000 TZS"
+            ],
+            [
+              "Kilimanjaro airport to Moshi, taxi",
+              "about $30 to $50"
+            ],
+            [
+              "Kilimanjaro airport to Arusha, taxi",
+              "about $55 to $75"
+            ],
+            [
+              "Zanzibar airport to Stone Town, taxi",
+              "about $10 to $20"
+            ],
+            [
+              "Zanzibar airport to Nungwi, taxi",
+              "about $35 to $65"
+            ]
+          ],
+          "tip": "Going on safari or climbing? Ask your tour company if the airport pick-up is already in the price.",
+          "sources": [
+            {
+              "name": "FlightConnections: Kilimanjaro",
+              "url": "https://www.flightconnections.com/flights-to-kilimanjaro-jro"
+            },
+            {
+              "name": "FlightConnections: Dar es Salaam",
+              "url": "https://www.flightconnections.com/flights-to-dar-es-salaam-dar"
+            },
+            {
+              "name": "Airport Transfer Portal: Dar es Salaam, 2026",
+              "url": "https://www.airporttransferportal.com/en/airport-guides/dar/cost-to-city"
+            },
+            {
+              "name": "AirConnect: Dar es Salaam airport",
+              "url": "https://airconnect.live/en/airports/dar-es-salaam-airport-transport-guide"
+            },
+            {
+              "name": "The Traveler: Kilimanjaro airport taxis, 2026",
+              "url": "https://www.thetraveler.org/kilimanjaro-airport-taxi-guide-fares-routes-tips/"
+            },
+            {
+              "name": "The Traveler: Zanzibar airport taxis, 2026",
+              "url": "https://www.thetraveler.org/zanzibar-airport-taxi-guide-fares-cash-negotiation-tips/"
+            },
+            {
+              "name": "Nomado: getting around Zanzibar",
+              "url": "https://www.nomadotravel.app/en/guides/getting-around-zanzibar"
+            }
+          ]
+        },
+        {
+          "id": "around",
+          "q": "How do I get around Tanzania?",
+          "short": "Bolt or Uber in Dar es Salaam, the fast train to Dodoma, the ferry to Zanzibar, and a 4x4 with a driver for the parks.",
+          "points": [
+            "In Dar es Salaam, one 2025 guide found Bolt usually cheaper than Uber. Some drivers want cash.",
+            "In Zanzibar, don't count on an app. Uber has a page for the island, but a 2026 guide says it doesn't run there. Agree on taxi prices first.",
+            "The fast train takes about 3 hours from Dar es Salaam to Dodoma, against 8 by road.",
+            "The ferry from Dar es Salaam to Zanzibar takes about 1 to 1.5 hours, from 7:00 to 16:30. Azam Marine and Zan Fast Ferries run it.",
+            "Minibuses (dala dala), tuk tuks (bajaji) and motorbike taxis (boda boda) are cheap, but the US advises visitors to avoid all three.",
+            "People drive on the left. In the rainy seasons many roads need a 4x4."
+          ],
+          "table": [
+            [
+              "Dar city bus (BRT)",
+              "about 750 TZS"
+            ],
+            [
+              "Dala dala in Dar",
+              "about 500 TZS"
+            ],
+            [
+              "Tuk tuk, short ride in the center",
+              "up to about 5,000 TZS"
+            ],
+            [
+              "Fast train Dar to Dodoma, regular class",
+              "about 35,000 to 50,000 TZS"
+            ],
+            [
+              "Fast train Dar to Dodoma, business or royal",
+              "about 120,000 to 150,000 TZS"
+            ],
+            [
+              "Ferry Dar to Zanzibar, booked online",
+              "about €31 to €106"
+            ],
+            [
+              "Zanzibar scooter",
+              "about $15 to $30 a day"
+            ],
+            [
+              "Zanzibar car with driver",
+              "about $80 to $120 a day"
+            ]
+          ],
+          "tip": "Buy ferry tickets ahead, from the company or a booking site you trust.",
+          "sources": [
+            {
+              "name": "Cestee: getting around Dar es Salaam",
+              "url": "https://www.cestee.com/destination/tanzania/dar-es-salaam/getting-around"
+            },
+            {
+              "name": "Uber: Zanzibar",
+              "url": "https://uber.com/global/bn/cities/zanzibar"
+            },
+            {
+              "name": "Nomado: getting around Zanzibar",
+              "url": "https://www.nomadotravel.app/en/guides/getting-around-zanzibar"
+            },
+            {
+              "name": "The Citizen: riding the fast train",
+              "url": "https://www.thecitizen.co.tz/tanzania/oped/my-sgr-experience-the-good-the-bad-and-the-ugly-5341844"
+            },
+            {
+              "name": "TanzaniaInvest: express train to Dodoma",
+              "url": "https://tanzaniainvest.com/transport/sgr-railways-launches-emu-service-dar-es-salaam-dodoma"
+            },
+            {
+              "name": "Ferryscanner: Dar es Salaam to Zanzibar",
+              "url": "https://www.ferryscanner.com/en/ferry-routes/ferry-dar-es-salaam-zanzibar"
+            },
+            {
+              "name": "US State Department",
+              "url": "https://travel.state.gov/en/international-travel/travel-advisories/tanzania.html"
+            }
+          ]
+        },
+        {
+          "id": "phone",
+          "q": "Which SIM card or eSIM works in Tanzania?",
+          "short": "Vodacom has the widest coverage. A SIM with 5 GB for a week costs about 11,000 shillings, and you need your passport.",
+          "points": [
+            "The networks are Vodacom, Airtel, Yas (it used to be Tigo), Halotel and TTCL.",
+            "Going to the Serengeti and Ngorongoro? One 2026 guide found Airtel stronger there.",
+            "Vodacom has a shop right outside international arrivals at Dar es Salaam airport. In Zanzibar, try the airport or Darajani market.",
+            "Vodacom does have an eSIM. You set it up in a Vodacom shop. I couldn't confirm the price, or an eSIM from the other networks.",
+            "Want data before you land? Airalo's eSIM runs on Vodacom. It's data only, with no phone number.",
+            "Buy at an official shop. Tourists get overcharged by people who offer to 'help'."
+          ],
+          "table": [
+            [
+              "Vodacom SIM card",
+              "about 1,000 TZS"
+            ],
+            [
+              "Vodacom, 5 GB for a week",
+              "about 10,000 TZS"
+            ],
+            [
+              "Local 30-day plan",
+              "about 30,000 to 35,000 TZS"
+            ],
+            [
+              "Travel eSIM, 1 GB for 7 days",
+              "about $4"
+            ],
+            [
+              "Travel eSIM, 3 GB for 15 days",
+              "about $9"
+            ],
+            [
+              "Travel eSIM, 10 GB for 30 days",
+              "about $28"
+            ]
+          ],
+          "tip": "Dial *#06# on your phone. If you see an EID number, it can use an eSIM.",
+          "sources": [
+            {
+              "name": "Too Many Adapters: Tanzania SIM cards, 2026",
+              "url": "https://toomanyadapters.com/buying-sim-card-tanzania/"
+            },
+            {
+              "name": "Holafly: Tanzania SIM cards, 2026",
+              "url": "https://esim.holafly.com/sim-card/tanzania-sim-card/"
+            },
+            {
+              "name": "The Citizen: Vodacom eSIM",
+              "url": "https://thecitizen.co.tz/tanzania/business/vodacom-tanzania-launches-esim-cards-4355238"
+            }
+          ]
+        },
+        {
+          "id": "money",
+          "q": "Can I pay by card or in US dollars in Tanzania?",
+          "short": "Pay in shillings. Cards work in hotels and bigger places, but carry cash for markets, small towns and rural areas.",
+          "points": [
+            "Since March 2025 prices inside Tanzania have to be in shillings. Tourists should change money at a bank or an exchange office, or pay by card.",
+            "Tour companies can still take dollars from foreign visitors, so safaris are often priced that way.",
+            "Some places add about 3 to 5% when you pay by card.",
+            "Most cash machines charge foreign cards about 10,000 to 16,000 shillings each time.",
+            "Bringing dollars? Take clean notes. Old or marked ones can be refused.",
+            "Carrying more than $10,000? You have to declare it."
+          ],
+          "table": [
+            [
+              "Tip for a safari guide",
+              "about $15 to $20 per person a day"
+            ],
+            [
+              "Tip for camp staff",
+              "about $5 to $10 per person a day"
+            ],
+            [
+              "Restaurant tip",
+              "about 5,000 to 15,000 TZS"
+            ],
+            [
+              "Hotel porter",
+              "about 2,000 to 5,000 TZS a bag"
+            ]
+          ],
+          "tip": "If the machine asks, choose to be charged in shillings. Your own bank usually gives a better rate.",
+          "sources": [
+            {
+              "name": "Bank of Tanzania: paying in shillings",
+              "url": "https://bot.go.tz/Adverts/PressRelease/en/2025050221310087.pdf"
+            },
+            {
+              "name": "allAfrica: Bank of Tanzania clarification",
+              "url": "https://allafrica.com/stories/202506120458.html"
+            },
+            {
+              "name": "Travel with Hello: money guide, 2026",
+              "url": "https://www.travelwithhello.com/blog/tanzania-currency-money-guide"
+            },
+            {
+              "name": "ATM Fee Saver: Tanzania, 2026",
+              "url": "https://atmfeesaver.com/?p=9912"
+            },
+            {
+              "name": "Government of Canada: Tanzania",
+              "url": "https://travel.gc.ca/destinations/tanzania"
+            }
+          ]
+        },
+        {
+          "id": "health",
+          "q": "What vaccines do I need for Tanzania, and is there malaria?",
+          "short": "There's malaria everywhere below 1,800 m, Zanzibar included, and the tap water isn't safe to drink. See a doctor at least a month before.",
+          "points": [
+            "The US health agency (CDC) recommends malaria tablets for all areas below 1,800 m.",
+            "Hepatitis A and typhoid vaccines are recommended for most travelers.",
+            "You need a yellow fever certificate if you come from a country where it spreads, or spent more than 12 hours in an airport there. Not if you fly straight from the US.",
+            "Tanzania checks travelers for Ebola, because of outbreaks in DR Congo and Uganda.",
+            "Some lakes and rivers carry bilharzia, a parasite, so health agencies advise against swimming in fresh water. The sea is fine for that.",
+            "Climbing Kilimanjaro? Ask your doctor about altitude sickness."
+          ],
+          "table": [],
+          "tip": "Care is limited outside Dar es Salaam and Arusha, and hospitals often want to be paid first. Get your own insurance with a medical flight on top of the government one. This is general information, not medical advice.",
+          "sources": [
+            {
+              "name": "CDC: Tanzania",
+              "url": "https://wwwnc.cdc.gov/travel/destinations/tanzania"
+            },
+            {
+              "name": "TravelHealthPro (UK)",
+              "url": "https://travelhealthpro.org.uk/country/220/zanzibar-tanzania"
+            },
+            {
+              "name": "US State Department",
+              "url": "https://travel.state.gov/en/international-travel/travel-advisories/tanzania.html"
+            },
+            {
+              "name": "Government of Canada: Tanzania",
+              "url": "https://travel.gc.ca/destinations/tanzania"
+            }
+          ]
+        },
+        {
+          "id": "stay",
+          "q": "Where should I stay in Zanzibar?",
+          "short": "Stone Town for a night or two, then Nungwi or Kendwa if you want to swim all day.",
+          "points": [
+            "Stone Town: history and food, but no real swimming beach.",
+            "Nungwi: lively, with restaurants, boat trips and sunsets. Mostly swimmable at low tide.",
+            "Kendwa: calmer, easy swimming, good with small children.",
+            "Paje: kitesurfing and a young crowd. The sea goes far out at low tide.",
+            "Jambiani: village life and budget places. Also not swimmable at low tide.",
+            "Zanzibar hotels charge a tax of $1 to $5 per person a night, depending on the stars. Ask if it's in the price."
+          ],
+          "table": [
+            [
+              "Hostel bed",
+              "about $12 to $15"
+            ],
+            [
+              "Dorm in Nungwi",
+              "from about $15 to $18"
+            ],
+            [
+              "Room in a small guesthouse",
+              "from about $14 to $40"
+            ],
+            [
+              "Backpacker bed in Arusha",
+              "from about $6 to $25"
+            ]
+          ],
+          "tip": "Check a tide table before you book the east coast. At low tide you can walk a long way before you can swim.",
+          "sources": [
+            {
+              "name": "Jaynevy Tours: Zanzibar areas and tides",
+              "url": "https://www.jaynevytours.com/where-to-stay-in-zanzibar.html"
+            },
+            {
+              "name": "Budget Your Trip: Tanzania hostels",
+              "url": "https://www.budgetyourtrip.com/hostels/tanzania-TZ"
+            },
+            {
+              "name": "Hostelz: Tanzania budget, December 2026",
+              "url": "https://www.hostelz.com/en/backpacker-budget/tanzania"
+            },
+            {
+              "name": "Zanzibar Revenue Authority: infrastructure tax",
+              "url": "https://www.zanrevenue.org/tax/zrb"
+            }
+          ]
+        },
+        {
+          "id": "book",
+          "q": "How do I book a Serengeti safari or climb Kilimanjaro?",
+          "short": "Go through a licensed company. For the wildebeest migration, book the lodge up to a year ahead.",
+          "points": [
+            "You can't climb Kilimanjaro alone. You need a licensed company and guide, and the company pays the park fees before you start.",
+            "At the Serengeti gate you pay by card, not cash. A tour company normally handles it for you.",
+            "Mara River crossings are most likely in July and August, in the northern Serengeti. Nobody can promise one.",
+            "Calves are born in the southern Serengeti around February and March.",
+            "Lodges fill up fastest from June to October.",
+            "Tanzania shares the Africa Cup of Nations with Kenya and Uganda from June 19 to July 17, 2027. Expect flights and hotels to get busy, so book early."
+          ],
+          "table": [
+            [
+              "Serengeti, adult, 24 hours",
+              "about $71 low season, $83 peak"
+            ],
+            [
+              "Serengeti, child 5 to 15",
+              "about $24"
+            ],
+            [
+              "Kilimanjaro, park fee per day",
+              "about $83"
+            ],
+            [
+              "Kilimanjaro, camping per night",
+              "about $59"
+            ],
+            [
+              "Kilimanjaro, rescue fee",
+              "about $24 once"
+            ],
+            [
+              "Kilimanjaro park fees, 8 days (Lemosho)",
+              "about $1,097"
+            ]
+          ],
+          "tip": "If a Kilimanjaro price is close to the park fees alone, ask what the guides and porters are paid.",
+          "sources": [
+            {
+              "name": "Serengeti park fees 2025 to 2026 (tour company)",
+              "url": "https://www.serengetiparktanzania.com/information/2025-2026-serengeti-national-park-entrance-fees"
+            },
+            {
+              "name": "Jaynevy Tours: safari park fees, 2026",
+              "url": "https://www.jaynevytours.com/tanzania-safari-park-fees.html"
+            },
+            {
+              "name": "Jaynevy Tours: Kilimanjaro park fees",
+              "url": "https://www.jaynevytours.com/kilimanjaro-park-fees.html"
+            },
+            {
+              "name": "Altezza Travel: Kilimanjaro park fees, 2026",
+              "url": "https://altezzatravel.com/articles/kilimanjaro-park-fees"
+            },
+            {
+              "name": "Go2Africa: migration month by month",
+              "url": "https://www.go2africa.com/african-travel-blog/how-the-wildebeest-migration-works"
+            },
+            {
+              "name": "SuperSport: 2027 Africa Cup of Nations dates",
+              "url": "https://supersport.com/football/news/0b8d3bac-a49c-4bc3-8a82-e9ee9e7674ca/africa-cup-of-nations-confirm-dates-for-kenya-tanzania-and-uganda"
+            }
+          ]
+        },
+        {
+          "id": "manners",
+          "q": "What are the rules for tourists in Tanzania and Zanzibar?",
+          "short": "No plastic bags, cover up away from the beach, and be careful what you photograph.",
+          "points": [
+            "Single-use plastic bags are banned, even in your suitcase. You risk a fine or up to 7 days in jail.",
+            "In Zanzibar, cover your shoulders and knees in towns and villages. Swimwear is for the beach and the hotel.",
+            "Ramadan is expected to start around February 7, 2027. Don't eat, drink or smoke in public in the daytime. In 2026, restaurants outside hotels stayed closed until sunset.",
+            "Same-sex relations are illegal, with up to 30 years in prison. Gay and lesbian travelers can be refused entry.",
+            "Don't photograph military places, government buildings, bridges, airports or police. Drones need permission from the aviation authority.",
+            "Leave shells and coral where they are. Taking them needs a permit. Volunteering isn't allowed on a tourist visa."
+          ],
+          "table": [],
+          "tip": "Pack a light scarf or shirt. It covers your shoulders in Stone Town and keeps the sun off on the beach.",
+          "sources": [
+            {
+              "name": "US State Department",
+              "url": "https://travel.state.gov/en/international-travel/travel-advisories/tanzania.html"
+            },
+            {
+              "name": "Government of Canada: Tanzania",
+              "url": "https://travel.gc.ca/destinations/tanzania"
+            },
+            {
+              "name": "Smartraveller (Australia)",
+              "url": "https://www.smartraveller.gov.au/destinations/africa/tanzania"
+            },
+            {
+              "name": "The Citizen: Zanzibar Ramadan rules, 2026",
+              "url": "https://thecitizen.co.tz/tanzania/zanzibar/zanzibar-issues-ramadhan-guidelines-for-tourism-businesses-5356708"
+            }
+          ]
+        }
+      ]
+    },
+    "Japan": {
+      "checked": "2026-12-29",
+      "rate": "US$1 was about 162 yen on 24 December 2026.",
+      "topics": [
+        {
+          "id": "safe",
+          "q": "Is Japan safe right now?",
+          "short": "Yes, Japan is one of the calmer places to travel. The US keeps it at level 1 of 4, its lowest warning.",
+          "points": [
+            "Australia says to reconsider travel to the restricted areas around the Fukushima Daiichi plant. They're marked and guarded, and you can't go in without permission. Radiation in most of Japan, Tokyo included, is normal.",
+            "The main crime risk is nightlife. Watch your drink in Kabukicho, Roppongi, Shibuya, Ikebukuro and Dotonbori, because of drink spiking.",
+            "Earthquakes and tsunamis can happen at any time. Typhoons come from May to November, mostly July to September.",
+            "Bears have killed people in rural areas, so follow local signs when you hike.",
+            "Summer heat waves run from July to September."
+          ],
+          "table": [
+            [
+              "Police",
+              "110"
+            ],
+            [
+              "Ambulance and fire",
+              "119"
+            ],
+            [
+              "Tokyo police in English, weekdays",
+              "03 3501 0110"
+            ]
+          ],
+          "tip": "When you reach your hotel, check where the emergency exit is and where to go in an earthquake.",
+          "sources": [
+            {
+              "name": "US State Department",
+              "url": "https://travel.state.gov/en/international-travel/travel-advisories/japan.html"
+            },
+            {
+              "name": "Smartraveller (Australia)",
+              "url": "https://www.smartraveller.gov.au/destinations/asia/japan"
+            },
+            {
+              "name": "Government of Canada: Japan",
+              "url": "https://travel.gc.ca/destinations/japan"
+            }
+          ]
+        },
+        {
+          "id": "visa",
+          "q": "Do I need a visa for Japan?",
+          "short": "Travelers from 74 countries and regions don't need one, including the US, Canada, the UK, Australia and the whole EU. Most can stay 90 days.",
+          "points": [
+            "Shorter visa-free stays: 15 days for Thailand and Indonesia, 30 days for Brunei and Qatar.",
+            "Indonesians and Qataris must register their passport with a Japanese mission before they go.",
+            "Your passport must be valid for the whole stay. Some airlines may refuse you with less than 6 months left.",
+            "Have a return or onward ticket. Fingerprints and a photo are taken when you arrive.",
+            "Everyone pays a departure tax when leaving, usually inside the ticket price. It went from 1,000 to 3,000 yen on July 1, 2026."
+          ],
+          "table": [
+            [
+              "Visa-free entry",
+              "free"
+            ],
+            [
+              "Single-entry visa, if you need one",
+              "15,000 yen"
+            ],
+            [
+              "Multiple-entry visa",
+              "30,000 yen"
+            ],
+            [
+              "Departure tax",
+              "3,000 yen"
+            ]
+          ],
+          "tip": "Check your own passport on the foreign ministry's list. Some countries only qualify with a newer electronic passport.",
+          "sources": [
+            {
+              "name": "Japan's foreign ministry: visa-free countries",
+              "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html?webview=true"
+            },
+            {
+              "name": "US State Department",
+              "url": "https://travel.state.gov/en/international-travel/travel-advisories/japan.html"
+            },
+            {
+              "name": "The Star: visa fees and departure tax, July 2026",
+              "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/07/01/japan-triples-departure-tax-to-combat-overtourism-visa-fees-up-fivefold"
+            },
+            {
+              "name": "Japan National Tourism Organization: departure tax",
+              "url": "https://www.japan.travel/en/ca/news/japans-international-tourist-tax-is-increasing/"
+            }
+          ]
+        },
+        {
+          "id": "cost",
+          "q": "What do things cost in Japan?",
+          "short": "Eating is cheaper than many people expect. Long train rides and hotels take most of the money.",
+          "points": [
+            "These are Tokyo averages, so use them as a guide.",
+            "Restaurants usually give you tap water for free if you ask."
+          ],
+          "table": [
+            [
+              "Simple restaurant meal",
+              "about 1,200 yen"
+            ],
+            [
+              "Fast food menu",
+              "about 800 yen"
+            ],
+            [
+              "Dinner for two, mid-range",
+              "about $44"
+            ],
+            [
+              "Cappuccino",
+              "about 550 yen"
+            ],
+            [
+              "Draft beer",
+              "about 570 yen"
+            ],
+            [
+              "City train or bus ride",
+              "about 220 yen"
+            ],
+            [
+              "Bullet train Tokyo to Kyoto",
+              "about 14,000 yen"
+            ],
+            [
+              "Climbing Mt. Fuji",
+              "4,000 yen"
+            ]
+          ],
+          "tip": "Count your long train rides before anything else. They change your budget more than food does.",
+          "sources": [
+            {
+              "name": "Expatica: Tokyo prices reported on Numbeo, June 2026",
+              "url": "https://www.expatica.com/jp/cost-of-living/tokyo/"
+            },
+            {
+              "name": "Wise: cost of living in Tokyo, 2026",
+              "url": "https://wise.com/us/cost-of-living/japan/tokyo"
+            },
+            {
+              "name": "Real Japan Guide: bullet trains, 2026",
+              "url": "https://real-japan-guide.com/shinkansen-complete-guide-2026/"
+            },
+            {
+              "name": "Official Mt. Fuji site: Yoshida trail 2026",
+              "url": "https://www.fujisan-climb.jp/en/info/28/"
+            }
+          ]
+        },
+        {
+          "id": "arrive",
+          "q": "How do I get from Narita or Haneda airport to Tokyo?",
+          "short": "Take the train. Haneda is close and costs a few hundred yen. Narita is farther, about 40 to 80 minutes by fast train.",
+          "points": [
+            "From Narita, the Skyliner goes to Nippori and Ueno. The Narita Express goes to Tokyo Station, Shinagawa, Shibuya and Shinjuku.",
+            "The Skyliner goes up to 2,780 yen on March 13, 2027. Its online discount ticket is 2,310 yen for now.",
+            "From Haneda, the Keikyu train takes 11 to 14 minutes to Shinagawa. The monorail takes 18 minutes to Hamamatsucho.",
+            "Taxis from Narita have a flat price by zone. Tolls and the late-night extra come on top."
+          ],
+          "table": [
+            [
+              "Narita: slower Keisei train to Nippori",
+              "about 1,060 yen"
+            ],
+            [
+              "Narita: Skyliner to Ueno",
+              "2,580 yen"
+            ],
+            [
+              "Narita: Express to Tokyo Station",
+              "3,140 yen"
+            ],
+            [
+              "Narita: bus",
+              "3,200 to 3,600 yen"
+            ],
+            [
+              "Narita: taxi",
+              "23,500 to 38,500 yen"
+            ],
+            [
+              "Haneda: Keikyu train to Shinagawa",
+              "330 yen"
+            ],
+            [
+              "Haneda: monorail",
+              "520 yen"
+            ],
+            [
+              "Haneda: taxi",
+              "6,000 to 12,000 yen"
+            ]
+          ],
+          "tip": "Pick your train by where you sleep: Skyliner for Ueno and Asakusa, Narita Express for Shinjuku and Shibuya.",
+          "sources": [
+            {
+              "name": "Watabi: Tokyo airport transfers, 2026",
+              "url": "https://watabi.org/en/articles/tokyo-airport-transport-guide"
+            },
+            {
+              "name": "Get Around Japan: Skyliner fares, 2027 change",
+              "url": "https://www.getaroundjapan.jp/archives/11545"
+            }
+          ]
+        },
+        {
+          "id": "around",
+          "q": "How do I get around Japan, and is the JR Pass worth it?",
+          "short": "Use a Suica or PASMO card in the cities and bullet trains between them. The JR Pass costs 53,000 yen now, so it only pays off on a long route.",
+          "points": [
+            "Suica and PASMO are tap cards for trains, buses and some shops. The normal card has a 500 yen deposit.",
+            "Welcome Suica and Tourist PASMO have no deposit, but stop working after 28 days.",
+            "On iPhone, the Welcome Suica Mobile app lets you set up a card before you fly. It lasts 180 days and leftover money isn't refunded.",
+            "Tokyo to Kyoto takes a bit over 2 hours on the Nozomi, the fastest train. The JR Pass doesn't cover it without an extra ticket.",
+            "For taxis, use GO, which covers the most places and takes foreign numbers and cards. Uber and DiDi work in big cities.",
+            "To drive you need an international driving permit from your own country with your license. People drive on the left."
+          ],
+          "table": [
+            [
+              "Tokyo to Kyoto, reserved seat",
+              "about 14,000 yen"
+            ],
+            [
+              "JR Pass, 7 days",
+              "53,000 yen"
+            ],
+            [
+              "JR Pass, 14 days",
+              "84,000 yen"
+            ],
+            [
+              "JR Pass, 21 days",
+              "105,000 yen"
+            ],
+            [
+              "Taxi start in Tokyo",
+              "about 500 yen"
+            ],
+            [
+              "Taxi from 10 pm to 5 am",
+              "about 20% more"
+            ]
+          ],
+          "tip": "Tokyo to Kyoto and back is about 28,000 yen, so buy single tickets for that. Add up your own route before you buy a pass.",
+          "sources": [
+            {
+              "name": "Go Tokyo (official): Suica and PASMO",
+              "url": "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html"
+            },
+            {
+              "name": "JR East: Welcome Suica Mobile",
+              "url": "https://www.jreast.co.jp/multi/en/wsmlp/"
+            },
+            {
+              "name": "Japan National Tourism Organization: rail pass prices",
+              "url": "https://www.japan.travel/en/ca/news/price-increases-are-coming-to-the-nationwide-japan-rail-pass-2026/"
+            },
+            {
+              "name": "Ekitan: Tokyo to Kyoto, April 2026",
+              "url": "https://ekitan.com/en/article/tokyo-to-kyoto-shinkansen"
+            },
+            {
+              "name": "Real Japan Guide: bullet trains, 2026",
+              "url": "https://real-japan-guide.com/shinkansen-complete-guide-2026/"
+            },
+            {
+              "name": "Japan Travel: taxi apps, October 2026",
+              "url": "https://en.japantravel.com/article/guide-to-taxi-apps-in-japan/72519"
+            },
+            {
+              "name": "Trip.com: taxi apps, June 2026",
+              "url": "https://us.trip.com/guide/transport/japan-taxi-app.html"
+            },
+            {
+              "name": "Smartraveller (Australia)",
+              "url": "https://www.smartraveller.gov.au/destinations/asia/japan"
+            }
+          ]
+        },
+        {
+          "id": "phone",
+          "q": "Which SIM card or eSIM works in Japan?",
+          "short": "A travel eSIM is the easiest. Set it up before you fly, or buy povo's eSIM card with cash at a Lawson store.",
+          "points": [
+            "The four networks are docomo, au (KDDI), SoftBank and Rakuten Mobile. All have eSIMs, but their normal plans ask residents for a residence card and passport, so they don't suit a short trip.",
+            "povo is made for visitors and runs on au. You need no photo ID and no credit card, but you must be 18 and have a phone number from an accepted country that gets text messages.",
+            "Travel eSIMs like Airalo, Ubigi and Saily use these same networks. Most are data only.",
+            "Prefer a real SIM? Look at BIC Camera, Yodobashi Camera or convenience stores. Mobal also hands them out at the big airports.",
+            "Need a Japanese number? Mobal sells a SIM with voice, and asks for ID.",
+            "Your phone must be unlocked."
+          ],
+          "table": [
+            [
+              "povo eSIM, 3 GB for 7 days",
+              "about 2,200 yen"
+            ],
+            [
+              "povo eSIM, unlimited for 7 days",
+              "about 4,500 yen"
+            ],
+            [
+              "povo eSIM, 10 GB for 30 days",
+              "about 3,280 yen"
+            ],
+            [
+              "Airalo eSIM, 20 GB for 30 days",
+              "about $25"
+            ],
+            [
+              "Ubigi eSIM, 25 GB for 30 days",
+              "about $32"
+            ],
+            [
+              "IIJmio SIM card, 15 GB for 30 days",
+              "about 3,480 yen"
+            ],
+            [
+              "Mobal SIM with number, 7 GB for 30 days",
+              "8,910 yen"
+            ]
+          ],
+          "tip": "povo only switches on once you're in Japan. If you want data the moment you land, install a travel eSIM at home.",
+          "sources": [
+            {
+              "name": "Expatica: networks and eSIMs, 2026",
+              "url": "https://www.expatica.com/jp/house/utilities/esim-sim-cards-in-japan-2173811/"
+            },
+            {
+              "name": "povo (KDDI): how to buy",
+              "url": "https://povo.jp/japan-sim/service/posa/"
+            },
+            {
+              "name": "povo: launch prices",
+              "url": "https://www.prnewswire.com/apac/news-releases/povo-launches-povo2-0-japan-sim-esim-data-plans-for-foreign-visitors-to-japan--activate-in-3-minutes-at-lawson-302487192.html"
+            },
+            {
+              "name": "Tokyo Cheapo: eSIMs, December 2026",
+              "url": "https://tokyocheapo.com/business/internet/esim-japan-travel/"
+            },
+            {
+              "name": "Tokyo Cheapo: SIM cards, 2026",
+              "url": "https://tokyocheapo.com/business/internet/prepaid-cheap-japan-sim-card-options/"
+            }
+          ]
+        },
+        {
+          "id": "money",
+          "q": "Can I pay by card in Japan?",
+          "short": "In most hotels, shops and bigger restaurants, yes. Keep some yen, because some places only take cash.",
+          "points": [
+            "Many Japanese ATMs refuse foreign cards. Seven Bank machines take most Visa and Mastercard cards and have an English menu.",
+            "Seven Bank gives up to 100,000 yen each time, or 30,000 yen if your card only has a magnetic stripe.",
+            "You can't tap a bank card on JR trains in Tokyo. Use Suica or PASMO there.",
+            "Tax-free shopping changed on November 1, 2026. You pay the full price in the shop and get the tax back when you leave Japan.",
+            "For the refund, spend at least 5,000 yen before tax in one shop on one day, and leave within 90 days.",
+            "Carrying 1,000,000 yen or more in or out? You have to declare it."
+          ],
+          "table": [],
+          "tip": "At the airport, do the tax refund check before you check in your bags. Customs may ask to see what you bought.",
+          "sources": [
+            {
+              "name": "US State Department",
+              "url": "https://travel.state.gov/en/international-travel/travel-advisories/japan.html"
+            },
+            {
+              "name": "Government of Canada: Japan",
+              "url": "https://travel.gc.ca/destinations/japan"
+            },
+            {
+              "name": "Seven Bank: foreign cards",
+              "url": "https://www.sevenbank.co.jp/oos/adv/intlcard02/en"
+            },
+            {
+              "name": "Go Tokyo (official): Suica and PASMO",
+              "url": "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html"
+            },
+            {
+              "name": "Japan Guide: tax-free shopping rules",
+              "url": "https://www.japan-guide.com/news/tax-free-shopping.html"
+            }
+          ]
+        },
+        {
+          "id": "health",
+          "q": "What about vaccines, medicine and tap water in Japan?",
+          "short": "The tap water is safe to drink and there's normally no malaria. Check your medicine before you pack, because some common ones are banned.",
+          "points": [
+            "Adderall is illegal, even with a prescription from home. Canada also lists codeine and pseudoephedrine as banned, and Australia says strong painkillers like morphine need a certificate.",
+            "Other prescription medicine: up to one month's supply is normally fine. Bring the original box and a doctor's note.",
+            "Be up to date with your routine vaccines. Measles cases have been reported.",
+            "The Japanese encephalitis vaccine is mostly for long or rural trips.",
+            "No yellow fever certificate is needed.",
+            "Care isn't free for visitors. Clinics may want payment first, often in cash, so get travel insurance."
+          ],
+          "table": [
+            [
+              "Ambulance",
+              "119"
+            ]
+          ],
+          "tip": "This is general information, not medical advice. If you take daily medicine, ask the Japanese embassy months ahead, not weeks.",
+          "sources": [
+            {
+              "name": "US State Department",
+              "url": "https://travel.state.gov/en/international-travel/travel-advisories/japan.html"
+            },
+            {
+              "name": "Government of Canada: Japan",
+              "url": "https://travel.gc.ca/destinations/japan"
+            },
+            {
+              "name": "Smartraveller (Australia)",
+              "url": "https://www.smartraveller.gov.au/destinations/asia/japan"
+            },
+            {
+              "name": "Fit for Travel (NHS Scotland)",
+              "url": "https://www.fitfortravel.nhs.uk/destinations/asia-east/japan"
+            },
+            {
+              "name": "Web Japan: tap water",
+              "url": "https://web-japan.org/trends/11_tech-life/16_water-supply.html"
+            },
+            {
+              "name": "Wise: tap water in Japan",
+              "url": "https://wise.com/au/blog/tap-water-in-japan"
+            }
+          ]
+        },
+        {
+          "id": "stay",
+          "q": "Where should I stay in Tokyo for the first time?",
+          "short": "Asakusa or Ueno for good prices and an easy trip from Narita. Shinjuku if you want food and late nights.",
+          "points": [
+            "Asakusa: old Tokyo around Senso-ji temple, with quiet evenings.",
+            "Ueno: practical, next to the big park and near Akihabara.",
+            "Shinjuku: busy, full of food, with a huge station.",
+            "Shibuya: fashion, nightlife and the famous crossing.",
+            "Ginza and Tokyo Station: polished, calm and close to the bullet trains.",
+            "Going to Kyoto? Its hotel tax went up in March 2026. It runs from 200 yen to 10,000 yen a night, depending on the room price."
+          ],
+          "table": [
+            [
+              "Hostel in Asakusa",
+              "3,000 to 4,500 yen"
+            ],
+            [
+              "Budget hotel in Asakusa or Ueno",
+              "7,000 to 13,000 yen"
+            ],
+            [
+              "Hotel in Shinjuku",
+              "9,000 to 28,000 yen"
+            ],
+            [
+              "Hotel in Shibuya",
+              "15,000 to 30,000 yen"
+            ],
+            [
+              "Hotel in Ginza or by Tokyo Station",
+              "18,000 to 40,000 yen or more"
+            ]
+          ],
+          "tip": "Look for a hotel a short walk from a station. You'll use the train every day.",
+          "sources": [
+            {
+              "name": "Backpacking Is Life: Tokyo areas, July 2026",
+              "url": "https://backpackingislife.com/where-to-stay-in-tokyo-first-time/"
+            },
+            {
+              "name": "Nippon.com: Kyoto hotel tax",
+              "url": "https://www.nippon.com/en/japan-data/h02298/"
+            }
+          ]
+        },
+        {
+          "id": "book",
+          "q": "What do I need to book ahead in Japan?",
+          "short": "The Ghibli Museum first. Tickets for a month go on sale on the 10th of the month before, at 10 am Japan time.",
+          "points": [
+            "Ghibli tickets are only sold ahead, on the English Lawson Ticket site or with a JTB bus tour. The museum door sells none, and resale isn't allowed.",
+            "Each Ghibli ticket is for one date and one entry time.",
+            "Mt. Fuji's Yoshida trail was open July 1 to September 10 in 2026, with 4,000 climbers a day at most. Booking ahead is recommended.",
+            "The Fuji gate closes from 2 pm to 3 am unless you sleep in a mountain hut. You also have to show warm clothes, rain gear and proper shoes.",
+            "Bullet train seats can be ordered on SmartEX up to a year ahead. The exact seat is confirmed one month before.",
+            "A suitcase over 160 cm (length, width and height added up) needs a special seat on the main bullet trains. It's free if you book it."
+          ],
+          "table": [
+            [
+              "Ghibli Museum, 19 and over",
+              "1,000 yen"
+            ],
+            [
+              "Ghibli Museum, 13 to 18",
+              "700 yen"
+            ],
+            [
+              "Ghibli Museum, 7 to 12",
+              "400 yen"
+            ],
+            [
+              "Ghibli Museum, 4 to 6",
+              "100 yen"
+            ],
+            [
+              "Mt. Fuji, every trail in 2026",
+              "4,000 yen"
+            ],
+            [
+              "Big suitcase without a booking",
+              "1,000 yen"
+            ]
+          ],
+          "tip": "Put the 10th of the month in your phone, in Japan time. In the US that's still the evening of the 9th.",
+          "sources": [
+            {
+              "name": "Ghibli Museum: tickets",
+              "url": "https://ghibli-museum.jp/en/tickets"
+            },
+            {
+              "name": "Official Mt. Fuji site: Yoshida trail 2026",
+              "url": "https://www.fujisan-climb.jp/en/info/28/"
+            },
+            {
+              "name": "Official Mt. Fuji site: Shizuoka trails 2026",
+              "url": "https://www.fujisan-climb.jp/en/info/1722/"
+            },
+            {
+              "name": "SmartEX: bullet train booking",
+              "url": "https://smart-ex.jp/en/product/plan/service/"
+            },
+            {
+              "name": "Real Japan Guide: bullet trains, 2026",
+              "url": "https://real-japan-guide.com/shinkansen-complete-guide-2026/"
+            },
+            {
+              "name": "Lonely Planet: rules for Japan, 2026",
+              "url": "https://www.lonelyplanet.com/articles/essential-tourist-rules-for-japan"
+            }
+          ]
+        },
+        {
+          "id": "manners",
+          "q": "Which rules surprise visitors in Japan?",
+          "short": "Carry your passport, skip the tip, and take your trash with you.",
+          "points": [
+            "Tourists must have their passport on them at all times. Without it you can be fined up to 100,000 yen or held by the police.",
+            "Tipping isn't a custom, and it can confuse staff. A smile and 'arigato gozaimashita' is enough.",
+            "Public trash bins can be hard to find. Keep your trash until you get back to your hotel.",
+            "On trains, keep your voice down and don't make calls.",
+            "At a hot spring (onsen), wash first and go in without swimwear. Many public baths don't accept big tattoos, so check before you go.",
+            "Don't smoke in the street. Fines run from about 1,000 to 5,000 yen. And ask before you photograph geisha."
+          ],
+          "table": [],
+          "tip": "Wear shoes that come off easily. Some restaurants, sights and traditional hotels ask you to leave them at the door.",
+          "sources": [
+            {
+              "name": "US State Department",
+              "url": "https://travel.state.gov/en/international-travel/travel-advisories/japan.html"
+            },
+            {
+              "name": "Smartraveller (Australia)",
+              "url": "https://www.smartraveller.gov.au/destinations/asia/japan"
+            },
+            {
+              "name": "Japan National Tourism Organization: etiquette",
+              "url": "https://www.japan.travel/en/responsible-travel-guide/japanese-customs-and-etiquette/"
+            },
+            {
+              "name": "Lonely Planet: rules for Japan, 2026",
+              "url": "https://www.lonelyplanet.com/articles/essential-tourist-rules-for-japan"
+            }
+          ]
+        }
+      ]
+    },
+    "France": {
+      "checked": "2026-12-29",
+      "rate": "€1 was about US$1.07 on 18 December 2026.",
+      "topics": [
+        {
+          "id": "safe",
+          "q": "Is Paris safe right now?",
+          "short": "Yes, with normal care. Pickpockets are the everyday problem, and governments ask you to stay alert because of terrorism and protests.",
+          "points": [
+            "The US puts France at level 2 of 4, 'exercise increased caution', for terrorism and unrest. Canada asks for a high degree of caution.",
+            "Pickpockets work in airports, stations, metro and train cars, and around the big sights.",
+            "Violent crime is rare, but Canada says it does happen near major sights, stations and on RER trains.",
+            "Strikes are common and can stop trains. Check the news and leave extra time.",
+            "Stay away from demonstrations.",
+            "Fake taxis wait for visitors at airports. A real one has a lit 'Taxi Parisien' sign on the roof and a working meter."
+          ],
+          "table": [
+            [
+              "Any emergency",
+              "112"
+            ],
+            [
+              "Ambulance",
+              "15"
+            ],
+            [
+              "Police",
+              "17"
+            ],
+            [
+              "Fire",
+              "18"
+            ],
+            [
+              "Text line, deaf or hard of hearing",
+              "114"
+            ]
+          ],
+          "tip": "Keep your phone and wallet in a front pocket or a closed bag on the metro.",
+          "sources": [
+            {
+              "name": "US State Department: France",
+              "url": "https://travel.state.gov/en/international-travel/travel-advisories/france.html"
+            },
+            {
+              "name": "Government of Canada: France",
+              "url": "https://travel.gc.ca/destinations/france"
+            },
+            {
+              "name": "Paris tourist office: taxis, 2026",
+              "url": "https://parisjetaime.com/eng/article/taxis-and-chauffeur-driver-vehicles-in-paris-a089?dpl71p=2"
+            }
+          ]
+        },
+        {
+          "id": "visa",
+          "q": "Do I need a visa for France?",
+          "short": "Citizens of 59 countries, the US and Canada among them, get 90 days without a visa. Most others need a Schengen visa for €90, but EU citizens don't.",
+          "points": [
+            "The 90 days count in any 180-day period, and for the whole Schengen area, not just France.",
+            "Your passport should be valid for 3 months after the day you plan to leave Schengen.",
+            "Since 10 April 2026 the Entry/Exit System is fully in use. The border takes your photo and fingerprints instead of stamping your passport. There's nothing to do before you travel. Children under 12 give no fingerprints.",
+            "ETIAS, an online permit for visa-free visitors, is not open yet. The EU plans it for the second quarter of 2027.",
+            "Officers may ask for a return ticket, a place to stay, money and health insurance.",
+            "Need a visa? Apply between 6 months and 15 days before the trip. A decision normally takes 15 days, sometimes 45."
+          ],
+          "table": [
+            [
+              "Schengen visa, adult",
+              "€90"
+            ],
+            [
+              "Schengen visa, child 6 to 12",
+              "€45"
+            ],
+            [
+              "ETIAS, once it starts",
+              "€20, free under 18 and over 70"
+            ]
+          ],
+          "tip": "Any site selling you an ETIAS today is a scam. Nobody can issue one yet.",
+          "sources": [
+            {
+              "name": "French foreign ministry: EES and ETIAS",
+              "url": "https://www.diplomatie.gouv.fr/en/services-to-foreigners/visiting-france/ees-the-new-european-border-entryexit-system-goes-live-on-10-april-2026"
+            },
+            {
+              "name": "European Commission: Schengen visa",
+              "url": "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en?prefLang=de"
+            },
+            {
+              "name": "The Connexion: ETIAS date, December 2026",
+              "url": "https://www.connexionfrance.com/transport/etias-update-eu-travel-authorisation-scheme-set-to-launch-spring-2027/837708"
+            },
+            {
+              "name": "Paris tourist office: EES and ETIAS",
+              "url": "https://parisjetaime.com/eng/article/ees-et-etias-espace-schengen-paris-a1960"
+            },
+            {
+              "name": "Government of Canada: France",
+              "url": "https://travel.gc.ca/destinations/france"
+            }
+          ]
+        },
+        {
+          "id": "cost",
+          "q": "What do things cost in Paris?",
+          "short": "A simple meal is about $18 and a metro ride €2.60. The hotel and the big sights take most of the money.",
+          "points": [
+            "Meal and drink prices are averages, so a café next to a big sight can cost more.",
+            "Tap water is free in restaurants. Ask for 'une carafe d'eau'.",
+            "The Louvre is free for under-18s, and for everyone after 6 pm on the first Friday of the month, except July and August."
+          ],
+          "table": [
+            [
+              "Simple restaurant meal",
+              "about $18"
+            ],
+            [
+              "Three courses for two, mid-range",
+              "about $82"
+            ],
+            [
+              "Cappuccino",
+              "about $5"
+            ],
+            [
+              "Half a liter of draft beer",
+              "about $8"
+            ],
+            [
+              "Metro, train or RER ticket (from 1 January 2027)",
+              "€2.60"
+            ],
+            [
+              "Louvre, visitors from outside Europe (EEA)",
+              "€32"
+            ],
+            [
+              "Louvre, EEA visitors",
+              "€22"
+            ],
+            [
+              "Eiffel Tower top by elevator (from 11 January 2027)",
+              "€37.70"
+            ]
+          ],
+          "tip": "Coming on a first Friday? Book the free Louvre evening online too, because places go by time slot.",
+          "sources": [
+            {
+              "name": "Wise: Paris prices, 2026",
+              "url": "https://wise.com/us/cost-of-living/france/paris"
+            },
+            {
+              "name": "RATP: 2027 fares",
+              "url": "https://www.bonjour-ratp.fr/en/actualites/articles/tarifs-forfaits-navigo-tickets-2027/"
+            },
+            {
+              "name": "Louvre: admission",
+              "url": "https://www.louvre.fr/en/hours-admission-directions/admission"
+            },
+            {
+              "name": "Tarifs.org: Eiffel Tower prices from 11 January 2027",
+              "url": "https://www.tarifs.org/news/tour-eiffel-les-nouveaux-tarifs-du-11-janvier-2027-billet-par-billet/"
+            },
+            {
+              "name": "Lonely Planet: rules for Paris",
+              "url": "https://www.lonelyplanet.com/articles/essential-tourist-rules-for-paris"
+            }
+          ]
+        },
+        {
+          "id": "arrive",
+          "q": "How do I get from Charles de Gaulle or Orly airport to Paris?",
+          "short": "Take the RER B train from Charles de Gaulle or metro line 14 from Orly. Both cost €14.90 from 1 January 2027.",
+          "points": [
+            "Charles de Gaulle: the RER B takes about 35 to 50 minutes.",
+            "Orly: metro 14 takes about 25 minutes.",
+            "Taxis have a fixed price between these two airports and Paris. It depends on which side of the Seine you stay.",
+            "The Roissybus to Opéra stopped on 1 March 2026. Old guides still list it.",
+            "Beauvais airport is far out. The bus takes about 1 hour 15 to 1 hour 30, so leave Paris at least 3.5 hours before your flight."
+          ],
+          "table": [
+            [
+              "RER B or metro 14",
+              "€14.90 (€14 until 31 December 2026)"
+            ],
+            [
+              "Taxi, Charles de Gaulle to Right Bank",
+              "€56"
+            ],
+            [
+              "Taxi, Charles de Gaulle to Left Bank",
+              "€65"
+            ],
+            [
+              "Taxi, Orly to Left Bank",
+              "€36"
+            ],
+            [
+              "Taxi, Orly to Right Bank",
+              "€45"
+            ],
+            [
+              "Beauvais bus",
+              "about €16 to €18"
+            ]
+          ],
+          "tip": "Go to the marked taxi line and ignore anyone who offers you a ride inside the terminal. From the fifth passenger there's a €5.50 supplement each.",
+          "sources": [
+            {
+              "name": "Paris tourist office: airports",
+              "url": "https://parisjetaime.com/eng/practical-paris/getting-to-paris/coming-to-paris-by-plane-i239"
+            },
+            {
+              "name": "RATP: 2027 fares",
+              "url": "https://www.bonjour-ratp.fr/en/actualites/articles/tarifs-forfaits-navigo-tickets-2027/"
+            },
+            {
+              "name": "French government: airport taxi prices",
+              "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15396?lang=en"
+            },
+            {
+              "name": "Government of Canada: France",
+              "url": "https://travel.gc.ca/destinations/france"
+            }
+          ]
+        },
+        {
+          "id": "around",
+          "q": "How do I get around Paris and France?",
+          "short": "Metro and RER in Paris with a Navigo Easy card or your phone. Fast TGV trains between cities.",
+          "points": [
+            "Paper tickets are gone. Buy a Navigo Easy card for €2 and load tickets on it, or use the Île-de-France Mobilités or Bonjour RATP app.",
+            "Each person needs their own card or phone.",
+            "You can't tap a bank card on the metro yet. Line 1 is planned first, in July 2027. It works on buses in Paris, but costs more.",
+            "For taxis, G7 is the big app. Uber and Bolt work too, and their prices move with demand.",
+            "For TGV trains, use SNCF Connect. Tickets are on sale for travel until 2 July 2027, and prices rise as seats sell. Ouigo is the low-cost train.",
+            "Driving yourself? Most city centers have a 30 km/h limit, and rental companies may ask for an international permit."
+          ],
+          "table": [
+            [
+              "Metro, train or RER ticket",
+              "€2.60"
+            ],
+            [
+              "Bus or tram ticket",
+              "€2.10"
+            ],
+            [
+              "Day pass, no airports",
+              "€12.60"
+            ],
+            [
+              "Week pass, all zones",
+              "€33.40"
+            ],
+            [
+              "Taxi, minimum fare",
+              "€8"
+            ],
+            [
+              "Train Paris to Nice",
+              "from about €35"
+            ],
+            [
+              "Train Paris to Bordeaux",
+              "from about €29"
+            ]
+          ],
+          "tip": "Compare before you buy the Paris Visite pass: one day is €31.50, while the normal day pass is €12.60. Prices here start on 1 January 2027.",
+          "sources": [
+            {
+              "name": "RATP: 2027 fares",
+              "url": "https://www.bonjour-ratp.fr/en/actualites/articles/tarifs-forfaits-navigo-tickets-2027/"
+            },
+            {
+              "name": "Île-de-France Mobilités: Navigo Easy",
+              "url": "https://iledefrance-mobilites.fr/en/titres-et-tarifs/supports/passe-navigo-easy"
+            },
+            {
+              "name": "Île-de-France Mobilités: bank cards",
+              "url": "https://www.iledefrance-mobilites.fr/en/actualites/valider-transports-carte-bancaire-ile-de-france"
+            },
+            {
+              "name": "Sortir à Paris: end of paper tickets",
+              "url": "https://www.sortiraparis.com/en/news/in-paris/articles/336304-end-of-the-paper-ticket-how-to-travel-when-you-re-a-tourist-or-visiting-paris-alternative-solutions"
+            },
+            {
+              "name": "Paris tourist office: taxis, 2026",
+              "url": "https://parisjetaime.com/eng/article/taxis-and-chauffeur-driver-vehicles-in-paris-a089?dpl71p=2"
+            },
+            {
+              "name": "Afar: tipping in France",
+              "url": "https://www.afar.com/magazine/when-and-how-much-to-tip-in-france?p=2"
+            },
+            {
+              "name": "SNCF Connect: 2027 ticket sales",
+              "url": "https://www.sncf-connect.com/en-en/article/the-opening-of-ticket-sales-for-winter-and-spring-summer-2027"
+            },
+            {
+              "name": "The Connexion: TGV prices",
+              "url": "https://www.connexionfrance.com/transportation/sncf-opens-tgv-bookings-for-travel-up-to-july-2027/827675"
+            },
+            {
+              "name": "Smartraveller (Australia)",
+              "url": "https://www.smartraveller.gov.au/destinations/europe/france"
+            }
+          ]
+        },
+        {
+          "id": "phone",
+          "q": "Which SIM card or eSIM works in France?",
+          "short": "Orange has the widest coverage in the countryside and sells a travel eSIM online. Bouygues has a cheaper visitor plan.",
+          "points": [
+            "The four networks are Orange, SFR, Bouygues Telecom and Free Mobile.",
+            "Orange's travel eSIM comes from travel.orange.com or its app. Some plans are data only, others add calls and texts.",
+            "Bouygues sells 'My European SIM' as a card or an eSIM. You register your identity within 30 days.",
+            "SFR has prepaid cards for visitors, but no tourist eSIM.",
+            "Free and Orange's cheap local plans ask you to live in France or have close ties there.",
+            "You can buy a SIM in network stores, tabacs, supermarkets and airport kiosks, which usually cost more. Bring your passport and an unlocked phone."
+          ],
+          "table": [
+            [
+              "Bouygues, 15 GB for 15 days",
+              "€14.90"
+            ],
+            [
+              "Bouygues, 30 GB for 30 days",
+              "€29.90"
+            ],
+            [
+              "Orange eSIM, 10 GB for 14 days, data only",
+              "$19.99"
+            ],
+            [
+              "Orange eSIM, 20 GB for 14 days with calls",
+              "$29.99"
+            ],
+            [
+              "Orange eSIM, 50 GB for 30 days, data only",
+              "$51.99"
+            ]
+          ],
+          "tip": "Install the eSIM on Wi-Fi before you fly. You need internet to set it up.",
+          "sources": [
+            {
+              "name": "Orange Travel: Europe eSIM prices, November 2026",
+              "url": "https://news.travel.orange.com/en/orange-holiday-europe-esim-plans-pricing"
+            },
+            {
+              "name": "Orange Travel: France eSIM",
+              "url": "https://travel.orange.com/en/detail-data-only/?geozone=FR"
+            },
+            {
+              "name": "Selectra: networks and eSIMs",
+              "url": "https://en.selectra.info/broadband-phone-france/guides/mobile/international-sim-card"
+            },
+            {
+              "name": "Roafly (sells eSIMs): prices, December 2026",
+              "url": "https://www.roafly.com/blog/france-tourist-sim-card"
+            },
+            {
+              "name": "Saily (sells eSIMs): where to buy",
+              "url": "https://saily.com/blog/sim-card-france/"
+            }
+          ]
+        },
+        {
+          "id": "money",
+          "q": "Can I pay by card in France?",
+          "short": "Yes, in many shops, hotels and restaurants. Keep some euros, because a shop can refuse cards or set a minimum.",
+          "points": [
+            "A shop that refuses cards or has a minimum amount must show it.",
+            "Tapping a bank card is limited to €50 each time. Above that, insert the card and use your PIN.",
+            "Nearly all cash machines take Visa and Mastercard, and they often have the best exchange rate.",
+            "US dollars are not accepted in most places.",
+            "Service is already in the restaurant bill, so a tip is a choice. Locals round up, or leave €1 to €2 each for a casual meal.",
+            "Live outside the EU? You can get tax back when you spend more than a set amount in one store. Ask for the form when you pay."
+          ],
+          "table": [],
+          "tip": "Check the amount on the card machine before you pay a taxi. Fake drivers have charged 100 times the fare.",
+          "sources": [
+            {
+              "name": "French government: paying by card",
+              "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2424?lang=en"
+            },
+            {
+              "name": "France.fr: money",
+              "url": "https://www.france.fr/en/holiday-prep/money-france"
+            },
+            {
+              "name": "Afar: tipping in France",
+              "url": "https://www.afar.com/magazine/when-and-how-much-to-tip-in-france?p=2"
+            },
+            {
+              "name": "Paris tourist office: taxis, 2026",
+              "url": "https://parisjetaime.com/eng/article/taxis-and-chauffeur-driver-vehicles-in-paris-a089?dpl71p=2"
+            }
+          ]
+        },
+        {
+          "id": "health",
+          "q": "Do I need vaccines for France, and is the tap water safe?",
+          "short": "No vaccines are required, and Paris tap water is safe to drink. Bring travel insurance.",
+          "points": [
+            "Have your routine vaccines up to date.",
+            "Paris has about 1,200 public water points. Most fountains close in winter.",
+            "Mosquitoes spread some chikungunya in mainland France in 2026: 208 local cases by 2 November. Use repellent, in the daytime too.",
+            "Ticks can carry encephalitis in some areas, such as Alsace and around Grenoble. Hikers there can ask a doctor about the vaccine.",
+            "Doctors and hospitals may ask you to pay first. Ask for a 'feuille de soins', the form for getting money back."
+          ],
+          "table": [
+            [
+              "Ambulance",
+              "15"
+            ],
+            [
+              "Any emergency",
+              "112"
+            ]
+          ],
+          "tip": "This is general information, not medical advice. A doctor who knows your health should decide.",
+          "sources": [
+            {
+              "name": "TravelHealthPro (UK): France",
+              "url": "https://travelhealthpro.org.uk/country/81/france"
+            },
+            {
+              "name": "US State Department: France",
+              "url": "https://travel.state.gov/en/international-travel/travel-advisories/france.html"
+            },
+            {
+              "name": "City of Paris: drinking water",
+              "url": "https://www.paris.fr/services-et-infos-pratiques/environnement-et-espaces-verts/eau-et-assainissement/l-eau-potable-2266"
+            }
+          ]
+        },
+        {
+          "id": "stay",
+          "q": "Where should I stay in Paris for the first time?",
+          "short": "Le Marais for a central first visit. The Latin Quarter if you want to spend less.",
+          "points": [
+            "Le Marais (3rd and 4th): good for couples, friends and shopping.",
+            "Latin Quarter (5th): students, families and smaller budgets.",
+            "Saint-Germain-des-Prés (6th): classic Paris, food and art, at higher prices.",
+            "Around the Eiffel Tower (7th): quiet, good for families, expensive.",
+            "Montmartre: couples and photographers.",
+            "Bastille and Oberkampf: food and nights out."
+          ],
+          "table": [
+            [
+              "Hostel or budget hotel",
+              "about $48 to $64"
+            ],
+            [
+              "Mid-range hotel",
+              "about $118 to $161"
+            ],
+            [
+              "Luxury hotel",
+              "from about $332"
+            ],
+            [
+              "Mid-range, Latin Quarter",
+              "from about $182"
+            ],
+            [
+              "Mid-range, Le Marais",
+              "from about $235"
+            ]
+          ],
+          "tip": "Book 2 to 3 months ahead. The first three prices are for the whole city, and central areas cost more.",
+          "sources": [
+            {
+              "name": "Paris tourist office: where to stay",
+              "url": "https://parisjetaime.com/eng/article/where-to-stay-in-paris-guide-and-directory-of-accommodation-by-neighbourhood-and-arrondissement-a1964?dpl153p=2"
+            },
+            {
+              "name": "GoTripzi: Paris areas and prices, 2026",
+              "url": "https://gotripzi.com/destinations/paris-fr/where-to-stay"
+            }
+          ]
+        },
+        {
+          "id": "book",
+          "q": "How do I book the Eiffel Tower, the Louvre and Versailles?",
+          "short": "On their own websites, with a time slot. Eiffel Tower elevator tickets open 90 days before.",
+          "points": [
+            "Eiffel Tower: elevator tickets open up to 90 days ahead, stairs up to 60 days. Each ticket is personal, so bring ID for everyone.",
+            "Sold out online? The ticket offices at the Tower may still have tickets for the same day.",
+            "Louvre: buy at ticket.louvre.fr. It's closed on Tuesdays. Until 4 January 2027 almost everyone must reserve.",
+            "Versailles: the Palace needs a timed ticket, and tickets can't be changed or refunded. It's closed on Mondays.",
+            "The Louvre and Versailles charge less for people from the European Economic Area (EU, Iceland, Liechtenstein and Norway). Bring proof."
+          ],
+          "table": [
+            [
+              "Eiffel Tower, top by elevator",
+              "€37.70"
+            ],
+            [
+              "Eiffel Tower, 2nd floor by elevator",
+              "€24.10"
+            ],
+            [
+              "Eiffel Tower, 2nd floor by stairs",
+              "€15.20"
+            ],
+            [
+              "Louvre, outside EEA",
+              "€32"
+            ],
+            [
+              "Louvre, EEA",
+              "€22"
+            ],
+            [
+              "Versailles, April to October (2026 price)",
+              "€35, or €32 for EEA"
+            ],
+            [
+              "Versailles, winter",
+              "€27, or €22 reduced"
+            ]
+          ],
+          "tip": "The Eiffel Tower prices above start on 11 January 2027. Before that the elevator to the top is €36.70. Arrive on time and allow 15 to 20 minutes for security.",
+          "sources": [
+            {
+              "name": "Eiffel Tower: planning a visit",
+              "url": "https://www.toureiffel.paris/en/planning-smooth-visit"
+            },
+            {
+              "name": "Eiffel Tower: prices and times",
+              "url": "https://www.toureiffel.paris/en/rates-opening-times"
+            },
+            {
+              "name": "Tarifs.org: Eiffel Tower prices from 11 January 2027",
+              "url": "https://www.tarifs.org/news/tour-eiffel-les-nouveaux-tarifs-du-11-janvier-2027-billet-par-billet/"
+            },
+            {
+              "name": "Louvre: admission",
+              "url": "https://www.louvre.fr/en/hours-admission-directions/admission"
+            },
+            {
+              "name": "Versailles: tickets and prices",
+              "url": "https://en.chateauversailles.fr/plan-your-visit/tickets-and-prices"
+            },
+            {
+              "name": "Versailles: 2026 prices",
+              "url": "https://en.chateauversailles.fr/2026-ticketing"
+            }
+          ]
+        },
+        {
+          "id": "manners",
+          "q": "Which rules surprise visitors in France?",
+          "short": "Say 'bonjour' when you walk into a shop, and don't smoke in parks, on beaches or at bus stops.",
+          "points": [
+            "Smoking is banned in parks, on beaches, in bus shelters and around schools. The fine announced is €135. Café terraces were left out of the ban.",
+            "Covering your face in public is illegal, and tourists get no exception.",
+            "Carry ID. Police do random checks.",
+            "Drones are banned over Paris and limited in many other places. The fine can reach €75,000.",
+            "Lunch is about 12 to 2:30 pm, and dinner starts after 7 pm. For a meal in between, look for 'service continu'.",
+            "Many restaurants close for about a month in July or August."
+          ],
+          "table": [],
+          "tip": "On the metro, let people off first, and take off your backpack when the train is full.",
+          "sources": [
+            {
+              "name": "Lonely Planet: rules for Paris",
+              "url": "https://www.lonelyplanet.com/articles/essential-tourist-rules-for-paris"
+            },
+            {
+              "name": "Euronews: smoking ban",
+              "url": "https://www.euronews.com/2025/05/30/france-to-implement-smoking-ban-in-public-spaces-with-children-from-1-july"
+            },
+            {
+              "name": "US State Department: France",
+              "url": "https://travel.state.gov/en/international-travel/travel-advisories/france.html"
+            },
+            {
+              "name": "Government of Canada: France",
+              "url": "https://travel.gc.ca/destinations/france"
+            },
+            {
+              "name": "Smartraveller (Australia)",
+              "url": "https://www.smartraveller.gov.au/destinations/europe/france"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

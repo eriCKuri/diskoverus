@@ -1078,3 +1078,41 @@ html[data-theme="light"] .mo-light{background:radial-gradient(260px circle at va
     @keyframes moRead{from{transform:scaleX(0);} to{transform:none;}}
   }
 }
+
+/* ── Traveler answers on country pages (content/answers.json, build_answers.py) ── */
+.pa-jump, .pc-ans{max-width:1100px; margin:26px auto 0; padding:0 clamp(20px,4vw,48px); box-sizing:border-box;}
+.pa-jump > b{display:block; font:500 11px "IBM Plex Mono",monospace; letter-spacing:.05em; text-transform:uppercase; color:var(--brass); margin-bottom:10px;}
+.pa-jump > div{display:flex; flex-wrap:wrap; gap:8px;}
+.pa-jump a{display:inline-flex; align-items:center; min-height:44px; padding:0 15px; box-sizing:border-box; border:1px solid var(--line); border-radius:22px; font-size:14px; color:inherit; text-decoration:none; white-space:nowrap;}
+.pa-jump a:hover{border-color:var(--brass);}
+.pc-ans{margin-top:40px; scroll-margin-top:80px;}
+.pc-ans h2{font-family:Fraunces,serif; font-weight:500; font-size:23px; margin:0 0 6px;}
+.pa-lead{margin:0 0 12px; font-size:14px; line-height:1.6; color:var(--text-dim); max-width:72ch;}
+.pa{border-top:1px solid var(--line); scroll-margin-top:84px;} .pa:last-child{border-bottom:1px solid var(--line);}
+.pa summary{position:relative; cursor:pointer; list-style:none; padding:16px 40px 16px 0;}
+.pa summary::-webkit-details-marker{display:none;}
+.pa summary::after{content:"+"; position:absolute; right:6px; top:14px; font-size:22px; line-height:1; color:var(--brass);} .pa[open] summary::after{content:"–";}
+.pa h3{font-family:Fraunces,serif; font-weight:500; font-size:18px; line-height:1.3; margin:0 0 5px;}
+.pa summary p{margin:0; font-size:15px; line-height:1.55; color:var(--text-dim); max-width:72ch;}
+.pa-in{padding:0 0 20px; max-width:760px;}
+.pa-in ul{margin:0 0 16px; padding-left:19px; font-size:15px; line-height:1.6;} .pa-in li{margin-bottom:7px;} .pa-in li::marker{color:var(--brass);}
+.pa-in table{width:100%; border-collapse:collapse; margin:0 0 16px; font-size:15px; line-height:1.4;}
+.pa-in th, .pa-in td{padding:10px 0; border-top:1px solid var(--line); vertical-align:top; text-align:left; font-weight:400;} .pa-in td{text-align:right; padding-left:16px; font-weight:600;}
+.pa-tip{margin:0 0 14px; padding:12px 14px; border-left:2px solid #c9a876; background:rgba(201,168,118,.09); font-size:15px; line-height:1.55;} .pa-tip b{color:var(--brass); margin-right:4px;}
+.pa-src{margin:0; font-size:13px; line-height:1.9; color:var(--text-meta); overflow-wrap:anywhere;} .pa-src a{color:inherit; text-decoration:underline; text-underline-offset:2px;}
+html[data-theme="light"] .pa-jump > b, html[data-theme="light"] .pa-tip b, html[data-theme="light"] .pa summary::after{color:#8a6529;}
+.pa summary:focus-visible, .pa-jump a:focus-visible{outline:2px solid #c9a876; outline-offset:3px;}
+@media (max-width:700px){ .pa-jump > div{flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; margin:0 -20px; padding:0 20px;} .pa-jump > div::-webkit-scrollbar{display:none;} }
+
+/* who wrote it, under every journal post */
+.jr-author{display:flex; gap:16px; align-items:flex-start; margin:34px 0 0; padding:18px; border:1px solid var(--line); border-radius:18px;}
+.jr-author img{width:56px; height:56px; border-radius:50%; object-fit:cover; flex:none; background:#000;}
+.jr-author b{display:block; font-family:Fraunces,serif; font-weight:500; font-size:18px; margin-bottom:4px;} .jr-author p{margin:0 0 8px !important; font-size:15px; line-height:1.55;}
+.du-warn-tag.soft{color:var(--brass); border-color:rgba(201,168,118,.5);} html[data-theme="light"] .du-warn-tag.soft{color:#8a6529;}
+
+/* full traveler answers inside Ask Diskover */
+.chat-ans + .chat-ans{margin-top:14px; padding-top:12px; border-top:1px solid var(--line);}
+.chat-ans > b{display:block; font-family:Fraunces,serif; font-weight:600; font-size:15px; line-height:1.3;}
+html .chat-ans p{font-size:14px; line-height:1.5;} .chat-ans ul{margin:8px 0 0; padding-left:17px; font-size:14px; line-height:1.5;} .chat-ans li{margin-bottom:5px;} .chat-ans li::marker{color:var(--brass);}
+.chat-ans table{width:100%; border-collapse:collapse; margin-top:8px; font-size:13.5px; line-height:1.35;} .chat-ans th, .chat-ans td{padding:7px 0; border-top:1px solid var(--line); text-align:left; font-weight:400; vertical-align:top;} .chat-ans td{text-align:right; padding-left:12px; font-weight:600;}
+.chat-ans .chat-src{font-size:12px; color:var(--text-dim); overflow-wrap:anywhere;} .chat-src a{color:inherit; text-decoration:underline;}

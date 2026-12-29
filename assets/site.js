@@ -94,7 +94,7 @@
   function loadSearch(){
     return loading || (loading = fetch(PRE+'content/search.json').then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(d){
       var df = {}, vocab = {};
-      DB = {c:d.c.map(function(c, i){ return {i:i, name:c[0], slug:c[1], region:c[2], capital:c[3], skip:c[4]===2, warn:!!c[4], low:c[5], high:c[6], stars:c[7], img:c[8]||'', p:plain(c[0])}; }), j:d.j, p:d.p, f:d.f||[], byName:{}, names:[], df:df, vocab:vocab};
+      DB = {c:d.c.map(function(c, i){ return {i:i, name:c[0], slug:c[1], region:c[2], capital:c[3], skip:c[4]===2, warn:!!c[4], low:c[5], high:c[6], stars:c[7], img:c[8]||'', p:plain(c[0])}; }), j:d.j, p:d.p, f:d.f||[], q:d.q||[], byName:{}, names:[], df:df, vocab:vocab};
       DB.c.forEach(function(c){ DB.byName[c.name] = c; DB.names.push([c.p, c]); var cap = plain(c.capital); if(cap && cap.length > 3 && !STOP[cap]){ DB.names.push([cap, c, 1]); CITY[cap] = 1; } });
       Object.keys(ALIAS).forEach(function(a){ var c = DB.byName[ALIAS[a]]; if(c) DB.names.push([a, c, 1]); });
       DB.names.sort(function(a, b){ return b[0].length - a[0].length; });
@@ -180,6 +180,17 @@
       out.push({a:a, s:s, cover:total ? hit/total : 1, strong:strong});
     });
     return out.sort(function(x, y){ return y.s - x.s; });
+  }
+  /* Practical questions (content/answers.json): which SIM card, how do I pay, is it safe... */
+  var ASKS = {safe:/\b(?:(?:can|should|could) (?:i|we|people|tourists) (?:still )?(?:go|travel|visit)|(?:ok|okay|open) (?:to|for) (?:go|visit|travel|tourists|visitors)|people go|war|fighting|m23|safe|safety|danger|dangerous|crime|risky|warning)\b/, visa:/\b(?:visas?|passport|entry requirements?|eta|esta|etias|evisa)\b/, phone:/\b(?:e ?sim|sims?|sim cards?|internet|wifi|wi fi|mobile data|phone|network|networks|signal|mtn|airtel|safaricom|vodacom)\b/,
+    money:/\b(?:money|cash|cards?|atms?|currency|exchange|tip|tips|tipping|pay|momo|m pesa|mpesa)\b/, health:/\b(?:vaccines?|vaccinations?|malaria|tap water|drink the water|health|hospital|doctor|yellow fever|ebola|medicine)\b/,
+    arrive:/\b(?:airport|arrive|arriving|direct flights?|flights?)\b/, around:/\b(?:get around|getting around|transport|transportation|taxis?|cabs?|uber|bolt|yego|motos?|buses|bus|trains?|metro|rent a car|car rental|drive|driving|jr pass)\b/,
+    stay:/\b(?:where to stay|where should i stay|hotels?|hostels?|accommodation|neighbou?rhoods?)\b/, cost:/\b(?:cost|costs|price|prices|expensive|cheap|how much|budget)\b/, book:/\b(?:book|booking|permits?|tickets?|entry fees?|park fees?|reserve)\b/,
+    manners:/\b(?:laws?|rules?|illegal|banned|customs|etiquette|plastic|drones?|vapes?|dress)\b/};
+  function askTopics(q){ var t = (' '+plain(q)+' ').replace(/ sim cards? /g, ' sim '); return Object.keys(ASKS).filter(function(k){ return ASKS[k].test(t); }); }
+  function answersFor(q, names){
+    if(!DB || !names.length) return [];
+    var t = (' '+plain(q)+' ').replace(/ sim cards? /g, ' sim '); return DB.q.filter(function(x){ return names.indexOf(DB.c[x[0]].name) > -1 && ASKS[x[1]] && ASKS[x[1]].test(t); }).slice(0, 3).map(function(x){ var c = DB.c[x[0]]; return {country:c.name, id:x[1], q:x[2], short:x[3], url:PRE+'places/'+c.slug+'.html#answer-'+x[1]}; });
   }
   /* Everything for the search panel, best kind of answer first */
   function search(q){
@@ -358,7 +369,7 @@
   function shot(k){ return k ? '<img class="ss-shot" src="'+esc(pic(k, 100))+'" alt="" loading="lazy" decoding="async" onerror="this.remove()">' : ''; }
   function item(u, ic, t, s, k){ return '<a class="ss-item" href="'+esc(u)+'">'+(k ? shot(k) : icon(ic))+'<span class="ss-txt"><b>'+esc(t)+'</b><span>'+esc(s||'')+'</span></span></a>'; }
   function cUrl(c){ return c.slug ? PRE+'places/'+c.slug+'.html' : PRE+'index.html'; }
-  function actRow(a){ return '<div class="ss-act"><a class="ss-item" href="'+cUrl(a.c)+'#do-'+slugify(a.t)+'">'+shot(a.img)+'<span class="ss-txt"><b>'+esc(a.t)+'</b><span>'+esc(a.c.name)+(a.c.warn ? ' · <i class="du-warn-tag">Safety warning</i>' : '')+(a.price ? ' · '+a.price : '')+'</span></span></a><button type="button" class="ss-add" data-add="'+a.i+'"></button></div>'; }
+  function actRow(a){ return '<div class="ss-act"><a class="ss-item" href="'+cUrl(a.c)+'#do-'+slugify(a.t)+'">'+shot(a.img)+'<span class="ss-txt"><b>'+esc(a.t)+'</b><span>'+esc(a.c.name)+(a.c.skip ? ' · <i class="du-warn-tag">Safety warning</i>' : '')+(a.price ? ' · '+a.price : '')+'</span></span></a><button type="button" class="ss-add" data-add="'+a.i+'"></button></div>'; }
   function paint(){
     results.querySelectorAll('.ss-add').forEach(function(b){ var a = DB.a[+b.dataset.add], on = inTrip(a); b.classList.toggle('on', on); b.textContent = on ? 'Added' : 'Add'; b.setAttribute('aria-pressed', on); b.setAttribute('aria-label', (on ? 'Remove ' : 'Add ')+a.t+(on ? ' from' : ' to')+' My Trip'); });
     var n = tripGet().length; tripBar.hidden = !n; tripBar.querySelector('span').textContent = n+(n === 1 ? ' stop' : ' stops')+' in My Trip';
@@ -383,9 +394,10 @@
     }
     var gap = noGuide(q); if(gap){ results.innerHTML = '<p class="ss-note">I don’t have a guide for '+esc(gap)+' yet. You can still add your own stops there in My Trip.</p><div class="ss-group">Ideas</div>'+chips(IDEAS); results.scrollTop = 0; paint(); return; }
     var r = search(q);
-    var pl = r.places.length ? '<div class="ss-group">'+(r.named ? 'Places' : 'Good countries for this')+'</div>'+r.places.map(function(c){ return item(cUrl(c), PIN, c.name, c.region+(c.warn ? ' · Safety warning, read it first' : c.low ? ' · $'+c.low+'–$'+c.high+' a day' : ''), c.img); }).join('') : '';
+    var pl = r.places.length ? '<div class="ss-group">'+(r.named ? 'Places' : 'Good countries for this')+'</div>'+r.places.map(function(c){ return item(cUrl(c), PIN, c.name, c.region+(c.skip ? ' · Safety warning, read it first' : c.warn ? ' · Safety note for some areas' : c.low ? ' · $'+c.low+'–$'+c.high+' a day' : ''), c.img); }).join('') : '';
     var ac = r.acts.length ? '<div class="ss-group">Things to do'+(r.u.countries.length === 1 ? ' in '+esc(r.u.countries[0].name) : '')+'</div>'+r.acts.slice(0, shown).map(actRow).join('')+(r.acts.length > shown ? '<div class="ss-cta quiet"><button type="button" data-more="1">Show more</button></div>' : '') : '';
     if(r.u.fixed && !new RegExp('\\b'+r.u.fixed, 'i').test(q)) html += '<p class="ss-note">Showing results for “'+esc(r.u.fixed)+'”.</p>';
+    var an = answersFor(q, r.u.countries.map(function(c){ return c.name; })); if(an.length) html += '<div class="ss-group">Answers</div>'+an.map(function(x){ return item(x.url, TALK, x.q, x.short); }).join('');
     html += r.named ? pl+ac : ac+pl;
     if(r.journal.length) html += '<div class="ss-group">Journal</div>'+r.journal.map(function(j){ return item(PRE+'journal/'+j[2]+'.html', PAGE, j[0], j[1]); }).join('');
     var films = filmsFor(q, r.u.countries); if(films.length) html += '<div class="ss-group">Films by Kuri</div>'+films.map(function(f){ var c = DB.byName[f[1]]; return item((c ? cUrl(c) : PRE+'gallery.html')+'#film-'+f[2], CAM, f[0], f[1], 'https://i.ytimg.com/vi/'+f[2]+'/mqdefault.jpg'); }).join('');
@@ -425,6 +437,7 @@
   /* Coming from search: show the activity itself, not the top of a long page */
   function jumpToActivity(){
     var fm = /^#film-([\w-]{11})$/.exec(location.hash), fb = fm && document.querySelector('.pc-film[data-yt="'+fm[1]+'"]'); if(fb){ setTimeout(function(){ fb.scrollIntoView({block:'center', inline:'center'}); }, 200); return; }
+    var am = /^#answer-([a-z]+)$/.exec(location.hash), ad = am && document.getElementById('answer-'+am[1]); if(ad){ ad.open = true; setTimeout(function(){ ad.scrollIntoView({block:'start'}); }, 120); return; }
     var m = /^#do-(.+)$/.exec(location.hash); if(!m) return;
     [].some.call(document.querySelectorAll('[data-title]'), function(el){ if(slugify(el.dataset.title) !== m[1]) return false;
       var g = el.closest('.pc-group'); if(g) g.classList.remove('closed');
@@ -432,10 +445,11 @@
   }
   function setup(){
     buildBar(); jumpToActivity(); window.addEventListener('hashchange', jumpToActivity);
+    document.addEventListener('click', function(e){ var a = e.target.closest && e.target.closest('.pa-jump a'); if(a && a.hash === location.hash) jumpToActivity(); });
     document.querySelectorAll('[data-find]').forEach(function(b){ b.addEventListener('click', function(){ open(b.dataset.find || undefined); }); });
     document.querySelectorAll('[data-askfor]').forEach(function(b){ b.addEventListener('click', function(){ openAsk(b.dataset.askfor); }); });
   }
-  window.DU = {pic:pic, films:function(q, names){ return DB ? filmsFor(q, (names||[]).map(function(n){ return DB.byName[n]; }).filter(Boolean)) : []; }, noGuide:noGuide, load:loadSearch, search:search, wishes:wishes, understand:function(q){ return understand(q); }, tidy:tidy, best:function(q, max){ var u = understand(q), one = {}, h = scoreActs(u, false).filter(function(x){ return x.cover >= .6 && (!max || (x.a.c.low+x.a.c.high)/2 <= max) && (!x.a.c.skip || u.countries.length); }); return {u:u, acts:h.filter(function(x){ var k = x.a.c.i; if(u.countries.length) return true; if(one[k]) return false; return one[k] = 1; }).map(function(x){ return x.a; })}; }, find:open, trip:{get:tripGet, set:tripSet, add:tripAdd, del:tripDel, has:inTrip, key:tkey, waiting:applyWaiting}, voice:voice, toast:toast, db:function(){ return DB; }};
+  window.DU = {pic:pic, answers:answersFor, topics:askTopics, topicsOf:function(n){ return DB ? DB.q.filter(function(x){ return DB.c[x[0]].name === n; }).map(function(x){ return {id:x[1], q:x[2]}; }) : []; }, films:function(q, names){ return DB ? filmsFor(q, (names||[]).map(function(n){ return DB.byName[n]; }).filter(Boolean)) : []; }, noGuide:noGuide, load:loadSearch, search:search, wishes:wishes, understand:function(q){ return understand(q); }, tidy:tidy, best:function(q, max){ var u = understand(q), one = {}, h = scoreActs(u, false).filter(function(x){ return x.cover >= .6 && (!max || (x.a.c.low+x.a.c.high)/2 <= max) && (!x.a.c.skip || u.countries.length); }); return {u:u, acts:h.filter(function(x){ var k = x.a.c.i; if(u.countries.length) return true; if(one[k]) return false; return one[k] = 1; }).map(function(x){ return x.a; })}; }, find:open, trip:{get:tripGet, set:tripSet, add:tripAdd, del:tripDel, has:inTrip, key:tkey, waiting:applyWaiting}, voice:voice, toast:toast, db:function(){ return DB; }};
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup); else setup();
 
   /* ─────────── one menu button on phones, instead of a second row of links ─────────── */

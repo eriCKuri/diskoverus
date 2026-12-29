@@ -113,6 +113,14 @@
       "updated": "2026-11-18",
       "checked": "2026-12-27"
     },
+    "Kenya": {
+      "whole": false,
+      "text": "The safari parks and main beach towns are open to visitors. The UK government warns against all travel to Mandera, most of Garissa, parts of Wajir and Lamu County (but not Lamu and Manda islands), and all but essential travel to Moyale and the coast between the Tana and Galana rivers.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/kenya",
+      "updated": "2026-12-24",
+      "checked": "2026-12-28"
+    },
     "Lebanon": {
       "whole": false,
       "text": "The UK government warns against all travel to parts of the country, including the south, Beirut’s southern suburbs and areas near the Syrian border, because of conflict. Other areas, including Baalbek and the road to Beirut airport, are for essential travel only.",
@@ -201,6 +209,14 @@
       "updated": "2026-12-01",
       "checked": "2026-12-25"
     },
+    "Rwanda": {
+      "whole": false,
+      "text": "Rwanda is open and people travel all over it, Gisenyi included. The border with DR Congo is the area to check first: the UK government advises only essential travel to parts of Rusizi within 10km of it. Australia and the US warn about more of the border, including Gisenyi.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/rwanda",
+      "updated": "2026-09-04",
+      "checked": "2026-12-27"
+    },
     "Somalia": {
       "whole": true,
       "text": "The UK government warns against all travel to most of Somalia because of terrorism and violence, and against all but essential travel to Awdal, Maroodijeh and Sahil in Somaliland.",
@@ -232,6 +248,22 @@
       "url": "https://www.gov.uk/foreign-travel-advice/syria",
       "updated": "2026-11-18",
       "checked": "2026-12-26"
+    },
+    "Tanzania": {
+      "whole": false,
+      "text": "The parks, Kilimanjaro and Zanzibar are outside the official warning. It covers the far south: the UK government advises only essential travel within 20km of the border with Cabo Delgado in Mozambique.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/tanzania",
+      "updated": "2026-10-30",
+      "checked": "2026-12-26"
+    },
+    "Uganda": {
+      "whole": false,
+      "text": "Many people visit Uganda, but governments disagree about the risk. The US has it at its highest warning, 'do not travel', for crime, health, terrorism and unrest. The UK doesn't warn against going. Check that your insurance covers you.",
+      "source": "US State Department",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.uga.html",
+      "updated": "2026-06-04",
+      "checked": "2026-12-22"
     },
     "Ukraine": {
       "whole": true,
