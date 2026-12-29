@@ -7592,7 +7592,7 @@
       "uniqueness": "Sri Lanka's two coasts are governed by opposite monsoons, so there's almost always a dry, sunny side of the island somewhere: the trick is knowing which one, and when. Despite its size, it holds eight UNESCO World Heritage Sites, more per square kilometre than almost anywhere else in Asia.",
       "snapshot": {
         "budget": "$",
-        "visa": "ETA required for most nationalities, now free for 40 countries including US/UK as of May 2026",
+        "visa": "ETA needed before you travel, for stays up to 30 days. It's free for 40 countries, including the US, UK, Canada and Australia",
         "currency": "Sri Lankan rupee (LKR)",
         "languages": "Sinhala, Tamil; English widely spoken in tourism",
         "tripLength": "10-14 days",
@@ -7852,7 +7852,7 @@
         },
         {
           "q": "Do I need a visa for Sri Lanka?",
-          "a": "Most nationalities need an Electronic Travel Authorization (ETA), and Sri Lanka has made it free for citizens of around 40 countries in recent policy changes, though the list and price for other nationalities shift, so check the current fee for your passport before applying."
+          "a": "You need an Electronic Travel Authorization (ETA) before you arrive. Since 25 May 2026 it's been free for citizens of 40 countries for stays up to 30 days, including the US, UK, Canada, Australia, India, China, Germany and France. Free doesn't mean automatic: you still have to apply. Not on the list? Check the fee for your passport on Sri Lanka's official ETA site."
         },
         {
           "q": "What's the best time to visit Sri Lanka?",
@@ -8129,7 +8129,7 @@
         },
         {
           "q": "Do I need a visa for Jordan?",
-          "a": "Most nationalities need a visa: a standard single-entry visa at the border costs 40 JOD, though it's often better value to buy the Jordan Pass instead, which bundles the visa fee with entry to Petra and dozens of other sites for roughly 70-80 JOD depending on the tier, as long as you're staying at least three nights."
+          "a": "Most nationalities need a visa. A standard single-entry visa costs 40 JOD at a Jordanian airport or the Sheikh Hussein border crossing, though it's often better value to buy the Jordan Pass instead, which bundles the visa fee with entry to Petra and dozens of other sites for roughly 70-80 JOD depending on the tier, as long as you buy it before you arrive and stay at least three nights. Leaving Jordan by land? Keep 10 JOD in cash for the departure tax."
         },
         {
           "q": "Is the Jordan Pass worth it?",
@@ -28383,7 +28383,7 @@
       ],
       "snapshot": {
         "budget": "$",
-        "visa": "E-visa required for most nationalities including US, UK, EU, Canadian, and Australian passport holders, applied for online before arrival.",
+        "visa": "Visa needed unless you're from a West African (ECOWAS) country. Apply for the e-visa online at least 10 working days before you travel, then collect it at Abidjan airport.",
         "currency": "West African CFA franc (XOF)",
         "languages": "French (official); Dioula and other local languages widely spoken",
         "tripLength": "8-10 days",
@@ -28423,11 +28423,11 @@
       "faq": [
         {
           "q": "Do I need a visa for Ivory Coast?",
-          "a": "Most nationalities, including US, UK, EU, Canadian, and Australian citizens, need an e-visa applied for online before arrival, build in a few days' processing time before your trip."
+          "a": "Yes, unless you're from a West African (ECOWAS) country. Apply for the e-visa online at least 10 working days before you travel, then collect it when you land at Abidjan airport. Your passport must be valid for at least 6 months after you arrive. Coming from or through another African country? You also need to fill in an online health declaration before you arrive and show its QR code."
         },
         {
           "q": "Is Ivory Coast safe for tourists?",
-          "a": "Abidjan and the main coastal and Yamoussoukro tourist circuits see regular safe tourism today, following significant stability since the end of civil conflict in 2011; as with many West African destinations, check current advisories for northern border regions before finalizing an itinerary."
+          "a": "It depends where you go. The UK government warns against all travel within 40km of the borders with Burkina Faso and Mali, to the northern Zanzan and Savanes areas, and to Comoé National Park, because of terrorism and kidnapping. The strip within 20km of the Liberian border is for essential travel only. Abidjan, Grand-Bassam and Yamoussoukro are outside those areas. Check the advice again before you book."
         },
         {
           "q": "Is Abidjan a good introduction to West Africa?",
@@ -28439,11 +28439,11 @@
         },
         {
           "q": "What vaccinations are recommended for Ivory Coast?",
-          "a": "Yellow fever vaccination is typically required for entry, and malaria prophylaxis is commonly recommended: consult a travel clinic well ahead of departure for current, itinerary-specific guidance."
+          "a": "You must show a yellow fever vaccination certificate to enter, and malaria prophylaxis is commonly recommended: consult a travel clinic well ahead of departure for current, itinerary-specific guidance."
         },
         {
           "q": "How much does it cost to visit Comoé National Park?",
-          "a": "Foreign visitor entry runs roughly XOF 10,000-15,000 (about $17-25), typically paired with a mandatory guide fee. It's one of West Africa's largest protected parks, so budget extra time and cost for the guided game drives most visitors combine with entry."
+          "a": "The UK government warns against all travel to Comoé National Park because of terrorism and kidnapping, so check the latest advice first. Foreign visitor entry runs roughly XOF 10,000-15,000 (about $17-25), typically paired with a mandatory guide fee. It's one of West Africa's largest protected parks, so budget extra time and cost for the guided game drives most visitors combine with entry."
         }
       ],
       "activities": [
@@ -41289,7 +41289,7 @@
       ],
       "snapshot": {
         "budget": "$",
-        "visa": "Visa-free entry for up to 90 days for US, UK, EU, Canadian, and Australian passport holders.",
+        "visa": "Visa-free for short visits: up to 90 days for UK visitors, 30 days for US and Canadian visitors. Other passports: ask a Lesotho embassy how long you get.",
         "currency": "Lesotho loti (LSL), pegged 1:1 to the South African rand, which is also accepted",
         "languages": "Sesotho and English (both official)",
         "tripLength": "6-8 days",
@@ -41329,7 +41329,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Lesotho?",
-          "a": "Most Western passport holders, including US, UK, EU, Canadian, and Australian citizens, can enter visa-free for up to 90 days for tourism."
+          "a": "UK visitors can stay up to 90 days without a visa. US and Canadian visitors get 30 days. For EU, Australian and other passports, ask a Lesotho embassy how many days you get, and check the stamp when you arrive."
         },
         {
           "q": "Is Lesotho part of South Africa?",
