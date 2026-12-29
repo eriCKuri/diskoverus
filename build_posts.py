@@ -73,7 +73,7 @@ def page(p, posts, shell):
     mins = max(1, round(len(p['body'].split()) / 200))
     ld = [{"@context": "https://schema.org", "@type": "BlogPosting", "headline": p['title'], "description": desc, "image": img,
            "datePublished": p['postDate'], "dateModified": p.get('updated') or p['postDate'], "mainEntityOfPage": url,
-           "author": {"@type": "Person", "name": "Kuri"}, "publisher": {"@type": "Organization", "name": "Diskover Us", "logo": {"@type": "ImageObject", "url": SITE + "/assets/logo.png"}}},
+           "author": {"@type": "Person", "name": "Kuri", "jobTitle": "Filmmaker", "url": SITE + "/#about", "homeLocation": {"@type": "Place", "name": "Kigali, Rwanda"}, "sameAs": ["https://www.youtube.com/@Diskover-Us", "https://www.instagram.com/diskover_us"]}, "publisher": {"@type": "Organization", "name": "Diskover Us", "logo": {"@type": "ImageObject", "url": SITE + "/assets/logo.png"}}},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
               {"@type": "ListItem", "position": 1, "name": "Journal", "item": SITE + "/blog"}, {"@type": "ListItem", "position": 2, "name": p['title'], "item": url}]}]
     meta = ('<title>%s | Diskover Us</title>\n<meta name="description" content="%s">\n<link rel="canonical" href="%s">\n<meta property="og:site_name" content="Diskover Us">\n'
@@ -84,8 +84,8 @@ def page(p, posts, shell):
     video = ('<h2>Watch it</h2><div class="jr-video"><iframe src="https://www.youtube-nocookie.com/embed/%s" title="%s" loading="lazy" allowfullscreen allow="encrypted-media; picture-in-picture"></iframe></div>' % (e(p['youtube']), e(p['title']))) if p.get('youtube') else ''
     src = ('<div class="jr-src"><h2>Sources</h2><ul>%s</ul></div>' % ''.join('<li><a href="%s" target="_blank" rel="noopener">%s</a></li>' % (e(s['url']), e(s['name'])) for s in p['sources'])) if p.get('sources') else ''
     cta = ('<p class="jr-cta"><a href="../places/%s.html">See more things to do in %s →</a></p>' % (slugify(cs[0]), e(cs[0]))) if cs else '<p class="jr-cta"><a href="../index.html">Pick your next place on the map →</a></p>'
-    author = ('<aside class="jr-author"><img src="../assets/logo.png" alt="" width="56" height="56" loading="lazy"><div><b>Written by Kuri</b><p>I\'m a filmmaker and motion designer in Kigali, Rwanda, and I started Diskover Us. '
-              'I film the places I visit and share what helps you plan your own trip.</p><a href="../index.html#about">About me</a> · <a href="https://www.youtube.com/@Diskover-Us" target="_blank" rel="noopener">Watch my films</a></div></aside>')
+    author = ('<aside class="jr-author"><img src="../assets/logo.png" alt="" width="56" height="56" loading="lazy"><div><b>Written by Kuri</b><p>I\'m a filmmaker in Kigali, Rwanda. I\'ve filmed the wildlife in Akagera, the green hills of Bigogwe and the boats on Lake Ruhondo, and I built Diskover Us to make your next trip easier to plan.</p>'
+              '<p>%s</p>' % ('The sources for this guide are listed above, so you can open them and check for yourself.' if p.get('sources') else 'Prices and rules change, so check them again before you book.') + '<a href="../index.html#about">About me</a> · <a href="https://www.youtube.com/@Diskover-Us" target="_blank" rel="noopener">Watch my films</a></div></aside>')
     rest = sorted((o for o in posts if o is not p), key=lambda o: -len(set(cs) & set(o.get('countries') or [])))[:3]
     return '''%s
 %s
