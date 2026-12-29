@@ -94,3 +94,5 @@ function skyOn(){if(P.car||SKW.ride)return;vFade(()=>{let b=0,m=9;for(let i=0;i<
 function skyOff(){const r=SKW.ride;if(!r||r.end)return;r.end=1;vFade(()=>{SKW.ride=null;P.body.hide=false;P.x=SKW.q[0];P.z=SKW.q[1];P.y=walkY(P.x,P.z);P.a=SKW.ry;camYaw=P.a+Math.PI;camFree=0;if(!save.vis.wheel){save.vis.wheel=1;earn(1500);store()}banner('Kigali Sky Wheel','You saw the whole city from above',3)})}
 function skyCam(dt){const r=SKW.ride,p=r.p||[P.x,P.y,P.z],cp=Math.cos(camPitch);P.body.hide=true;P.body.v=0;MOD.setFade(0);cam.up.set(0,1,0);{const n=Math.cos(camYaw-SKW.ry)>=0?2.3:-2.3;r.n=(r.n===undefined?n:r.n+(n-r.n)*Math.min(1,dt*3));cam.position.set(p[0]+Math.sin(SKW.ry)*r.n,p[1],p[2]+Math.cos(SKW.ry)*r.n)};cam.lookAt(p[0]+Math.sin(camYaw)*cp*20,p[1]-Math.sin(camPitch)*20,p[2]+Math.cos(camYaw)*cp*20);if(Math.abs(cam.fov-62)>.2){cam.fov=62;cam.updateProjectionMatrix()}}
 function skyDoor(){if(SKW.g)DOORS.push({id:'wheel',n:'Kigali Sky Wheel',x:SKW.q[0],z:SKW.q[1],a:SKW.ry,label:'Ride the Sky Wheel',run:skyOn})}
+
+// published 30 Dec 2026

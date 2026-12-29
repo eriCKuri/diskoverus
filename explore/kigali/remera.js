@@ -78,3 +78,5 @@ function buildAmahoro(h,k){const{mesh,add,sign,flag,flatC}=h,{O,y,c}=k,two=new T
   for(const w of[Math.PI,2.35,.0,4.4]){const p=O(w,2.6),q=O(w,0),a=Math.atan2(p[0]-q[0],p[1]-q[1]);sign('AMAHORO STADIUM',44,4.6,p[0],y+20.5,p[1],a,'#f1f2f4')}
   // long curved seats of stone with planting, on the squares to the south-east and the north
   const seat=flatC('#d9cbb2'),hg=flatM('#4d7d34');speckle(hg,.6,1.2);for(const[w0,w1,k0]of[[.45,.85,25],[.95,1.3,25],[.5,1.15,33],[4.55,4.85,24],[4.95,5.2,24]]){const p=[];for(let i=0;i<=16;i++)p.push(O(lerp(w0,w1,i/16),k0));if(p.some(q=>roadAt(...q)||solidTop(...q)>-1e8))continue;sweep(p,[[-1.1,.1],[-1.1,.55],[1.1,.55],[1.1,.1]],seat);sweep(p,[[-.6,.5],[-.5,1],[.5,1],[.6,.5]],hg);p.forEach((q,i)=>{if(i%2==0)prop(q[0],q[1],1.1,0)})}}
+
+// published 30 Dec 2026
