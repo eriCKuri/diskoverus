@@ -17,6 +17,38 @@
       "updated": "2026-09-25",
       "checked": "2026-12-29"
     },
+    "Angola": {
+      "whole": false,
+      "text": "The UK government advises against all but essential travel to Cabinda Province, except Cabinda city, because of attacks on foreigners and kidnap risk. It says the same for land within 1 km of the DR Congo border in Lunda Norte Province, except official border crossings and the roads to them.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/angola",
+      "updated": "2026-05-28",
+      "checked": "2026-12-29"
+    },
+    "Armenia": {
+      "whole": false,
+      "text": "The UK government advises against all travel within 5km of the whole eastern border with Azerbaijan, and along the M16/H26 road between Ijevan and Noyemberyan.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/armenia",
+      "updated": "2026-03-01",
+      "checked": "2026-12-29"
+    },
+    "Azerbaijan": {
+      "whole": false,
+      "text": "The UK government advises against all travel within 5km of the border with Armenia (not counting Nakhchivan), and against all but essential travel to Kelbajar, Lachin, Qubadli, Zengilan, Jabrayil, Fuzuli, Khojavand, Shusha, Khojali, Khankendi, Aghdam and Tartar in the south-west.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan",
+      "updated": "2026-12-22",
+      "checked": "2026-12-29"
+    },
+    "Bangladesh": {
+      "whole": false,
+      "text": "The UK government advises against all but essential travel to the Chittagong Hill Tracts, which are the districts of Rangamati, Khagrachari and Bandarban. Chittagong city is not included.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/bangladesh",
+      "updated": "2026-12-14",
+      "checked": "2026-12-29"
+    },
     "Belarus": {
       "whole": true,
       "text": "The UK government warns against all travel to Belarus. It points to a serious risk of arrest for anyone the authorities see as an opponent, and to the war in neighboring Ukraine.",
@@ -24,6 +56,14 @@
       "url": "https://www.gov.uk/foreign-travel-advice/belarus",
       "updated": "2026-12-01",
       "checked": "2026-12-25"
+    },
+    "Bolivia": {
+      "whole": false,
+      "text": "The UK government advises against all but essential travel to the Chapare region of Cochabamba, including Villa Tunari and highways 4 and 24 through Chapare.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/bolivia",
+      "updated": "2026-12-02",
+      "checked": "2026-12-29"
     },
     "Brazil": {
       "whole": false,
@@ -145,6 +185,14 @@
       "updated": "2026-12-08",
       "checked": "2026-12-29"
     },
+    "Guatemala": {
+      "whole": false,
+      "text": "The UK government advises against all but essential travel within 5km of the Mexican border from the Pacific coast up to and including the Gracias a Dios crossing, and to the towns of Santa Ana Huista, San Antonio Huista and La Democracia in Huehuetenango.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/guatemala",
+      "updated": "2026-12-18",
+      "checked": "2026-12-29"
+    },
     "Haiti": {
       "whole": true,
       "text": "The UK government warns against all travel to Haiti because of the volatile security situation.",
@@ -209,13 +257,21 @@
       "updated": "2026-12-24",
       "checked": "2026-12-28"
     },
+    "Laos": {
+      "whole": false,
+      "text": "The UK government advises against all but essential travel to Xaisomboun Province, because of attacks on infrastructure and armed clashes with anti-government groups.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/laos",
+      "updated": "2026-11-19",
+      "checked": "2026-12-29"
+    },
     "Lebanon": {
       "whole": false,
-      "text": "The UK government warns against all travel to parts of the country, including the south, Beirut’s southern suburbs and areas near the Syrian border, because of conflict. Other areas, including Baalbek and the road to Beirut airport, are for essential travel only.",
+      "text": "The UK government advises against all travel to parts of Lebanon, including the South and Nabatiyeh governorates, Beirut's southern suburbs, areas near the Syrian border and all 12 Palestinian refugee camps. It advises against all but essential travel to other areas, including the rest of Baalbek-Hermel, parts of central Beirut and eastern Tripoli.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/lebanon",
-      "updated": "2026-12-15",
-      "checked": "2026-12-26"
+      "updated": "2026-12-27",
+      "checked": "2026-12-29"
     },
     "Libya": {
       "whole": true,
@@ -247,6 +303,14 @@
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/mexico",
       "updated": "2026-11-24",
+      "checked": "2026-12-29"
+    },
+    "Moldova": {
+      "whole": false,
+      "text": "The UK government advises against all travel to Transnistria. The region is outside the control of the Moldovan government, with military activity in Ukraine nearby.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/moldova",
+      "updated": "2026-12-01",
       "checked": "2026-12-29"
     },
     "Mozambique": {
@@ -304,6 +368,14 @@
       "url": "https://www.gov.uk/foreign-travel-advice/palestine",
       "updated": "2026-12-01",
       "checked": "2026-12-21"
+    },
+    "Papua New Guinea": {
+      "whole": false,
+      "text": "The UK government advises against all but essential travel to Hela and Southern Highlands Provinces, and to Enga Province except Wabag District, because of the high risk of tribal fighting.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/papua-new-guinea",
+      "updated": "2026-12-21",
+      "checked": "2026-12-29"
     },
     "Peru": {
       "whole": false,
