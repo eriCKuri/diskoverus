@@ -2,6 +2,7 @@
 /bake_place_content.py /404.html 404!
 /build_answers.py /404.html 404!
 /build_layout.py /404.html 404!
+/build_links.py /404.html 404!
 /build_credits.py /404.html 404!
 /build_footer.py /404.html 404!
 /build_images.py /404.html 404!
@@ -9,6 +10,7 @@
 /build_news.py /404.html 404!
 /build_posts.py /404.html 404!
 /build_security.py /404.html 404!
+/build_seo.py /404.html 404!
 /build_site.py /404.html 404!
 /README.md /404.html 404!
 /testAnimals.html /404.html 404!

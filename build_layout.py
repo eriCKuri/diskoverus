@@ -95,7 +95,7 @@ def hero(c, slug):
     if not im: return shape(slug, c['name'])
     place = c.get('heroPlace') or ''
     cap = (credit(c['heroCredit'], c.get('heroLicence'), c.get('heroSource') or im, 'pc-hero-credit') if c.get('heroCredit') else '')
-    return '<div class="pc-hero"><div class="pc-hero-inner"><img src="%s" alt="%s" loading="lazy">%s</div>%s</div>' % (
+    return '<div class="pc-hero"><div class="pc-hero-inner"><img src="%s" alt="%s" fetchpriority="high">%s</div>%s</div>' % (
         e(im), e(place + ', ' + c['name'] if place else c['name'] + ' landscape'), '<b class="pc-hero-place">%s</b>' % e(place) if place else '', cap)
 
 
@@ -108,6 +108,11 @@ def group(m):
     if pics:
         g = g.replace(''.join(arts), ''.join(pics + [a for a in arts if 'pc-thumb' not in a])).replace('class="pc-group"', 'class="pc-group has-pics"', 1)
     return g
+
+
+def texts():
+    """What each of Kuri's photos shows (content/photo-text.json)."""
+    return json.load(open('content/photo-text.json', encoding='utf-8'))['photos']
 
 
 def mine(place, films, shots):
@@ -123,7 +128,7 @@ def mine(place, films, shots):
             if i < len(im) and im[i] and k < 8:
                 t = 'assets/thumbs/%s' % os.path.splitext(os.path.basename(im[i]))[0]
                 if os.path.exists(t + '-640.webp'):
-                    out += '<a class="pc-shot" href="../gallery.html"><img src="../%s-640.webp" alt="%s, %s" loading="lazy" decoding="async"><b>%s</b></a>' % (t, e(x.get('place')), e(place), e(x.get('place')))
+                    out += '<a class="pc-shot" href="../gallery.html"><img src="../%s-640.webp" alt="%s" loading="lazy" decoding="async"><b>%s</b></a>' % (t, e(texts().get(im[i]) or '%s, %s' % (x.get('place'), place)), e(x.get('place')))
                     k += 1
     return ('<!--pmine--><section class="pc-mine"><h2>%s through my camera</h2><p>%s</p><div class="pc-reel">%s</div></section><!--/pmine-->' % (
         e(place), 'Filmed and photographed by me, Kuri. Tap a film to play it.' if v else 'Photographed by me, Kuri.', out))

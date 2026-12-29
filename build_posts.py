@@ -119,8 +119,8 @@ window.addEventListener('load',function(){ document.dispatchEvent(new CustomEven
 <script src="../assets/site.js" defer></script>
 </body>
 </html>
-''' % (head, meta, header, p['slug'], e(p['title']), e(p.get('date')), mins,
-       ('<img class="post-img" src="%s" alt="%s" fetchpriority="high">' % (e(small(p['image'], 960, '../')), e(p.get('imageCaption') or p['title'])) + (
+''' % (head, meta, header, p['slug'], e(p['title']), e(p.get('date')) + (' · Updated %d %s' % (lambda d: (d.day, d.strftime('%B %Y')))(datetime.date.fromisoformat(p['updated'])) if (p.get('updated') or '') > p['postDate'] else ''), mins,
+       ('<img class="post-img" src="%s" alt="%s" fetchpriority="high">' % (e(small(p['image'], 960, '../')), e(p.get('imageAlt') or p.get('imageCaption') or p['title'])) + (
            '<p class="jr-credit">%s. Photo: <a href="%s" target="_blank" rel="noopener">%s</a>, %s</p>' % (e(p.get('imageCaption')), e(p['imageSource']), e(p['imageCredit']), e(p['imageLicence'])) if p.get('imageCredit') else '')) if p.get('image') else '',
        body, video, cta, src + author, tags, ''.join(card(o, '../') for o in rest), foot,
        json.dumps({'id': 'post-' + p['slug'], 'title': p['title']}, ensure_ascii=False).replace('</', '<\\/'))
