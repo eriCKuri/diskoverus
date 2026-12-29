@@ -6,9 +6,9 @@ import html, json, os, re
 from build_layout import day
 
 e = lambda s: html.escape(str(s or ''), quote=True)
-TOPICS = [('safe', 'Safety'), ('visa', 'Visa'), ('cost', 'Prices'), ('arrive', 'Airport'), ('around', 'Getting around'), ('phone', 'SIM and eSIM'),
+TOPICS = [('known', 'Known for'), ('safe', 'Safety'), ('visa', 'Visa'), ('cost', 'Prices'), ('arrive', 'Airport'), ('around', 'Getting around'), ('phone', 'SIM and eSIM'),
           ('money', 'Cards and cash'), ('health', 'Health'), ('stay', 'Where to stay'), ('book', 'Booking ahead'), ('manners', 'Local rules')]
-SAME = {'safe': r"^is (?:it safe to (?:visit|travel)|.+ safe (?:to visit|for tourists|right now|now))", 'visa': r'^do i need an? (?:e-?)?visa|\beta\b', 'cost': r'^is .* expensive', 'book': r'gorilla trekking cost|cost to visit the eiffel'}
+SAME = {'known': r'^what (?:is|are) .+ (?:known|famous) for\?$', 'safe': r"^is (?:it safe to (?:visit|travel)|.+ safe (?:to visit|for tourists|right now|now))", 'visa': r'^do i need an? (?:e-?)?visa|\beta\b', 'cost': r'^is .* expensive', 'book': r'gorilla trekking cost|cost to visit the eiffel'}
 slugify = lambda s: re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
 
 

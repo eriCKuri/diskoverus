@@ -4305,8 +4305,8 @@ ${dayHtml}
   /* Practical questions (SIM, cards, taxis, safety, visas...): the full checked answer from content/answers/, right here
      in the chat. "And how do I pay there?" keeps talking about the last country. */
   let lastC = null; const warned = {}, ansFiles = {};
-  const TOPIC_NAMES = {safe:'Safety', visa:'Visa', cost:'Prices', arrive:'Airport', around:'Getting around', phone:'SIM and eSIM', money:'Cards and cash', health:'Health', stay:'Where to stay', book:'Booking ahead', manners:'Local rules'};
-  const FOLLOW = /^(?:and|the|what|whats|which|how|about|does|did|are|can|could|should|would|will|you|for|with|need|get|use|have|has|any|much|many|good|best|work|works|local|tourist|travel|visitors?|tablets?|water|from|into|town|city|around|buy|take|want|accept|accepted|also|then|please|tell|see|know|when|where|required|really|still|safe)$/;
+  const TOPIC_NAMES = {known:'Known for', safe:'Safety', visa:'Visa', cost:'Prices', arrive:'Airport', around:'Getting around', phone:'SIM and eSIM', money:'Cards and cash', health:'Health', stay:'Where to stay', book:'Booking ahead', manners:'Local rules'};
+  const FOLLOW = /^(?:known|famous|special|and|the|what|whats|which|how|about|does|did|are|can|could|should|would|will|you|for|with|need|get|use|have|has|any|much|many|good|best|work|works|local|tourist|travel|visitors?|tablets?|water|from|into|town|city|around|buy|take|want|accept|accepted|also|then|please|tell|see|know|when|where|required|really|still|safe)$/;
   /* "can I visit gorillas in Rwanda" is about an activity, "can I go to Gisenyi" is about the place */
   function aboutActivity(q){
     return window.DU && DU.db() && DU.topics(q).join() === 'safe' && !/safe|danger|crime|risk|warning|\bwar\b|fighting|m23/.test(q) && DU.understand(q).words.some(w=>!FOLLOW.test(w) && !/^(?:peopl|tourist|go$|visit|travel|open|still)/.test(w));

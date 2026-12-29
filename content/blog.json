@@ -96,210 +96,754 @@
       "updated": "2026-12-23"
     },
     {
-      "title": "Jet Lag Is a Light Problem, Not a Sleep Problem",
+      "title": "How to Beat Jet Lag: When to Get Light and When to Avoid It",
       "postDate": "2026-07-18",
       "date": "July 2026 · Travel science",
       "image": "https://images.unsplash.com/photo-1713201746661-7176fc733a14?auto=format&fit=crop&w=1200&q=60",
-      "excerpt": "Your body clock resets on light exposure, not willpower. Here's the timing that actually works.",
+      "excerpt": "Light sets your body clock, but at the wrong hour it can make jet lag worse. Here are the hours to use after a flight east or west, with health sources.",
       "countries": [],
-      "body": "Most jet lag advice focuses on sleep: nap or don't nap, take melatonin, power through. But the thing that actually resets your circadian rhythm is light, specifically when your eyes see it relative to your body's internal clock.\n\nTraveling east means your body needs to catch up to a later time. Get outside in the morning at your destination and avoid bright light in the evening for the first two or three days. Traveling west works the opposite way: seek out afternoon and evening light, and don't fight the urge to stay up a little later than usual.\n\nIf the time difference is more than five or six hours, start shifting a day or two before you fly, moving your bedtime by 30 to 60 minutes in the direction you'll need once you land. It's a small adjustment, but it means your first real day at the destination isn't spent recovering from the flight.",
-      "slug": "jet-lag-is-a-light-problem-not-a-sleep-problem"
+      "body": "Your body clock moves only about an hour a day after a flight east, and about an hour and a half a day after a flight west. That's the CDC's estimate, so a six-hour jump east can take close to a week to settle fully. Light can help, as long as you get it at the right time.\n\nI checked the advice from the CDC, the UK's NHS and the UK Civil Aviation Authority. They agree on most of it, and I've marked where they don't.\n\nYour body clock is set mainly by light and dark. After a long flight it's still running on home time.\n\nAccording to the CDC, bright light in the evening pushes your clock later, which helps after flying west. Light in the morning pulls it earlier, which helps after flying east. The catch is that \"morning\" means your body's morning, not the one on the hotel clock. The switch happens around two to four hours before you'd normally wake up at home.\n\n## Should you get morning light after flying east?\n\nNot always. This is where the usual tip goes wrong.\n\nSay you fly from New York to [Paris](/places/france), six hours ahead in winter. You land at 8:00 in the morning, but your body thinks it's 2:00 at night. Strong light then can push your clock later, the wrong way.\n\nThese are the Civil Aviation Authority's hours for flights east, in local time at your destination:\n\n- **4 time zones:** avoid light 1:00 to 7:00, look for it 9:00 to 15:00\n- **6 time zones:** avoid 3:00 to 9:00, look for it 11:00 to 17:00\n- **8 time zones:** avoid 5:00 to 11:00, look for it 13:00 to 19:00\n- **10 time zones:** avoid 7:00 to 13:00, look for it 15:00 to 21:00\n\nSo for Paris, I'd keep the first morning dim and go for a long walk from 11:00.\n\n## What about flying west?\n\nHere you need to stay up later, and afternoon light helps:\n\n- **4 time zones:** avoid light 1:00 to 7:00, look for it 17:00 to 23:00\n- **6 time zones:** avoid 23:00 to 5:00, look for it 15:00 to 21:00\n- **8 time zones:** avoid 21:00 to 3:00, look for it 13:00 to 19:00\n- **10 time zones:** avoid 19:00 to 1:00, look for it 11:00 to 17:00\n\nLondon to Los Angeles is eight zones west, so an afternoon outdoors fits. New York to [Japan](/places/japan) in winter works like ten zones west, even though the clock there reads 14 hours ahead.\n\nThese hours are a guide for the first day. Your clock moves a little each day, and the CDC suggests an online jet lag calculator if you want a plan built around your own sleep times.\n\n## Can you start before you fly?\n\nYes. The CDC suggests moving your sleep by an hour a day for two or three days before you leave. Go earlier if you're flying east and later if you're flying west.\n\nIf something important is waiting, such as a wedding or a trek, the CDC recommends arriving at least two days ahead. I'd build that into the booking before thinking about anything else on this page.\n\n## Are naps, coffee and alcohol okay?\n\n- **Naps:** the CDC says a short one is fine, around 15 to 20 minutes on its traveler page. The NHS is stricter and tells you to sleep only at night.\n- **Coffee:** it can keep you alert during the day. Skip it in the evening.\n- **Alcohol:** it may help you fall asleep, but your sleep gets worse.\n- **Food:** small meals can help if your stomach is off, which is a common part of jet lag.\n- **Water:** keep drinking it on the plane.\n\n## Does melatonin help?\n\nThe health authorities don't agree. The CDC describes it as an option when it's taken at the right time, and warns that it isn't regulated by the FDA, so the bottle may not match the label. The NHS doesn't recommend it for jet lag because it doesn't see enough evidence that it works.\n\nTiming matters too, since taking it at the wrong hour can make things worse. Talk to your doctor or pharmacist before you use melatonin or any sleeping pill, especially if you take other medicine.\n\n## What if the trip is only two or three days?\n\nThen you may not want to adjust at all. The CDC suggests staying on home time for trips under two days, and the NHS says you could do it for two to three. Eat and sleep as close to your normal hours as the trip allows, and put meetings in the hours when you'd be awake at home.\n\nDirection matters as well. A long flight that goes mostly north or south, like Paris to [South Africa](/places/south-africa), crosses few time zones. You'll be tired when you land, but that's travel fatigue, and it usually eases with rest.\n\n## A simple plan\n\n- Count the time zones and note whether you're going east or west.\n- Move your bedtime by an hour a day for two or three days before the flight.\n- Find your line in the lists above and save those hours in your phone.\n- Bring sunglasses and an eye mask for the hours to avoid.\n- Stay awake until bedtime at your destination if you flew west.\n- Keep the first full day light on plans.\n\nIf your symptoms are bad or jet lag keeps coming back on every trip, talk to a doctor before the next one.\n",
+      "slug": "jet-lag-is-a-light-problem-not-a-sleep-problem",
+      "sources": [
+        {
+          "name": "CDC Yellow Book, Jet Lag Disorder",
+          "url": "https://cdc.gov/yellow-book/hcp/travel-air-sea/jet-lag-disorder.html"
+        },
+        {
+          "name": "CDC Travelers' Health, Jet Lag",
+          "url": "https://wwwnc.cdc.gov/travel/page/jet-lag"
+        },
+        {
+          "name": "NHS, Jet lag",
+          "url": "https://www.nhs.uk/conditions/jet-lag/"
+        },
+        {
+          "name": "UK Civil Aviation Authority, Jet lag",
+          "url": "https://www.caa.co.uk/air-passengers/about-your-trip/health-and-medical/jet-lag/"
+        }
+      ],
+      "updated": "2026-12-30",
+      "imageAlt": "A blue horizon at first light, seen from high above the clouds"
     },
     {
-      "title": "The 24-Hour Rule Most Travelers Don't Know About",
+      "title": "Can You Cancel a Flight Within 24 Hours for a Full Refund?",
       "postDate": "2026-06-22",
       "date": "June 2026 · Booking tips",
       "image": "https://images.unsplash.com/photo-1500835556837-99ac94a94552?auto=format&fit=crop&w=1200&q=60",
-      "excerpt": "A little-known US rule lets you lock in a flight fare and still change your mind for free within 24 hours.",
+      "excerpt": "For flights to, from or within the US, usually yes. How the 24-hour rule works, when it doesn't apply, and how to cancel without losing money.",
       "countries": [
         "United States of America"
       ],
-      "body": "If you're booking a flight that departs from or arrives in the United States, and you book it at least seven days before departure, US regulations require the airline to either hold that fare without payment for 24 hours or let you cancel for a full refund within that window, no fee, no questions asked.\n\nThat's a real window to keep comparing prices, check dates against a companion's schedule, or just sleep on a big purchase without losing the fare you found. Most major airlines apply this automatically at checkout, though it's worth confirming with the specific carrier since not all of them advertise it clearly.\n\nThis protection is specific to US-linked flights. Booking within or between other countries, refund and hold policies vary a lot by airline, so it's worth reading the fare rules before you pay. Budget carriers in particular tend to charge a fee for any change, even minutes after booking.",
-      "slug": "the-24-hour-rule-most-travelers-don-t-know-about"
+      "body": "Yes, if three things are true. The flight goes to, from or within the United States, you booked straight with the airline, and you booked at least seven days before departure. Then US rules say the airline has to give you 24 hours to back out for free, even on a nonrefundable ticket.\n\nThere's a catch that costs people money: book through a travel site and the rule doesn't cover you. I checked the regulation and two big airlines' policies, so here's how it works.\n\n## What does the 24-hour rule say?\n\nThe airline has to offer one of two things for at least 24 hours after you book:\n\n- **Free cancellation:** you pay, then cancel and get all your money back.\n- **A free hold:** the airline keeps your seat at the quoted fare for 24 hours, and you don't pay yet.\n\nIt only has to offer one of them, so look at which one before you type in your card number.\n\nWith a cancellation, the refund has to go back to the way you paid. The Department of Transportation told airlines they can't preselect a travel credit for you, or make it stand out more than the refund. If a credit is what you see first on the screen, keep looking.\n\n## Which flights are covered?\n\nThe rule isn't only for American airlines. It also applies to foreign airlines flying scheduled trips to and from the US on aircraft designed for 30 or more seats. So a flight from Paris to [the United States](/places/united-states-of-america) counts, even on a European airline.\n\nA flight between two cities in [France](/places/france) doesn't.\n\n## When doesn't it work?\n\n- **You booked less than seven days before departure.** The federal rule doesn't apply. Some airlines are kinder than the rule, so check theirs.\n- **You used a travel agent or a booking site.** The Department of Transportation says the 24-hour requirement doesn't apply there. Many agencies offer something similar, but that's their own policy. Read it before you pay, and contact the agency first if you want to cancel.\n- **You only want to drop half the trip.** On a round trip, the airline can say no unless you cancel the whole booking.\n- **The 24 hours are up.** After that, the normal rules of your ticket apply.\n\n## What do American and Delta do?\n\n**American Airlines** lets you cancel for a refund within 24 hours if you booked at least seven days ahead. It also has a free hold on select flights, again seven or more days out. You have until 11:59 p.m. the next day to pay, or the trip is canceled on its own.\n\n**Delta** goes further than the rule. Its customer commitment says you can cancel for a full refund until midnight one day after you book. Book on the day of travel and the limit is midnight or departure, whichever comes first.\n\nThese policies change, so open the airline's own page on the day you book.\n\n## Can you change the flight instead of canceling?\n\nFree changes aren't part of the rule. An airline can charge you the difference in fare, so canceling and booking again is sometimes the cleaner way to fix a wrong date.\n\nCheck that the new flight is still there at a price you like before you cancel the old one. You might not get the first fare back.\n\n## How long does the refund take?\n\nWhen a refund is due on a credit card, US rules give the airline seven business days to process it. Keep the cancellation email until the money shows up. If the airline refuses a refund you're owed, you can file a complaint with the Department of Transportation online.\n\n## Does Europe have the same rule?\n\nNo. The European Union gives online shoppers a 14-day cooling-off period, but plane tickets are on the list of exceptions. So are train tickets, hotel bookings and car rentals for specific dates.\n\nIf your flight doesn't touch the US, the airline's own fare conditions decide. Look for words like \"refundable\" and \"cancellation fee\" before you pay, because you may have no free window at all.\n\n## How I'd use the 24 hours\n\n- Compare prices anywhere you like, then book on the airline's own site.\n- Take a screenshot of the cancellation policy on the payment page.\n- Set a phone alarm for 20 hours after booking.\n- Use that time for the boring checks: the names match the passports, the dates work for everyone, and you've read [the entry rules for where you're going](/journal/not-every-country-is-making-entry-harder-this-year).\n- If something's wrong, cancel the whole booking and choose the refund to your original payment.\n",
+      "slug": "the-24-hour-rule-most-travelers-don-t-know-about",
+      "sources": [
+        {
+          "name": "US Department of Transportation, buying a ticket",
+          "url": "https://www.transportation.gov/individuals/aviation-consumer-protection/buying-ticket"
+        },
+        {
+          "name": "US Department of Transportation, notice on the 24-hour requirement",
+          "url": "https://www.transportation.gov/airconsumer/notice-24hour-reservation"
+        },
+        {
+          "name": "Code of Federal Regulations, 14 CFR 259.5",
+          "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-259/section-259.5"
+        },
+        {
+          "name": "Cornell Law School, 14 CFR 259.2 (which flights are covered)",
+          "url": "https://www.law.cornell.edu/cfr/text/14/259.2"
+        },
+        {
+          "name": "American Airlines, reservations and tickets FAQs",
+          "url": "https://www.aa.com/i18n/customer-service/faqs/reservations-tickets-faqs.html"
+        },
+        {
+          "name": "Delta, customer commitment",
+          "url": "https://www.delta.com/us/en/legal/customer-commitment"
+        },
+        {
+          "name": "European Union, Your Europe, returns and cooling-off",
+          "url": "https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_en.htm"
+        }
+      ],
+      "updated": "2026-12-30",
+      "imageAlt": "An airplane wing above orange evening clouds"
     },
     {
-      "title": "Why Shoulder Season Beats Peak Season",
+      "title": "Is Shoulder Season Worth It? Prices, Crowds and Weather Compared",
       "postDate": "2026-05-14",
       "date": "May 2026 · Field notes",
       "image": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=60",
-      "excerpt": "The weeks just outside a destination's high season are usually where the actual value is.",
-      "countries": [],
-      "body": "Every popular destination has a peak season, the weeks everyone books because the weather is reliably good and it shows up first in searches. Shoulder season is the stretch just before or after that window, when conditions are still solid but demand has dropped off.\n\nThe upside is consistent almost everywhere: fewer people at the places worth seeing, more room to book accommodation you actually want instead of whatever's left, and meaningfully lower prices on flights and hotels since airlines and properties are working to fill seats and rooms rather than turning people away. The tradeoff is usually smaller than people expect, a few degrees cooler, a slightly shorter window of daylight, maybe one or two attractions running reduced hours.\n\nThe exception is anywhere with a genuine wet or monsoon season, where the shoulder months can mean real weather risk rather than just quieter streets. For everywhere else, the two or three weeks flanking peak season are often the best version of a trip you can plan.",
-      "slug": "why-shoulder-season-beats-peak-season"
+      "excerpt": "How much cheaper fall flights get, how crowds and weather change, and when shoulder season is the wrong call. With numbers for Croatia and Greece.",
+      "countries": [
+        "Croatia",
+        "Greece",
+        "Italy",
+        "Japan",
+        "Thailand"
+      ],
+      "body": "For Europe, usually yes. KAYAK compared US searches for 2025 and found airfare to Europe from mid-September to mid-November was 37% lower than at the summer peak. For Spain, the drop was nearly 47%.\n\nShoulder season is the stretch just before or after the busiest weeks. It isn't the same months everywhere, and in some places it's a bad idea. Here's how I'd work it out.\n\n## How much cheaper is shoulder season?\n\nFlights are where most of the saving is. In the same KAYAK comparison, average prices for fall trips from the US looked like this against summer:\n\n- **International flights:** 33% lower\n- **Flights within the US:** 21% lower\n- **Hotels abroad:** 10% lower\n- **Hotels in the US:** 3% lower\n\nSo don't count on a half-price hotel. These are averages from searches too, and your route may do something else. KAYAK's [2026 figures for flights from the UK](https://travmedia.com/showPRPreview/summer-over-savings-on-kayak-data-reveals-international-flights-are-over-a-quarter-cheaper-during-shoulder-season-this-year) show how uneven it gets: September and October fares were 52% lower than summer to Albania, unchanged to Palermo, and 15% higher to Malta.\n\n## Are there really fewer people?\n\nIn the most seasonal countries, the difference is huge. Eurostat counted nights in tourist accommodation across the EU in 2025, and 31.1% of them fell in July and August alone.\n\n- **Croatia:** 54.5% of the year's nights were in those two months\n- **Bulgaria:** 43.4%\n- **Greece:** 41.6%\n- **Germany:** 24%\n- **Malta:** 21.9%\n\nThe higher that share, the more you gain by moving your dates. That's why I'd start with [Croatia](/places/croatia) or [Greece](/places/greece). In Malta, visitors are spread more evenly, so shifting by a month changes less.\n\n## What do you give up on weather?\n\nTake Dubrovnik. These are averages from weather2travel, so your week can be better or worse:\n\n- **July:** highs of 28°C (82°F), sea at 24°C (75°F), 51 mm of rain\n- **September:** highs of 24°C (75°F), sea at 23°C (73°F), 93 mm of rain\n- **October:** highs of 19°C (66°F), sea at 21°C (70°F), 129 mm of rain\n\nSeptember keeps the warm sea. October is more of a walking and eating month, with a real chance of wet days. If swimming is the point of the trip, those four weeks matter.\n\nMay looks different again. The air is a pleasant 21°C (70°F), but the sea is only 18°C (64°F). For a beach trip I'd pick September over May.\n\n## What closes, and when?\n\nGoing a little late is fine. Going very late can leave you without a boat.\n\n- **Greek ferries:** Ferriesingreece says most tourist businesses on the islands close from late October until early May. The direct Santorini to Mykonos boat doesn't run in winter, and small islands such as Sikinos may get one or two ferries a week.\n- **The Acropolis:** summer hours run until 8 pm. They shrink in steps through September and October, and from November the site closes at 5 pm. That's from [an Athens guide](https://www.athenstourism.org/acropolis-opening-hours/) rather than the ministry, so confirm before you go.\n\nIf you want to hop between islands, I'd aim to finish by mid-October.\n\n## Can you dodge tourist fees too?\n\nSometimes. [Venice](/places/italy) charges day visitors on [72 days in 2027](https://www.travelerstoday.com/articles/61374/20261123/venice-approves-day-tripper-fee-rules-2027-adding-charged-days-rewarding-visitors-who-book-early.htm), all between March 26 and August 15. It's €5 if you pay at least ten days ahead and €10 after that. Go in September or October and there's nothing to pay under the dates announced so far.\n\nSpring isn't automatically quiet, though. The Venice list includes a lot of April and May weekends. I've gone through more of these charges in [the post on new tourist fees](/journal/the-new-wave-of-tourist-fees-landing-in-2026-and-which-ones-actually-add-up).\n\n## When is shoulder season a bad idea?\n\n**When it lands on a local holiday.** Late April sounds like a calm time for [Japan](/places/japan), until you run into Golden Week. In 2027 the holidays fall between April 29 and May 5. Trains, airports and sights get packed, and rooms in popular areas can sell out well ahead.\n\n**When it's the rainy season.** [Thailand](/places/thailand)'s runs from about mid-May to mid-October, and the south can get heavy rain until December. A cheap September fare there comes with a different kind of trip.\n\n**When it's storm season.** The Atlantic hurricane season runs from June 1 to November 30 and peaks around September 10. That covers the Caribbean and much of the Gulf coast, just as fall prices start to look good. If you go anyway, I'd only book what you can cancel.\n\n## How I'd pick the dates\n\n1. Look up the busiest months for that country, not for the region.\n2. Check monthly rain and sea temperature for the exact town.\n3. Search for local public holidays in your week.\n4. Check the last date of the ferry, road or hotel you can't do without.\n5. Compare flight prices for two weeks earlier and two weeks later.\n\nFor a first try, I'd book Croatia or Greece in the second half of September. You get most of the summer weather and miss the two months when everyone else is there.\n",
+      "slug": "why-shoulder-season-beats-peak-season",
+      "sources": [
+        {
+          "name": "KAYAK, shoulder season prices from the US",
+          "url": "https://www.kayak.com/news/shoulder-season/"
+        },
+        {
+          "name": "Eurostat, tourism nights in July and August 2025",
+          "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260707-1"
+        },
+        {
+          "name": "US National Hurricane Center, season dates and peak",
+          "url": "https://www.nhc.noaa.gov/climo/"
+        },
+        {
+          "name": "Government of Thailand, the seasons of Thailand",
+          "url": "https://thailand.go.th/issue-focus-detail/009_142"
+        },
+        {
+          "name": "weather2travel, Dubrovnik climate",
+          "url": "https://weather2travel.com/croatia/dubrovnik/climate"
+        },
+        {
+          "name": "japan-guide.com, Golden Week",
+          "url": "https://www.japan-guide.com/e/e2282.html"
+        },
+        {
+          "name": "Ferriesingreece, Greek ferries in winter",
+          "url": "https://blog.ferriesingreece.com/greek-ferries/in-winter"
+        }
+      ],
+      "updated": "2026-12-30",
+      "imageAlt": "A wooden boat on a green mountain lake, with pale cliffs behind it"
     },
     {
-      "title": "What Nobody Tells You About Planning an African Safari",
+      "title": "How to Plan Your First African Safari: Timing, Fees and Costs",
       "postDate": "2026-04-09",
       "date": "April 2026 · Field notes",
       "image": "https://images.unsplash.com/photo-1745526180300-443ef46e6a73?auto=format&fit=crop&w=1200&q=60",
-      "excerpt": "Fewer countries, more time in each, usually beats a five-country migration chase.",
+      "excerpt": "Pick one or two parks and stay longer. When the migration is where, what park fees add per day, and the luggage limit that catches people out.",
       "countries": [
         "Kenya",
         "Tanzania",
         "Botswana"
       ],
-      "body": "Most first-time safari planners try to cram in three or four countries and end up seeing less wildlife than someone who stayed in one region and let the animals come to them. Kenya's Maasai Mara, Tanzania's Serengeti, and Botswana's Okavango Delta each reward patience more than mileage.\n\nTiming matters more than most guides admit. The Great Migration isn't a single event, it moves through the Serengeti and Mara on a rough annual loop, so \"best time for a safari\" really means \"best time for the part of the migration you want to see.\" River crossings cluster around July through September in the Mara, while calving season runs January through March further south in the Serengeti.\n\nBudget-wise, the biggest lever isn't the flight, it's the number of parks you visit and how far apart they are. Domestic bush flights between parks add up fast. Picking two well-matched reserves and staying four or five nights in each usually beats a rushed five-country loop, both for the wallet and for what you actually get to see.",
-      "slug": "what-nobody-tells-you-about-planning-an-african-safari"
+      "body": "For a first safari, I'd plan seven or eight nights in one or two parks, not five countries in two weeks. Fees are a big reason. A Maasai Mara ticket costs a foreign adult $200 for 12 hours from July to December, so four days there is $800 per person before you've paid for a bed or a guide.\n\nHere's what I checked before putting numbers on a plan.\n\n## Which month should you go?\n\nStart with what you want to see, then pick the place. The Great Migration is a loop that runs all year, and rain decides the exact timing. Lonely Planet lays it out roughly like this:\n\n- **January and February:** the herds are in the southern Serengeti around Ndutu, and calves are born.\n- **March and April:** they start moving north. These are the wettest months and fewer camps are open.\n- **May and June:** they pass through the central Serengeti, and many head west toward Grumeti.\n- **July and August:** river crossing season in the north, and the Mara's busiest time.\n- **September and October:** still good in Kenya, with herds beginning to turn south.\n- **November and December:** the herds go down the eastern Serengeti and are harder to find.\n\nNobody can promise you a river crossing on a set date. The herds split up, double back and change route. If a crossing is the whole point of your trip, give it several days in the same area.\n\n## Is Kenya, Tanzania or Botswana best for a first trip?\n\n- **[Kenya](/places/kenya):** choose the Mara for July to October. The private conservancies next to it, such as Mara North and Naboisho, are quieter than the main reserve.\n- **[Tanzania](/places/tanzania):** the Serengeti works for more of the year because the herds spend most of the loop there. Look south in February and north from July.\n- **[Botswana](/places/botswana):** this one's about water. The Okavango flood peaks in July and August, and June to October is the best stretch for wildlife. Those are also the expensive months. April, May and November are often cheaper.\n\n## What do park fees and a night inside cost?\n\nThese are the published prices for non-resident adults.\n\n- **Maasai Mara:** $100 from January to June and $200 from July to December. Tickets last 12 hours and the reserve is open from 6am to 6pm.\n- **Serengeti entry:** $82.60 per 24 hours in high season, or $70.80 between 15 March and 15 May 2027. Tax is included.\n- **Serengeti overnight fee:** another $70.80 a night if you sleep inside the park, or $59 in that same low season.\n- **Botswana:** the government planned to raise park fees in 2026, then suspended the change after the industry pushed back. I found different current figures on different sites, so ask your operator to put the fee in writing.\n\nThe Serengeti rates come from a camp company's 2027 price sheet and run to 30 June 2027. Expect a fresh list after that.\n\nThe Mara's higher price lasts until the end of December, even though the herds have usually left by then. If you don't care about the migration, June costs half as much per ticket as November.\n\nFor a Serengeti example, I took one mid-range tented camp with public 2027 prices and added the park fees. In high season it's $505 per person sharing, with meals. Entry and the overnight fee bring that to about $658. In April, the same camp and fees come to about $480.\n\nNeither figure includes game drives, your guide or getting there. Use them to check a quote, not as the price of a whole trip.\n\n## Why is one country often enough?\n\nEvery move costs you part of a day and usually another transfer or flight. Two parks with three or four nights each leave room for a slow morning or bad weather. They also give your guide time to follow what's happening nearby.\n\nTwo parks in the same country also means one set of entry rules. Add a second country only when it gives you something the first can't, like the Mara in August followed by the Okavango.\n\n## What can you bring on a small plane?\n\nLess than you'd think. Many safari airlines in Kenya and Tanzania allow 15 kg per person, and that includes your hand luggage. Some Tanzanian airlines and the main Botswana ones allow 20 kg.\n\n- **Bag type:** soft duffel. Hard suitcases are usually refused.\n- **Camera gear:** it counts toward the total, so weigh everything together at home.\n- **Two airlines on one trip:** pack for the lower limit.\n\n## What should you sort out with a doctor?\n\nThe CDC says malaria is present in most game parks in sub-Saharan Africa and recommends a medical visit before you travel. Go early, since some vaccines need time to work. Bring your full route, including airport stops, because some countries ask for proof of yellow fever vaccination.\n\nThe CDC also points out that road travel between parks is riskier than driving inside them, especially after dark. Ask your operator to plan transfers in daylight.\n\n## What I'd do\n\n- Choose the month first, then one or two parks that suit it.\n- Ask for park fees, overnight fees, transfers and drives as separate lines in the quote.\n- Ask how many people share a vehicle and whether everyone gets a window.\n- Check fees again a month before you go.\n\nStill choosing a country? I went through [the African picks on the big 2027 travel lists](/journal/where-to-go-in-africa-in-2027-6-places-from-the-big-travel-lists) too.\n",
+      "slug": "what-nobody-tells-you-about-planning-an-african-safari",
+      "sources": [
+        {
+          "name": "Nation, Maasai Mara migration season and fees (July 2026)",
+          "url": "https://nation.africa/kenya/counties/narok/wildebeest-migration-season-kicks-maasai-mara-11111290"
+        },
+        {
+          "name": "Nasikia Camps, 2027 rates with Serengeti park fees (PDF)",
+          "url": "https://atta.travel/static/a813d6b4-3dc0-4ecf-bcd8d82357ba158d/Nasikia-Camps-Rack-Rates-2027.pdf"
+        },
+        {
+          "name": "Botswana Daily News, proposed park fees suspended",
+          "url": "https://dailynews.gov.bw/news-detail/91190"
+        },
+        {
+          "name": "Lonely Planet, guide to the Great Migration",
+          "url": "https://www.lonelyplanet.com/articles/guide-to-great-migration"
+        },
+        {
+          "name": "Lonely Planet, best time to visit Botswana",
+          "url": "https://www.lonelyplanet.com/articles/best-time-to-visit-botswana"
+        },
+        {
+          "name": "Yellow Zebra Safaris, luggage limits by airline",
+          "url": "https://yellowzebrasafaris.com/faqs/luggage-limits-when-travelling-to-africa/"
+        },
+        {
+          "name": "CDC Yellow Book, African safaris",
+          "url": "https://www.cdc.gov/yellow-book/hcp/africa-middle-east/african-safaris-and-climbing-expeditions.html"
+        }
+      ],
+      "updated": "2026-12-30",
+      "imageAlt": "An elephant walking through tall grass under a cloudy sky"
     },
     {
-      "title": "Why Southeast Asia's Best Time to Visit Depends on the Coast",
+      "title": "Best Time to Visit Southeast Asia, Coast by Coast",
       "postDate": "2026-03-11",
       "date": "March 2026 · Field notes",
       "image": "https://images.unsplash.com/photo-1531662439848-a7ed93c51468?auto=format&fit=crop&w=1200&q=60",
-      "excerpt": "The monsoon hits each coast on its own schedule, so rainy season depends on exactly where you're headed.",
+      "excerpt": "Koh Samui gets its heaviest rain just as Phuket dries out. See which coast to pick each month in Thailand, Vietnam, Malaysia, Bali and the Philippines.",
       "countries": [
         "Thailand",
         "Vietnam",
+        "Malaysia",
+        "Indonesia",
         "Philippines"
       ],
-      "body": "Southeast Asia doesn't run on one weather calendar. Thailand, Vietnam, and the Philippines all have a west coast and an east coast, and the monsoon hits them at opposite times of year, so \"rainy season in Thailand\" is really only true for half the country at once.\n\nThailand's Andaman coast (Phuket, Krabi) gets its rain from roughly May through October, while the Gulf coast (Koh Samui, Koh Phangan) sees its wettest stretch from October through December, almost the opposite pattern. A similar split shows up across Vietnam, where the north and south run on different rhythms entirely.\n\nThe practical upshot: if a trip spans multiple regions, pack for two different weather systems, not one. And if the goal is dry, sunny beach days no matter the month, there's almost always a coastline in the region having its good season while another one is having its wet one.",
-      "slug": "why-southeast-asia-s-best-time-to-visit-depends-on-the-coast"
+      "body": "There isn't one best time to visit Southeast Asia, because the coasts take turns. Koh Samui averages about 302 mm of rain in November and only 39 mm in February. On the other side of Thailand, November is when Phuket turns dry and sunny.\n\nSo pick your month first, then the coast. If your dates are fixed, there's usually a beach that suits them.\n\nTwo winds share the work. From about May to October, the southwest monsoon carries wet air onto west-facing coasts like Phuket. From about November, the wind turns and comes from the northeast. It brings cooler, drier air to most of Thailand, but heavy rain to the east-facing coasts of southern Thailand and Malaysia.\n\n## When should you go to Thailand's beaches?\n\n- **Phuket, Krabi and Koh Phi Phi:** November to February is the calmest stretch, according to the UK's Met Office. September is typically Phuket's wettest month.\n- **Koh Samui:** the rain peaks in October and November. The Met Office picks April to September as the best time.\n- **Similan and Surin islands:** these national parks close for part of the year. In 2026 the closure ran from May 15 to October 15, so check the 2027 dates before you plan a trip around them.\n\nRain in the May to October season often comes as a burst of an hour or two, in the afternoon or overnight.\n\n[See more of Thailand](/places/thailand)\n\n## When is the best time for Vietnam?\n\nVietnam is long, and it has three patterns.\n\n- **North (Hanoi, Ha Long Bay, Sapa):** the rain runs from about May to September. October and November are drier and comfortable. December to February is dry too, but it gets cold in the mountains.\n- **Center (Hue, Da Nang, Hoi An):** aim for February to August. The heavy rain comes from September to December, and Hoi An's streets often flood in October.\n- **South (Ho Chi Minh City, Mekong Delta):** December to April is dry. From May to November you'll get short, heavy showers.\n\nFor one trip from top to bottom, I'd look at March or April. All three regions have a fair chance then.\n\n[See more of Vietnam](/places/vietnam)\n\n## Does Malaysia have the same split?\n\nYes, and it's an easy one to plan around.\n\n- **East coast (Perhentian, Redang, Tioman):** best from April to October. During the northeast monsoon, from around November to March, [resorts close and ferries stop](https://roughguides.com/malaysia/when-to-go/december).\n- **West coast (Langkawi, Penang):** drier and sunnier around December to March.\n\nDon't book a Perhentian beach week for Christmas. Go to Langkawi for that.\n\n[See more of Malaysia](/places/malaysia)\n\n## When should you go to Bali?\n\nBali runs almost the other way from Phuket. Intrepid Travel puts its best months at May to September, with the heavy rain from November to April. Lombok is similar, with a wet season from about November to March.\n\nThat makes Bali a good answer for a July or August holiday, when Phuket is wet.\n\n[See more of Indonesia](/places/indonesia)\n\n## What about typhoons in the Philippines?\n\nThe national weather agency, PAGASA, describes a dry season from December to May and a rainy one from June to November. About 20 tropical cyclones enter the area it watches in an average year, and eight or nine of them cross the country. Nearly 70% form between July and October.\n\nYour choice of island matters here. Palawan, Boracay and Cebu are less prone to storms, while Luzon, Bicol and the Eastern Visayas [tend to get the worst of them](https://roughguides.com/philippines/when-to-go). Good, dry weather usually reaches Palawan and Boracay in November.\n\n[See more of the Philippines](/places/philippines)\n\n## Which coast should you pick each month?\n\n- **January to March:** Phuket, Krabi, Langkawi, southern Vietnam, Palawan\n- **April and May:** Koh Samui, central Vietnam, Malaysia's east coast islands\n- **June to August:** Bali, Lombok, Koh Samui, Tioman, Da Nang\n- **September:** Bali. Phuket and northern Vietnam are still wet, and storms are more likely in central Vietnam\n- **October:** northern Vietnam. Beaches are harder this month, since Koh Samui gets heavy rain and Phuket is only starting to dry\n- **November and December:** Phuket, Krabi, and Palawan or Boracay\n\n## What I'd do before booking\n\n- Write down the exact beach, not only the country, and look up its rain by month.\n- Check that the ferry, the park and the hotel are open on your dates.\n- Leave a spare day before your flight home if you're on a small island.\n- Look at the national forecast in the last week. Averages can't tell you about one storm.\n- Consider the weeks between two seasons if you'd like lower prices. I wrote about that in [why shoulder season beats peak season](/journal/why-shoulder-season-beats-peak-season).\n",
+      "slug": "why-southeast-asia-s-best-time-to-visit-depends-on-the-coast",
+      "sources": [
+        {
+          "name": "Met Office, Thailand holiday weather",
+          "url": "https://weather.metoffice.gov.uk/travel/holiday-weather/asia/thailand"
+        },
+        {
+          "name": "Lonely Planet, best time to visit the Philippines",
+          "url": "https://www.lonelyplanet.com/articles/best-time-to-visit-philippines"
+        },
+        {
+          "name": "PAGASA, tropical cyclone information",
+          "url": "https://bagong.pagasa.dost.gov.ph/climate/tropical-cyclone-information"
+        },
+        {
+          "name": "Kuoni, Koh Samui rainfall by month",
+          "url": "https://www.kuoni.co.uk/thailand/koh-samui/best-time-to-visit"
+        },
+        {
+          "name": "Rough Guides, when to go to Vietnam",
+          "url": "https://www.roughguides.com/destinations/asia/vietnam/when-to-go/"
+        },
+        {
+          "name": "Intrepid Travel, best time to visit Malaysia",
+          "url": "https://www.intrepidtravel.com/au/malaysia/best-time-to-visit-malaysia"
+        },
+        {
+          "name": "Intrepid Travel, best time to visit Indonesia",
+          "url": "https://www.intrepidtravel.com/uk/indonesia/best-time-to-visit-indonesia"
+        }
+      ],
+      "updated": "2026-12-30",
+      "imageAlt": "Green rice terraces with palm trees"
     },
     {
-      "title": "Skip the Big Three: Why Europe's Second Cities Are Worth the Detour",
+      "title": "4 European Cities to Visit Beyond Paris, Rome and Barcelona",
       "postDate": "2026-02-20",
       "date": "February 2026 · Field notes",
-      "image": "https://images.unsplash.com/photo-1641492599677-eb904ad3dc75?auto=format&fit=crop&w=1200&q=60",
-      "excerpt": "An hour outside the famous cities is often where the better version of the trip is waiting.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Bologna-vista02.jpg/960px-Bologna-vista02.jpg",
+      "excerpt": "Lyon, Bologna, Porto and Girona, with real train times, prices and what each one does best, so you can add one to a trip you're already planning.",
       "countries": [
         "France",
+        "Italy",
         "Portugal",
-        "Italy"
+        "Spain"
       ],
-      "body": "Paris, Rome, and Barcelona get the visitors, but they also get the crowds, the inflated prices, and the version of a place shaped by tourism rather than by the people who actually live there. An hour or two away, the story often changes completely.\n\nLyon instead of Paris gets you the food culture without the queue at the Eiffel Tower. Porto instead of Lisbon trades a bit of nightlife for steep, tiled streets and river views that are arguably more photogenic. Bologna instead of Rome or Florence has the arcaded old town, the food, and a fraction of the foot traffic.\n\nNone of this means skip the famous cities entirely, they're famous for real reasons. It means building in at least one stop that isn't on everyone else's list, since that's usually where a trip stops feeling like a checklist and starts feeling like a place.",
-      "slug": "skip-the-big-three-why-europe-s-second-cities-are-worth-the-detour"
+      "body": "Lyon, Bologna, Porto and Girona are the four I'd look at first. On the fastest trains, Lyon is under two hours from Paris, Bologna just over two from Rome, and Girona under 40 minutes from Barcelona. Porto is about three hours from Lisbon. You don't need to skip Paris or Rome. You can add one of these to the same trip.\n\nHere's what you get in each one, and what it costs to get there.\n\n## Is Lyon a good alternative to Paris?\n\nIt is if you're coming to [France](/places/france) for the food. The fastest train from Paris takes 1 hour 43 minutes, and the average is 2 hours 21. SNCF lists fares from €10 when you find a cheap seat.\n\n- **Eat in a bouchon.** These are Lyon's traditional restaurants. Look for the \"Les Bouchons Lyonnais\" label by the door, and try the quenelles, which are soft dumplings.\n- **Walk the traboules.** These old passages cut through buildings from one street to the next. Lyon has around 500, and about 50 are open to visitors from 7 a.m. to 7 p.m. People live there, so keep your voice down.\n\n## Why stop in Bologna instead of passing through?\n\nBecause you're probably passing through anyway. Bologna sits on the fast line between Milan, Florence and Rome in [Italy](/places/italy). Trains take from 33 minutes from Florence, 1 hour 2 minutes from Milan and 2 hours 3 minutes from Rome.\n\n- **The porticoes:** 62 kilometers of covered walkways, on the UNESCO list since 2021. They're handy in the rain and in the summer sun.\n- **The long one:** the portico up to the San Luca sanctuary runs 3.8 kilometers. Wear real shoes.\n- **The food:** start in the Quadrilatero, the old market lanes next to Piazza Maggiore, for fresh tortelloni and mortadella. Lonely Planet suggests booking the best restaurants about a week ahead.\n- **Know before you go:** the Asinelli Tower is closed, and the tourist office gives no reopening date. It suggests the Clock Tower for a view. The city tax is €4 to €7 per person per night in 2026, depending on your room price.\n\n## Porto or Lisbon?\n\nIf your trip to [Portugal](/places/portugal) is long enough, do both. The fast Alfa Pendular train takes about 2 hours 58 minutes. Promo fares start at €9.50 if you book ahead, and a normal second-class seat is about €34.\n\nPorto's old center, the Luiz I Bridge and the Serra do Pilar monastery across the river have been on the UNESCO list since 1996. A good part of the 14th-century city wall is still standing too. Upriver is the Douro Valley, where the grapes for port wine grow on terraces above the water. You can go by train, by boat or by road.\n\n- **Arriving:** long-distance trains stop at Campanhã, outside the old town. Take the free connecting train to São Bento, which takes about four minutes.\n\n## Is Girona worth it from Barcelona?\n\nIt's the easiest one on this list. The average train from Barcelona takes about 55 minutes, the fast ones under 40, and there are around 25 a day. That makes it a simple day trip in [Spain](/places/spain).\n\nYou get 14th-century walls, a cathedral that took from the 11th century to the 17th, and the Call, the medieval Jewish quarter.\n\nIf you stay the night, the regional tax in a four-star hotel is €1.80 per person. In Barcelona it's €3.40, and the city adds its own surcharge on top.\n\n## Are these cities really quieter?\n\nI couldn't find numbers that compare them fairly, so I won't promise you empty streets. Go because you want what that city does well: the food, the river, the old walls.\n\nThe famous sights have also become more expensive for some of us. Since January 2026, visitors from outside the European Economic Area pay €32 for the Louvre. Since February, getting right up to the Trevi Fountain costs tourists €2.\n\n## Do you need any new paperwork?\n\nETIAS, the €20 online permit for visitors who don't need a visa, hasn't started yet. The European Commission now plans it for the second quarter of 2027, so don't pay any site that offers you one today. The fingerprint and photo checks at the border are already running, and I explain them in [this post about the new European border check](/journal/the-new-european-border-check-isn-t-what-half-the-headlines-say).\n\n## Which one would I choose?\n\n- **For food:** Bologna, then Lyon.\n- **For river views and wine:** Porto.\n- **For one free day in Barcelona:** Girona.\n- **For a first trip to Europe:** keep Paris or Rome, and take one or two nights from it for Lyon or Bologna.\n\nStay at least one night if you can. A day trip only gives you the middle of the day, and you miss dinner, which in Lyon and Bologna is half the point.\n",
+      "slug": "skip-the-big-three-why-europe-s-second-cities-are-worth-the-detour",
+      "sources": [
+        {
+          "name": "SNCF Connect, Paris to Lyon",
+          "url": "https://www.sncf-connect.com/en-en/train/route/paris/lyon"
+        },
+        {
+          "name": "Lyon tourist office, traboules and courtyards",
+          "url": "https://en.visiterlyon.com/discover/heritage-unesco/lyon-s-traboules-and-courtyards"
+        },
+        {
+          "name": "Trenitalia, Frecciarossa to Bologna",
+          "url": "https://www.trenitalia.com/en/connections/to-bologna-with-frecciarossa.html"
+        },
+        {
+          "name": "Bologna Welcome, tourist tax 2026",
+          "url": "https://www.bolognawelcome.com/en/information/tourist-tax-in-bologna"
+        },
+        {
+          "name": "The Man in Seat 61, Lisbon to Porto by train",
+          "url": "https://www.seat61.com/trains-and-routes/lisbon-to-porto-by-train"
+        },
+        {
+          "name": "Idealista, Barcelona and Catalonia tourist tax 2026",
+          "url": "https://www.idealista.com/en/news/financial-advice-in-spain/2026/04/02/886033-barcelona-s-tourist-tax-is-now-double-here-s-what-to-know"
+        },
+        {
+          "name": "The Connexion, ETIAS now planned for spring 2027",
+          "url": "https://www.connexionfrance.com/transport/etias-update-eu-travel-authorisation-scheme-set-to-launch-spring-2027/837708"
+        }
+      ],
+      "updated": "2026-12-30",
+      "imageCaption": "View over the old rooftops of Bologna, Italy",
+      "imageCredit": "Gaspa",
+      "imageLicence": "CC BY 2.0",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bologna-vista02.jpg"
     },
     {
-      "title": "The National Park Timing Trick Most Visitors Miss",
+      "title": "Do You Need a Reservation for US National Parks in 2027?",
       "postDate": "2026-01-27",
       "date": "January 2026 · Field notes",
       "image": "https://images.unsplash.com/photo-1755128368298-198903712688?auto=format&fit=crop&w=1200&q=60",
-      "excerpt": "Some US parks and trails need a booking, and the list changes every year. Check before you drive to the gate.",
+      "excerpt": "Which US national parks and hikes needed a booking in 2026, what's announced for 2027, the $100 nonresident fee, and the best hours to arrive.",
       "countries": [
         "United States of America"
       ],
-      "body": "A handful of US national parks make you book ahead for part of the year, and the list changes every season. For 2026, Rocky Mountain kept its timed entry system from late May to mid-October, while Yosemite, Arches and Glacier dropped theirs. Some single spots need a booking too, like sunrise at Haleakalā or the Angels Landing hike in Zion. Showing up without one can mean driving for hours and getting turned away.\n\nThe trick isn't avoiding the parks in peak season. It's checking the park's own page on nps.gov for the year you're going, then booking on Recreation.gov as soon as slots open. Many visitors don't realize a system exists until they're already at the gate.\n\nGoing outside the busiest months can mean fewer rules and fewer people, but don't assume it: Rocky Mountain's 2026 season ran well into October.",
-      "slug": "the-national-park-timing-trick-most-visitors-miss"
+      "body": "For most US national parks, no. But a few put one road, one hike or one sunrise behind a booking, and the list changes every year. In 2026, Rocky Mountain kept timed entry from May 22 to mid-October, while Yosemite, Glacier and Arches went without.\n\nI checked the park pages at the end of December 2026. Rocky Mountain still showed only its 2026 dates, so treat those as a guide and check again before you book flights.\n\n## Which places needed a booking in 2026?\n\n- **Rocky Mountain, Colorado:** the standard permit covered entry from 9 am to 2 pm, May 22 to October 12. Bear Lake Road needed its own version, from 5 am to 6 pm, until October 18. Both cost $2.\n- **Acadia, Maine:** cars needed a $6 reservation for Cadillac Summit Road from May 20 to October 25.\n- **Haleakalā, Hawaii:** a $1 booking per vehicle to enter the summit area between 3 am and 7 am for sunrise. Sunset has no reservation system.\n- **Angels Landing, Zion, Utah:** a permit through a lottery, all year.\n\nYou also pay the park entrance fee on top of each of these. This isn't a full list, so look up your own park even if it isn't here.\n\n## What's already announced for 2027?\n\nZion has published its Angels Landing dates. Each season has its own lottery:\n\n- **Hikes March 1 to May 31:** apply January 1 to 20\n- **Hikes June 1 to August 31:** apply April 1 to 20\n- **Hikes September 1 to November 30:** apply July 1 to 20\n- **Hikes from December 1, 2027:** apply October 1 to 20\n\n[An application](https://www.recreation.gov/permits/4675310) costs $6 for up to six people, plus $3 per person if you get a permit. No permits will be issued for April 19 to 22 because of trail work. Missed it? There's a second lottery that closes at 3 pm Mountain Time the day before the hike.\n\n## When do the reservations open?\n\nThis is the part that catches people out. Slots often open in two rounds, so a sold-out date isn't always the end.\n\n- **Rocky Mountain, 2026:** slots opened in monthly blocks at 8 am Mountain Time. July opened on June 1, for example. More slots came out at 7 pm the night before.\n- **Cadillac Summit Road:** 30% open 90 days ahead. The other 70% open two days ahead, at 10 am Eastern.\n- **Haleakalā sunrise:** most open 60 days ahead at 7 am Hawaii time and often sell out in about 15 minutes. A smaller batch comes out two days ahead.\n\nSet an alarm for the second round, in the park's time zone. All of these are booked on Recreation.gov.\n\n## Does no reservation mean no wait?\n\nNo. Without a booking system, the parking lot decides. The hours to know, from the parks themselves:\n\n- **Yosemite Valley:** arrive before 8 am, because parking is usually full after that. Summer delays can reach an hour or more at the entrance and two to three hours in the Valley.\n- **[Arches](https://www.nps.gov/arch/planyourvisit/traffic.htm):** the busy window is 8 am to 3 pm from spring through fall. In summer, many trailhead lots are full by about 7:30 am. The park is open 24 hours, so an evening visit works.\n- **[Zion](https://www.nps.gov/zion/planyourvisit/traffic.htm):** lots often fill by early or mid-morning, and the shuttle wait can pass an hour at busy times.\n- **Glacier:** in 2026 the park limited parking at Logan Pass and could turn cars away when it got too full.\n\nSo the best timing trick is a plain one. Be inside before 8 am, or come back late in the afternoon.\n\n## How much do visitors from abroad pay?\n\nSince January 2026, visitors aged 16 and over who don't live in the US pay an extra $100 each at 11 parks, on top of normal entry. The Interior Department has confirmed this continues in 2027.\n\nThe 11 are Acadia, Bryce Canyon, Everglades, Glacier, Grand Canyon, Grand Teton, Rocky Mountain, Sequoia and Kings Canyon, Yellowstone, Yosemite and Zion.\n\nThe $250 nonresident annual pass removes that charge for private visits. If you're seeing three of those parks on your own, the pass costs less than paying $100 each time. From January 1, 2027, it [no longer covers the $100](https://www.doi.gov/node/68416) on road-based commercial tours, so ask the tour company what their price includes.\n\nUS residents pay $80 for their annual pass. They also get [five free-entry days in 2027](https://www.doi.gov/node/68761): February 15, June 14, August 25, October 27 and November 11.\n\n## Is it easier outside summer?\n\nOften, but don't assume it. Zion says it's busy from early February to late November, and Rocky Mountain's 2026 permits ran well into October. Zion's quieter months are December and January, apart from the holidays. If your dates are flexible, I've compared prices and crowds in [the shoulder season post](/journal/why-shoulder-season-beats-peak-season).\n\n## What I'd do before booking\n\n1. Open the park's own page on nps.gov and read the reservations section for your year.\n2. Write down both release dates, with the time zone.\n3. Add up the nonresident fees if you live outside the US.\n4. Plan the most popular stop for before 8 am.\n5. Keep one backup hike that needs no permit.\n\nFor the rest of the route, start with [our guide to the United States](/places/united-states-of-america). If you're thinking about mountains further north, [Canada](/places/canada) is there too.\n",
+      "slug": "the-national-park-timing-trick-most-visitors-miss",
+      "sources": [
+        {
+          "name": "National Park Service, Rocky Mountain timed entry",
+          "url": "https://www.nps.gov/romo/planyourvisit/timed-entry-permit-system.htm"
+        },
+        {
+          "name": "National Park Service, summer 2026 access plans",
+          "url": "https://www.nps.gov/orgs/1207/national-park-service-expands-access-for-summer-2026-while-maintaining-safety-at-high-visitation-parks.htm?pubDate=20260505"
+        },
+        {
+          "name": "Department of the Interior, entrance fees continue into 2027",
+          "url": "https://www.doi.gov/node/68796"
+        },
+        {
+          "name": "Zion's 2027 Angels Landing lottery dates",
+          "url": "https://stgeorgechamber.com/zion-national-park-announces-2027-angels-landing-seasonal-lottery-dates/"
+        },
+        {
+          "name": "National Park Service, Cadillac Summit Road",
+          "url": "https://www.nps.gov/acad/planyourvisit/vehicle_reservations.htm?tick=13d7cf5f"
+        },
+        {
+          "name": "National Park Service, Haleakalā sunrise",
+          "url": "https://home.nps.gov/hale/planyourvisit/haleakala-sunrise-reservations-faq.htm"
+        },
+        {
+          "name": "National Park Service, Yosemite traffic",
+          "url": "https://www.nps.gov/yose/planyourvisit/traffic.htm"
+        }
+      ],
+      "updated": "2026-12-30",
+      "imageAlt": "Yosemite Valley in California, with El Capitan on the left"
     },
     {
-      "title": "Altitude Sickness Is Preventable, If You Plan for It",
+      "title": "How to Avoid Altitude Sickness in Cusco, La Paz and Quito",
       "postDate": "2025-12-15",
       "date": "December 2025 · Field notes",
       "image": "https://images.unsplash.com/photo-1765031039993-11b3730d5a94?auto=format&fit=crop&w=1200&q=60",
-      "excerpt": "The fix isn't medication first, it's one boring rest day before you do anything else.",
+      "excerpt": "How high these cities are, how many slow days the CDC suggests, which symptoms mean go down now, and an easier route through Peru and Bolivia.",
       "countries": [
         "Bolivia",
         "Peru",
         "Ecuador"
       ],
-      "body": "La Paz sits above 3,600 meters, Cusco above 3,400, and Quito above 2,800, high enough that altitude sickness is a real risk for most visitors, not just the unlucky few. Headaches, nausea, and shortness of breath in the first day or two aren't a sign something went wrong, they're the normal response to less oxygen.\n\nThe single most effective fix is also the most ignored: build in one full rest day at altitude before doing anything strenuous, and avoid flying straight into a high-altitude city and starting a trek the next morning. Hydration matters more than usual too, since the dry mountain air speeds up dehydration.\n\nRouting helps as much as pacing. Where possible, ascend gradually rather than jumping straight to the highest point, and treat Cusco or La Paz as a place to acclimatize for a day or two before continuing on to Machu Picchu or the Uyuni salt flats.",
-      "slug": "altitude-sickness-is-preventable-if-you-plan-for-it"
+      "body": "The best way to lower your risk of altitude sickness is to go up slowly. The CDC advises against going from low ground to a bed above 2,750 meters (9,000 feet) in one day. Quito, Cusco and La Paz are all higher than that, so flying straight in from sea level breaks the rule on night one.\n\nYou can't remove the risk completely. You can plan a route that gives your body time, and know when to stop. This is general information, so talk to a doctor about your own case.\n\n## How high are these places?\n\nFigures vary a little between sources. These are close enough for planning.\n\n- **Machu Picchu:** 2,430 m\n- **Cochabamba, Bolivia:** 2,570 m\n- **Sucre, Bolivia:** 2,790 m\n- **Ollantaytambo, Sacred Valley:** about 2,800 m\n- **Quito, Ecuador:** 2,850 m\n- **Cusco, Peru:** about 3,400 m\n- **La Paz, Bolivia:** about 3,650 m\n- **Uyuni, Bolivia:** about 3,650 m\n- **El Alto, the airport for La Paz:** about 4,060 m\n\nMachu Picchu is almost 1,000 meters lower than Cusco. For most visitors, the city is the harder part.\n\n## How likely are you to feel it?\n\nThe CDC says risk starts at around 2,450 meters (8,000 feet). When people fly quickly to places above 3,400 meters, the rate of altitude illness can approach 50%.\n\nBeing fit doesn't protect you. The UK's NHS travel health site says so directly, so a marathon runner needs the same slow start as everyone else.\n\n## How many days do you need?\n\nThe CDC puts the main adjustment period at three to five days. One rest day helps, but it isn't the whole job. Its advice for travelers:\n\n- **Before going high:** spend a few days at 2,450 to 2,750 meters if you can.\n- **Above 2,750 m:** sleep no more than about 500 meters higher each night.\n- **For each 1,000 m you climb:** add a rest day.\n- **For the first 48 hours:** skip alcohol and hard exercise.\n\nFor Bolivia, the US State Department goes further. It says to avoid alcohol for the whole first week, and to drink water and rest until you've adjusted.\n\nSleeping height matters most. A day trip up high with a lower bed that night is easier on you than moving hotels uphill.\n\n## Which route is easier on your body?\n\n**[Peru](/places/peru):** land in Cusco, then go straight down to the Sacred Valley and sleep there first. Ollantaytambo is about 600 meters lower. Visit Machu Picchu next and leave Cusco for the end. The valley is still slightly above the CDC's first-night line, so keep the first two days light.\n\n**[Bolivia](/places/bolivia):** if your flights allow it, start in Santa Cruz at about 400 meters. Then spend two or three nights in Cochabamba, which sits right in the range the CDC suggests. La Paz and Uyuni come after. That's still a jump of around 1,000 meters, so rest when you arrive.\n\nCheck the high points on any Uyuni tour as well. Some stops are above 4,500 meters, and what you need to know is how high you'll sleep.\n\n**[Ecuador](/places/ecuador):** give Quito two quiet days before anything higher. The TelefériQo cable car goes up to about 4,050 meters, so save it for later in the stay.\n\n## What does it feel like, and when is it an emergency?\n\nThe mild form is a headache with tiredness, poor appetite, nausea or dizziness. It usually starts 2 to 12 hours after you arrive and passes within a day or two if you stay at the same height.\n\nDon't go higher to sleep while you have symptoms. If they get worse while you're resting, go down. The CDC says a descent of 300 meters or more usually helps.\n\n**When it's an emergency:** go down immediately and get medical help if you or someone with you has:\n\n- **Signs in the brain:** confusion, extreme drowsiness or trouble walking straight\n- **Signs in the lungs:** breathlessness at rest, a worsening cough or chest congestion\n\nBoth can kill. Don't wait for morning to see if it improves.\n\n## Do you need medicine or a doctor's visit first?\n\nThere are prescription medicines that help prevent altitude sickness. The CDC suggests asking your doctor about them if your plans don't allow a slow climb. They don't replace going up gradually.\n\nCoca tea is offered all over the Andes, but the NHS site says there's no evidence that it prevents or treats altitude sickness. Don't rely on it.\n\nBook an appointment before you pay for the trip if you're pregnant, have had altitude sickness before, or live with diabetes, sleep apnea, sickle cell disease, or a heart or lung condition. The CDC advises some people not to go high at all.\n\nRead your insurance policy too. Look for the maximum altitude it covers, and check that it includes medical evacuation.\n\n## My planning checklist\n\n- Write the sleeping height next to every night of your itinerary.\n- Put the lowest places first.\n- Keep the first 48 hours free of hikes, bike tours and drinks.\n- Leave one spare day that you can use if somebody feels bad.\n- Tell your travel partner the emergency signs.\n",
+      "slug": "altitude-sickness-is-preventable-if-you-plan-for-it",
+      "sources": [
+        {
+          "name": "CDC, Travel to High Altitudes",
+          "url": "https://wwwnc.cdc.gov/travel/page/travel-to-high-altitudes"
+        },
+        {
+          "name": "CDC Yellow Book, altitude illness",
+          "url": "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html"
+        },
+        {
+          "name": "NHS Fit for Travel, altitude and travel",
+          "url": "https://fitfortravel.nhs.uk/advice/general-travel-health-advice/altitude-and-travel"
+        },
+        {
+          "name": "US State Department, Bolivia",
+          "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Bolivia.html"
+        },
+        {
+          "name": "PeruRail, elevations around Cusco and Machu Picchu",
+          "url": "https://www.perurail.com/blog/altitude-sickness/"
+        },
+        {
+          "name": "Bolivia Hop, elevations in Bolivia",
+          "url": "https://bushop.com/bolivia/guides/altitude-sickness-in-bolivia-preparing-for-la-paz-and-uyuni/"
+        },
+        {
+          "name": "Happy Gringo, Quito elevation",
+          "url": "https://happygringo.com/blog/quito-elevation-altitude/"
+        }
+      ],
+      "updated": "2026-12-30",
+      "imageAlt": "The ruins of Machu Picchu in Peru, with Huayna Picchu behind them"
     },
     {
-      "title": "The Real Distances Behind a Quick Trip to Australia or New Zealand",
+      "title": "How Many Days for Australia and New Zealand? Real Distances",
       "postDate": "2025-11-10",
       "date": "November 2025 · Field notes",
       "image": "https://images.unsplash.com/photo-1760129744152-14bbc87f21b6?auto=format&fit=crop&w=1200&q=60",
-      "excerpt": "Australia and New Zealand look small on a map. The flight times tell a different story.",
+      "excerpt": "Sydney to Perth is a five-hour flight, and Auckland to Queenstown is over 21 hours of driving plus a ferry. Real times, and how many days I'd plan.",
       "countries": [
         "Australia",
         "New Zealand"
       ],
-      "body": "Australia is roughly the same size as the continental United States, and flying from Sydney to Perth takes around five hours. Trying to fit Sydney, the Great Barrier Reef, Uluru, and Perth into one week usually means spending more time in transit than at any single destination.\n\nNew Zealand looks smaller on a map, but its two islands aren't as close together as they appear, and driving from Auckland to Queenstown means a ferry crossing and more than one full day on the road, even before stops. Renting a car and expecting to cover both islands in under ten days usually means driving past the scenery rather than experiencing it.\n\nThe trips that work best treat Australia and New Zealand as multiple separate destinations rather than one country to check off. Picking one region per trip, Sydney and the reef, or the South Island on its own, tends to leave people with a much better trip than trying to see everything at once.",
-      "slug": "the-real-distances-behind-a-quick-trip-to-australia-or-new-zealand"
+      "body": "I'd plan at least 10 days for two or three places in Australia, two weeks for both islands of New Zealand, and three weeks or more if you want both countries. The distances are the reason. Flying from Sydney to Perth takes about five hours, and you haven't left Australia.\n\nHere are the numbers that help you decide what to leave out.\n\n## How big is Australia?\n\nAbout 4,000 km from east to west, and around 3,700 km from north to south if you include Tasmania. Its land area is almost as large as the United States without Alaska and Hawaii.\n\nSo picture a first trip to the US that covers New York, Miami, the Grand Canyon and Los Angeles in one week. Sydney, the reef, Uluru and Perth is that kind of plan.\n\n## How long are the flights inside Australia?\n\nThese are approximate times from Australia's tourism board:\n\n- **Sydney to Melbourne:** 1.5 hours\n- **Sydney to Brisbane:** 1.5 hours\n- **Sydney to Hobart:** 2 hours\n- **Sydney to Cairns, for the Great Barrier Reef:** 3 hours\n- **Sydney to Uluru:** 3 to 3.5 hours\n- **Sydney to Perth:** 5 hours, and a little over 4 on the way back\n\nAdd the trip to the airport, the wait and the bags, and a three-hour flight takes most of a day. Every extra stop costs you one of those days.\n\n## Can you drive it instead?\n\nParts of it. Sydney to Canberra is about 3 hours, and Sydney to Melbourne about 9. Those work well as road trips.\n\nThe long ones are a different thing:\n\n- **Cairns to the Gold Coast:** about 20 hours\n- **Adelaide to Perth:** about 28 hours\n- **Adelaide to Darwin:** about 32 hours\n\nUluru catches people out too. It's 465 km from Alice Springs, around 5.5 hours by car. If you only want to see Uluru, fly to Ayers Rock airport in Yulara, which has direct flights from Sydney, Melbourne, Brisbane and Cairns.\n\n[See more of Australia](/places/australia)\n\n## How long does it take to drive New Zealand?\n\nLonger than the map suggests. Auckland to Queenstown looks like this:\n\n- **Auckland to Wellington:** 658 km, about 9 hours\n- **Ferry from Wellington to Picton:** allow 3.5 hours, and check in at least an hour before\n- **Picton to Christchurch:** 336 km, about 5 hours\n- **Christchurch to Queenstown:** 486 km, 6 to 7 hours\n\nThat's around 1,480 km and more than 21 hours at the wheel, before you stop for a single photo. The direct flight takes [just under two hours](https://www.remitly.com/blog/en-nz/travel/how-long-is-the-flight-from-auckland-to-queenstown/).\n\nNew Zealand's tourism board says the roads are often hilly, narrow and winding, and trips can take longer than you expect. Most have one lane each way. You drive on the left, as you do in Australia.\n\n[See more of New Zealand](/places/new-zealand)\n\nIf you're bringing a car, I'd book the ferry as soon as your dates are fixed. Interislander lists four sailings a day in each direction, and one of those is for commercial vehicles only. [Bluebridge](https://www.bluebridge.co.nz/timetable) runs on the same route, so compare both.\n\nAsk your rental company whether the car can cross. If it can't, you may have to leave it in Wellington and pick up another in Picton.\n\n## Is one week enough?\n\nYes, for one region. These are the shapes I'd choose:\n\n- **7 days in Australia:** Sydney and Cairns, with one flight between them\n- **10 days in Australia:** Sydney, Uluru and Cairns\n- **7 days in New Zealand:** the South Island only, from Christchurch to Queenstown\n- **14 days in New Zealand:** both islands. The tourism board's own [Auckland to Queenstown plan](https://www.newzealand.com/au/feature/auckland-to-queenstown-highlights-itinerary/) takes 14 days, and it still uses two domestic flights\n\nPerth deserves its own trip, or a stop at the start or end if your airline flies there.\n\n## Should you do both countries in one trip?\n\nSydney to Auckland is [about three hours](https://www.remitly.com/blog/en-nz/travel/how-long-is-the-flight-from-sydney-to-auckland/) in the air, the same as Sydney to Cairns. It isn't a quick hop, but it's easy to add when you have three weeks. Some flights from Australia go directly to Christchurch and Queenstown as well, which saves you from doubling back to Auckland.\n\nBudget for the entry cost. Most international visitors pay New Zealand's NZ$100 tourism levy when they request an NZeTA or apply for a visa. Australian passport holders don't. The levy isn't refunded, even if you're refused.\n\n## What I'd do before booking\n\n- Choose two places you'd be sad to miss, and add a third only if you have 10 days.\n- Fly into one city and out of another, so you don't pay for the same distance twice.\n- Count a full day for each domestic flight.\n- Keep driving days under about five hours in New Zealand.\n- Give yourself a slow first day. My [jet lag guide](/journal/jet-lag-is-a-light-problem-not-a-sleep-problem) shows which hours of light help.\n",
+      "slug": "the-real-distances-behind-a-quick-trip-to-australia-or-new-zealand",
+      "sources": [
+        {
+          "name": "Tourism Australia, travel times between cities",
+          "url": "https://www.australia.com/en-us/facts-and-planning/getting-around/how-to-get-to-australias-most-iconic-cities-and-destinations.html"
+        },
+        {
+          "name": "Australian Bureau of Statistics, size of Australia",
+          "url": "https://www.abs.gov.au/ausstats/abs@.nsf/0/047D4BA4016F7A0BCA25773700169C25"
+        },
+        {
+          "name": "Uluru-Kata Tjuta National Park, getting here",
+          "url": "https://uluru.gov.au/plan/getting-here/"
+        },
+        {
+          "name": "Tourism New Zealand, driving",
+          "url": "https://www.newzealand.com/int/driving"
+        },
+        {
+          "name": "Interislander, ferry timetable",
+          "url": "https://www.interislander.co.nz/timetable.aspx"
+        },
+        {
+          "name": "New Zealand government, visitor levy",
+          "url": "https://www.mbie.govt.nz/immigration-and-tourism/tourism/tourism-funding/international-visitor-conservation-and-tourism-levy/information-for-visitors"
+        },
+        {
+          "name": "NZ Pocket Guide, driving times",
+          "url": "https://nzpocketguide.com/new-zealand-driving-times-you-need-to-know/"
+        }
+      ],
+      "updated": "2026-12-30",
+      "imageAlt": "The Sydney Opera House and Harbour Bridge at sunset"
     },
     {
-      "title": "Antarctica Isn't as Out of Reach as It Sounds",
+      "title": "How to Visit Antarctica: Cost, Season and How to Get There",
       "postDate": "2025-10-05",
       "date": "October 2025 · Field notes",
       "image": "https://images.unsplash.com/photo-1745512751454-710500481a82?auto=format&fit=crop&w=1200&q=60",
-      "excerpt": "The seventh continent has a real, bookable route. It's just short, seasonal, and not cheap.",
+      "excerpt": "What an Antarctica trip costs right now, how long the crossing takes, which month to choose, and why the size of the ship decides if you land.",
       "countries": [
-        "Argentina"
+        "Argentina",
+        "Chile"
       ],
-      "body": "Antarctica has a reputation as the one continent ordinary travelers don't actually visit, but tens of thousands of people do it every year, almost all of them through the same route: a flight to Ushuaia, Argentina, the southernmost city in the world, followed by a two-day crossing of the Drake Passage by ship.\n\nThe season is short and fixed, running roughly November through March, Antarctica's summer, when the ice retreats enough for ships to land. Outside that window, it's genuinely not accessible to tourists at all.\n\nCost is the real barrier rather than logistics. Trips typically run into five figures, though last-minute bookings out of Ushuaia can be considerably cheaper for travelers with flexible dates. It's not a spontaneous add-on to a South America trip, but for anyone building an itinerary around Argentina or Chile, it's closer to reachable than most people assume.",
-      "slug": "antarctica-isn-t-as-out-of-reach-as-it-sounds"
+      "body": "You go by ship from Ushuaia, at the southern tip of Argentina, between November and March. A trip of 10 to 11 days costs from about $8,000 to $10,000 per person at the cheaper end right now, and many cost far more. More than 112,000 people went in the 2025-26 season, and 85,195 of them set foot on land.\n\nSo it's possible. It's also expensive, slow to reach and controlled by the weather. Here's what I'd want to know before paying a deposit.\n\n## How do you get to Antarctica?\n\n**By ship from Ushuaia.** This is how most people do it. You fly to Ushuaia in [Argentina](/places/argentina), board a small expedition ship and cross the Drake Passage. That takes about 48 hours each way. Swells are usually 3 to 4 meters (10 to 13 feet), and in extreme weather they can reach 7 to 8. If you get seasick, talk to your doctor before the trip.\n\n**By plane from Punta Arenas.** From the south of [Chile](/places/chile), some companies fly you over the Drake in about two hours, and you join your ship there. One nine-day trip in January 2028 starts at around $11,500 per person, with about four days in Antarctica.\n\n**On a big cruise ship.** Holland America lists a 17-day round trip from Buenos Aires in November 2028 from $3,559. You'll see Antarctica from the deck, but you won't walk on it.\n\n## Why does the size of the ship matter?\n\nBecause it decides whether you get off. IAATO, the tour operators' association, sets these limits:\n\n- **More than 500 passengers:** no landings at all.\n- **On shore:** no more than 100 people from a ship at one time, with one guide for every 20 visitors.\n\nSo on a ship with 200 guests you take turns, and on one with fewer than 100 everyone can go together. Before you book, ask how many passengers are on board and how many landings they plan each day.\n\n## How much does it cost?\n\nThese are prices I found at the end of December 2026, per person. They change, and the cheapest cabins go first.\n\n- **11 days on a classic trip:** from about $8,000 on sale in January, and $8,600 to $10,200 at another agency.\n- **14 days, crossing the Antarctic Circle:** from about $9,750 on sale.\n- **About three weeks with South Georgia and the Falklands:** from about $17,800 on sale.\n- **The high end:** $22,500 to nearly $50,000 for 12 days on a National Geographic ship in January.\n\nThen add your flights to Ushuaia, a hotel night before you sail and insurance. Never land on the same day the ship leaves.\n\n## Can you get a last-minute deal in Ushuaia?\n\nSometimes. One long-running Antarctica site explains how it works: you stay in town, visit the travel agencies every day, and get ready to leave the next morning. There's no guarantee, and the cheapest cabins are often gone early.\n\nYou'd be paying for hotels while you wait, too. I'd rather look for an online discount a few weeks or months ahead. I saw January and February trips marked down by roughly 15 to 36 percent.\n\n## When is the best month?\n\n- **November:** the sharpest-looking icebergs, with seals and penguins mating.\n- **December and January:** the longest days and mildest weather. January is the most popular month and can reach 10°C (50°F).\n- **February:** the best month for whales, and the penguin chicks are active.\n- **March:** colder, with fewer ships and sometimes lower prices.\n\nFrom April to October the sea ice is too thick for cruise ships.\n\n## Do you need a visa or insurance?\n\nThere's no tourist visa for Antarctica. You do need to meet the rules of the country you leave from. US citizens can stay in Argentina for up to 90 days without a visa. Check the rule for your own passport.\n\nInsurance matters here more than almost anywhere. There are no hospitals or pharmacies. The US State Department strongly recommends cover that includes medical evacuation, and the UK government says to check that your policy names Antarctica. It also warns that rescue can be days away. If you have a health condition, tell the company before you book.\n\n## What are the rules once you're there?\n\nStay at least 5 meters from wildlife, and 15 to 25 meters from fur seals. Take nothing home, including rocks and feathers. Clean your boots, pockets and Velcro before you travel, so you don't carry seeds in. Drones can't be used near wildlife, so ask your operator before you pack one.\n\n## What I'd do\n\n- Choose a ship with fewer than 200 passengers, for more time on land.\n- Go in late February or March if price and whales matter most.\n- Get to Ushuaia two days early.\n- Buy evacuation insurance the same week you pay the deposit.\n- Leave a few days free at the end. If the weather delays the ship, you won't miss your flight home.\n",
+      "slug": "antarctica-isn-t-as-out-of-reach-as-it-sounds",
+      "sources": [
+        {
+          "name": "US State Department, Antarctica",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/antarctica.html"
+        },
+        {
+          "name": "UK government, Antarctica health and insurance",
+          "url": "https://www.gov.uk/foreign-travel-advice/antarctica-british-antarctic-territory/health"
+        },
+        {
+          "name": "Antarctic Treaty visitor guidelines, 2025 (PDF)",
+          "url": "https://media.gadventures.com/media-server/dynamic/admin/flatpages/ATCM_Visitor_Guidelines_Resolution_4_2025.en.pdf"
+        },
+        {
+          "name": "Holland & Knight, Antarctic cruise rules and IAATO's 2025-26 numbers",
+          "url": "https://www.hklaw.com/en/insights/publications/2026/10/the-regulatory-landscape-of-antarctic-cruising-what-operators"
+        },
+        {
+          "name": "Cool Antarctica, current offers and last-minute advice",
+          "url": "https://www.coolantarctica.com/Travel/antarctica-special-offers-last-minute-deals.php"
+        },
+        {
+          "name": "Antarctica Cruises, departures from Ushuaia",
+          "url": "https://www.antarcticacruises.com/last-minute-from-ushuaia"
+        },
+        {
+          "name": "Intrepid, best time to visit Antarctica",
+          "url": "https://www.intrepidtravel.com/en/antarctica/best-time-visit-antarctica"
+        }
+      ],
+      "updated": "2026-12-30",
+      "imageAlt": "Tall blue icebergs under a dark sky"
     },
     {
-      "title": "The New European Border Check Isn't What Half the Headlines Say",
+      "title": "EES vs ETIAS: What You Need to Enter Europe Right Now",
       "postDate": "2026-08-21",
       "date": "August 2026 · Booking tips",
-      "image": "https://images.unsplash.com/photo-1600158362217-37e9db30b17a?auto=format&fit=crop&w=1200&q=60",
-      "excerpt": "Europe's new fingerprint-and-photo border system is live, but the pre-travel visa people keep warning about still isn't.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/AthensAcropolisDawnAdj06028.jpg/960px-AthensAcropolisDawnAdj06028.jpg",
+      "excerpt": "Europe's EES border check is live and free. ETIAS, the €20 travel authorization, isn't open yet. What to expect at the border and how to spot fake sites.",
       "countries": [
         "France",
         "Italy",
-        "Spain"
+        "Spain",
+        "Greece",
+        "Germany"
       ],
-      "body": "Since October 2025, Schengen border crossings have been phasing in EES, the EU's new Entry/Exit System, and by April 2026 it was running at every land, air and sea border in the zone. Instead of a passport stamp, a first-time crossing now registers a photo and fingerprints, swapping the paper trail for a digital one that flags overstays automatically.\n\nWhat that means for you is a slower first crossing and a faster every crossing after. Budget extra minutes at a kiosk the first time you enter on a given passport, since the system has to capture and link your biometrics. After that, e-gates recognize you the same way facial recognition already works at some US and UK airports, and it moves quicker than the old stamp ever did.\n\nThe part travelers keep getting wrong: this isn't ETIAS, the paid pre-travel authorization that's been rumored and delayed for over two years. EES is only a border check, no advance application, no fee, nothing to fill out before you fly. ETIAS still wasn't live as of this writing, and the EU has stopped promising firm dates. The only real change for your next Schengen trip is a longer first line, not extra paperwork beforehand.",
-      "slug": "the-new-european-border-check-isn-t-what-half-the-headlines-say"
+      "body": "As of the end of December 2026, you don't need to apply for anything before a short trip to Europe if your passport is visa-free there. EES, the new border check, is live and costs nothing. ETIAS, the €20 online authorization, hasn't started.\n\nThe two get mixed up all the time, and some websites make money from that. Here's each one in plain words.\n\n## What is EES?\n\nEES is the Entry/Exit System. It records non-EU visitors on short stays each time they cross the outer border of [29 European countries](https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/entry-exit-system_en), and it replaces the passport stamp.\n\nThe rollout began on October 12, 2025, and the European Commission has called it fully operational since April 10, 2026. The system stores:\n\n- your name and passport details\n- a photo of your face and your fingerprints\n- the date and place you entered and left\n\nIreland and Cyprus aren't part of it. [Switzerland](/places/switzerland), Norway and Iceland are, even though they're outside the EU.\n\n## What happens at the border?\n\nThe first time, you may be sent to a booth or kiosk to give fingerprints and a photo. Your record then lasts three years, and the next crossings should only need a quick check. You may be asked for a fingerprint or photo on the way out too.\n\nChildren aged 11 and under don't give fingerprints, but they may have their photo taken.\n\nIf you leave the UK through Dover, the Eurotunnel at Folkestone or the Eurostar at St Pancras, the check is done there, before you cross.\n\n## Is it the same at every border, and how long are the lines?\n\nNot yet, and this is where a lot of the confusing stories come from. Countries were allowed to pause fingerprints and photos when lines got too long. That option ended on September 6, 2026, but the practice still varies.\n\n- **[Greece](/places/greece):** [the UK government's advice](https://www.gov.uk/foreign-travel-advice/greece/entry-requirements?vlid=TMTCVD2020) says Greek officials won't collect fingerprints and photos from UK travelers. eTurboNews reports that Greece disputes having a formal exemption.\n- **[France](/places/france):** eTurboNews reported in mid-December that Eurostar checks were partial and that biometrics for private cars weren't sorted out at Dover and the Eurotunnel.\n- **Several others:** the same report says nine countries, [Italy](/places/italy) and Germany among them, kept some informal room to limit the checks.\n\nIf an officer waves you through without a scan, that can be normal. Follow what they tell you.\n\nLines depend on the airport and the hour. The airline group IATA says a passport check that used to take 20 to 25 seconds now takes about 90. A Financial Times study with Qsensor put average waits at Frankfurt at 120 minutes in July 2026, up from 60 a year earlier.\n\nIn December, eTurboNews described 60 to 90 minutes as common at major airports, with some waits over three hours. I'd avoid a tight connection if your first Schengen stop is a big hub, and I'd get to the airport earlier than usual for the flight home.\n\n## What is ETIAS, and when does it start?\n\nETIAS is a travel authorization you'll fill in online before the trip. It's for people who don't need a visa, including US, UK, Canadian and Australian passport holders. It will [cost €20 and last three years](https://www.eeas.europa.eu/delegations/united-states-america/travelling-europe-etias_en), or until your passport expires. Travelers under 18 or over 70 won't pay.\n\nIt was due in the last quarter of 2026 and slipped. A European Commission document from December 1 now gives the second quarter of 2027 as the plan. The EU's IT agency only says 2027, if everything is ready. Neither is a fixed date.\n\nIt also won't be required from day one. EU rules include a six-month transition when ETIAS is optional, then a grace period of at least six months.\n\n## Is that ETIAS website real?\n\nIf it's taking applications today, no. The UK government says sites selling ETIAS now are fraudulent. The official address is travel-europe.europa.eu, and that's where the application will be linked once it opens. EES never has a fee, so ignore anyone charging you to \"register\" for it.\n\n## What rules haven't changed?\n\n- **90 days in any 180:** this covers all Schengen countries added together. Two months in [Spain](/places/spain) and one in France is your full allowance.\n- **Passport validity:** the US State Department says at least three months beyond the day you plan to leave.\n- **Overstays:** a missed or unclear stamp won't hide one anymore. The system flags them, and the UK's advice for France mentions a ban of up to three years.\n\nIf you have a residence permit or long-stay visa for one of these countries, EES doesn't apply to you. Carry the card and show it before anyone scans you.\n\n## What I'd do before the trip\n\n1. Check the passport's expiry date against your flight home.\n2. Count your Schengen days from the last 180.\n3. Leave a long gap after the first Schengen landing.\n4. Keep water, snacks and any medicine in your hand luggage.\n5. Look at the official site a month before you fly, in case ETIAS has a date.\n\nNot every country is adding steps, by the way. I've listed some that made it simpler in [this post on easier entry](/journal/not-every-country-is-making-entry-harder-this-year).\n",
+      "slug": "the-new-european-border-check-isn-t-what-half-the-headlines-say",
+      "sources": [
+        {
+          "name": "European Commission, EES fully operational",
+          "url": "https://commission.europa.eu/news-and-media/news/more-secure-efficient-and-convenient-way-travelling-non-eu-nationals-2026-04-10_en"
+        },
+        {
+          "name": "UK government, EU Entry/Exit System",
+          "url": "https://www.gov.uk/guidance/eu-entryexit-system"
+        },
+        {
+          "name": "UK government, France entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/france/entry-requirements"
+        },
+        {
+          "name": "US State Department, travelers in Europe",
+          "url": "https://travel.state.gov/en/international-travel/planning/guidance/europe.html?os=."
+        },
+        {
+          "name": "VisasNews, ETIAS planned for April to June 2027",
+          "url": "https://visasnews.com/en/european-commission-now-plans-to-launch-etias-between-april-and-june-2027/"
+        },
+        {
+          "name": "Euronews, EES changes from September 6",
+          "url": "https://www.euronews.com/travel/2026/09/04/travelling-to-europe-ees-border-checks-are-changing-from-6-september"
+        },
+        {
+          "name": "eTurboNews, EES status in December 2026",
+          "url": "https://eturbonews.com/europe-ees-delays/"
+        }
+      ],
+      "updated": "2026-12-30",
+      "imageCaption": "The Acropolis in Athens, Greece, at dawn",
+      "imageCredit": "User:Leonard G",
+      "imageLicence": "Public domain",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:AthensAcropolisDawnAdj06028.jpg"
     },
     {
-      "title": "What Wildfire Season Actually Means for a Trip to Southern Europe",
+      "title": "Wildfire Season in Southern Europe: How to Plan a Summer Trip",
       "postDate": "2026-08-21",
       "date": "August 2026 · Field notes",
-      "image": "https://images.unsplash.com/photo-1615092296061-e2ccfeb2f3d6?auto=format&fit=crop&w=1200&q=60",
-      "excerpt": "Wildfires have disrupted parts of Greece, Spain and Portugal this month. Here's what that actually means if you already have a trip booked.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Agia_Roumeli_view_sea.JPG/960px-Agia_Roumeli_view_sea.JPG",
+      "excerpt": "When fire risk is highest in Greece, Spain and Portugal, how to get phone alerts, what insurance covers, and what to do if a fire starts nearby.",
       "countries": [
         "Greece",
         "Spain",
         "Portugal"
       ],
-      "body": "Greece, Spain, Portugal, and parts of southern France have all seen serious wildfires in the past few weeks, prompting evacuations, road closures, and disrupted access to some trails, parks, and archaeological sites. If you have a trip booked to Crete, Rhodes, Catalonia, Andalusia, or the Algarve in the next month, that's worth ten minutes of checking, not a reason to cancel.\n\nMost of what's actually affected is narrower than the headlines suggest. A closed hiking trail, a delayed flight from smoke reducing visibility, an excursion rerouted around a burn area. Full destination shutdowns are rare. Athens, Barcelona, and Lisbon keep functioning normally even while nearby areas are under evacuation orders, so a wildfire in the region doesn't automatically mean your itinerary is affected. Confirming the specifics beats assuming either way.\n\nStart with the official travel advisory for your own nationality, and look at the specific area, not just the country. A fire near Athens tells you nothing about conditions on Santorini. Then contact your airline directly in the 24 to 48 hours before departure; several carriers have been offering rebooking waivers for flights into affected regions this summer. Your accommodation is often the fastest, most current source too, hotels in or near evacuation zones are usually tracking the situation in real time.\n\nTravel insurance timing matters here. A policy bought before a wildfire is officially declared typically covers trip interruption from it. A policy bought after usually doesn't. If a trip is already booked and you don't have coverage yet, it's worth sorting out now rather than waiting until smoke shows up in the forecast.\n\nNone of this is a reason to skip Southern Europe this year. The overwhelming majority of trips to Greece, Spain, and Portugal this month are going ahead as planned, and the region pulls through weeks like this most summers. Treat a wildfire alert the way you'd treat a hurricane watch: worth checking, not worth panicking over.",
-      "slug": "what-wildfire-season-actually-means-for-a-trip-to-southern-europe"
+      "body": "Fire risk in Greece and Portugal is highest from April to October, and Spain's fires are most common in summer. By 4 November 2026, about 703,700 hectares had burned across the EU. That's less than in 2025, the worst year on record, but far above the usual 386,500 or so for that date.\n\nIf you're planning summer 2027, you can still go. Build the trip so one closed road or one bad week doesn't ruin it, and know what to do if a fire gets close.\n\n## How bad was 2026, and which months are riskiest?\n\nSpain had the most burned land in the EU, with about 296,800 hectares by mid-September. In July, a fire around Los Gallardos in Almería, near the southeast coast, killed 15 people. Most of the victims were foreigners.\n\nSo I wouldn't tell anyone that fires only affect empty forest. They're a real safety risk, including in areas where people go on holiday. The useful question is how close a fire is to your exact plans, since a fire on the mainland says little about an island hundreds of kilometers away.\n\nThe worst weeks change every year. In 2025, the first three weeks of August produced about half of all the land burned in the EU. In 2026, Spain had already lost more than 50,000 hectares by 5 July.\n\nSeptember was calmer in Spain in 2026, with fewer than 1,000 hectares added between the 2nd and the 16th. That's one year, not a promise. If your dates are flexible, I'd still look at May, early June or late September first, for the heat as well as the fires. There's more on that in [why shoulder season beats peak season](/journal/why-shoulder-season-beats-peak-season).\n\n## How do you get warnings on your phone?\n\nKeep emergency alerts switched on. On an iPhone, look at the bottom of Settings, then Notifications. On Android, search the settings for \"emergency alerts\".\n\nThe emergency number is 112 in all three countries. Save these too:\n\n- **[Greece](/places/greece):** @112Greece on social media posts official updates.\n- **[Spain](/places/spain):** the weather agency AEMET publishes fire risk, and Civil Protection posts guidance.\n- **[Portugal](/places/portugal):** the weather agency IPMA has the fire risk forecast, and aldeiasseguras.pt explains local safety steps.\n\n## What closes when the risk is high?\n\nSometimes places close before there's any fire. On 31 July 2026, [Crete's Samaria Gorge shut for the day](https://en.protothema.gr/2026/07/30/the-samaria-gorge-will-be-closed-tomorrow-july-31th/) because of strong winds and a very high fire risk. The notice came out the day before.\n\nKeep a second plan for any day built around a gorge, a forest or a mountain trail. In Portugal, the authorities can also close roads and evacuate areas, so check your route on the morning you drive.\n\n## Does travel insurance cover wildfires?\n\nSome policies do, and timing matters. The US comparison site Squaremouth says you need to buy before a fire becomes a \"known event\". Each insurer picks its own date for that. It could be the day the fire began, or the day an official warning came out.\n\n- **Often covered:** a required evacuation at your destination, or a fire that makes your hotel unusable\n- **Usually not covered:** being nervous about going, or smoky air on its own\n- **The flexible option:** \"cancel for any reason\" cover pays back 50% to 75%, but you have to add it soon after booking\n\nBuy the policy when you book, and ask the insurer what counts as a known event.\n\n## What if your flight or tour is cancelled?\n\nWhen a flight covered by EU passenger rules is cancelled, the airline has to offer a refund or another flight, plus help such as meals and a hotel while you wait. Extra cash compensation may not apply if the cause was outside the airline's control.\n\n[EU package travel rules](https://www.consilium.europa.eu/en/policies/package-travel/) let you cancel without a fee when unavoidable and extraordinary circumstances hit the trip. A fire elsewhere in the country may not qualify, so ask the organizer in writing before you cancel yourself.\n\n## What should you do if a fire starts near you?\n\n1. Call 112 if you see a fire or you're in danger.\n2. Leave when the emergency services tell you to. Take your passport, medicine, phone and charger.\n3. Follow the route they give you, even if your map shows a shorter one.\n4. Once you're safe, contact your hotel, your airline and your insurer.\n\nDon't drive toward smoke for a look or a video. Roads fill up fast, and crews need them.\n\nTo avoid starting one, skip the barbecue, put cigarettes out completely, and take glass bottles away with you. Causing a wildfire is a crime in all three countries, even by accident. Portugal's penalties include prison.\n\n## Before you book\n\n- Choose a room you can cancel until close to the date.\n- Buy insurance the same day.\n- Look at your area's roads and note a second way out.\n- Check your government's travel advice again the week you leave. It's your call whether to go, and that's the page to base it on.\n",
+      "slug": "what-wildfire-season-actually-means-for-a-trip-to-southern-europe",
+      "sources": [
+        {
+          "name": "European Commission JRC, wildfire situation in Europe (November 2026)",
+          "url": "https://joint-research-centre.ec.europa.eu/projects-and-activities/natural-and-man-made-hazards/forest-fires/current-wildfire-situation-europe_en"
+        },
+        {
+          "name": "UK government, Greece safety advice",
+          "url": "https://www.gov.uk/foreign-travel-advice/greece/safety-and-security"
+        },
+        {
+          "name": "UK government, Spain safety advice",
+          "url": "https://www.gov.uk/foreign-travel-advice/spain/safety-and-security"
+        },
+        {
+          "name": "UK government, Portugal safety advice",
+          "url": "https://www.gov.uk/foreign-travel-advice/portugal/safety-and-security"
+        },
+        {
+          "name": "Euro Weekly News, Spain's 2026 wildfire figures",
+          "url": "https://euroweeklynews.com/2026/09/17/spains-wildfire-toll-revealed-as-almost-300000-hectares-go-up-in-flames/"
+        },
+        {
+          "name": "Squaremouth, wildfires and travel insurance",
+          "url": "https://www.squaremouth.com/travel-advice/wildfire-travel-insurance"
+        },
+        {
+          "name": "Your Europe, air passenger rights",
+          "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/faq/index_en.htm"
+        }
+      ],
+      "updated": "2026-12-30",
+      "imageCaption": "Agia Roumeli, where the Samaria Gorge meets the sea in Crete, Greece",
+      "imageCredit": "Luu",
+      "imageLicence": "Public domain",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Agia_Roumeli_view_sea.JPG"
     },
     {
-      "title": "The New Wave of Tourist Fees Landing in 2026, and Which Ones Actually Add Up",
+      "title": "Tourist Taxes in 2026 and 2027: What You'll Really Pay",
       "postDate": "2026-09-18",
       "date": "September 2026 · Field notes",
-      "image": "https://images.unsplash.com/photo-1543055131-ac87bf2f6ac1?auto=format&fit=crop&w=1200&q=60",
-      "excerpt": "Venice, Barcelona and Kyoto all raised or added tourist fees this year. Most are small on their own, but a few change the math on when you should go.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Burano_Vendig_Aug_2021_4.jpg/960px-Burano_Vendig_Aug_2021_4.jpg",
+      "excerpt": "Venice, Barcelona, Kyoto, Bali and Thailand: what each tourist fee costs, who pays it, and the 2027 dates and increases to know before you book.",
       "countries": [
         "Italy",
         "Spain",
-        "Japan"
+        "Japan",
+        "Indonesia",
+        "Thailand"
       ],
-      "body": "2026 has brought more new or higher tourist fees than any recent year. Venice now charges day-trippers €5 to €10 on specific peak dates between early April and late July, collected online through a QR code, while overnight guests are exempt entirely. Barcelona's nightly tourist surcharge climbed to €5 in January with further increases already scheduled through 2029, and its five-star hotels now add €12 a night on top.\n\nKyoto took the biggest swing: its lodging tax now scales with the room rate, from roughly $6 a night at a budget hotel to $66 a night at a luxury one, spreading the cost toward whoever can most afford it rather than charging every visitor the same flat rate. Bali's arrival fee, in place since 2024, is still a one-time $10 charge no matter how long you stay.\n\nNone of these fees are large enough to change whether a trip makes sense. What they change is timing. Venice's fee only applies on the specific dates it publishes each year, so visiting a week outside that window can mean a real discount on top of the smaller crowds you'd get anyway. If a destination has added a fee this year, it's worth checking whether it's flat or date-based before you lock in when you're going.",
-      "slug": "the-new-wave-of-tourist-fees-landing-in-2026-and-which-ones-actually-add-up"
+      "body": "Most tourist taxes are small, but a few add up. Two adults spending three nights in a four-star hotel in Barcelona pay about €50 in tax. In Kyoto, the tax runs from ¥200 to ¥10,000 per person, per night.\n\nI checked the main ones on 29 December 2026. The dollar amounts use the exchange rate from 18 December and are rounded.\n\n## How much is the Venice day-trip fee in 2027?\n\nIt's €5 if you pay early and €10 if you leave it late, the same as in 2026. According to [press reports](https://www.travelerstoday.com/articles/61374/20261123/venice-approves-day-tripper-fee-rules-2027-adding-charged-days-rewarding-visitors-who-book-early.htm) on the city's decision, you need to pay by the tenth day before your visit to get the lower price.\n\n- **When:** 72 days between March 26 and August 15, 2027, mostly from Friday to Sunday, with longer runs around holidays\n- **Hours:** 8:30 to 16:30\n- **Who doesn't pay:** people sleeping in Venice, though they had to register for an exemption in 2026\n- **Fine:** €50 to €300\n\nThe dates are on the city's official site. The full 2027 rules weren't there when I checked, and the city says they're coming by 31 December, so look again before you pay.\n\nCome on a day that isn't on the list and you pay nothing. Hotels in Venice charge a separate overnight tax, and the city government has [approved a higher rate](https://quifinanza.it/lifestyle/travel-economy/tassa-soggiorno-venezia-aumenti-2027/1025404/) for its top hotels.\n\n[See more of Italy](/places/italy)\n\n## How much is Barcelona's tourist tax?\n\nYou pay two amounts together: a regional tax that depends on where you sleep, and a city charge of €5. Since April 1, 2026 the totals per person, per night are:\n\n- **Five-star hotel:** €12\n- **Four-star hotel:** €8.40\n- **Tourist apartment:** €9.50\n- **Youth hostel:** €6\n\nThe city part goes up to €6 on April 1, 2027 and €7 on April 1, 2028, on its way to €8. Children aged 16 and under [don't pay the regional part](https://www.idealista.com/en/news/legal-advice-in-spain/2026/07/07/856013-spain-s-tourist-tax-barcelona-hike-new-city-levies-for-2026). Ask your hotel how it handles the city part for them.\n\n[See more of Spain](/places/spain)\n\n## What do you pay in Kyoto and the rest of Japan?\n\nSince March 1, 2026 Kyoto's hotel tax follows the price of your stay. The city looks at the price per person, per night, without meals or consumption tax:\n\n- **Under ¥6,000:** ¥200 (about $1)\n- **¥6,000 to ¥19,999:** ¥400 (about $2.50)\n- **¥20,000 to ¥49,999:** ¥1,000 (about $6)\n- **¥50,000 to ¥99,999:** ¥4,000 (about $25)\n- **¥100,000 or more:** ¥10,000 (about $62)\n\nIf you're close to a limit, check the price again. Going from ¥49,000 to ¥51,000 a night adds ¥3,000 in tax.\n\nLeaving Japan costs more too, whichever city you visit. The departure tax went from ¥1,000 to ¥3,000 (about $19) on July 1, 2026. The airline or cruise line adds it to your ticket, so you won't line up to pay it. Children under two don't pay, and neither do transit passengers who leave within 24 hours.\n\n[See more of Japan](/places/japan)\n\n## Do you still have to pay to enter Bali?\n\nYes, Rp 150,000 per foreign visitor, or about $8. You pay once per trip, however long you stay, as long as you don't leave Indonesia in between.\n\nPay on the official Love Bali website or app before you fly, and keep the QR code on your phone. You can also pay by card at the airport.\n\n[See more of Indonesia](/places/indonesia)\n\n## Is Thailand's tourist fee in force?\n\nNot yet. The cabinet approved a fee of 450 baht (about $13) on December 15, 2026. It starts for people arriving by air 180 days after it's published in the Royal Gazette, so summer 2027 is the earliest likely date. Land and sea arrivals follow a year later.\n\nIf a website asks you to pay it today, close the page.\n\n## What else is new?\n\n- **[Edinburgh](https://www.edinburgh.gov.uk/news/article/14452/edinburgh-visitor-levy-comes-into-effect):** 5% of your room cost since July 24, 2026, for up to five nights in a row\n- **[New Zealand](https://www.mbie.govt.nz/immigration-and-tourism/tourism/tourism-funding/international-visitor-conservation-and-tourism-levy/information-for-visitors):** a NZ$100 levy (about $54) for most international visitors, paid with the NZeTA or visa\n- **[ETIAS, for Europe](https://www.connexionfrance.com/transport/etias-update-eu-travel-authorisation-scheme-set-to-launch-spring-2027/837708):** €20 for visitors who don't need a visa, now planned for the second quarter of 2027. You can't apply yet. Travelers under 18 or over 70 won't pay\n\nI explain Europe's new border system in [my post about the European border check](/journal/the-new-european-border-check-isn-t-what-half-the-headlines-say).\n\n## Which fees should change your plans?\n\nVenice, if you're only going for the day, since choosing another date saves the whole fee. Barcelona, if you're a family or staying a week. Kyoto, if you're looking at expensive hotels.\n\nFor Bali, Thailand and Japan's departure tax, I'd add the amount to the budget and move on. Before you book:\n\n- Look up the fee on the city's or government's own website.\n- Multiply it by people and nights, because most are charged that way.\n- Ask your hotel whether the tax is included in your price.\n- Check whether the rate changes before your dates. April 1 matters in Barcelona.\n- Keep the receipt or QR code until you're home.\n",
+      "slug": "the-new-wave-of-tourist-fees-landing-in-2026-and-which-ones-actually-add-up",
+      "sources": [
+        {
+          "name": "City of Venice, access fee and 2027 dates",
+          "url": "https://cda.ve.it/en"
+        },
+        {
+          "name": "Barcelona City Council, city surcharge by year (PDF, in Catalan)",
+          "url": "https://ajuntament.barcelona.cat/transparencia/sites/default/files/2025-11/7.2%20OF%202.2%20Rec%C3%A0rrec%20IEET%20V2.pdf"
+        },
+        {
+          "name": "Catalan Association of Municipalities, regional rates (PDF, in Catalan)",
+          "url": "https://acm.cat/wp-content/uploads/2026/03/Nota-informativa-de-la-llei-de-modificacio-de-impost-sobre-les-estades-en-establiments-turistics-.pdf"
+        },
+        {
+          "name": "Kyoto City Tourism, accommodation tax",
+          "url": "https://kyoto.travel/en/news/tax-change/"
+        },
+        {
+          "name": "Japan National Tax Agency, International Tourist Tax",
+          "url": "https://www.nta.go.jp/english/taxes/indirect/basic_knowledge.htm"
+        },
+        {
+          "name": "Love Bali, official questions and answers",
+          "url": "https://lovebali.baliprov.go.id/faq"
+        },
+        {
+          "name": "The Nation Thailand, cabinet approves 450 baht fee",
+          "url": "https://www.nationthailand.com/news/tourism/40074674"
+        }
+      ],
+      "updated": "2026-12-30",
+      "imageCaption": "Burano, one of the islands of Venice, Italy",
+      "imageCredit": "Kasa Fue",
+      "imageLicence": "CC BY-SA 4.0",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Burano_Vendig_Aug_2021_4.jpg"
     },
     {
-      "title": "Not Every Country Is Making Entry Harder This Year",
+      "title": "Which Countries Made It Easier to Visit in 2026? 5 to Know",
       "postDate": "2026-10-16",
       "date": "October 2026 · Booking tips",
-      "image": "https://images.unsplash.com/photo-1718057483555-c9336f50dc8f?auto=format&fit=crop&w=1200&q=60",
-      "excerpt": "While Europe adds border scans and Japan raises visa fees, the UAE has a tourist visa that lets you come and go for five years at a time.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Sherdor_madrasah_3.jpg/960px-Sherdor_madrasah_3.jpg",
+      "excerpt": "China, Sri Lanka, Uzbekistan, Bolivia and the UAE: who gets in without a visa or a fee, how long you can stay, and the small rules to know.",
       "countries": [
+        "China",
+        "Sri Lanka",
+        "Uzbekistan",
+        "Bolivia",
         "United Arab Emirates"
       ],
-      "body": "Most of the visa news in 2026 has been about new friction: fees going up, biometric checks arriving, extra forms to fill out. The UAE shows the other direction. Its five-year multiple-entry tourist visa isn't new, it was first announced in 2021, but in July 2026 Dubai's immigration authority spelled out clearly how it works. It's open to all nationalities, with no sponsor needed, allowing stays of up to 90 days per visit and as much as 180 days total in any given year, well beyond the 30-to-90-day stays most travelers use for Dubai and Abu Dhabi.\n\nThe practical effect matters most for people who visit the UAE repeatedly, whether for stopovers, business, or splitting time in the Gulf, rather than once-a-decade tourists. If you already pass through Dubai's airport a few times a year on the way somewhere else, this removes the visa-per-trip cycle entirely for half a decade.\n\nIt's a useful reminder that visa policy isn't moving in one direction globally. Sri Lanka made its e-visa free for 40 nationalities this year too. The countries tightening entry tend to be the ones managing overtourism; the ones loosening it are usually trying to attract more of exactly the kind of repeat, higher-spending traveler a multi-year visa is built for.",
-      "slug": "not-every-country-is-making-entry-harder-this-year"
+      "body": "China, Sri Lanka, Uzbekistan and Bolivia all dropped a visa or a visa fee for many travelers in the past 13 months. Japan raised its visa fees in July and Europe added fingerprint checks, but these four went the other way. I've added the United Arab Emirates too: its five-year tourist visa isn't new, but it's worth knowing if you go often.\n\nEach one has a condition or two that's easy to miss, so I checked those as well.\n\n## China: 30 days without a visa for 49 countries\n\nOn December 1, 2026, [China](/places/china) extended its visa-free policy to December 31, 2028. It covers ordinary passports from 49 countries, including most of the European Union, the UK, Canada, Australia, Japan, South Korea and Brazil. The UK and Canada joined in February.\n\n- **How long:** up to 30 days per visit, for tourism, business, family or transit.\n- **Still needed:** an arrival card, which you can fill in online or when you land.\n- **American passport?** The United States isn't on that list. You can use the separate transit rule, which gives you up to 240 hours, or 10 days, in 24 regions. You need a confirmed onward ticket, and it only works at certain entry points.\n\n## Sri Lanka: the visa fee is gone for 40 countries\n\nSince May 25, 2026, people from 40 countries can get a tourist permit for [Sri Lanka](/places/sri-lanka) for free. The list includes the US, the UK, Canada, Australia, India, China, Germany and France.\n\nFree doesn't mean automatic. You still have to apply for the ETA, the online travel permit, before you arrive. It gives you 30 days and two entries within those 30 days. If you want to stay longer, you pay for an extension.\n\nApply on the official site, eta.gov.lk. If your passport is on the list and a website asks you for the government fee, close it and go back to the official one.\n\n## Uzbekistan: Americans no longer need a visa\n\nUS citizens can visit [Uzbekistan](/places/uzbekistan) for up to 30 days without a visa since January 1, 2026. Your passport has to be valid for three months beyond your stay.\n\nTwo small rules catch people out. You have to be registered with the local authorities within three days of arriving, so ask your hotel if it does that for you. You also have to register your phone within three days at uzimei.uz.\n\n## Bolivia: Americans can walk in too\n\n[Bolivia](/places/bolivia) dropped its visa for US tourists on December 1, 2025. The change also covered South Korea, South Africa, Bulgaria, Malta, Romania, the UAE and Israel.\n\n- **How long:** the US State Department says under 90 days a year.\n- **Passport:** valid for at least six months after you arrive.\n- **Before you go:** the State Department rates Bolivia Level 2, \"exercise increased caution,\" because of crime, unrest and health. It says not to travel to Chapare Province.\n\n## UAE: one visa for five years\n\nThe five-year tourist visa for the [United Arab Emirates](/places/united-arab-emirates) was approved in 2021, and it's open to every nationality. You don't need a sponsor.\n\n- **How long:** up to 90 days per visit. You can extend, up to 180 days in a year.\n- **What you need:** six months of bank statements showing at least $4,000 or the equivalent, health insurance, a return ticket and a passport valid for six months.\n- **What it costs:** Dubai's immigration site lists about 3,713 dirhams, and 3,000 of that is a deposit. You lose the deposit if you break the stay rules.\n- **The deadline:** enter for the first time within two months of getting it.\n\nIs it for you? Only if you go often. Americans, for example, can already get a visa on arrival for up to 90 days in any 180, so for one holiday this one is extra work. Check what your passport gets first.\n\n**The situation right now:** Iran attacked the UAE with missiles and drones in March and April 2026. The National reported on December 24 that those attacks have stopped and tourism has picked up. The US still rates the UAE Level 3, \"reconsider travel,\" in an update from December 21. The UK took it off its advise-against list in June, but says the risk of sudden escalation in the region is high and flights could be disrupted. Read your own government's page before you pay for anything, and check what your insurance covers.\n\n## Does visa-free mean you're sure to get in?\n\nNo. It means you skip the application. The officer at the border can still ask for a return ticket, a hotel address or proof of money, and your passport still has to meet the validity rule.\n\n## What I'd check before booking\n\n- The rule for your exact passport, on an official government site.\n- How the days are counted: per visit, per year or in any 180 days.\n- How long your passport has to be valid.\n- Any form to fill in before you fly, even when it's free.\n- The current travel advice, again, a week before you leave.\n\nFor the other side of the story, read [the new tourist fees that arrived in 2026](/journal/the-new-wave-of-tourist-fees-landing-in-2026-and-which-ones-actually-add-up).\n",
+      "slug": "not-every-country-is-making-entry-harder-this-year",
+      "sources": [
+        {
+          "name": "Sri Lanka ETA, official site",
+          "url": "https://eta.gov.lk/"
+        },
+        {
+          "name": "GDRFA Dubai, five-year multi-entry tourist visa",
+          "url": "https://gdrfad.gov.ae/en/node/13887"
+        },
+        {
+          "name": "US State Department, United Arab Emirates",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/united-arab-emirates.html"
+        },
+        {
+          "name": "US State Department, Uzbekistan",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/uzbekistan.html"
+        },
+        {
+          "name": "US State Department, Bolivia",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/bolivia.html"
+        },
+        {
+          "name": "VisasNews, China's visa-free list to 2028",
+          "url": "https://visasnews.com/en/china-extends-visa-free-entry-for-49-countries-through-december-31-2028/"
+        },
+        {
+          "name": "The National, travel advice for the UAE, December 24, 2026",
+          "url": "https://www.thenationalnews.com/news/uae/2026/12/24/latest-advice-on-travel-to-uae-as-us-updates-guidance-over-regional-war/"
+        }
+      ],
+      "updated": "2026-12-30",
+      "imageCaption": "The Sher-Dor Madrasah on Registan Square in Samarkand, Uzbekistan",
+      "imageCredit": "Adam Harangozó",
+      "imageLicence": "CC BY-SA 4.0",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sherdor_madrasah_3.jpg"
     },
     {
-      "title": "The Currency Math Making a Few Destinations an Unusually Good Deal Right Now",
+      "title": "Where Is the US Dollar Strongest for Travel Right Now?",
       "postDate": "2026-11-13",
       "date": "November 2026 · Field notes",
-      "image": "https://images.unsplash.com/photo-1544298903-35eee5a95b4d?auto=format&fit=crop&w=1200&q=60",
-      "excerpt": "Exchange rates rarely make headlines, but a few of them have quietly turned certain trips into serious bargains this year.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Water_reflection_of_Kinkaku-ji_Temple_a_sunny_day%2C_Kyoto%2C_Japan.jpg/960px-Water_reflection_of_Kinkaku-ji_Temple_a_sunny_day%2C_Kyoto%2C_Japan.jpg",
+      "excerpt": "Yen, rupiah, baht, euro and lira checked at the end of December 2026: where a US dollar goes further, and where local prices ate up the gain.",
       "countries": [
         "Japan",
-        "Turkey",
-        "Vietnam"
+        "Indonesia",
+        "Thailand",
+        "Mexico",
+        "Turkey"
       ],
-      "body": "Currency swings rarely make travel headlines, but a few are quietly reshaping where your money goes furthest in 2026. The Japanese yen is trading near its weakest level since mid-2024, meaning a dollar now buys roughly 50% more yen than it did a decade ago. Japan, long considered a splurge destination, is pricing closer to Southern Europe for hotels and meals.\n\nTurkey is the more extreme case. The lira has lost over 90% of its value against the dollar over the past decade, including about 15% in the last year alone. A full Turkish breakfast with unlimited tea runs around $5, a proper kebab dinner is $15 to $20, and hotels that would run $500 a night in Western Europe are closer to $120 in Istanbul.\n\nVietnam and South Korea round out the list for different reasons: the dong has stayed weak against the dollar for years, and the won has slid roughly 13% in the last twelve months alone. None of this shows up in a destination's marketing, so it's worth checking a currency chart before assuming a place is out of budget just because it used to be.",
-      "slug": "the-currency-math-making-a-few-destinations-an-unusually-good-deal-right-now"
+      "body": "Japan, Indonesia, Thailand, Mexico and the euro countries all cost less in dollars than they did a year ago, going by the exchange rate. On December 24, 2026, one dollar bought about 162 yen, close to the yen's weakest level in 40 years.\n\nA weak currency doesn't always mean a cheap trip, though. Turkey is the best example, and I'll get to it. Rates move every day, so use these as a snapshot from late December 2026.\n\n## Where does a dollar buy more than last year?\n\nI compared the Federal Reserve's rates for December 31, 2025 and December 24, 2026:\n\n- **Mexico:** 18.01 pesos then, 19.85 now, about 10% more\n- **Thailand:** 31.49 baht then, 33.91 now, about 8% more\n- **India:** 89.84 rupees then, 92.84 now, about 3% more\n- **Japan:** 156.80 yen then, 161.83 now, about 3% more\n- **Euro countries:** €100 cost $117 then and $107 now\n\nIndonesia isn't in that release. CNBC Indonesia puts the rupiah at 16,670 per dollar at the end of 2025 and 18,420 on December 23, which is about 10% more for your dollar.\n\nSouth Korea went the other way. The dollar bought 1,445 won a year ago and only 1,333 now, so its currency discount has shrunk.\n\n## Is Japan still cheap?\n\nFor meals, it looks that way. A Big Mac was [listed at ¥500 in July](https://econlife.com/2026/07/big-mac-index-3/), which is about $3.10 at today's rate, against $6.22 in the US.\n\nHotels are another story. The research firm STR put the average room in [Japan](/places/japan) at ¥20,657 a night in September, up 8.8% in a year. That's about $128. Tokyo averaged ¥28,276, or roughly $175. The extra yen you get this year doesn't cover that rise.\n\nTwo costs also changed in 2026:\n\n- **[Departure tax](https://www.japan.travel/en/ca/news/japans-international-tourist-tax-is-increasing/):** ¥3,000 since July 1, up from ¥1,000. It's usually built into your plane ticket.\n- **[Tax-free shopping](https://www.japan.travel/en/us/blog/everything-you-need-to-know-japans-new-tax-free-shopping-system/):** since November 1 you pay the full price in the store and claim the tax back at the airport. The minimum is ¥5,000 per store per day, before tax.\n\nSo I'd plan the food budget low and book the rooms early.\n\n## Which country looks like the best deal?\n\n[Indonesia](/places/indonesia), on these numbers. The rupiah lost about a tenth of its value against the dollar in 2026, while prices in the country rose [only 3.01%](https://investortrust.id/market/124184/indonesia-inflation-cools-to-301-in-november-on-monthly-deflation-and-softer-food-prices) in the year to November. Local costs like food and drivers should feel cheaper than last year, if you're spending dollars.\n\nWatch the prices quoted in dollars. A hotel that charges in dollars won't get cheaper when the rupiah falls. Bali also asks international visitors for [a levy of 150,000 rupiah](https://lovebali.baliprov.go.id/faq) per trip, about $8.\n\n[Thailand](/places/thailand) and Mexico come next on the exchange rate alone. I haven't compared local prices there, so check a few hotels and menus before you count on the full difference.\n\n## Why isn't Turkey the bargain it looks like?\n\nThe lira hit [a record low of 51.44](https://tradingeconomics.com/turkey/currency/news/597666) to the dollar on December 21. A dollar buys about 20% more lira than a year ago.\n\nBut prices in [Turkey](/places/turkey) rose 30.08% in the year to November, and hotels and restaurants went up 27.83%. Put those together and the average price is around 8% higher in dollars than last year, even with the weaker lira.\n\nThe big sights in Istanbul aren't priced like bargains either. These come from [a local price tracker](https://www.hemenhesap.com/en/istanbul-museum-ticket-prices), so check the official sites too:\n\n- **Topkapı Palace:** 2,750 lira for foreign visitors, about $53. It's listed to go up to 3,300 lira on January 1, 2027, about $64.\n- **Hagia Sophia, visitor gallery:** €25, about $27\n- **Galata Tower:** €30, about $32\n\nI'd budget for Istanbul like a European city and skip the older price lists online.\n\n## What about Vietnam?\n\nA dollar gets you about [26,080 dong at Vietcombank](https://e.vnexpress.net/news/business/markets/dollar-weakens-against-dong-5160091.html). That rate has hardly moved in your favor. Vietnam's statistics office says the dollar's price there was about 2% lower in November than a year earlier, and general prices were up 3.14%.\n\n[Vietnam](/places/vietnam) can still be a low-cost trip. It just isn't a currency story this year.\n\n## How do you check a rate yourself?\n\n1. Look up today's rate and the rate from a year ago. The Federal Reserve lists the main currencies for free.\n2. Find the country's inflation for the past year.\n3. If the dollar gained more than prices rose, your money goes further. If prices rose more, it doesn't.\n4. Price one real hotel and one real dinner in local money, then convert.\n\nThis only works for dollars. If you earn euros, the sums change, because the euro itself fell against the dollar this year.\n\n## How do you keep the good rate?\n\nWhen a card machine or ATM offers to charge you in dollars, you can say no. Visa says [the choice has to be yours](https://www.visa.com/en-us/personal/travel/dynamic-currency-conversion.html), and that the offer comes with its own rate and added fees. I'd pay in the local currency and use a card with no foreign transaction fee.\n\nI wouldn't pick a country only because its currency dropped. If two places are tied on your list, let the rate decide, then add any [new tourist fees](/journal/the-new-wave-of-tourist-fees-landing-in-2026-and-which-ones-actually-add-up) before you book.\n",
+      "slug": "the-currency-math-making-a-few-destinations-an-unusually-good-deal-right-now",
+      "sources": [
+        {
+          "name": "Federal Reserve, exchange rates to December 24, 2026",
+          "url": "https://www.federalreserve.gov/Releases/H10/Current/"
+        },
+        {
+          "name": "Federal Reserve, exchange rates for December 31, 2025",
+          "url": "https://www.federalreserve.gov/releases/h10/20260105/"
+        },
+        {
+          "name": "Central Bank of Türkiye, November 2026 prices (PDF)",
+          "url": "https://tcmb.gov.tr/wps/wcm/connect/e984c896-d89a-430e-aef5-ba71a9003d79/Mpricenovember26.pdf?MOD=AJPERES"
+        },
+        {
+          "name": "Vietnam statistics office, November 2026 prices",
+          "url": "https://www.nso.gov.vn/en/data-and-statistics/2026/12/consumer-price-index-cpi-gold-price-index-and-us-dollar-price-index-in-november-and-in-eleven-months-of-2026/"
+        },
+        {
+          "name": "Al Jazeera, the yen near a 40-year low",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention"
+        },
+        {
+          "name": "VnExpress, Japan hotel rates from STR",
+          "url": "https://e.vnexpress.net/news/travel/places/japan-hotel-rates-climb-8-8-amid-record-korean-arrivals-5141016.html"
+        },
+        {
+          "name": "CNBC Indonesia, Asian currencies in 2026",
+          "url": "https://www.cnbcindonesia.com/research/20261226102809-128-797297/10-mata-uang-terlemah-di-asia-sepanjang-2026-rupiah-nomor-berapa"
+        }
+      ],
+      "updated": "2026-12-30",
+      "imageCaption": "Kinkaku-ji, the Golden Pavilion, in Kyoto, Japan",
+      "imageCredit": "Basile Morin",
+      "imageLicence": "CC BY-SA 4.0",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Water_reflection_of_Kinkaku-ji_Temple_a_sunny_day,_Kyoto,_Japan.jpg"
     },
     {
-      "title": "A Handful of New Nonstop Routes Are Quietly Redrawing the Easy-to-Reach Map",
+      "title": "New Nonstop Flights for 2027: Routes That Skip the Connection",
       "postDate": "2026-12-11",
       "date": "December 2026 · Field notes",
-      "image": "https://images.unsplash.com/photo-1707550283340-6f47c3343a13?auto=format&fit=crop&w=1200&q=60",
-      "excerpt": "A few airlines opened routes this year that used to require a layover no matter what you did. Here's where that actually matters.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Kuala_Lumpur_-_panoramio_%2818%29.jpg/960px-Kuala_Lumpur_-_panoramio_%2818%29.jpg",
+      "excerpt": "Newark to Valencia, Ljubljana and the Azores, Frankfurt to Kuala Lumpur and more. Start dates, days per week, and what to check before booking.",
       "countries": [
         "Spain",
-        "Malaysia"
+        "Portugal",
+        "Slovenia",
+        "Malaysia",
+        "India"
       ],
-      "body": "A handful of new nonstop routes launched in 2026 quietly change which places are actually easy to reach. United began flying Newark to Santiago de Compostela, the first regularly scheduled nonstop from the US to the Galician pilgrimage city, previously a connection through Madrid or Paris no matter where you started. Lufthansa opened its first nonstop to Kuala Lumpur the same year, and Swiss launched Zurich to Bengaluru, cutting out a Middle East or Southeast Asia layover that used to be unavoidable.\n\nNone of these routes make a destination newly worth visiting, the appeal was already there. What they change is the calculus of whether it's worth the trip on its own versus tacking it onto a longer itinerary. A city that required two flights and a five-hour layover often got treated as a side trip; a direct flight puts it back in reach as a real, standalone destination.\n\nNew routes also tend to bring better fares for a year or two while airlines are trying to fill the plane, before pricing settles into whatever the route can actually support. If somewhere on your list just got a new nonstop, it's usually a better time to book than a year in.",
-      "slug": "a-handful-of-new-nonstop-routes-are-quietly-redrawing-the-easy-to-reach-map"
+      "body": "United alone is adding ten new international cities in 2027, and it says eight of them have no other US airline flying there. Newark gets nonstops to Valencia, Ibiza, Ljubljana, Marseille and the Azores island of Terceira. From Europe, Lufthansa now flies Frankfurt to Kuala Lumpur, and SWISS flies Zurich to Bengaluru.\n\nI checked the dates on 29 December 2026. Airlines change schedules, and United notes that its new routes still need government approval, so look at the airline's own site before you plan around one.\n\n## Which new flights go to Spain and Portugal?\n\n[Spain](/places/spain) does well out of this. All of these leave from Newark unless I say otherwise.\n\n- **Ibiza:** four a week from 31 May, United\n- **Valencia:** three a week from 2 June, United\n- **Santiago de Compostela:** three a week from 6 June, United\n- **Charlotte to Barcelona:** from 27 May, American\n\nSantiago started in 2026, and United has confirmed that it's coming back. It drops you in the city where the Camino ends, so there's no need to go through Madrid first.\n\nFor [Portugal](/places/portugal), United starts Newark to Terceira in the Azores on 9 June, three times a week. American starts Philadelphia to Porto on 28 March.\n\n## Where else in Europe is new?\n\n- **[Slovenia](/places/slovenia):** Newark to Ljubljana, four a week from 12 May, United\n- **Luxembourg:** Newark, daily from 2 April, United\n- **Toulouse, France:** Washington Dulles, daily from 26 April, United\n- **Marseille, France:** Newark, daily from 4 June, United\n- **Catania and Olbia, Italy:** Newark, from the last week of May, United\n- **Vienna, Austria:** Philadelphia, from 6 May, American\n\nLjubljana stands out to me. It puts you in a small country where the capital is a sensible base, and no other US airline flies there nonstop.\n\n## What's new to Asia?\n\n**[Malaysia](/places/malaysia):** Lufthansa started Frankfurt to Kuala Lumpur on 25 October 2026. It flies five times a week, all year. You leave Frankfurt at 9:30pm and land at 4:40pm the next day, which is about 12 hours in the air by my math. It's [a return after almost ten years](https://www.air-journal.fr/en/2026-10-27-lufthansa-is-once-again-operating-flights-between-frankfurt-and-kuala-lumpur-after-a-ten-year-hiatus-5281123.html), not a first.\n\n**[India](/places/india):** SWISS started Zurich to Bengaluru on 28 October 2026, also five times a week. That gives you a one-stop trip to southern India from any city with a flight to Zurich.\n\n**Japan:** United starts San Francisco to Okinawa on 27 March, three times a week. A daily Los Angeles to Osaka flight begins the same day.\n\n## When do the summer flights stop?\n\nMany of these routes are seasonal, so the end date matters as much as the start. Thrifty Traveler lists these for 2027:\n\n- **Terceira:** until early September\n- **Valencia and Ibiza:** until early October\n- **Ljubljana:** until late October\n\nLuxembourg and Toulouse are planned for the whole year. In 2026, the Santiago flight was scheduled to end on 21 September, so a Camino finish in October meant a connection. Check the 2027 end date before you count on it.\n\n## Are new routes cheaper?\n\nNot always. When the Santiago flight began in 2026, a Spanish travel trade site reported tickets at around €1,250. A nonstop saves time, and the airline knows that people will pay for it.\n\nCompare it with these before you buy:\n\n- **The same trip with one stop,** on the same dates\n- **A nonstop to the nearest big city,** plus a train. For Valencia, price Madrid as well.\n- **An open ticket,** flying into one city and home from another. That can save you a day of going back.\n\n## What's the catch with three flights a week?\n\nIf your flight is cancelled, the next nonstop could be two or three days away. The airline may send you through another city instead. For a wedding, a cruise or a tour with a fixed start, I'd arrive at least a day early.\n\nThe days also shape your trip. A seven-night stay always lines up with a weekly pattern, but a long weekend or ten nights may not. Look at the flight days before you book a hotel you can't cancel.\n\n## Which ones I'd look at first\n\nThe ones that remove a slow second leg to a smaller place. Terceira, Ljubljana and Santiago all fit that. A new flight to Paris or Barcelona is handy if you live near the airport, but those cities were already easy to reach.\n\nIf you like the idea of flying straight to a smaller city, read [why Europe's second cities are worth the detour](/journal/skip-the-big-three-why-europe-s-second-cities-are-worth-the-detour).\n\nBefore you pay for any of them:\n\n- Confirm the first and last flight dates on the airline's site.\n- Check that both flights are nonstop. Some searches mix a nonstop out with a connection home.\n- Look at which days it flies.\n- Add up the full price, with bags and seats.\n- If the route starts in the spring, avoid the very first week in case the launch date moves.\n",
+      "slug": "a-handful-of-new-nonstop-routes-are-quietly-redrawing-the-easy-to-reach-map",
+      "sources": [
+        {
+          "name": "United, ten new international cities for 2027 (press release)",
+          "url": "https://finviz.com/news/385117/united-adds-10-international-cities-for-2027-largest-expansion-in-airlines-history"
+        },
+        {
+          "name": "Lufthansa Group, Frankfurt to Kuala Lumpur",
+          "url": "https://newsroom.lufthansagroup.com/en/from-frankfurt-to-kuala-lumpur-lufthansa-launches-nonstop-connection/"
+        },
+        {
+          "name": "Lufthansa Group, SWISS first flight to Bengaluru",
+          "url": "https://newsroom.lufthansagroup.com/en/swiss-celebrates-inaugural-flight-to-bengaluru/"
+        },
+        {
+          "name": "The Points Guy, American's new 2027 routes",
+          "url": "https://thepointsguy.com/news/american-airlines-new-routes-iceland-portugal-austria/"
+        },
+        {
+          "name": "Thrifty Traveler, United's 2027 routes and seasons",
+          "url": "https://thriftytraveler.com/news/airlines/united-new-routes-2027/"
+        },
+        {
+          "name": "Hosteltur, Santiago airport and the Newark route (in Spanish)",
+          "url": "https://www.hosteltur.com/176479_el-aeropuerto-de-santiago-reabre-con-la-pista-renovada-y-una-ruta-a-nueva-york.html"
+        },
+        {
+          "name": "World Online, Spain to US and Canada flights in 2027",
+          "url": "https://www.wol.com/2026/12/22/the-new-flights-connecting-spain-to-the-us-and-canada-in-2027/"
+        }
+      ],
+      "updated": "2026-12-30",
+      "imageCaption": "The Petronas Towers in Kuala Lumpur, Malaysia",
+      "imageCredit": "AwOiSoAk KaOsIoWa",
+      "imageLicence": "CC BY-SA 3.0",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_-_panoramio_(18).jpg"
     }
   ]
 }

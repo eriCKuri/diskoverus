@@ -419,7 +419,7 @@ function render(){
     const subline=i.place?(i.country+(i.location?' · '+i.location:'')):(i.location||'');
     const desc=(i.caption||subline||'').trim();
     return `<div class="gal-panel" data-i="${idx}" tabindex="0" role="button" aria-label="Open ${esc(i.place||i.country||'photo')}">
-    <img class="gal-panel-bg" src="${esc(duImg(i.img,innerWidth<700?320:440))}" onerror="this.onerror=null;this.src=this.dataset.full" data-full="${esc(i.img)}" loading="${idx<4?'eager':'lazy'}" alt="${esc(i.place||i.caption||i.country)}" decoding="async" fetchpriority="${idx<3?'high':'auto'}">
+    <img class="gal-panel-bg" src="${esc(duImg(i.img,innerWidth<700?320:440))}" onerror="this.onerror=null;this.src=this.dataset.full" data-full="${esc(i.img)}" loading="${idx<4?'eager':'lazy'}" alt="${esc(i.caption||i.place||i.country)}" decoding="async" fetchpriority="${idx<3?'high':'auto'}">
     <span class="gal-panel-shade"></span>
     <span class="gal-panel-num">${String(idx+1).padStart(2,'0')}</span>
     <span class="gal-panel-expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></span>
@@ -448,7 +448,7 @@ function galOpenPanel(idx){
   const subline=item.place?(item.country+(item.location?' · '+item.location:'')):(item.location||'');
   heroImg.onerror=()=>{ heroImg.onerror=null; heroImg.src=item.img; };
   heroImg.src=duThumb(item.img, innerWidth*Math.min(devicePixelRatio||1,2)>1000 ? 1600 : 960);
-  heroImg.alt=item.place||item.caption||item.country||'';
+  heroImg.alt=item.caption||item.place||item.country||'';
   heroTitle.textContent=item.place||item.country||'';
   heroSub.textContent=item.caption||subline||'';
   stage.classList.add('opened');
@@ -507,7 +507,7 @@ function renderLightbox(){
   const it=galLbList[galLbIndex];
   if(!it) return;
   const stage=document.getElementById('galLbStage');
-  stage.innerHTML=`<img src="${esc(it.img)}" alt="${esc(it.place||it.country||'')}">`;
+  stage.innerHTML=`<img src="${esc(it.img)}" alt="${esc(it.caption||it.place||it.country||'')}">`;
   const img=stage.querySelector('img');
   requestAnimationFrame(()=>{ requestAnimationFrame(()=>{ img.style.transform='scale(1)'; img.style.opacity='1'; }); });
   const subline=it.place?(it.country+(it.location?' · '+it.location:'')):(it.location||'');
@@ -560,10 +560,11 @@ document.addEventListener('keydown', e=>{
     const r=await fetch('content/gallery.json',{cache:'no-cache'});
     if(r.ok){
       const data=await r.json();
+      const says=await fetch('content/photo-text.json').then(x=>x.json()).then(x=>x.photos||{}).catch(()=>({}));   // what each photo shows
       (data.items||[]).forEach(g=>{
         if(!(g.country||'').trim()) return;
         const imgs=(Array.isArray(g.images)&&g.images.length ? g.images : (g.image?[g.image]:[])).map(s=>(s||'').trim()).filter(Boolean);
-        imgs.forEach(src=>{ items.push({img:src,country:g.country.trim(),place:(g.place||'').trim(),caption:(g.caption||'').trim(),location:(g.location||'').trim(),map:(g.mapLink||'').trim(),credit:(g.credit||'').trim(),added:g.added||'',_i:items.length}); });
+        imgs.forEach(src=>{ items.push({img:src,country:g.country.trim(),place:(g.place||'').trim(),caption:(g.caption||'').trim()||says[src]||'',location:(g.location||'').trim(),map:(g.mapLink||'').trim(),credit:(g.credit||'').trim(),added:g.added||'',_i:items.length}); });
       });
     }
   }catch(e){}
