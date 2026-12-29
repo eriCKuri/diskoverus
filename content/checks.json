@@ -2,12 +2,20 @@
   "note": "When each country was last checked, what was checked, and official links. Written by the country scan.",
   "countries": {
     "Namibia": {
-      "checked": "2026-12-23",
-      "what": "visa rules",
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
       "links": [
         {
-          "name": "UK government: Namibia entry rules",
-          "url": "https://www.gov.uk/foreign-travel-advice/namibia/entry-requirements"
+          "name": "UK government",
+          "url": "https://www.gov.uk/foreign-travel-advice/namibia"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/namibia/safety-and-security"
+        },
+        {
+          "name": "US State Department",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/namibia.html"
         }
       ]
     },
@@ -30,12 +38,20 @@
       ]
     },
     "Zambia": {
-      "checked": "2026-12-23",
-      "what": "visa rules",
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
       "links": [
         {
-          "name": "UK government: Zambia entry rules",
-          "url": "https://www.gov.uk/foreign-travel-advice/zambia/entry-requirements"
+          "name": "UK government",
+          "url": "https://www.gov.uk/foreign-travel-advice/zambia"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/zambia/safety-and-security"
+        },
+        {
+          "name": "US State Department",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/zambia.html"
         }
       ]
     },
@@ -74,12 +90,20 @@
       ]
     },
     "Mozambique": {
-      "checked": "2026-12-23",
-      "what": "visa rules",
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
       "links": [
         {
-          "name": "UK government: Mozambique entry rules",
-          "url": "https://www.gov.uk/foreign-travel-advice/mozambique/entry-requirements"
+          "name": "UK government",
+          "url": "https://www.gov.uk/foreign-travel-advice/mozambique"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/mozambique/safety-and-security"
+        },
+        {
+          "name": "US State Department",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/mozambique.html"
         }
       ]
     },
@@ -158,12 +182,20 @@
       ]
     },
     "Malawi": {
-      "checked": "2026-12-23",
-      "what": "visa rules",
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
       "links": [
         {
-          "name": "UK government: Malawi entry rules",
-          "url": "https://www.gov.uk/foreign-travel-advice/malawi/entry-requirements"
+          "name": "UK government: Malawi",
+          "url": "https://www.gov.uk/foreign-travel-advice/malawi"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/malawi/safety-and-security"
+        },
+        {
+          "name": "UK government: health",
+          "url": "https://www.gov.uk/foreign-travel-advice/malawi/health"
         }
       ]
     },
@@ -252,12 +284,20 @@
       ]
     },
     "Morocco": {
-      "checked": "2026-12-24",
-      "what": "visa rules for UK passports",
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
       "links": [
         {
-          "name": "UK government: Morocco entry rules",
-          "url": "https://www.gov.uk/foreign-travel-advice/morocco/entry-requirements"
+          "name": "UK government: Morocco",
+          "url": "https://www.gov.uk/foreign-travel-advice/morocco"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security"
+        },
+        {
+          "name": "UK government: regional risks",
+          "url": "https://www.gov.uk/foreign-travel-advice/morocco/regional-risks"
         }
       ]
     },
@@ -318,12 +358,20 @@
       ]
     },
     "United States of America": {
-      "checked": "2026-12-25",
-      "what": "ESTA rules and price",
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
       "links": [
         {
-          "name": "USA.gov: ESTA",
-          "url": "https://www.usa.gov/visa-waiver-esta"
+          "name": "UK government: USA",
+          "url": "https://www.gov.uk/foreign-travel-advice/usa"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security"
+        },
+        {
+          "name": "Smartraveller (Australia)",
+          "url": "https://www.smartraveller.gov.au/destinations/americas/united-states-america"
         }
       ]
     },
@@ -454,40 +502,56 @@
       ]
     },
     "Senegal": {
-      "checked": "2026-12-26",
-      "what": "visa and yellow fever rules for UK passports",
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
       "links": [
         {
-          "name": "UK government: Senegal entry rules",
-          "url": "https://www.gov.uk/foreign-travel-advice/senegal/entry-requirements"
+          "name": "UK government",
+          "url": "https://www.gov.uk/foreign-travel-advice/senegal"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/senegal/safety-and-security"
+        },
+        {
+          "name": "US State Department",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/senegal.html"
         }
       ]
     },
     "Mauritius": {
-      "checked": "2026-12-26",
-      "what": "visa rules for UK and Canadian passports",
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
       "links": [
         {
-          "name": "UK government: Mauritius entry rules",
-          "url": "https://www.gov.uk/foreign-travel-advice/mauritius/entry-requirements"
+          "name": "UK government",
+          "url": "https://www.gov.uk/foreign-travel-advice/mauritius"
         },
         {
-          "name": "Government of Canada: Mauritius travel advice",
-          "url": "https://travel.gc.ca/destinations/mauritius.html"
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/mauritius/safety-and-security"
+        },
+        {
+          "name": "US State Department",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/mauritius.html"
         }
       ]
     },
     "Seychelles": {
-      "checked": "2026-12-26",
-      "what": "visa rules and travel authorization",
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
       "links": [
         {
-          "name": "UK government: Seychelles entry rules",
-          "url": "https://www.gov.uk/foreign-travel-advice/seychelles/entry-requirements"
+          "name": "UK government",
+          "url": "https://www.gov.uk/foreign-travel-advice/seychelles"
         },
         {
-          "name": "Seychelles Immigration: visitor's permit",
-          "url": "https://www.ics.gov.sc/permits/visitors-permit"
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/seychelles/safety-and-security"
+        },
+        {
+          "name": "US State Department",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/seychelles.html"
         }
       ]
     },
@@ -510,46 +574,74 @@
       ]
     },
     "Tunisia": {
-      "checked": "2026-12-27",
-      "what": "visa rules for UK passports",
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
       "links": [
         {
-          "name": "UK government: Tunisia entry rules",
-          "url": "https://www.gov.uk/foreign-travel-advice/tunisia/entry-requirements"
+          "name": "UK government: Tunisia",
+          "url": "https://www.gov.uk/foreign-travel-advice/tunisia"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/tunisia/safety-and-security"
+        },
+        {
+          "name": "Government of Canada",
+          "url": "https://travel.gc.ca/destinations/tunisia"
         }
       ]
     },
     "Zimbabwe": {
-      "checked": "2026-12-27",
-      "what": "visa rules for UK passports and the KAZA Univisa price",
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
       "links": [
         {
-          "name": "UK government: Zimbabwe entry rules",
-          "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe/entry-requirements"
+          "name": "UK government",
+          "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe/safety-and-security"
+        },
+        {
+          "name": "US State Department",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/zimbabwe.html"
         }
       ]
     },
     "Ethiopia": {
-      "checked": "2026-12-27",
-      "what": "visa rules for UK passports and the safety advice",
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
       "links": [
         {
-          "name": "UK government: Ethiopia entry rules",
-          "url": "https://www.gov.uk/foreign-travel-advice/ethiopia/entry-requirements"
+          "name": "UK government",
+          "url": "https://www.gov.uk/foreign-travel-advice/ethiopia"
         },
         {
-          "name": "UK government: Ethiopia regional risks",
-          "url": "https://www.gov.uk/foreign-travel-advice/ethiopia/regional-risks"
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/ethiopia/safety-and-security"
+        },
+        {
+          "name": "US State Department",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/ethiopia.html"
         }
       ]
     },
     "Cabo Verde": {
-      "checked": "2026-12-27",
-      "what": "entry rules for UK passports and the airport fee",
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
       "links": [
         {
-          "name": "UK government: Cabo Verde entry rules",
-          "url": "https://www.gov.uk/foreign-travel-advice/cape-verde/entry-requirements"
+          "name": "UK government: Cabo Verde",
+          "url": "https://www.gov.uk/foreign-travel-advice/cape-verde"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/cape-verde/safety-and-security"
+        },
+        {
+          "name": "US State Department",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/cabo-verde.html"
         }
       ]
     },
@@ -618,12 +710,20 @@
       ]
     },
     "Indonesia": {
-      "checked": "2026-12-28",
-      "what": "visa rules for UK passports, visa price and the Bali levy",
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
       "links": [
         {
-          "name": "UK government: Indonesia entry rules",
-          "url": "https://www.gov.uk/foreign-travel-advice/indonesia/entry-requirements"
+          "name": "UK government: Indonesia",
+          "url": "https://www.gov.uk/foreign-travel-advice/indonesia"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/indonesia/safety-and-security"
+        },
+        {
+          "name": "UK government: regional risks",
+          "url": "https://www.gov.uk/foreign-travel-advice/indonesia/regional-risks"
         }
       ]
     },
@@ -646,34 +746,38 @@
       ]
     },
     "Nigeria": {
-      "checked": "2026-12-28",
-      "what": "visa rules for UK passports and the safety advice",
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
       "links": [
         {
-          "name": "UK government: Nigeria entry rules",
-          "url": "https://www.gov.uk/foreign-travel-advice/nigeria/entry-requirements"
+          "name": "UK government: Nigeria",
+          "url": "https://www.gov.uk/foreign-travel-advice/nigeria"
         },
         {
-          "name": "UK government: Nigeria travel advice",
-          "url": "https://www.gov.uk/foreign-travel-advice/nigeria"
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/nigeria/safety-and-security"
+        },
+        {
+          "name": "US State Department",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/nigeria.html"
         }
       ]
     },
     "Algeria": {
-      "checked": "2026-12-28",
-      "what": "visa rules for UK passports, Sahara visa on arrival and the safety advice",
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
       "links": [
         {
-          "name": "UK government: Algeria entry rules",
-          "url": "https://www.gov.uk/foreign-travel-advice/algeria/entry-requirements"
-        },
-        {
-          "name": "Algerian Embassy in Brussels: Sahara visa on arrival",
-          "url": "https://embbrussels.mfa.gov.dz/announcements/algerian-great-south-tourist-destination-new-visa-issuance-measures"
-        },
-        {
-          "name": "UK government: Algeria travel advice",
+          "name": "UK government: Algeria",
           "url": "https://www.gov.uk/foreign-travel-advice/algeria"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/algeria/safety-and-security"
+        },
+        {
+          "name": "US State Department",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/algeria.html"
         }
       ]
     },
@@ -697,15 +801,19 @@
     },
     "Ivory Coast": {
       "checked": "2026-12-29",
-      "what": "visa, yellow fever and health form rules, and safety warnings",
+      "what": "safety advice, visa rules and practical answers",
       "links": [
         {
-          "name": "UK government: Côte d'Ivoire entry rules",
-          "url": "https://www.gov.uk/foreign-travel-advice/cote-d-ivoire/entry-requirements"
+          "name": "UK government: Côte d'Ivoire",
+          "url": "https://www.gov.uk/foreign-travel-advice/cote-d-ivoire"
         },
         {
-          "name": "UK government: Côte d'Ivoire warnings",
-          "url": "https://www.gov.uk/foreign-travel-advice/cote-d-ivoire"
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/cote-d-ivoire/safety-and-security"
+        },
+        {
+          "name": "US State Department",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/cote-d-ivoire.html"
         }
       ]
     },
@@ -779,19 +887,19 @@
     },
     "Jordan": {
       "checked": "2026-12-29",
-      "what": "visa price, Jordan Pass visa rule, land departure tax, and safety warnings",
+      "what": "safety advice, visa rules and practical answers",
       "links": [
         {
-          "name": "UK government: Jordan entry rules",
-          "url": "https://www.gov.uk/foreign-travel-advice/jordan/entry-requirements"
-        },
-        {
-          "name": "UK government: Jordan warnings",
+          "name": "UK government: Jordan",
           "url": "https://www.gov.uk/foreign-travel-advice/jordan"
         },
         {
-          "name": "Jordan Pass (official)",
-          "url": "https://www.jordanpass.jo/Contents/jordanpass_prices.aspx"
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/jordan/safety-and-security"
+        },
+        {
+          "name": "UK government: regional risks",
+          "url": "https://www.gov.uk/foreign-travel-advice/jordan/regional-risks"
         }
       ]
     },
@@ -1368,6 +1476,402 @@
         {
           "name": "Smartraveller (Australia)",
           "url": "https://www.smartraveller.gov.au/destinations/europe/switzerland"
+        }
+      ]
+    },
+    "Albania": {
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
+      "links": [
+        {
+          "name": "UK government",
+          "url": "https://www.gov.uk/foreign-travel-advice/albania"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/albania/safety-and-security"
+        },
+        {
+          "name": "UK government: health",
+          "url": "https://www.gov.uk/foreign-travel-advice/albania/health"
+        }
+      ]
+    },
+    "Argentina": {
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
+      "links": [
+        {
+          "name": "UK government: Argentina",
+          "url": "https://www.gov.uk/foreign-travel-advice/argentina"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/argentina/safety-and-security"
+        },
+        {
+          "name": "US State Department",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/argentina.html"
+        }
+      ]
+    },
+    "Bahamas": {
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
+      "links": [
+        {
+          "name": "UK government",
+          "url": "https://www.gov.uk/foreign-travel-advice/bahamas"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/bahamas/safety-and-security"
+        },
+        {
+          "name": "UK government: health",
+          "url": "https://www.gov.uk/foreign-travel-advice/bahamas/health"
+        }
+      ]
+    },
+    "Bulgaria": {
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
+      "links": [
+        {
+          "name": "UK government: Bulgaria",
+          "url": "https://www.gov.uk/foreign-travel-advice/bulgaria"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/bulgaria/safety-and-security"
+        },
+        {
+          "name": "Government of Canada",
+          "url": "https://travel.gc.ca/destinations/bulgaria"
+        }
+      ]
+    },
+    "Burundi": {
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
+      "links": [
+        {
+          "name": "UK government: Burundi",
+          "url": "https://www.gov.uk/foreign-travel-advice/burundi"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/burundi/safety-and-security"
+        },
+        {
+          "name": "US State Department",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/burundi.html"
+        }
+      ]
+    },
+    "Cameroon": {
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
+      "links": [
+        {
+          "name": "UK government: Cameroon",
+          "url": "https://www.gov.uk/foreign-travel-advice/cameroon"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/cameroon/safety-and-security"
+        },
+        {
+          "name": "US State Department",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/cameroon.html"
+        }
+      ]
+    },
+    "Chile": {
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
+      "links": [
+        {
+          "name": "UK government: Chile",
+          "url": "https://www.gov.uk/foreign-travel-advice/chile"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/chile/safety-and-security"
+        },
+        {
+          "name": "UK government: regional risks",
+          "url": "https://www.gov.uk/foreign-travel-advice/chile/regional-risks"
+        }
+      ]
+    },
+    "Cyprus": {
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
+      "links": [
+        {
+          "name": "UK government",
+          "url": "https://www.gov.uk/foreign-travel-advice/cyprus"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security"
+        },
+        {
+          "name": "UK government: health",
+          "url": "https://www.gov.uk/foreign-travel-advice/cyprus/health"
+        }
+      ]
+    },
+    "Democratic Republic of the Congo": {
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
+      "links": [
+        {
+          "name": "UK government: DR Congo",
+          "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo/safety-and-security"
+        },
+        {
+          "name": "US State Department",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/democratic-republic-of-the-congo.html"
+        }
+      ]
+    },
+    "Dominican Republic": {
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
+      "links": [
+        {
+          "name": "UK government",
+          "url": "https://www.gov.uk/foreign-travel-advice/dominican-republic"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/dominican-republic/safety-and-security"
+        },
+        {
+          "name": "UK government: health",
+          "url": "https://www.gov.uk/foreign-travel-advice/dominican-republic/health"
+        }
+      ]
+    },
+    "Estonia": {
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
+      "links": [
+        {
+          "name": "UK government: Estonia",
+          "url": "https://www.gov.uk/foreign-travel-advice/estonia"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/estonia/safety-and-security"
+        },
+        {
+          "name": "UK government: entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/estonia/entry-requirements"
+        }
+      ]
+    },
+    "Georgia": {
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
+      "links": [
+        {
+          "name": "UK government",
+          "url": "https://www.gov.uk/foreign-travel-advice/georgia"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security"
+        },
+        {
+          "name": "US State Department",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/georgia.html"
+        }
+      ]
+    },
+    "Iceland": {
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
+      "links": [
+        {
+          "name": "UK government: Iceland",
+          "url": "https://www.gov.uk/foreign-travel-advice/iceland"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/iceland/safety-and-security"
+        },
+        {
+          "name": "UK government: entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/iceland/entry-requirements"
+        }
+      ]
+    },
+    "Latvia": {
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
+      "links": [
+        {
+          "name": "UK government: Latvia",
+          "url": "https://www.gov.uk/foreign-travel-advice/latvia"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/latvia/safety-and-security"
+        },
+        {
+          "name": "Government of Canada",
+          "url": "https://travel.gc.ca/destinations/latvia"
+        }
+      ]
+    },
+    "Lithuania": {
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
+      "links": [
+        {
+          "name": "UK government: Lithuania",
+          "url": "https://www.gov.uk/foreign-travel-advice/lithuania"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/lithuania/safety-and-security"
+        },
+        {
+          "name": "Government of Canada",
+          "url": "https://travel.gc.ca/destinations/lithuania"
+        }
+      ]
+    },
+    "Malta": {
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
+      "links": [
+        {
+          "name": "UK government: Malta",
+          "url": "https://www.gov.uk/foreign-travel-advice/malta"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/malta/safety-and-security"
+        },
+        {
+          "name": "Government of Canada",
+          "url": "https://travel.gc.ca/destinations/malta"
+        }
+      ]
+    },
+    "New Zealand": {
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
+      "links": [
+        {
+          "name": "UK government: New Zealand",
+          "url": "https://www.gov.uk/foreign-travel-advice/new-zealand"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/new-zealand/safety-and-security"
+        },
+        {
+          "name": "Smartraveller (Australia)",
+          "url": "https://www.smartraveller.gov.au/destinations/pacific/new-zealand"
+        }
+      ]
+    },
+    "Oman": {
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
+      "links": [
+        {
+          "name": "UK government",
+          "url": "https://www.gov.uk/foreign-travel-advice/oman"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/oman/safety-and-security"
+        },
+        {
+          "name": "US State Department",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/oman.html"
+        }
+      ]
+    },
+    "Romania": {
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
+      "links": [
+        {
+          "name": "UK government: Romania",
+          "url": "https://www.gov.uk/foreign-travel-advice/romania"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/romania/safety-and-security"
+        },
+        {
+          "name": "Government of Canada",
+          "url": "https://travel.gc.ca/destinations/romania"
+        }
+      ]
+    },
+    "Saudi Arabia": {
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
+      "links": [
+        {
+          "name": "UK government",
+          "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia/safety-and-security"
+        },
+        {
+          "name": "US State Department",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html"
+        }
+      ]
+    },
+    "Sweden": {
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
+      "links": [
+        {
+          "name": "UK government: Sweden",
+          "url": "https://www.gov.uk/foreign-travel-advice/sweden"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/sweden/safety-and-security"
+        },
+        {
+          "name": "Government of Canada",
+          "url": "https://travel.gc.ca/destinations/sweden"
+        }
+      ]
+    },
+    "Uzbekistan": {
+      "checked": "2026-12-29",
+      "what": "safety advice, visa rules and practical answers",
+      "links": [
+        {
+          "name": "UK government",
+          "url": "https://www.gov.uk/foreign-travel-advice/uzbekistan"
+        },
+        {
+          "name": "UK government: safety and laws",
+          "url": "https://www.gov.uk/foreign-travel-advice/uzbekistan/safety-and-security"
+        },
+        {
+          "name": "UK government: regional risks",
+          "url": "https://www.gov.uk/foreign-travel-advice/uzbekistan/regional-risks"
         }
       ]
     }

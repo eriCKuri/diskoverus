@@ -11,11 +11,11 @@
     },
     "Algeria": {
       "whole": false,
-      "text": "The UK government warns against all travel to within 30km of the borders with Libya, Mali, Mauritania and Niger, and parts of the border with Tunisia. The rest of the Tunisian border strip is for essential travel only.",
+      "text": "The UK government advises against all travel within 30km of the borders with Libya, Mauritania, Mali and Niger, and parts of the border with Tunisia (Illizi, Ouargla and the Chaambi mountains). It advises against all but essential travel within 30km of the rest of the Tunisian border.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/algeria",
       "updated": "2026-09-25",
-      "checked": "2026-12-26"
+      "checked": "2026-12-29"
     },
     "Belarus": {
       "whole": true,
@@ -41,12 +41,28 @@
       "updated": "2026-10-26",
       "checked": "2026-12-13"
     },
+    "Burundi": {
+      "whole": false,
+      "text": "The UK government advises against all travel to Mugina, Cibitoke, Bukinyayana, Bubanza and Mpanda communes, the area north and west of Bujumbura airport toward DR Congo including Rusizi National Park, and the RN6 and RN10 roads west of Kayanza through Kibira National Park.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/burundi",
+      "updated": "2026-05-21",
+      "checked": "2026-12-29"
+    },
     "Cambodia": {
       "whole": false,
       "text": "The UK government advises against all but essential travel within 20 km of the land border with Thailand. The rest of Cambodia isn't part of that warning. The US and Canada use 50 km. Land crossings with Thailand are closed, and going against the advice could cancel your travel insurance.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/cambodia",
       "updated": "2026-11-18",
+      "checked": "2026-12-29"
+    },
+    "Cameroon": {
+      "whole": false,
+      "text": "The UK government advises against all travel to the North-West Region, most of the South-West Region, most of the Far North, the Bakassi Peninsula, and areas within 40km of the borders with Nigeria, Chad and the Central African Republic. It advises against all but essential travel to the North Region, Limbé and some nearby areas.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/cameroon",
+      "updated": "2026-11-06",
       "checked": "2026-12-29"
     },
     "Central African Republic": {
@@ -83,11 +99,11 @@
     },
     "Democratic Republic of the Congo": {
       "whole": false,
-      "text": "The UK government warns against all travel to parts of the country, including North Kivu (home to Virunga and Goma), South Kivu, Ituri and Haut-Uélé. Armed groups hold Goma and Bukavu, and there is an Ebola outbreak. A few areas in and around Kinshasa have a warning too.",
+      "text": "The UK government advises against all travel to North Kivu, South Kivu, Ituri, Haut-Uélé, Maniema, Tanganyika, Haut-Lomami, areas near the Central African Republic and part of Mai-Ndombe. It advises against all but essential travel to parts of Kinshasa and some other places.",
       "source": "UK government",
-      "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-congo",
+      "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo",
       "updated": "2026-10-08",
-      "checked": "2026-12-25"
+      "checked": "2026-12-29"
     },
     "Ecuador": {
       "whole": false,
@@ -107,11 +123,19 @@
     },
     "Ethiopia": {
       "whole": false,
-      "text": "The UK government warns against all travel to parts of the country, including all of Amhara (Lalibela, Gondar and the Simien Mountains), Tigray and Gambela, because of fighting. Many other areas are for essential travel only, including the rest of Afar (the Danakil). Check every stop on your route.",
+      "text": "The UK government advises against all travel to parts of Ethiopia, including all of Amhara (Lalibela, Gondar and the Simien Mountains), Tigray and Gambela, parts of Oromia and several border areas. It advises against all but essential travel to other parts, including the rest of Afar.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/ethiopia",
-      "updated": "2026-12-23",
-      "checked": "2026-12-26"
+      "updated": "2026-11-30",
+      "checked": "2026-12-29"
+    },
+    "Georgia": {
+      "whole": false,
+      "text": "The UK government advises against all travel to South Ossetia and Abkhazia, and against all but essential travel to areas immediately next to their administrative boundary lines. Travel insurance could be invalid if you travel against this advice.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/georgia",
+      "updated": "2026-12-21",
+      "checked": "2026-12-29"
     },
     "Ghana": {
       "whole": false,
@@ -163,19 +187,19 @@
     },
     "Ivory Coast": {
       "whole": false,
-      "text": "The UK government warns against all travel within 40km of the borders with Burkina Faso and Mali, to the northern Zanzan and Savanes areas, and to Comoé National Park. The strip within 20km of the Liberian border is for essential travel only.",
+      "text": "The UK government advises against all travel within 40km of the borders with Burkina Faso and Mali, to the northern Zanzan and Savanes provinces, and to Comoé National Park. It advises against all but essential travel within 20km of the border with Liberia.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/cote-d-ivoire",
       "updated": "2026-11-09",
-      "checked": "2026-12-21"
+      "checked": "2026-12-29"
     },
     "Jordan": {
       "whole": false,
-      "text": "The UK government warns against all travel to within 3km of the border with Syria.",
+      "text": "The UK government advises against all travel to within 3 km of Jordan's border with Syria.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/jordan",
       "updated": "2026-11-18",
-      "checked": "2026-12-27"
+      "checked": "2026-12-29"
     },
     "Kenya": {
       "whole": false,
@@ -225,6 +249,14 @@
       "updated": "2026-11-24",
       "checked": "2026-12-29"
     },
+    "Mozambique": {
+      "whole": false,
+      "text": "The UK government advises against all travel to most of Cabo Delgado Province, to the Memba and Eráti districts of Nampula, and to the Mecula and Marrupa districts of Niassa. It advises against all but essential travel to Palma town and the area around Pemba and Afungi.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/mozambique",
+      "updated": "2026-08-20",
+      "checked": "2026-12-29"
+    },
     "Myanmar": {
       "whole": false,
       "text": "The UK government warns against all travel to many states and regions, including Rakhine, Kachin and northern Shan, because of an increasingly volatile conflict. Mandalay Region and southern and eastern Shan (Inle Lake) are for essential travel only.",
@@ -243,11 +275,11 @@
     },
     "Nigeria": {
       "whole": false,
-      "text": "The UK government warns against all travel to parts of the country, including Borno, Yobe, Adamawa, Gombe, Katsina, Zamfara and Sokoto states and riverine areas in the south. Many others are for essential travel only, including Kano, Kaduna, Bauchi (Yankari), Plateau and Taraba. Check every stop on your route.",
+      "text": "The UK government advises against all travel to Borno, Yobe, Adamawa, Gombe, Katsina, Zamfara and Sokoto states and the riverine areas of five southern states. It advises against all but essential travel to many other states, including Kano, Kaduna, Bauchi, Plateau and Kogi.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/nigeria",
       "updated": "2026-12-17",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     "North Korea": {
       "whole": true,
@@ -305,6 +337,14 @@
       "updated": "2026-09-04",
       "checked": "2026-12-27"
     },
+    "Saudi Arabia": {
+      "whole": true,
+      "text": "The UK government advises against all travel to within 10 km of the border with Yemen, and against all but essential travel to the rest of Saudi Arabia. Travel insurance could be invalid if you travel against this advice.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+      "updated": "2026-12-15",
+      "checked": "2026-12-29"
+    },
     "Somalia": {
       "whole": true,
       "text": "The UK government warns against all travel to most of Somalia because of terrorism and violence, and against all but essential travel to Awdal, Maroodijeh and Sahil in Somaliland.",
@@ -351,6 +391,14 @@
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/thailand",
       "updated": "2026-12-22",
+      "checked": "2026-12-29"
+    },
+    "Tunisia": {
+      "whole": false,
+      "text": "The UK government advises against all travel to parts of Tunisia: the Chaambi Mountains National Park, the military zones at Mounts Salloum, Sammamma and Mghila, the military zone south of El Borma and Dhehiba, the area within 20 km of the Libyan border north of Dhehiba, and Ben Guerdane. It advises only essential travel to other areas near the Algerian and Libyan borders, to Kasserine Governorate (Sbeitla included), and to Mount Orbata.",
+      "source": "UK government",
+      "url": "https://www.gov.uk/foreign-travel-advice/tunisia",
+      "updated": "2026-07-24",
       "checked": "2026-12-29"
     },
     "Turkey": {

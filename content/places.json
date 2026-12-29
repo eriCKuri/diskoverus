@@ -2562,11 +2562,11 @@
       "faq": [
         {
           "q": "Is the United States safe to visit?",
-          "a": "Yes, for the vast majority of tourist itineraries, major cities and national parks see huge visitor numbers with low rates of serious incidents against tourists. Petty crime risk varies significantly by specific city and neighborhood, so it's worth checking conditions for wherever you're actually staying rather than treating the country as one uniform risk level."
+          "a": "The UK has no warning against any part of the USA, and Australia rates it at normal care. Violent and gun crime exist, but the UK says tourists are rarely the target. Australia points out that guns and violent crime are more common than at home for Australians. Mass shootings happen, and the UK says they are a very small share of murders. The UK says terrorists are very likely to try attacks in the US. Crowded places and big events are possible targets. Theft from rental cars is a real one. Gangs may look for cars that seem to belong to tourists. Protests are common and can turn violent. If one starts, take another street."
         },
         {
           "q": "How much does a national park pass cost?",
-          "a": "As of January 1, 2026, the America the Beautiful annual pass, which covers entry to over 2,000 federal recreation sites including all national parks, costs $80 for US residents but $250 for non-residents, a significant gap that wasn't there before. Single-park entry fees for a private vehicle typically run $20-35 depending on the park, so the pass usually pays for itself after 3-4 park visits for residents, or a few more for non-residents given the higher cost."
+          "a": "As of January 1, 2026, the America the Beautiful annual pass, which covers entry to over 2,000 federal recreation sites including all national parks, costs $80 for US residents but $250 for non-residents, a significant gap that wasn't there before. Single-park entry fees for a private vehicle typically run $20-35 depending on the park, so the pass usually pays for itself after 3-4 park visits for residents. Non-residents aged 16 and up also pay $100 each on top of the entrance fee at 11 parks, including Yellowstone, Yosemite, Zion and Grand Canyon. The $250 pass covers that fee for a private car, so it can pay off after one or two parks."
         },
         {
           "q": "How many days do you need for a US trip?",
@@ -2574,7 +2574,7 @@
         },
         {
           "q": "Do I need a visa for the United States?",
-          "a": "Citizens of around 40 countries, including the UK, most of the EU, Australia and Japan, can apply for ESTA travel authorization instead of a visa for stays up to 90 days. It costs $40.27 on the official site and usually lasts two years. Other nationalities need a standard tourist visa arranged in advance through a US embassy or consulate."
+          "a": "People from 42 countries and territories, the UK, Australia, Japan and many in Europe among them, need an ESTA online. Most others need a visa. An ESTA covers tourism up to 90 days and usually lasts 2 years. Since 16 October 2026 it costs $40.62. Apply before you travel. It can take up to 72 hours. You can't normally use an ESTA if you were in Cuba on or after 12 January 2021, or in Iran, Iraq, Libya, North Korea, Somalia, Sudan, Syria or Yemen since March 2011. You need a visa instead. The US has suspended tourist visas for some nationalities, and asks some others for a bond of $5,000 to $15,000. Check your country with the US embassy before you pay for anything."
         },
         {
           "q": "What's the best time to visit US national parks?",
@@ -2907,15 +2907,15 @@
         },
         {
           "q": "Is Iceland safe?",
-          "a": "Iceland regularly ranks as one of the safest countries in the world for crime. The real risks are environmental: unpredictable weather, strong surf at black-sand beaches like Reynisfjara, and ice on unmarked paths in winter. Most incidents involving tourists come from underestimating the terrain, not other people."
+          "a": "Iceland regularly ranks as one of the safest countries in the world for crime. The real risks are environmental: unpredictable weather, strong surf at black-sand beaches like Reynisfjara, ice on unmarked paths in winter, and volcanic eruptions on the Reykjanes peninsula. The UK says more eruptions there are likely. Most incidents involving tourists come from underestimating the terrain, not other people."
         },
         {
           "q": "Do I need a visa for Iceland?",
-          "a": "Iceland is part of the Schengen area, so US, UK, and EU passport holders can enter visa-free for up to 90 days within a 180-day period."
+          "a": "UK passports, like other visa-free nationalities, can stay 90 days in any 180. That counts the whole Schengen area, not just Iceland. Your passport must be less than 10 years old when you arrive, and valid for 3 months after you leave Schengen. At the border they register your face and fingerprints in the new EU system, called EES. It's free. Children of 11 or younger don't give fingerprints. ETIAS, the online permit for visa-free visitors, hasn't started. It's planned for April to June 2027, for €20, and optional for at least the first 6 months. Overstaying can mean a ban from Schengen countries for up to 3 years."
         },
         {
           "q": "How much does the Blue Lagoon cost?",
-          "a": "2026 pricing starts around ISK 12,000 (about $96) for the base Comfort package, rising to roughly ISK 18,500 (about $149) for the Premium tier, with dynamic pricing meaning your exact date and time slot can cost more. Booking well ahead is essentially required, since popular slots sell out."
+          "a": "In 2027 the Comfort ticket starts at ISK 13,990 (about $110), Premium at ISK 16,990 (about $134) and Signature at ISK 21,990 (about $173). Prices move with demand, so your exact date and time can cost more. Booking well ahead is essentially required, since popular slots sell out."
         }
       ],
       "heroAuto": 1,
@@ -3203,7 +3203,7 @@
           "driving": "right",
           "voltage": "220V / 50Hz (Type C/E plug)",
           "timezone": "UTC+0",
-          "emergency": "19 (police) / 15 (ambulance)",
+          "emergency": "190 (police) / 150 (ambulance); from a landline 19 / 15",
           "capital": "Rabat",
           "dialingCode": "+212"
         },
@@ -3216,7 +3216,7 @@
       "faq": [
         {
           "q": "Is Morocco safe to visit?",
-          "a": "Yes. Morocco is a well-established, tourist-friendly destination with low rates of violent crime. The main hassle for visitors is persistent touts and overcharging in medina souks rather than anything more serious; agreeing prices before you buy or ride anywhere helps avoid most of it."
+          "a": "The UK has no warning against visiting Morocco's cities, coast or desert. The US rates it level 2 of 4, 'increased caution', because of terrorism. The land border with Algeria is closed, and crossing it is illegal. The UK says attacks are likely, and that Moroccan police regularly break up extremist groups. Bag snatching, also from motorbikes, and pickpocketing are common in medinas and on beaches. Violent crime happens now and then. Fake guides are common. Real ones carry an official badge."
         },
         {
           "q": "How much does it cost to visit Marrakech's Jardin Majorelle?",
@@ -3228,7 +3228,7 @@
         },
         {
           "q": "Do I need a visa for Morocco?",
-          "a": "US, UK, EU, Canadian and many other passport holders can enter visa-free for up to 90 days as tourists. Check the current list for your specific nationality, since a smaller number of countries do need a visa arranged in advance."
+          "a": "No visa for US, UK, EU, Canadian, Australian and New Zealand passports, for up to 90 days. The UK asks for 3 months left on your passport after you arrive. The US tells its citizens to have 6 months. Get your passport stamped when you enter. Without the stamp, some people had trouble leaving. Damaged passports have been refused. If your country isn't on the visa-free list, the e-visa on the Access Maroc site may be open to you. It allows up to 30 days."
         },
         {
           "q": "What's the best time to visit Morocco?",
@@ -5676,7 +5676,7 @@
       "faq": [
         {
           "q": "Is New Zealand safe to visit?",
-          "a": "Yes. New Zealand is one of the safest countries in the world for tourists, with very low crime rates. The bigger practical risks come from outdoor activities and changeable weather on hikes and drives, so checking conditions before heading out matters more than typical safety concerns."
+          "a": "Crime is generally low, and the UK has no warning against any part of the country. Nature is the bigger risk. Australia rates it at its lowest level, normal care. Thieves go for parked rental cars and campervans in tourist areas. It's a major earthquake zone, and tsunamis can follow. The local advice is 'Drop, Cover, Hold'. Several North Island volcanoes are active. GeoNet shows the current alert levels."
         },
         {
           "q": "How much does it cost to visit Milford Sound?",
@@ -5688,7 +5688,7 @@
         },
         {
           "q": "Do I need a visa for New Zealand?",
-          "a": "Most visa-exempt nationalities, including the US, UK, Canada and EU, need to apply for a New Zealand Electronic Travel Authority (NZeTA) in advance for a small fee, plus an International Visitor Conservation and Tourism Levy that funds parks and infrastructure. Both are quick online applications, not a traditional visa."
+          "a": "Many visitors, UK passports among them, need no visa but must get an NZeTA online first. Australians need neither the visa nor the visitor levy. UK passports can stay up to 6 months without a visa. The NZeTA lasts up to 2 years. Allow 72 hours for it. You pay a NZ$100 visitor levy at the same time. You don't get it back if you're refused. Citizens of countries such as India, Pakistan, the Philippines and Vietnam need a full visitor visa."
         },
         {
           "q": "What's the best time to visit New Zealand?",
@@ -8117,7 +8117,7 @@
       "faq": [
         {
           "q": "Is Jordan safe to visit?",
-          "a": "Yes. Jordan is one of the more stable countries in the region and is considered safe for tourists, with a strong security presence around Petra, Wadi Rum and Amman. Areas near the Syrian and Iraqi borders carry travel advisories and aren't part of typical itineraries anyway."
+          "a": "The UK's only no-go area in Jordan is within 3 km of the Syrian border. The US is stricter and says 'reconsider travel' for the whole country. The US put Jordan at level 3 of 4 on 23 October 2026. It advises against the Syria and Iraq border areas, Ruwayshid, Syrian refugee camps, Rusayfah City and the Baqa'a area. There were two recent attacks: a church shooting in Karak governorate on 23 October and a stabbing in central Amman on 5 November 2026. Tension in the region can rise quickly. Flights can be cancelled, and debris can fall when missiles are shot down. Neither government lists Petra, Wadi Rum, Aqaba or the Dead Sea as a place to avoid. The UK does ask for extra care near the border with Israel."
         },
         {
           "q": "How much does it cost to visit Petra?",
@@ -8129,7 +8129,7 @@
         },
         {
           "q": "Do I need a visa for Jordan?",
-          "a": "Most nationalities need a visa. A standard single-entry visa costs 40 JOD at a Jordanian airport or the Sheikh Hussein border crossing, though it's often better value to buy the Jordan Pass instead, which bundles the visa fee with entry to Petra and dozens of other sites for roughly 70-80 JOD depending on the tier, as long as you buy it before you arrive and stay at least three nights. Leaving Jordan by land? Keep 10 JOD in cash for the departure tax."
+          "a": "Yes, most visitors do. You can buy it when you land for 40 JOD, or get it with the Jordan Pass. US and UK passports can buy it at the airport. The Sheikh Hussein crossing sells it too. The King Hussein (Allenby) bridge doesn't. You need a visa before you go there. Some African passports, like Egypt, Kenya, Morocco, South Africa and Tunisia, get the online visa directly. Others need a residence permit, a US or Schengen visa, or approval first. The Jordan Pass covers the visa fee if you buy it before you land. Its site says you must stay at least 2 nights (3 days). The UK says 3 nights, so plan for 3."
         },
         {
           "q": "Is the Jordan Pass worth it?",
@@ -8181,7 +8181,7 @@
           "driving": "left",
           "voltage": "230V / 50Hz (Type C/F plug)",
           "timezone": "UTC+7 to UTC+9 (multiple zones)",
-          "emergency": "Varies by country. Save the local number on arrival.",
+          "emergency": "110 (police) / 118 or 119 (ambulance)",
           "capital": "Jakarta",
           "dialingCode": "+62"
         },
@@ -8406,11 +8406,11 @@
       "faq": [
         {
           "q": "Is Indonesia safe to visit?",
-          "a": "Bali, Lombok, and the main tourist circuits see heavy travel and are generally safe with normal precautions. Petty theft and traffic are the realistic risks, not violent crime. Check current advisories for more remote regions before venturing off the well-traveled islands."
+          "a": "The UK has no warning against travel to any part of Indonesia. The US rates it level 2 of 4, with a separate 'do not travel' for two provinces in Papua. Those two are Central Papua and Highland Papua, because of unrest and kidnappings of foreigners by armed groups. They're far from Bali. The UK says terrorist attacks are likely, and that sexual assault is reported at high rates in Bali and Lombok. Drinks get spiked too. Methanol in alcohol has killed people, even with drinks from licensed bars, shops and hotels. You can't taste or smell it. Volcanoes erupt often and can close airports. The MAGMA Indonesia site shows the current status."
         },
         {
           "q": "Do I need a visa for Indonesia?",
-          "a": "Many visitors can get a visa on arrival for 500,000 rupiah (about $30), or apply online before the trip. It's valid for 30 days and can be extended once for another 30. You also need proof that you're leaving Indonesia, and the free All Indonesia arrival card, filled in within 72 hours of arriving. Going to Bali? There's a separate tourist levy of 150,000 rupiah. Rules vary by nationality, so confirm before you fly."
+          "a": "Most visitors get a visa on arrival, or the same thing online first. It's 500,000 rupiah for 30 days. It covers 97 nationalities, among them the US, UK, all EU countries, Canada and Australia. In Africa: Egypt, Kenya, Mauritius, Morocco, Mozambique, Rwanda, Seychelles, South Africa, Tanzania and Tunisia. Others need a visa before the trip. Citizens of the other ASEAN countries and Timor-Leste stay free for up to 30 days. You need 6 months on your passport, 2 blank pages and a ticket out."
         },
         {
           "q": "Is Bali the same as Indonesia?",
@@ -8482,7 +8482,7 @@
           "low": 25,
           "high": 80
         },
-        "travelSmart": "Bottled or filtered water recommended. 10% at restaurants is common."
+        "travelSmart": "Tap water is generally safe in cities; use bottled water in rural areas. 10% at restaurants is common."
       },
       "seasons": [
         {
@@ -8711,11 +8711,11 @@
       "faq": [
         {
           "q": "Is Argentina safe to visit?",
-          "a": "Yes. Argentina's main tourist circuit, Buenos Aires, Patagonia and Iguazu Falls, is generally safe with normal precautions. Petty theft in busy areas of Buenos Aires is the more common issue than anything more serious."
+          "a": "The UK has no warning against any part of Argentina, and the US rates it at its lowest level, 1 of 4. Theft in Buenos Aires is the main problem. Phones and bags get snatched in the street, also from motorbikes. The UK names Palermo, San Telmo, La Boca, Retiro and Florida Street among the places to watch. The 'mustard scam': someone spills sauce on you and a 'helper' takes your bag. Say no and walk on. Armed robberies happen. Hand things over and don't resist. The US says drug gangs are active in Rosario."
         },
         {
           "q": "How much does it cost to visit Iguazu Falls?",
-          "a": "Entry to the Argentine side of Iguazu National Park costs roughly $22-32 for international adult visitors, noticeably more than the $18 charged on the Brazilian side of the same falls. Many visitors cross the border to see both angles, in which case both entry fees apply separately."
+          "a": "Entry to the Argentine side of Iguazu National Park costs 60,000 pesos (about $36) a day for international adult visitors, and a second day within 72 hours is half price, noticeably more than the $18 charged on the Brazilian side of the same falls. Many visitors cross the border to see both angles, in which case both entry fees apply separately."
         },
         {
           "q": "How many days do you need in Argentina?",
@@ -8723,7 +8723,7 @@
         },
         {
           "q": "Do I need a visa for Argentina?",
-          "a": "US, UK, Canadian, EU and most other passport holders can enter visa-free for up to 90 days as tourists. Check the current list for your specific nationality, since a smaller number of countries do need a visa arranged in advance."
+          "a": "No visa for up to 90 days with a US, UK, EU, Canadian, Australian or South African passport. But you do need health insurance. Since 2025, foreigners must declare the reason for the trip and that they have health insurance. Some travelers have been asked for proof at the airport. Many African and Asian passports, India and China too, need a visa before the trip. If you hold certain US visas, you may be able to use the online permit called AVE instead. The old entry fee for US, Canadian and Australian visitors is gone."
         },
         {
           "q": "What's the best time to visit Argentina?",
@@ -8783,7 +8783,7 @@
           "low": 35,
           "high": 95
         },
-        "travelSmart": "Bottled or filtered water recommended. 10% at restaurants is common."
+        "travelSmart": "Tap water is generally safe to drink; bottled is better in remote areas. 10% at restaurants is common."
       },
       "seasons": [
         {
@@ -8996,11 +8996,11 @@
       "faq": [
         {
           "q": "Is Chile safe to visit?",
-          "a": "Yes. Chile is one of the safer countries in South America for tourists, with low rates of violent crime and a well-developed infrastructure for independent travel, particularly around Patagonia and the Atacama Desert. Standard precautions around petty theft apply in Santiago and other larger cities."
+          "a": "The UK has no warning against travel to any part of Chile. The US rates it level 2 of 4, 'increased caution', because of crime and unrest. Pickpocketing, muggings and car theft are very common, mostly in Santiago and Valparaíso. Tricks to know: someone spills something on you, or your tire suddenly goes flat and a stranger helps. In the south, a state of emergency covers Biobío, Arauco, Cautín and Malleco. The UK asks for caution in the Araucanía region, around Temuco above all. Protests in Santiago can turn violent, often on Friday evenings."
         },
         {
           "q": "How much does it cost to enter Torres del Paine?",
-          "a": "Foreign visitors pay around CLP 34,000 (roughly $35-40) for a visit of up to three days, rising to about CLP 48,500 for longer stays. Tickets must be bought in advance online through Chile's national forestry service rather than at the gate, so this isn't something to leave until you arrive."
+          "a": "The ticket system changed on 1 May 2026. There is now a one-day ticket and a ticket for two or more days, valid for up to 10 days in a row. Current prices for foreign visitors are on pasesparques.cl. Tickets must be bought in advance online through Chile's national forestry service rather than at the gate, so this isn't something to leave until you arrive."
         },
         {
           "q": "How many days do you need in Chile?",
@@ -9008,7 +9008,7 @@
         },
         {
           "q": "Do I need a visa for Chile?",
-          "a": "US, UK, EU, Canadian and most other passport holders can enter visa-free for up to 90 days as tourists. Check the current list for your specific nationality, since Chile's entry rules have shifted for a handful of countries in recent years."
+          "a": "No visa for up to 90 days with a US, UK, EU, Canadian or Australian passport. Citizens of most African countries, and of India and China, need a visa first. Some with a US visa are exempt. No country pays the old arrival fee anymore. Keep the tourist card they give you. You hand it back when you leave, and you can get a copy online from the PDI police if you lose it. The US says you may have to show at least $46 for each day of your stay."
         },
         {
           "q": "What's the best time to visit Patagonia?",
@@ -15903,7 +15903,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Sweden?",
-          "a": "US, UK, Canadian, and Australian passport holders can enter visa-free for up to 90 days within any 180-day period under Schengen rules. Sweden uses the krona, not the euro, despite being in the Schengen Area."
+          "a": "US, UK, Canadian and Australian passports don't need a visa for up to 90 days in any 180 days. That limit covers the whole Schengen area together. In Africa, only Mauritius and Seychelles are on the EU's visa-free list. Other African passports need a Schengen visa for a short stay. UK rules say your passport must be less than 10 years old when you arrive, and have at least 3 months left after you leave the Schengen area. The border uses the EU's Entry/Exit System. It takes your photo and fingerprints the first time, it's free, and the record lasts 3 years. Lines can be longer. ETIAS, the online permit for visa-free visitors, has not started and has no new date. Don't pay a website that sells it."
         },
         {
           "q": "Is Sweden very expensive?",
@@ -15923,7 +15923,7 @@
         },
         {
           "q": "How much does it cost to visit the Vasa Museum?",
-          "a": "Standard adult admission is about SEK 190 (roughly $18), with visitors under 19 free year-round. It's one of Stockholm's most-visited paid attractions, so arriving early in the day helps avoid the biggest crowds, especially in summer."
+          "a": "Standard adult admission is SEK 195, and visitors up to 18 get in free. It's one of Stockholm's most-visited paid attractions, so arriving early in the day helps avoid the biggest crowds, especially in summer."
         }
       ],
       "activities": [
@@ -20214,7 +20214,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Estonia?",
-          "a": "US, UK, Canadian, and Australian passport holders can enter visa-free for up to 90 days within any 180-day period under Schengen rules."
+          "a": "US, UK, Canadian and Australian passports don't need a visa for up to 90 days in any 180 days. That limit covers the whole Schengen area together. In Africa, only Mauritius and Seychelles are on the EU's visa-free list. Other African passports need a Schengen visa for a short stay. UK rules say your passport must be less than 10 years old when you arrive, and have at least 3 months left after you leave the Schengen area. The border uses the EU's Entry/Exit System. It takes your photo and fingerprints the first time, it's free, and the record lasts 3 years. Lines can be longer. ETIAS, the online permit for visa-free visitors, has not started and has no new date. Don't pay a website that sells it."
         },
         {
           "q": "Is Tallinn worth more than a day trip from Helsinki?",
@@ -20234,7 +20234,7 @@
         },
         {
           "q": "How much does it cost to visit Tallinn's key sights?",
-          "a": "Tallinn's Old Town and most churches are free to walk through, though the TV Tower observation deck costs around €15 and a handful of museums charge modest separate fees, typically €8-12. A Tallinn Card can work out cheaper if you're planning to hit several paid sites in one visit."
+          "a": "Tallinn's Old Town and most churches are free to walk through, though the TV Tower observation deck costs about €18 to €19 and a handful of museums charge modest separate fees, typically €8-12. A Tallinn Card can work out cheaper if you're planning to hit several paid sites in one visit."
         }
       ],
       "activities": [
@@ -20511,7 +20511,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Latvia?",
-          "a": "US, UK, Canadian, and Australian passport holders can enter visa-free for up to 90 days within any 180-day period under Schengen rules."
+          "a": "US, UK, Canadian and Australian passports don't need a visa for up to 90 days in any 180 days. That limit covers the whole Schengen area together. In Africa, only Mauritius and Seychelles are on the EU's visa-free list. Other African passports need a Schengen visa for a short stay. UK rules say your passport must be less than 10 years old when you arrive, and have at least 3 months left after you leave the Schengen area. The US tells its citizens to have 6 months left when they arrive in Latvia. Have proof of health insurance for the whole stay. Canada says you must show it on arrival. The border uses the EU's Entry/Exit System. It takes your photo and fingerprints the first time, it's free, and the record lasts 3 years. Lines can be longer."
         },
         {
           "q": "How many days does Riga need?",
@@ -20800,7 +20800,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Lithuania?",
-          "a": "US, UK, Canadian, and Australian passport holders can enter visa-free for up to 90 days within any 180-day period under Schengen rules."
+          "a": "US, UK, Canadian and Australian passports don't need a visa for up to 90 days in any 180 days. That limit covers the whole Schengen area together. In Africa, only Mauritius and Seychelles are on the EU's visa-free list. Other African passports need a Schengen visa for a short stay. UK rules say your passport must be less than 10 years old when you arrive, and have at least 3 months left after you leave the Schengen area. The border may ask for travel insurance, where you're staying, a return ticket and proof of money. The border uses the EU's Entry/Exit System. It takes your photo and fingerprints the first time, it's free, and the record lasts 3 years. Lines can be longer."
         },
         {
           "q": "How many days does Lithuania need?",
@@ -20808,7 +20808,7 @@
         },
         {
           "q": "Is the Curonian Spit worth the extra travel time?",
-          "a": "Yes for most visitors: the towering sand dunes and pine forest are genuinely unlike anywhere else in the Baltics, though reaching Nida requires a ferry crossing plus a drive from either Klaipėda or Kaliningrad's border."
+          "a": "Yes for most visitors: the towering sand dunes and pine forest are genuinely unlike anywhere else in the Baltics, though reaching Nida requires a ferry from Klaipėda and then a drive. The border crossing to Russia's Kaliningrad near Nida is closed."
         },
         {
           "q": "Is Vilnius's Old Town different from Riga's or Tallinn's?",
@@ -20820,7 +20820,7 @@
         },
         {
           "q": "How much does it cost to visit Trakai Castle?",
-          "a": "Standard adult admission runs about €8-10, covering the island castle and its museum exhibits. The lake setting and rowboat rentals nearby add a modest extra cost if you want to see the castle from the water."
+          "a": "Standard adult admission is €14 from April to September and €12 from October to March, covering the island castle and its museum exhibits. The lake setting and rowboat rentals nearby add a modest extra cost if you want to see the castle from the water."
         }
       ],
       "activities": [
@@ -21084,12 +21084,12 @@
           "low": 20,
           "high": 55
         },
-        "travelSmart": "Bottled water recommended outside capital cities. 10% is common in restaurants."
+        "travelSmart": "Tap water is generally safe to drink, though many locals prefer bottled. 10% is common in restaurants."
       },
       "faq": [
         {
           "q": "Do I need a visa for Romania?",
-          "a": "US, UK, Canadian, and Australian passport holders can enter visa-free for up to 90 days within any 180-day period under Schengen rules. Romania fully joined the Schengen Area's air and sea borders in 2024, with land border checks phasing out by 2025, though it uses the leu, not the euro."
+          "a": "US, UK, Canadian and Australian passports don't need a visa for up to 90 days in any 180 days. Romania is in Schengen, so that limit covers all of it together. In Africa, only Mauritius and Seychelles are on the EU's visa-free list. Other African passports need a Schengen visa for a short stay. UK rules say your passport must be less than 10 years old when you arrive, and have at least 3 months left after you leave the Schengen area. The border uses the EU's Entry/Exit System. It takes your photo and fingerprints the first time, it's free, and the record lasts 3 years. Lines can be longer. ETIAS, the online permit for visa-free visitors, has not started and has no new date. Don't pay a website that sells it."
         },
         {
           "q": "Is the Dracula connection to Bran Castle historically accurate?",
@@ -21109,7 +21109,7 @@
         },
         {
           "q": "How much does it cost to visit Bran Castle?",
-          "a": "Foreign adult entry, often marketed as 'Dracula's Castle', runs about RON 60-80 (roughly $13-17), with an audio guide typically costing extra. It's one of Romania's most-visited paid sites, so expect queues in peak summer season."
+          "a": "Foreign adult entry, often marketed as 'Dracula's Castle', runs about RON 100 (roughly $20), based on a December 2026 price guide, with an audio guide typically costing extra. It's one of Romania's most-visited paid sites, so expect queues in peak summer season."
         }
       ],
       "activities": [
@@ -21334,8 +21334,8 @@
       ],
       "snapshot": {
         "budget": "$",
-        "visa": "Schengen visa-free up to 90 days in any 180-day period for US/UK/Canada/Australia passport holders; Bulgaria joined the Schengen Area's air and sea borders in 2024, with land border checks phasing out separately.",
-        "currency": "Bulgarian lev (BGN): not the euro",
+        "visa": "Schengen visa-free up to 90 days in any 180-day period for US/UK/Canada/Australia passport holders; Bulgaria is in the Schengen Area, so days in other Schengen countries count too. Proof of medical insurance may be asked for at the border.",
+        "currency": "Euro (EUR), since January 1, 2026",
         "languages": "Bulgarian",
         "tripLength": "7-9 days",
         "internet": "Excellent",
@@ -21369,12 +21369,12 @@
           "low": 20,
           "high": 55
         },
-        "travelSmart": "Bottled water recommended outside capital cities. 10% is common in restaurants."
+        "travelSmart": "Tap water is generally safe to drink. 10% is common in restaurants."
       },
       "faq": [
         {
           "q": "Do I need a visa for Bulgaria?",
-          "a": "US, UK, Canadian, and Australian passport holders can enter visa-free for up to 90 days within any 180-day period. Bulgaria joined the Schengen Area's air and sea borders in 2024, though it still uses the lev, not the euro."
+          "a": "US, UK, Canadian and Australian passports don't need a visa for up to 90 days in any 180 days. Bulgaria is in Schengen, so that limit covers all of it together. In Africa, only Mauritius and Seychelles are on the EU's visa-free list. Other African passports need a Schengen visa for a short stay. UK rules say your passport must be less than 10 years old when you arrive, and have at least 3 months left after you leave the Schengen area. You need medical insurance for the whole stay, and the border can ask for proof. Canada says it must cover at least 30,000 euros. The border uses the EU's Entry/Exit System. It takes your photo and fingerprints the first time, it's free, and the record lasts 3 years. Lines can be longer."
         },
         {
           "q": "Is Bulgaria a good budget ski destination?",
@@ -21394,7 +21394,7 @@
         },
         {
           "q": "How much does it cost to visit Rila Monastery?",
-          "a": "Entry to the monastery grounds and church is free; the small museum inside charges a modest separate fee, typically around BGN 10 (about $5.50). It's one of the more affordable major religious sites in the Balkans."
+          "a": "Entry to the monastery grounds and church is free; the small museum inside charges a modest separate fee, now paid in euros. Guides list about €4 for one part of the museum and about €10 for the combined ticket. It's one of the more affordable major religious sites in the Balkans."
         }
       ],
       "activities": [
@@ -21675,7 +21675,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Malta?",
-          "a": "US, UK, Canadian, and Australian passport holders can enter visa-free for up to 90 days within any 180-day period under Schengen rules."
+          "a": "US, UK, Canadian and Australian passports don't need a visa for up to 90 days in any 180 days. That limit covers the whole Schengen area together. In Africa, only Mauritius and Seychelles are on the EU's visa-free list. Other African passports need a Schengen visa for a short stay. UK rules say your passport must be less than 10 years old when you arrive, and have at least 3 months left after you leave the Schengen area. The border uses the EU's Entry/Exit System. It takes your photo and fingerprints the first time, it's free, and the record lasts 3 years. Lines can be longer. ETIAS, the online permit for visa-free visitors, has not started and has no new date. Don't pay a website that sells it."
         },
         {
           "q": "How many days does Malta need?",
@@ -21976,7 +21976,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Namibia?",
-          "a": "Yes, for most Western passports. Since 1 April 2025, US, UK, Canadian, Australian and most EU citizens need a visa, which you can get online before you fly or on arrival. The fee is N$1,600 (roughly $90-100) per adult. Check the current list and fee with a Namibian embassy before you book."
+          "a": "US, UK, Canadian, Australian and many European passports need one. It costs N$1,600, online before you fly or when you land. The visa on arrival list has 33 countries, among them the US, UK, Canada, Australia, New Zealand, Germany, France, Italy, Spain and Japan. You don't need one with a passport from South Africa, Botswana, Zambia, Zimbabwe, Kenya, Tanzania, Angola, Mozambique, Malawi, Lesotho, Mauritius, Seychelles, Brazil, Singapore or Malaysia, and a few others. Your passport needs 6 months left and 3 blank pages. Have your return ticket, a place to stay, proof of money and travel health insurance ready to show."
         },
         {
           "q": "Is self-driving Namibia realistic for visitors?",
@@ -21992,7 +21992,7 @@
         },
         {
           "q": "Is Namibia safe to travel around?",
-          "a": "Yes, generally considered one of the safer and more stable countries in Africa for tourism, with normal precautions in city areas and awareness of long, remote driving distances."
+          "a": "The UK doesn't advise against travel to any part of Namibia. The US says to exercise increased caution (level 2 of 4) because of crime and limited medical care. Muggings and taxi robberies are reported in Windhoek, and the long gravel roads need care, above all at night."
         },
         {
           "q": "How much does it cost to enter Etosha National Park?",
@@ -22311,7 +22311,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Zambia?",
-          "a": "Tourists from the US, UK, EU, Canada, Australia and many other countries can enter visa-free. How long you're first stamped in for can vary, so check with the Zambian Department of Immigration. Zimbabwe has its own visa rules, which matters if you want to see both sides of Victoria Falls."
+          "a": "US, UK, Canadian and Australian tourists don't need one for up to 90 days. Zambia says more than 160 countries are on its visa-free list. Check the stamp when you land. Canada says officers may give you only 30 days at first. The list includes 20 African countries, among them South Africa, Kenya, Tanzania, Uganda, Botswana, Namibia, Malawi, Zimbabwe and Morocco. Your passport needs 6 months left. Bring 3 blank pages, a return ticket and proof of money. Seeing Zimbabwe too? The KAZA Univisa covers both countries and day trips to Botswana for 30 days. If Zambia is free for you, compare it with a plain Zimbabwe visa."
         },
         {
           "q": "Zambia or Zimbabwe side of Victoria Falls, which is better?",
@@ -22935,7 +22935,7 @@
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/D/G varies)",
           "timezone": "UTC+0",
-          "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
+          "emergency": "17 (police) / 15 (ambulance) / 18 (fire)",
           "capital": "Dakar",
           "dialingCode": "+221"
         },
@@ -22948,7 +22948,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Senegal?",
-          "a": "Most Western passport holders, including US, UK, EU, Canadian, and Australian citizens, can enter visa-free for up to 90 days for tourism."
+          "a": "US, UK, EU, Canadian and Australian passports don't need one for up to 90 days. Citizens of the West African group ECOWAS, like Ghana, Nigeria, Gambia and Côte d'Ivoire, can move freely. Kenya, Morocco, Tunisia and Mauritius are visa-free too. Your passport needs 6 months left and one blank page. Bring your return ticket and proof of where you're staying. The UK says you can be refused without them. Coming from a yellow fever country, or changing planes in one? You need the vaccine certificate."
         },
         {
           "q": "Is Senegal a good entry point to West Africa?",
@@ -23229,11 +23229,11 @@
       "faq": [
         {
           "q": "Do I need a visa for Tunisia?",
-          "a": "Most Western passport holders, including US, UK, EU, Canadian, and Australian citizens, can enter visa-free for up to 90 days for tourism."
+          "a": "US, UK, Canadian and Australian passports don't need a visa for up to 90 days. Morocco, Algeria, Libya, Senegal, Ivory Coast, Mali, South Africa, Namibia, Angola, Mauritius and about a dozen other African passports are also listed as visa-free for up to 90 days. Passport from another country? Check with a Tunisian embassy before you book. The US and Canada say your passport should have 6 months left. The UK says it must cover your whole stay. Stay too long and you pay a fine before you can leave."
         },
         {
           "q": "Is Tunisia safe for tourists?",
-          "a": "The main tourist circuits (Tunis, Sidi Bou Said, the Roman sites, and the Sahara gateway towns) see regular safe tourism, though it's worth checking current advisories for specific border regions before finalizing an itinerary."
+          "a": "The official warnings against travel are about the borders with Libya and Algeria and some mountains in the west. Tunis, Hammamet, Sousse and Djerba are outside those zones. The UK advises against all travel to Chaambi Mountains National Park, Mounts Salloum, Sammamma and Mghila, Ben Guerdane, and the strip near the Libyan border. It advises only essential travel to more areas near both borders, and to Kasserine Governorate, which includes the Roman site at Sbeitla. For the country as a whole, the US says level 2 of 4, and Canada says to be more careful than usual, because of terrorism. Attacks have happened. In 2023, a shooting at a Jewish pilgrimage on Djerba killed 5 people. A state of emergency has been in place since 2015, so you'll see police and checkpoints."
         },
         {
           "q": "How many days does Tunisia need?",
@@ -23249,7 +23249,7 @@
         },
         {
           "q": "How much does it cost to visit Carthage?",
-          "a": "Foreign visitor entry to the Carthage archaeological site runs about TND 12 (roughly $4), covering several excavated areas across the site. A combined ticket covering multiple Carthage-area sites is usually better value if you plan to see more than one."
+          "a": "Foreign visitor entry to the Carthage archaeological site is TND 20 in 2026 and goes up to TND 30 in January 2027, covering several excavated areas across the site. A combined ticket covering multiple Carthage-area sites is usually better value if you plan to see more than one."
         }
       ],
       "activities": [
@@ -23478,7 +23478,7 @@
       ],
       "snapshot": {
         "budget": "$$$",
-        "visa": "Visa-free entry for up to 90 days for US, UK, EU, Canadian, and Australian passport holders.",
+        "visa": "No visa needed for a normal vacation with a US, UK or Canadian passport. UK visitors usually get 30 days, the US says 1 month or less for its citizens, and Canadians can stay up to 8 months. The border officer sets your days.",
         "currency": "Bahamian dollar (BSD), pegged 1:1 to and used interchangeably with the US dollar",
         "languages": "English",
         "tripLength": "5-7 days",
@@ -23505,7 +23505,7 @@
           "driving": "left",
           "voltage": "120V / 60Hz (Type A/B plug)",
           "timezone": "UTC-5 (UTC-4 in summer)",
-          "emergency": "911 (most islands)",
+          "emergency": "911 or 919",
           "capital": "Nassau",
           "dialingCode": "+1-242"
         },
@@ -23518,7 +23518,7 @@
       "faq": [
         {
           "q": "Do I need a visa for the Bahamas?",
-          "a": "Most Western passport holders, including US, UK, EU, Canadian, and Australian citizens, can enter visa-free for up to 90 days for tourism."
+          "a": "US, UK and Canadian visitors don't need one for a normal vacation. How long you can stay depends on your passport. The officer at the border decides your days and writes them in your passport. Check it before you walk away. UK passports usually get 30 days, and you can ask for more, up to 8 months. The US government says no visa for its citizens for 1 month or less. Canadians can stay up to 8 months. Bring a return ticket and your hotel booking. Have 6 months left on your passport. The Bahamas asks for that."
         },
         {
           "q": "Nassau or the Out Islands, which for a first trip?",
@@ -23538,7 +23538,7 @@
         },
         {
           "q": "How much does it cost to swim with the pigs?",
-          "a": "There's no government entrance fee: the swimming pigs at Big Major Cay are a private day-trip experience, typically booked through a boat tour running $150-250 per person from Nassau or Exuma, depending on group size and departure point. Prices vary significantly by operator, so it's worth comparing a few before booking."
+          "a": "There's no government entrance fee: the swimming pigs at Big Major Cay are a private day-trip experience, typically booked through a boat tour. A full day from Nassau was $499 per person on one large booking site in December 2026, depending on group size and departure point. Prices vary significantly by operator, so it's worth comparing a few before booking."
         }
       ],
       "activities": [
@@ -24341,7 +24341,7 @@
       ],
       "snapshot": {
         "budget": "$$",
-        "visa": "E-visa available online for most nationalities including US, UK, EU, and Canadian passport holders, typically processed within a few days; some GCC-adjacent nationalities receive visa on arrival.",
+        "visa": "Many visitors, including UK and Canadian passport holders, can stay up to 14 days without a visa. Longer stays need an e-visa. The US government says its citizens need a visa, online or on arrival.",
         "currency": "Omani rial (OMR)",
         "languages": "Arabic (English widely used in business and tourism)",
         "tripLength": "8-10 days",
@@ -24381,7 +24381,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Oman?",
-          "a": "Most nationalities, including US, UK, EU, and Canadian citizens, apply for an e-visa online before travel, typically processed within a few days. Apply at least a week ahead to be safe."
+          "a": "Many visitors can stay up to 14 days without one. For longer, you apply online for an e-visa. The UK and Canada both confirm 14 days visa-free for their citizens. About 100 countries are on the list, South Africa included. US passports: the State Department still says a tourist visa is needed, online or on arrival. Check the Royal Oman Police site before you fly. Travelers from Egypt, Morocco, Algeria, Tunisia and Mauritania can get the 14 days if they hold a visa or residence permit from places like the US, UK or a Schengen country. At the border you may have to show a return ticket, a hotel booking and health insurance. Your passport needs 6 months left."
         },
         {
           "q": "Is Oman similar to Dubai or Abu Dhabi?",
@@ -24634,7 +24634,7 @@
       ],
       "snapshot": {
         "budget": "$",
-        "visa": "Visa-free entry for up to 90 days for US, UK, EU, Canadian, and Australian passport holders; Albania is not in the Schengen Area but maintains its own separate visa-free arrangement.",
+        "visa": "Visa-free entry for up to 1 year for US passport holders, and up to 90 days in any 180 for UK and Canadian passport holders; Albania is not in the Schengen Area but maintains its own separate visa-free arrangement.",
         "currency": "Albanian lek (ALL)",
         "languages": "Albanian",
         "tripLength": "8-10 days",
@@ -24674,7 +24674,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Albania?",
-          "a": "US, UK, EU, Canadian, and Australian passport holders can enter visa-free for up to 90 days. Albania isn't in the Schengen Area, so it maintains its own separate entry rules."
+          "a": "US citizens can stay up to a year without a visa. UK and Canadian citizens get 90 days in any 180. Your passport must be valid for 3 months after the day you leave. To stay longer you need a residence permit or a long-stay visa. Coming from a country on the yellow fever list? Bring the certificate. Other passports: check with an Albanian embassy before you book."
         },
         {
           "q": "Is the Albanian Riviera as good a value as people say?",
@@ -24682,7 +24682,7 @@
         },
         {
           "q": "Is Albania safe to travel around?",
-          "a": "Yes, generally considered safe for tourists on the main coastal and Tirana circuits, with normal city precautions; mountain driving in the north requires care given narrower, less-developed roads."
+          "a": "Yes, generally considered safe for tourists on the main coastal and Tirana circuits, with normal city precautions; mountain driving in the north requires care given narrower, less-developed roads. The UK also warns of old landmines in some remote areas near the Kosovo border, so stay on marked paths there."
         },
         {
           "q": "What are the Communist-era bunkers I keep seeing?",
@@ -24694,7 +24694,7 @@
         },
         {
           "q": "How much does it cost to visit Butrint archaeological park?",
-          "a": "Foreign adult entry runs around ALL 700 (roughly $8), covering the ancient ruins and small on-site museum. It's one of the Balkans' better-value UNESCO sites for the amount you see."
+          "a": "Foreign adult entry runs ALL 1,000 (roughly $12) in 2026, rising to ALL 1,200 on 1 January 2027, covering the ancient ruins and small on-site museum. It's one of the Balkans' better-value UNESCO sites for the amount you see."
         }
       ],
       "activities": [
@@ -24955,7 +24955,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Georgia?",
-          "a": "US, UK, EU, Canadian, and Australian passport holders can enter visa-free for up to a full year, one of the most generous visa-free allowances anywhere in the world."
+          "a": "US, UK and Canadian passports can stay up to a year without a visa. Since 1 January 2026 you must have travel health insurance. The insurance must cover at least 30,000 lari for health and accidents, for your whole stay, including the days you arrive and leave. It can come from a Georgian or a foreign company. They may ask for it at check-in or at the border. Your passport must be valid for the whole stay. Working here, even online, needs a work permit since 1 March 2026."
         },
         {
           "q": "Is Georgian wine really that old a tradition?",
@@ -24971,7 +24971,7 @@
         },
         {
           "q": "Is Georgia safe to travel around?",
-          "a": "The main tourist regions, Tbilisi, Kakheti wine country, Svaneti, and Kazbegi, see regular safe tourism; as with any destination near contested regional borders, check current advisories before planning travel near South Ossetia or Abkhazia specifically."
+          "a": "The main tourist regions, Tbilisi, Kakheti wine country, Svaneti, and Kazbegi, see regular safe tourism; the UK government advises against all travel to South Ossetia and Abkhazia, and against all but essential travel right next to their boundary lines. Protests near Parliament in Tbilisi can also turn violent."
         },
         {
           "q": "How much does it cost to visit Vardzia cave monastery?",
@@ -25256,11 +25256,11 @@
       "faq": [
         {
           "q": "Do I need a visa for Cyprus?",
-          "a": "US, UK, Canadian, and Australian passport holders can enter visa-free for up to 90 days. Cyprus is an EU member but not part of Schengen, so it has its own separate entry rules distinct from most of the rest of the EU."
+          "a": "US, UK and Canadian passports can stay up to 90 days without a visa. Cyprus is in the EU but not in Schengen yet, so those days are counted apart. Your passport should be valid for 3 months after you leave. The UK also says it must be less than 10 years old. Fly into Larnaca or Paphos. The Republic of Cyprus treats arriving through Ercan airport in the north as illegal entry. Days you spend in the north count toward the 90. Get your passport stamped when you enter and leave."
         },
         {
           "q": "Can I cross between the Greek and Turkish sides of the island?",
-          "a": "Yes, crossing points in Nicosia and elsewhere allow day trips or longer stays across the UN buffer zone, though it's worth checking current requirements and being aware of the island's contested political status when planning."
+          "a": "Yes, crossing points in Nicosia and elsewhere allow day trips or longer stays across the UN buffer zone, with your passport, at the official crossing points only. Enter the country through the south first. The Republic of Cyprus treats arriving through the north, such as Ercan airport, as illegal entry."
         },
         {
           "q": "Which side of Cyprus should I visit, south or north?",
@@ -26950,7 +26950,7 @@
       ],
       "snapshot": {
         "budget": "$$",
-        "visa": "Visa-free entry for up to 30 days for US, UK, EU, Canadian, and Australian passport holders, with an online tourist card process integrated into arrival.",
+        "visa": "Visa-free entry for up to 30 days for US, UK, EU, Canadian, and Australian passport holders, with a free online E-Ticket form required to enter and leave. The $10 tourist card is separate and usually included in the plane ticket.",
         "currency": "Dominican peso (DOP)",
         "languages": "Spanish",
         "tripLength": "7-9 days",
@@ -26977,7 +26977,7 @@
           "driving": "right",
           "voltage": "120V / 60Hz (Type A/B plug)",
           "timezone": "UTC-4",
-          "emergency": "911 (most islands)",
+          "emergency": "911",
           "capital": "Santo Domingo",
           "dialingCode": "+1-809"
         },
@@ -26990,7 +26990,7 @@
       "faq": [
         {
           "q": "Do I need a visa for the Dominican Republic?",
-          "a": "Most Western passport holders, including US, UK, EU, Canadian, and Australian citizens, can enter visa-free for up to 30 days, with an online arrival process now largely replacing the old paper tourist card."
+          "a": "No visa for up to 30 days with a US, UK, Canadian or EU passport. Everyone must fill in the free E-Ticket form online. Do the E-Ticket for arriving and for leaving, at eticket.migracion.gob.do. The UK says you can send it up to 7 days before. You get a QR code to show. The $10 tourist card is a separate thing. It's normally inside your plane ticket already. Until 31 December 2027, the tourism ministry lets US, UK, EU and Canadian tourists in with a passport valid for the stay only. The UK page gives an earlier end date, 31 December 2026, and the US asks for 6 months, so 6 months left is the safest. You need a return ticket. Staying past 30 days means a fee when you leave."
         },
         {
           "q": "Is it worth leaving the resort in Punta Cana?",
@@ -26998,7 +26998,7 @@
         },
         {
           "q": "Is the Dominican Republic safe?",
-          "a": "Millions of visitors travel safely each year, mostly concentrated in resort areas and Santo Domingo's tourist zones; as with any destination, standard city precautions apply outside the main tourist circuits."
+          "a": "Millions of visitors travel safely each year, mostly concentrated in resort areas and Santo Domingo's tourist zones; the US rates the country level 2 of 4 because of crime, and the UK calls the crime rate high, with robberies and assaults also reported in resort areas."
         },
         {
           "q": "When's the best time to see humpback whales?",
@@ -28410,7 +28410,7 @@
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/D/G varies)",
           "timezone": "UTC+0",
-          "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
+          "emergency": "185 (ambulance)",
           "capital": "Yamoussoukro",
           "dialingCode": "+225"
         },
@@ -28423,11 +28423,11 @@
       "faq": [
         {
           "q": "Do I need a visa for Ivory Coast?",
-          "a": "Yes, unless you're from a West African (ECOWAS) country. Apply for the e-visa online at least 10 working days before you travel, then collect it when you land at Abidjan airport. Your passport must be valid for at least 6 months after you arrive. Coming from or through another African country? You also need to fill in an online health declaration before you arrive and show its QR code."
+          "a": "Yes, unless you're from a West African (ECOWAS) country. You ask for an e-visa online and collect it at Abidjan airport. The UK and the US both say their citizens need a visa or approved e-visa before travel. Apply at least 10 working days before you fly. The e-visa pick-up is only at Abidjan airport. Your passport needs 6 months left, and you must show a yellow fever certificate. Coming from another African country? Fill in the online health declaration at destinationci.com and show the QR code."
         },
         {
           "q": "Is Ivory Coast safe for tourists?",
-          "a": "It depends where you go. The UK government warns against all travel within 40km of the borders with Burkina Faso and Mali, to the northern Zanzan and Savanes areas, and to Comoé National Park, because of terrorism and kidnapping. The strip within 20km of the Liberian border is for essential travel only. Abidjan, Grand-Bassam and Yamoussoukro are outside those areas. Check the advice again before you book."
+          "a": "Abidjan and the main coast are outside the official warning areas. The warnings are about the north and the Liberian border. The UK advises against all travel within 40km of Burkina Faso and Mali, to the northern Zanzan and Savanes areas, and to Comoé National Park. It advises only essential travel within 20km of the Liberian border. The US rates the country level 2 of 4, 'exercise increased caution', with 'do not travel' for the northern border region because of crime and terrorism. Armed street robberies and break-ins happen in Abidjan, though the UK says they aren't common. It suggests app cars and no walking at night."
         },
         {
           "q": "Is Abidjan a good introduction to West Africa?",
@@ -28699,7 +28699,7 @@
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/E plug)",
           "timezone": "UTC+3",
-          "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
+          "emergency": "991 or 911 (police) / 907 (ambulance, Addis Ababa) / 939 (emergency services)",
           "capital": "Addis Ababa",
           "dialingCode": "+251"
         },
@@ -28712,7 +28712,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Ethiopia?",
-          "a": "Nearly every nationality, including US, UK, EU, Canadian, and Australian citizens, needs an e-visa applied for online before arrival, typically approved within a few business days, Kenyan and Djiboutian citizens are the main exceptions with visa-free access."
+          "a": "Yes, almost everyone does. Apply online at evisa.gov.et before you fly. 30 days costs about $62. That includes US, UK and Australian passports. Citizens of Kenya and Djibouti don't need one. The tourist visa is single entry. Extensions are made in person in Addis Ababa, before the visa ends. Staying too long costs $30 a day, and you can't leave until it's paid. The US mentions a possible extra fine of $3,000. Your passport needs 6 months left."
         },
         {
           "q": "Why does Ethiopia use a different calendar and clock?",
@@ -28720,11 +28720,11 @@
         },
         {
           "q": "How many days does the Lalibela and northern historic circuit need?",
-          "a": "10-14 days is realistic to combine Lalibela's rock-hewn churches, Gondar's castles, and the Simien Mountains, given that internal flights are often the practical way to cover the distances involved."
+          "a": "10-14 days is realistic to combine Lalibela's rock-hewn churches, Gondar's castles, and the Simien Mountains, usually with internal flights. But know that all three are in Amhara, where there is fighting: the UK government warns against all travel to the whole region, and the US lists it too. Ask your insurer if you're covered."
         },
         {
           "q": "Is Ethiopia safe for tourists?",
-          "a": "It depends on where you go. The UK government warns against all travel to parts of the country, including all of Amhara (Lalibela, Gondar and the Simien Mountains), Tigray and Gambela, because of fighting. Many other areas are for essential travel only, including the rest of Afar (the Danakil). Check every stop on your route. Read the full advice before you plan, and ask your insurer if you’re covered: going against official advice can cancel your insurance."
+          "a": "There is fighting in several regions. The UK warns against all travel to Amhara, Tigray and Gambela, and to parts of others. The US calls Addis Ababa stable. Lalibela, Gondar and the Simien Mountains are in Amhara, so they're inside the UK's all travel warning. The UK list also has large parts of western Oromia and the areas near the Eritrea, Sudan, South Sudan, Somalia and Kenya borders. Most of the rest of Afar, with the Danakil, is for essential travel only. The US rates the country level 3 of 4, 'reconsider travel', and has its own list of regions it advises against. Kidnapping for money is widespread in parts of Oromia, Amhara and the Somali region."
         },
         {
           "q": "Is Ethiopian food very different from other African cuisines?",
@@ -29005,7 +29005,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Mauritius?",
-          "a": "Most Western passport holders, including US, UK, EU, Canadian, and Australian citizens, don't need a visa for tourism. The UK and Canadian governments both say their citizens can stay up to 60 days, so check with Mauritius if you want longer. Fill in the Mauritius All-in-One travel form online before you arrive."
+          "a": "US, UK, EU, Canadian and Australian tourists don't need one. You do fill in the All in One form online before you land. How long you can stay depends on the source. The UK and Canada say 60 days for their citizens. The US says up to 6 months in a year. The officer stamps your end date, so check it. Bring a return ticket, a blank page in your passport and proof of money. 21 African countries are visa-free too, among them South Africa, Kenya, Tanzania, Rwanda, Uganda, Ghana, Egypt, Namibia and Zimbabwe. Print the form with its QR code. The US says to fill it in within 72 hours before you arrive."
         },
         {
           "q": "Is Mauritius only for luxury resort stays?",
@@ -33561,7 +33561,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Seychelles?",
-          "a": "No visa is needed, but every visitor must apply and pay for a Travel Authorization online before traveling. You then get a free visitor's permit for up to 3 months when you arrive. You can apply up to 30 days before you land."
+          "a": "No visa, for any nationality. Everyone needs a paid Travel Authorization before the flight, from €10.90. Apply on seychelles.govtas.com, up to 30 days before you land. There's a faster option that costs more. You need your passport, a selfie, your flights, your booked place to stay and a card. When you land you get a free permit for up to 3 months. You can pay to extend it, up to a year. The place you book must be licensed, or you can be refused."
         },
         {
           "q": "Which islands should I visit: Mahé, Praslin, or La Digue?",
@@ -33850,7 +33850,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Uzbekistan?",
-          "a": "As of January 2026, US, UK, EU, Canadian, and Australian passport holders can enter visa-free for up to 30 days, a significant expansion of the country's earlier, more restrictive visa policy."
+          "a": "US, UK, EU, Canadian and Australian passports can stay 30 days without a visa. US citizens joined the list on 1 January 2026. You must be registered within 3 days of arriving, weekends included. Hotels do it for you, but ask each one. Staying with friends or camping? Then you or your host must do it on the Emehmon system. Passport: the UK says 3 months left, the US says 3 months after your allowed stay, and Canada says 6 months. Go with 6 to be safe. Bringing a lot of cash? Declare it when you arrive. Canada says from $2,000, the UK says over $10,000. You can't leave with more foreign money than you brought in."
         },
         {
           "q": "Do I need to register my accommodation?",
@@ -33862,7 +33862,7 @@
         },
         {
           "q": "Is Uzbekistan safe and easy to travel around?",
-          "a": "Yes, generally considered one of the more stable and tourist-friendly countries in Central Asia, with a well-developed high-speed rail network connecting the main Silk Road cities."
+          "a": "Yes, generally considered one of the more stable and tourist-friendly countries in Central Asia, with a well-developed high-speed rail network connecting the main Silk Road cities. Canada advises avoiding all travel within 5 km of the Afghanistan border, and the UK asks people to be careful there."
         },
         {
           "q": "Is Uzbekistan affordable?",
@@ -33870,7 +33870,7 @@
         },
         {
           "q": "How much does it cost to visit Samarkand's Registan?",
-          "a": "Foreign visitor entry to the Registan complex runs a modest UZS 50,000-60,000 (about $4-5). Many of Uzbekistan's Silk Road monuments carry similarly affordable entry fees relative to their scale and significance."
+          "a": "Foreign visitor entry to the Registan complex is UZS 100,000 (about $8) for one entry, as listed in December 2026. Many of Uzbekistan's Silk Road monuments carry similarly affordable entry fees relative to their scale and significance."
         }
       ],
       "activities": [
@@ -34147,7 +34147,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Zimbabwe?",
-          "a": "Most nationalities, including US, UK, EU, Canadian, and Australian citizens, can get an e-visa in advance or a visa on arrival; the KAZA Univisa (around $50) is a convenient option covering both Zimbabwe and Zambia with unlimited crossings for 30 days."
+          "a": "US, UK, EU, Canadian and Australian passports need one, and you can get it when you land. It usually lasts 30 days. Citizens of most southern African (SADC) countries, Singapore, Hong Kong and Malta don't need one. Others, like Nigeria, Mexico and Sri Lanka, have to apply and get approved before the trip. Bring US dollars in small notes. Cards don't always work at the border. The KAZA Univisa costs $50 and covers Zimbabwe, Zambia and day trips to Botswana for 30 days."
         },
         {
           "q": "Zimbabwe or Zambia side of Victoria Falls, which is better?",
@@ -34159,7 +34159,7 @@
         },
         {
           "q": "Is Zimbabwe safe for tourists?",
-          "a": "The main tourist circuits, Victoria Falls, Hwange National Park, and Great Zimbabwe, see regular safe tourism; as with the wider region, check current advisories and travel with reputable operators for safari logistics."
+          "a": "The UK doesn't advise against travel to any part. The US says increased caution, level 2 of 4, because of crime, unrest, health and landmines near Mozambique. Pickpockets and muggings are common in city centers after dark. In Harare, thieves smash car windows on the airport road. Protests can turn violent. The UK advises staying away from political talk and gatherings. Wild animals have hurt and killed people. Listen to your guide, and at Victoria Falls know that elephants walk into town. Power and water cuts are normal, and traffic lights go off with them."
         },
         {
           "q": "What currency should I bring to Zimbabwe?",
@@ -34990,7 +34990,7 @@
       ],
       "snapshot": {
         "budget": "$$",
-        "visa": "E-visa available online for citizens of over 60 countries including the US, UK, EU, Canada, and Australia, allowing stays up to 90 days per visit.",
+        "visa": "E-visa available online for citizens of over 60 countries including the US, UK, EU, Canada, and Australia, allowing up to 90 days in total over one year, across all visits.",
         "currency": "Saudi riyal (SAR)",
         "languages": "Arabic (official); English widely spoken in tourism areas",
         "tripLength": "9-11 days",
@@ -35017,7 +35017,7 @@
           "driving": "right",
           "voltage": "127/220V / 60Hz (Type A/B/G plug: mixed)",
           "timezone": "UTC+3",
-          "emergency": "997 (police) / 998 (ambulance) / 998 (fire)",
+          "emergency": "911 (police, ambulance, fire) / 112 without a Saudi SIM",
           "capital": "Riyadh",
           "dialingCode": "+966"
         },
@@ -35030,7 +35030,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Saudi Arabia?",
-          "a": "Citizens of over 60 countries including the US, UK, EU, Canada, and Australia can get an e-visa online, allowing stays up to 90 days per visit."
+          "a": "Yes, most visitors do. Many can get a tourist e-visa online, often within hours. It gives 90 days in total over one year. US, Canadian, Australian, New Zealand, UK and most European passports can use the e-visa. In Africa, the list has South Africa, Mauritius and Seychelles. The 90 days are a total for the year. They don't start again when you leave and come back. UK passports have extra choices: a travel authorization valid 730 days with up to 180 days of stay, or a one-trip visa waiver. Your passport needs at least 6 months left when you arrive. One that shows travel to Israel may be refused."
         },
         {
           "q": "What should I know about dress code and cultural norms?",
@@ -39015,7 +39015,7 @@
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
           "timezone": "UTC-1",
-          "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
+          "emergency": "130 (ambulance)",
           "capital": "Praia",
           "dialingCode": "+238"
         },
@@ -39028,7 +39028,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Cabo Verde?",
-          "a": "Most nationalities, including US, UK, EU, Canadian, and Australian citizens, can stay up to 30 days without a visa. You do need to register online (EASE) and pay the airport security fee at least 5 days before you arrive. It costs 4,400 escudos (about €40), and about double if you leave it until the border. Some package holidays already include it."
+          "a": "Not for up to 30 days with a US, UK, EU or Canadian passport. You do need to register online and pay an airport fee. Register on ease.gov.cv at least 5 days before you land. Without it you pay double at the airport. Some package tours already include the fee, so ask. Many African passports are visa free too, such as Ghana, Nigeria, Senegal, South Africa and Morocco. Australia isn't on the visa free list we found, so Australians should check on EASE. Citizens of 91 other countries need a visa before they fly. An e-visa is announced for them, but in November 2026 they were still sent to an embassy."
         },
         {
           "q": "Which islands should I prioritize?",
@@ -39309,11 +39309,11 @@
       "faq": [
         {
           "q": "Do I need a visa for Nigeria?",
-          "a": "Most nationalities do, including US, UK, EU, Canadian and Australian citizens. You apply on the Nigeria Immigration Service portal before you travel, because visa on arrival is no longer available. You also fill in landing and departure cards online, and you need a yellow fever vaccination certificate (ages 9 months to 60). Processing times vary, so apply early."
+          "a": "Most visitors do, and you get it online before you fly. There's no visa on arrival anymore. The UK and the US both say their citizens need a visa before travel. Citizens of West African (ECOWAS) countries are among those listed as visa free. The tourist e-visa is single entry, lasts 30 days and can't be extended. Use it within 90 days of issue. You need a photo, a return ticket, a hotel booking or host address, and proof of funds with bank statements. Fill in the online landing card before you arrive and the departure card before you leave, plus the online health declaration."
         },
         {
           "q": "Is Nigeria safe for tourists?",
-          "a": "It depends a lot on where you go. The UK government warns against all travel to Borno, Yobe, Adamawa, Gombe, Katsina, Zamfara and Sokoto states, and to the riverine areas of several southern states. Many others are for essential travel only, including Kano, Kaduna, Bauchi (Yankari park), Plateau and Taraba. Lagos isn't on that list, but take normal big-city care. Check every stop on your route before you book."
+          "a": "It depends on the state. The UK has no warning against travel to Lagos, but large parts of the north, the center and the south are on official warning lists. The UK advises against all travel to Borno, Yobe, Adamawa, Gombe, Katsina, Zamfara and Sokoto, and to the riverine areas of Delta, Bayelsa, Rivers, Akwa Ibom and Cross River. It advises only essential travel to Bauchi, Kaduna, Kano, Kebbi, Jigawa, Niger, Kogi, Plateau, Taraba, Kwara, Benue, Abia, Imo and Anambra, and the rest of Delta, Bayelsa and Rivers. The US rates Nigeria level 3 of 4, 'reconsider travel'. Its level 4 list also includes Enugu, and it leaves out Port Harcourt. The UK says violent crime is high across the country. Kidnapping is a threat in cities and on roads between towns, in daylight too."
         },
         {
           "q": "Is Nollywood really bigger than Hollywood?",
@@ -39593,7 +39593,7 @@
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/E plug)",
           "timezone": "UTC+1",
-          "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
+          "emergency": "112",
           "capital": "Yaounde",
           "dialingCode": "+237"
         },
@@ -39606,7 +39606,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Cameroon?",
-          "a": "Most nationalities, including US, UK, EU, Canadian, and Australian citizens, need a visa or e-visa arranged in advance; only a small number of neighboring African countries are visa-exempt."
+          "a": "Most visitors do. You apply online at evisacam.cm before you fly. There's no visa on arrival. The UK and the US both say their citizens need the e-visa. Fill in the form, pay online, and you get an approval with a QR code. Fingerprints and photo are done at the airport when you land. The e-visa doesn't work at land or sea borders. For those, get a visa from an embassy. Your passport needs 6 months left and a blank page. Bring a yellow fever certificate."
         },
         {
           "q": "What does 'Africa in miniature' mean?",
@@ -39614,11 +39614,11 @@
         },
         {
           "q": "Is Cameroon safe for tourists?",
-          "a": "The southern and coastal tourist circuits around Yaoundé, Douala, and Kribi see regular tourism; it's worth checking current advisories closely for the northern Far North region and English-speaking Northwest/Southwest regions before finalizing an itinerary."
+          "a": "Douala, Yaoundé and Kribi are outside the UK's warning areas. The English-speaking west, the far north and the borders are inside them. The UK advises against all travel to the North-West Region, most of the South-West Region including Buea, most of the Far North, the Bakassi Peninsula, and within 40km of the borders with Nigeria, Chad and the Central African Republic. Garoua is the exception near Nigeria. It advises only essential travel to Limbé and its road to Douala's region, the North Region with Garoua, the Maroua area, and a strip of Adamawa. The US rates the country level 2 of 4, 'exercise increased caution', but says do not travel to the Northwest, Southwest and Far North. Armed groups fight in those regions. The UK says homemade bombs have also been used in Yaoundé."
         },
         {
           "q": "How many days does Cameroon need?",
-          "a": "9-11 days lets you combine Mount Cameroon, the beaches around Kribi, and time in the rainforest or savanna regions, given the country's significant internal travel distances."
+          "a": "9-11 days gives you time for Douala, Yaoundé, and the beaches around Kribi, plus some rainforest. Mount Cameroon starts at Buea, in the South-West Region, where the UK government advises against all travel."
         },
         {
           "q": "Why does Cameroon have two official languages?",
@@ -39626,7 +39626,7 @@
         },
         {
           "q": "How much does it cost to visit Waza National Park?",
-          "a": "Foreign visitor entry runs roughly XAF 5,000-10,000 (about $8-17), plus a mandatory guide fee typically charged separately. It's one of Central Africa's better-known wildlife parks, with fees modest compared to those in East and Southern Africa."
+          "a": "Before the price: Waza is in the Far North, where the UK government advises against all travel and the US says do not travel, because of Boko Haram and kidnapping. In calmer times, foreign visitor entry was roughly XAF 5,000-10,000 (about $8-17) plus a guide."
         }
       ],
       "activities": [
@@ -40694,7 +40694,7 @@
       ],
       "snapshot": {
         "budget": "$$",
-        "visa": "Visa-free for up to 30 days for 29 countries, including the US, UK, Canada, and many in the EU, but you need to register online (ETA) at least 48 hours before you leave and pay a 650-metical fee. Others, including Australians, need a visa.",
+        "visa": "Visa-free for up to 30 days for 29 countries, including the US, UK, Canada, and many in the EU, but you need an online permit (ETA) before you leave. It costs about $47 ($37 plus 650 meticais), and the UK advises applying at least 5 working days before. Others, including Australians, need a visa.",
         "currency": "Mozambican metical (MZN)",
         "languages": "Portuguese (official); Indigenous languages including Makhuwa widely spoken",
         "tripLength": "9-11 days",
@@ -40721,7 +40721,7 @@
           "driving": "left",
           "voltage": "220V / 50Hz (Type C/F/M plug)",
           "timezone": "UTC+2",
-          "emergency": "119 (police) / 117 (ambulance)",
+          "emergency": "112 (police, fire, ambulance) / 848888 or 823388 (ambulance)",
           "capital": "Maputo",
           "dialingCode": "+258"
         },
@@ -40734,11 +40734,11 @@
       "faq": [
         {
           "q": "Do I need a visa for Mozambique?",
-          "a": "Citizens of 29 countries, including the US, UK, Canada, and many in the EU, can visit for up to 30 days without a visa. You still need to register online for an ETA at least 48 hours before departure and pay a 650-metical fee (about $10). Others, including Australians, need a visa."
+          "a": "US, UK, Canadian and many European passports don't need a visa for 30 days, but they do need a paid online permit, the ETA, of about $47. The ETA is for 29 countries, among them the US, UK, Canada, Ireland, France, Germany, Italy, Spain, Portugal, the Netherlands, Japan, China, Ghana, Senegal and Côte d'Ivoire. Apply and pay at evisa.gov.mz. You can't pay at the border. The UK says at least 5 working days before, Canada says 48 hours. Australians and others need a visa. Many can apply for the eVisa on the same site. The US says the ETA is for hotels and rentals. Staying with family or friends takes a visa."
         },
         {
           "q": "Bazaruto or Quirimbas, which archipelago should I prioritize?",
-          "a": "Bazaruto is more established and accessible from Vilanculos with strong dugong and whale shark encounters; the Quirimbas further north are more remote and pristine, offering a genuinely off-the-beaten-path diving experience."
+          "a": "Bazaruto is more established and accessible from Vilanculos with strong dugong and whale shark encounters; the Quirimbas further north are more remote. They're in Cabo Delgado, where the UK government warns against all travel to most of the province because of terrorism."
         },
         {
           "q": "Is Mozambique at risk from cyclones?",
@@ -40750,7 +40750,7 @@
         },
         {
           "q": "Is Mozambique safe for tourists?",
-          "a": "The main southern and central tourist circuits around Maputo, Bazaruto, and Ilha de Moçambique see regular safe tourism; it's worth checking current advisories closely for the northern Cabo Delgado province specifically before finalizing an itinerary."
+          "a": "The danger is in the north. The UK warns against all travel to most of Cabo Delgado and to parts of Nampula and Niassa. The US rates the country level 2 of 4. The group IS-Mozambique attacks roads, towns and islands in Cabo Delgado, and has reached Nampula and Niassa. The Quirimbas islands are in Cabo Delgado. The UK's list: Cabo Delgado, the Memba and Eráti districts in Nampula, and Mecula and Marrupa in Niassa. Palma town and the area around Pemba and Afungi are for essential travel only. Maputo, Tofo and Vilanculos are not on that list. Street crime is common in Maputo, and carjacking and kidnapping happen. Protests can start fast and turn violent, often around toll gates."
         },
         {
           "q": "How much does it cost to visit the Bazaruto Archipelago?",
@@ -41052,7 +41052,7 @@
       "faq": [
         {
           "q": "Do I need a visa for Malawi?",
-          "a": "Many visitors do, including British passport holders. You can apply online or get it on arrival. A single entry costs $50, and you should bring US dollars in cash. Check the rule for your own passport before you book."
+          "a": "Most visitors do again since January 2026, including US, UK, EU, Canadian and Australian passports. A single entry is $50. Apply online at evisa.gov.mw, which takes about 3 working days, or get it on arrival if your passport is in the group that can. US, UK and Canadian passports can. The government splits countries into two groups. Some must have the visa before they fly, so check yours. Citizens of some countries are still visa free, such as Ghana, Gambia, Jamaica and the Philippines. Many southern and eastern African neighbors are too, if they let Malawians in without a visa. Your passport needs 6 months left. Canada says two blank pages."
         },
         {
           "q": "Why is Lake Malawi so significant for fish diversity?",
@@ -44443,7 +44443,7 @@
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/F plug)",
           "timezone": "UTC+1",
-          "emergency": "17 (police) / 14 (ambulance)",
+          "emergency": "17 (police) / 16 or 1021 (ambulance)",
           "capital": "Algiers",
           "dialingCode": "+213"
         },
@@ -44456,11 +44456,11 @@
       "faq": [
         {
           "q": "Do I need a visa for Algeria?",
-          "a": "Yes, for most nationalities, and you normally arrange it at an Algerian consulate before you travel. For trips to the southern Sahara, such as Djanet and Tamanrasset, organized groups can get a visa on arrival of up to 30 days. An approved Algerian travel agency has to request it for you first. Confirm the steps with the consulate before you pay for anything."
+          "a": "Yes, for most passports, from an Algerian consulate before you travel. Sahara tours can get one on arrival. US, UK and EU citizens all need a visa. US citizens pay $160 at the embassy in Washington. You need a hotel booking plus a letter from a travel agency or a host, photos and your flight plan. It takes about 5 to 8 business days. Going mostly to the south, like Djanet? A licensed Algerian agency can arrange a visa on arrival for you. Your passport needs 6 months left. An Israeli stamp can make it hard to get a visa."
         },
         {
           "q": "Is Algeria safe for tourists?",
-          "a": "The northern Roman ruins and major cities see regular tourism. The UK government warns against all travel to within 30km of the borders with Libya, Mali, Mauritania and Niger, and parts of the border with Tunisia. The rest of the Tunisian border strip is for essential travel only. Trips to the far south need an organized tour, so ask your agency exactly how close to a border the route goes."
+          "a": "Algiers, Oran and the Roman sites in the north are outside the UK's warning areas. The warnings are about the borders and the deep south. The UK advises against all travel within 30km of the borders with Libya, Mali, Mauritania and Niger, and part of the Tunisian border. The rest of the Tunisian border strip is for essential travel only. The US rates Algeria level 2 of 4, 'exercise increased caution', for terrorism and kidnapping. It says not to travel to Tamanrasset, In Salah and Tindouf, or into the remote Sahara without an organized tour. The UK says terrorist attacks are likely, and the risk of kidnapping is higher in remote desert. You'll see a lot of police. That's part of how visitors are protected."
         },
         {
           "q": "How significant are Algeria's Roman ruins?",
@@ -48330,7 +48330,7 @@
       ],
       "snapshot": {
         "budget": "$",
-        "visa": "E-visa or visa on arrival available for US, UK, EU, Canadian, and Australian passport holders, typically allowing stays up to 30 days.",
+        "visa": "Visa needed. Apply online at migration.gov.bi before you fly, then collect it on arrival. One month costs $90. Bring a yellow fever certificate.",
         "currency": "Burundian franc (BIF)",
         "languages": "Kirundi, French, and English (all official)",
         "tripLength": "6-8 days",
@@ -48357,7 +48357,7 @@
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/E plug)",
           "timezone": "UTC+2",
-          "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
+          "emergency": "112 / 109 (Red Cross)",
           "capital": "Gitega",
           "dialingCode": "+257"
         },
@@ -48370,11 +48370,11 @@
       "faq": [
         {
           "q": "Do I need a visa for Burundi?",
-          "a": "US, UK, EU, Canadian, and Australian passport holders can get an e-visa or visa on arrival, typically allowing stays up to 30 days."
+          "a": "Yes for UK and US passports, and many others. You apply online first, then get the visa when you land. Fill in the application at migration.gov.bi before you fly. You get a certificate, and you need it to collect the visa on arrival. The one-month visa costs $90. Pay online or in cash. You need 6 months left on your passport and one blank page. A yellow fever certificate is required from 9 months of age."
         },
         {
           "q": "Is Burundi safe for tourists?",
-          "a": "The Bujumbura and Lake Tanganyika circuit sees developing tourism; it's worth checking current advisories closely and traveling with an established operator, given the country's still-limited tourism infrastructure."
+          "a": "Parts of it are under official warnings, mostly the northwest and the DR Congo border. The UK has no such warning for central Bujumbura, but crime there is high. The UK advises against all travel to Mugina, Cibitoke, Bukinyayana, Bubanza and Mpanda communes, because of a rebel group in Kibira National Park and possible attacks from DR Congo. The same goes for the RN5 road north of the airport, Rusizi National Park and the area west of the Rusizi river, and the RN6 and RN10 roads west of Kayanza. The US rates Burundi level 3 of 4, 'reconsider travel', because of crime, unrest and health. The UK reports armed muggings, bag snatching and grenade attacks. Two grenades went off in central Bujumbura in May 2024."
         },
         {
           "q": "How significant is Lake Tanganyika?",
@@ -48386,11 +48386,11 @@
         },
         {
           "q": "How many days does Burundi need?",
-          "a": "6-8 days lets you combine Bujumbura and Lake Tanganyika with the Kibira National Park's highland rainforest, given the country's small but currently underdeveloped tourism infrastructure."
+          "a": "6-8 days gives you time for Bujumbura, Lake Tanganyika, and Gitega with its drummers. Kibira National Park is on many older routes, but a rebel group operates there and the UK government advises against travel to the roads through it."
         },
         {
           "q": "How much does it cost to visit Kibira National Park?",
-          "a": "Foreign visitor entry runs a modest $20-30 USD, plus a mandatory guide fee for forest walks. Burundi sees very limited tourism infrastructure, so check current government travel advisories for the specific region before planning a visit."
+          "a": "Before the price: the UK government advises against all travel to the roads through Kibira National Park and nearby communes, because of a rebel group in the forest. The US says to avoid the park too. If that changes, you need a permit from the OBPE parks office in Bujumbura first."
         }
       ],
       "activities": [
@@ -55708,7 +55708,7 @@
       ],
       "snapshot": {
         "budget": "$$",
-        "visa": "Not currently applicable for general tourism: eastern DRC has experienced a severe escalation of armed conflict driven by the M23 insurgency since 2021, and virtually all Western governments advise against all travel to the east, with a broader Do Not Travel advisory covering much of the rest of the country.",
+        "visa": "Visa needed before you travel, for almost every passport. Bring a yellow fever certificate. The US advises against all travel to the country and the UK to large parts of it, because of armed conflict in the east and an Ebola outbreak.",
         "currency": "Congolese franc (CDF)",
         "languages": "French (official); Lingala, Swahili, and other regional languages widely spoken",
         "tripLength": "Not currently recommended by most Western governments",
@@ -55735,7 +55735,7 @@
           "driving": "right",
           "voltage": "230V / 50Hz (Type C/E plug)",
           "timezone": "UTC+1 to UTC+2 (multiple zones)",
-          "emergency": "Varies. Save your hotel or embassy’s number on arrival.",
+          "emergency": "No national emergency number. For an ambulance, call a hospital directly.",
           "capital": "Kinshasa",
           "dialingCode": "+243"
         },
@@ -55748,7 +55748,7 @@
       "faq": [
         {
           "q": "Is it safe to travel to the DRC right now?",
-          "a": "It depends on where you go. The UK government warns against all travel to parts of the country, including North Kivu (home to Virunga and Goma), South Kivu, Ituri and Haut-Uélé. Armed groups hold Goma and Bukavu, and there is an Ebola outbreak. A few areas in and around Kinshasa have a warning too. Read the full advice before you plan, and ask your insurer if you’re covered: going against official advice can cancel your insurance."
+          "a": "There is an armed conflict in the east and a large Ebola outbreak. The US advises against travel to the whole country, the UK to large parts of it. M23 rebels and Rwandan forces hold Goma, Bukavu and the areas around them. Goma airport has no commercial flights. The UK advises against all travel to North Kivu, South Kivu, Ituri, Haut-Uélé, Maniema, Tanganyika and Haut-Lomami, within 50km of the Central African Republic, and to the Kwamouth area of Mai-Ndombe. It advises only essential travel to some districts of Kinshasa near the airport (N'djili and Kimbanseke), part of the N1 road east of the city, Upemba National Park and Kisangani's airport. The US puts the whole country at level 4 of 4, 'do not travel', because of health, crime, unrest, terrorism and kidnapping."
         },
         {
           "q": "What makes Virunga National Park so significant?",
@@ -55768,7 +55768,7 @@
         },
         {
           "q": "How much does it cost to trek gorillas in Virunga National Park?",
-          "a": "Gorilla trekking permits in Virunga typically run around $400 USD per person, less than Rwanda's permits, though the park periodically suspends visitor access during periods of regional instability. Security conditions vary significantly across the DRC's different regions: check current, park-specific advisories directly with Virunga's official channels before planning a trip, rather than relying on country-wide guidance."
+          "a": "Gorilla trekking permits in Virunga typically run around $400 USD per person. The gorillas are in North Kivu, where the UK government advises against all travel because of the conflict, and Goma airport has no commercial flights. Check the official advice and ask Virunga directly before you plan anything."
         }
       ],
       "activities": [

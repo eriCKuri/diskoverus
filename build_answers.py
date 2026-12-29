@@ -42,7 +42,7 @@ def jump(c):
 def facts(s, snap):
     """The key facts on the page always say what content/places.json says."""
     pr = snap.get('practical') or {}
-    for label, v in (('Internet', snap.get('internet')), ('Emergency number', pr.get('emergency'))):
+    for label, v in (('Internet', snap.get('internet')), ('Currency', snap.get('currency')), ('Languages', snap.get('languages')), ('Emergency number', pr.get('emergency'))):
         if v: s = re.sub(r'(<div class="pc-snap-item"><span>%s</span><b>).*?(</b>)' % label, lambda m: m[1] + e(v) + m[2], s, count=1, flags=re.S)
     if snap.get('visa'): s = re.sub(r'(<div class="pc-visa"><span>Visa</span><b>).*?(</b>)', lambda m: m[1] + e(snap['visa']) + m[2], s, count=1, flags=re.S)
     if snap.get('travelSmart'): s = re.sub(r'(<span class="pc-smart-label">Travel smart</span><p>).*?(</p>)', lambda m: m[1] + e(snap['travelSmart']) + m[2], s, count=1, flags=re.S)
