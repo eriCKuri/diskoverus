@@ -23,8 +23,9 @@ save.ride=save.ride||'moto';save.color=save.color||COLORS[0];
 
 function prepSpots(){for(const s of SPOTS){const[x,z]=geo2(...s.g),q=nearestDrive(x,z);Object.assign(s,{x,z,sx:q.x,sz:q.z,sa:q.a})}}
 function signs(){             // a named post at the kerb of every place
+  const put=[];
   for(const s of SPOTS){const c=document.createElement('canvas');c.width=512;c.height=160;const g=c.getContext('2d');g.fillStyle=s.quiet?'#3c4a46':'#0f3a33';g.fillRect(0,0,512,160);g.fillStyle=s.quiet?'#d8ded9':'#ffd23f';g.fillRect(0,0,14,160);g.fillStyle='#fff';let f=54;do g.font=`700 ${--f}px Inter,sans-serif`;while(g.measureText(s.n).width>460);g.fillText(s.n,36,84);g.font='500 30px Inter,sans-serif';g.fillStyle='#bfe0d7';g.fillText(s.a,36,130);
-    const tx=new T.CanvasTexture(c);tx.encoding=T.sRGBEncoding;const E0=nearestRoad(s.sx,s.sz).e,o=E0.k==2?9.8+E0.x:E0.asp?6.8:4.9,x=s.sx+Math.cos(s.sa)*-o,z=s.sz+Math.sin(s.sa)*o,G=new T.Group(),m=new T.MeshLambertMaterial({map:tx,emissive:0xffffff,emissiveMap:tx,emissiveIntensity:.25}),d=new T.MeshLambertMaterial({color:col('#22302d')}),b=new T.Mesh(box(3.6,1.12,.1),[d,d,d,d,m,m]);b.position.y=2.7;G.add(b);for(const k of[-1.5,1.5]){const p=new T.Mesh(box(.1,2.3,.1),d);p.position.set(k,1.1,0);G.add(p)}G.position.set(x,H(x,z),z);G.rotation.y=s.sa+Math.PI*.82;scene.add(G)}
+    const tx=new T.CanvasTexture(c);tx.encoding=T.sRGBEncoding;const E0=nearestRoad(s.sx,s.sz).e,o=E0.k==2?9.8+E0.x:E0.asp?6.8:4.9,[x,z]=(()=>{for(const a of[0,7,-7,14,-14,21,-21])for(const e of[0,1.6,3.2,4.8,-.6]){const O=o+e,X=s.sx+Math.cos(s.sa)*-O+Math.sin(s.sa)*a,Z=s.sz+Math.sin(s.sa)*O+Math.cos(s.sa)*a;if(put.some(q=>Math.hypot(q[0]-X,q[1]-Z)<6.5)||solidTop(X,Z)>-1e8||[-1.6,0,1.6].some(k=>hardAt(X+Math.sin(s.sa)*k,Z+Math.cos(s.sa)*k,.2)))continue;put.push([X,Z]);return[X,Z]}return[s.sx+Math.cos(s.sa)*-o,s.sz+Math.sin(s.sa)*o]})(),G=new T.Group(),m=new T.MeshLambertMaterial({map:tx,emissive:0xffffff,emissiveMap:tx,emissiveIntensity:.25}),d=new T.MeshLambertMaterial({color:col('#22302d')}),b=new T.Mesh(box(3.6,1.12,.1),[d,d,d,d,m,m]);b.position.y=2.7;G.add(b);for(const k of[-1.5,1.5]){const p=new T.Mesh(box(.1,2.3,.1),d);p.position.set(k,1.1,0);G.add(p)}G.position.set(x,H(x,z),z);G.rotation.y=s.sa+Math.PI*.82;scene.add(G)}
 }
 
 // ---------- choosing a ride
@@ -84,7 +85,7 @@ function drawGuide(tab){
 }
 function bindGuide(){bindControls();
   $('go').onclick=closeGarage;$('gd').onclick=()=>openGuide();$('gx').onclick=closeGuide;$('tour').onclick=startTour;$('cx').onclick=leave;$('next').onclick=()=>{tour=true;nextStop();tour=true};
-  for(const b of document.querySelectorAll('#tabs button'))b.onclick=()=>drawGuide(b.dataset.t);$('auto').onclick=()=>{if(target||way)setAuto(!auto)};
+  for(const b of document.querySelectorAll('#tabs button'))b.onclick=()=>drawGuide(b.dataset.t);$('auto').onclick=()=>{if(target||way)setAuto(!auto)};$('autob').onclick=()=>{if(race)raceAuto(!race.auto)};
   $('swap').onclick=()=>{if(story.busy||fare)return toast('Finish this trip first');if(P.car!=moto){const q=pushOut(P.x+2,P.z,.9);moto.x=q[0];moto.z=q[1];moto.a=P.a;place(moto,1);P.car=moto;gear()}pause(false);openGarage()};
   $('modeb').onclick=()=>{if(story.busy||fare)return toast('Finish this trip first');pause(false);setMode(mode=='explore'?'story':'explore')};
   const q=$('qual');q.value=String(Q);q.onchange=()=>{save.q=+q.value;store();toast('Reloading with new graphics');setTimeout(()=>location.reload(),500)};

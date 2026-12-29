@@ -33,7 +33,7 @@ function todayTick(dt){if(!playing||paused||mode!='explore')return;if(TDY.d!=tod
 const camDir=()=>{const e=cam.matrixWorld.elements;return Math.atan2(-e[8],-e[10])};
 function photoNear(){if(race||AIR||chaser||hush||P.z>TZ0||carSp()>1.5)return null;let b=null,bd=1;for(const s of photoSpots()){if(ALB.pic[s.n])continue;const[x,z,R]=aimOf(s),d=Math.hypot(x-P.x,z-P.z);if(d/R>bd||d<9)continue;const a=Math.atan2(x-cam.position.x,z-cam.position.z)-camDir();if(Math.abs(Math.atan2(Math.sin(a),Math.cos(a)))>.55)continue;b=s;bd=d/R}return b}
 const photoOffer=()=>{const s=photoNear();return s?[{id:'photo',label:'Take a photo of '+s.n,x:P.x,z:P.z,r:10,rank:3,run:()=>snap(s)}]:[]};
-{const r0=inReach;inReach=function(){const L=r0();if(!dlg&&!paused&&!AIR&&!flyS&&!P.eat&&!WK.on&&!VIS&&mode=='explore'&&!QS.on)L.push(...photoOffer());return L}}
+{const r0=inReach;inReach=function(){const L=r0();if(!dlg&&!paused&&!AIR&&!flyS&&!P.eat&&!WK.on&&!SKW.ride&&!VIS&&mode=='explore'&&!QS.on)L.push(...photoOffer());return L}}
 function snap(s){if(ALB.busy)return;ALB.busy=1;paused=true;const el=ren.domElement,F0=cam.fov,C0=cam.position.clone(),Q0=cam.quaternion.clone(),bh=P.body&&P.body.hide,vv=P.car&&P.car.g.visible;
   if(s){const[x,z,,up]=aimOf(s),d=Math.hypot(x-P.x,z-P.z)||1;if(P.car)P.car.g.visible=false;if(P.body)P.body.hide=true;cam.position.set(P.x+(x-P.x)/d*2.6,H(P.x,P.z)+3.4,P.z+(z-P.z)/d*2.6);cam.fov=48;cam.updateProjectionMatrix();const tp=solidTop(x,z),g0=H(x,z);cam.lookAt(x,g0+(up||clamp((tp>g0?(tp-g0)*.5:7),4,d*.3)),z);cam.updateMatrixWorld();cull(cam);drawPeople();for(let i=0;i<4;i++){tuftTick();detailTick()}}
   paint();

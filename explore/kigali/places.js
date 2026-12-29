@@ -12,13 +12,6 @@ function buildPlaces(scene,h){
     orange:facade(256,256,10,9,grid('#c96a35','#33424a',256,256,4,3,.14,.2),lit(256,256,4,3,.14,.2,.6),{glow:.7})};
   const side=(p,rx,rz)=>{const c=cen(p),f=Math.atan2(rx-c[0],rz-c[1]);let b=null;p.forEach((a,i)=>{const q=p[(i+1)%p.length],m=[(a[0]+q[0])/2,(a[1]+q[1])/2],l=Math.hypot(q[0]-a[0],q[1]-a[1]),n=Math.atan2(m[0]-c[0],m[1]-c[1]);let nx=(q[1]-a[1])/l,nz=-(q[0]-a[0])/l;if(nx*(m[0]-c[0])+nz*(m[1]-c[1])<0){nx=-nx;nz=-nz}const s=nx*Math.sin(f)+nz*Math.cos(f);if(!b||s>b.s)b={s,m,l,a:Math.atan2(nx,nz)}});return b};
 
-  // ---- Inzovu Mall, beside the Convention Centre
-  {const p=L.inzovu,[y0,y]=seat(p),r=L.dome[0],b=side(p,r[0],r[1]),c=cen(p),P1=smooth(p,2);
-    wall(P1,y0,y+5.6,F2.shop);wall(scale(P1,1.05),y+5.6,y+7.2,white);cap(scale(P1,1.05),y+7.25,roof);cap(scale(P1,1.05),y+5.6,white);wall(scale(P1,.95),y+7.2,y+11.6,F2.shop);wall(scale(P1,1.02),y+11.6,y+14.4,white);cap(scale(P1,1.02),y+14.4,roof);put(P1,y+14.4);
-    const q=frame(c[0],c[1],b.a),T=(u0,u1,v0,v1)=>smooth([q(u0,v0),q(u1,v0),q(u1,v1),q(u0,v1)],1),t1=T(-34,-8,-16,12),t2=T(-6,34,-16,8);block(t1,y+14.4,y+43,F2.band,white,1.2);block(t2,y+14.4,y+28.5,F2.band,white,1.2);
-    const s=(t,w,hh,u,v,Y,co)=>{const X=q(u,v);sign(t,w,hh,X[0],Y,X[1],b.a,co)};sign('inzovu mall',20,2.4,b.m[0]+Math.sin(b.a)*1.6,y+13,b.m[1]+Math.cos(b.a)*1.6,b.a,'#e2632b');s('hotel',7,2,-21,13,y+42,'#ffffff');
-    const tr=[];for(let i=0;i<9;i++){const X=q(-30+i*7.5,30);if(solidTop(X[0],X[1])<-1e8&&!roadAt(X[0],X[1]))tr.push(X)}for(const X of tr)add([[cylAB([0,0,0],[0,3,0],.12,.1,5),'#6b5442'],[ball(1.6,0,4,0,1,1.1,1,8),'#5d8a3a']],X[0],X[1])}
-
   // ---- the former RDB building in Gishushu
   {const p=L.rdb,[y0,y]=seat(p),c=cen(p),j=nearestDrive(c[0],c[1]),b=side(p,j.x,j.z),q=frame(c[0],c[1],b.a),cream=flatC('#e3d5b8'),R=(u0,u1,v0,v1)=>[q(u0,v0),q(u1,v0),q(u1,v1),q(u0,v1)];
     block(R(-23,23,-18,17),y0,y+34,F2.rdbTop,cream,1);block(R(-24,18,17,20),y0,y+33,cream,cream,.6);const gl=R(-19,13,19.5,20.5);wall(gl,y+4,y+29,F2.rdb);block(R(-22,22,-16,16),y+35,y+46,F2.rdbTop,cream,1);block(R(-12,-2,15,18.5),y+37,y+45,F2.rdb,cream,.4);block(R(8,16,15,18.5),y+37,y+45,F2.rdb,cream,.4);block(R(-25,24,-19,18.5),y+33.4,y+34.8,cream,cream,.2);put(R(-24,23,-18,20.5),y+46);flag(...q(-6,30),10);flag(...q(-2,30),10)}

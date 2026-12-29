@@ -53,8 +53,12 @@ export class Crowd {
   mesh: any; private at: Record<string, any> = {}; private c: any;
   constructor(private T: any, private max: number) {
     const P: number[] = [], N: number[] = [], K: number[] = [], L: number[] = [];
-    const add = (w: number, h: number, d: number, x: number, y: number, z: number, part: number, leg = 0) => { const g = new T.BoxGeometry(w, h, d).toNonIndexed(), a = g.attributes.position, b = g.attributes.normal; for (let i = 0; i < a.count; i++) { P.push(a.getX(i) + x, a.getY(i) + y, a.getZ(i) + z); N.push(b.getX(i), b.getY(i), b.getZ(i)); K.push(part); L.push(leg); } };
-    add(.15, .82, .17, .09, .41, 0, 1, 1); add(.15, .82, .17, -.09, .41, 0, 1, -1); add(.38, .62, .22, 0, 1.12, 0, 0); add(.1, .6, .12, .25, 1.1, 0, 0, -.7); add(.1, .6, .12, -.25, 1.1, 0, 0, .7); add(.19, .24, .21, 0, 1.58, 0, 2); add(.21, .09, .23, 0, 1.71, -.01, 3);
+    // round bodies: a barrel for every limb and trunk, a ball for the head, feet that point forward
+    const put = (g0: any, part: number, leg = 0) => { const g = g0.index ? g0.toNonIndexed() : g0, a = g.attributes.position, b = g.attributes.normal; for (let i = 0; i < a.count; i++) { P.push(a.getX(i), a.getY(i), a.getZ(i)); N.push(b.getX(i), b.getY(i), b.getZ(i)); K.push(part); L.push(leg); } };
+    const tube = (r1: number, r0: number, y0: number, y1: number, x: number, part: number, leg = 0, sx = 1, sz = 1, z = 0, n = 7) => { const g = new T.CylinderGeometry(r1, r0, y1 - y0, n, 1); g.scale(sx, 1, sz); g.translate(x, (y0 + y1) / 2, z); put(g, part, leg); };
+    const ball = (r: number, x: number, y: number, z: number, part: number, leg = 0, sx = 1, sy = 1, sz = 1) => { const g = new T.SphereGeometry(r, 7, 5); g.scale(sx, sy, sz); g.translate(x, y, z); put(g, part, leg); };
+    for (const s of [1, -1]) { tube(.088, .062, .42, .86, s * .09, 1, s); tube(.062, .046, .06, .44, s * .09, 1, s); ball(.075, s * .09, .05, .045, 3, s, .8, .7, 1.6); tube(.052, .042, 1.10, 1.42, s * .235, 0, -s * .7); tube(.04, .032, .84, 1.12, s * .245, 2, -s * .7); ball(.042, s * .245, .81, 0, 2, -s * .7); ball(.075, s * .19, 1.40, 0, 0); }
+    tube(.19, .15, 1.02, 1.42, 0, 0, 0, 1, .62, 0, 9); tube(.152, .158, .80, 1.04, 0, 1, 0, 1, .68, 0, 9); tube(.05, .06, 1.40, 1.52, 0, 2); ball(.105, 0, 1.60, .01, 2, 0, .92, 1.2, 1); ball(.112, 0, 1.645, -.018, 3, 0, .96, .98, 1);
     const g = new T.InstancedBufferGeometry(), F = T.Float32BufferAttribute; g.setAttribute('position', new F(P, 3)); g.setAttribute('normal', new F(N, 3)); g.setAttribute('part', new F(K, 1)); g.setAttribute('limb', new F(L, 1));
     for (const [k, s] of [['iP', 4], ['iS', 4], ['iTop', 3], ['iBot', 3], ['iSkin', 3]] as [string, number][]) { const a = new T.InstancedBufferAttribute(new Float32Array(max * s), s); a.setUsage(T.DynamicDrawUsage); g.setAttribute(k, a); this.at[k] = a; }
     const m = new T.MeshLambertMaterial({ color: 0xffffff });
@@ -64,7 +68,7 @@ export class Crowd {
         .replace('#include <begin_vertex>', 'vCr=part<.5?iTop:part<1.5?iBot:part<2.5?iSkin:vec3(.012,.01,.009);vec3 q=position;float py=limb>.9||limb<-.9?.82:1.38;float sw=limb*sin(iS.y)*iS.z;q.z+=(py-position.y)*sw*step(.01,abs(limb));q*=vec3(iS.w,1.,iS.w)*iP.w;vec3 transformed=vec3(q.x*ca+q.z*sa,q.y,-q.x*sa+q.z*ca)+iP.xyz;');
       s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec3 vCr;').replace('#include <color_fragment>', 'diffuseColor.rgb*=vCr;');
     };
-    m.customProgramCacheKey = () => 'crowd1'; this.mesh = new T.Mesh(g, m); this.mesh.frustumCulled = false; g.instanceCount = 0; this.c = new T.Color();
+    m.customProgramCacheKey = () => 'crowd2'; this.mesh = new T.Mesh(g, m); this.mesh.frustumCulled = false; g.instanceCount = 0; this.c = new T.Color();
   }
   draw(list: any[]) {
     const { iP, iS, iTop, iBot, iSkin } = this.at, n = Math.min(list.length, this.max), hex = (a: any, i: number, h: string) => { this.c.set(h).convertSRGBToLinear(); a.setXYZ(i, this.c.r, this.c.g, this.c.b); };

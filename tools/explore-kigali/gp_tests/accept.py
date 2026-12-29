@@ -5,7 +5,7 @@ from t import *
 fail=0
 def T(n,ok,x=''):
     global fail;fail+=not ok;print('PASS' if ok else 'FAIL',n,x)
-RACE="""([secs,lvl])=>{save.lvl=lvl;save.laps=3;startRace();toGrid();for(const k in keys)keys[k]=0;save.help=1;keys.ArrowUp=1;$('title').style.display='none';const bad=[],pop=new Set(),dl=[];let maxPill=0,frames=0,laps=[],L=0,dSeen=0,end=null;const vis=e=>e&&e.getClientRects().length&&getComputedStyle(e).display!='none'&&getComputedStyle(e).visibility!='hidden';
+RACE="""([secs,lvl])=>{save.lvl=lvl;save.laps=3;startRace();toGrid();for(const k in keys)keys[k]=0;save.aid=1;race.auto=1;keys.ArrowUp=0;$('title').style.display='none';const bad=[],pop=new Set(),dl=[];let maxPill=0,frames=0,laps=[],L=0,dSeen=0,end=null;const vis=e=>e&&e.getClientRects().length&&getComputedStyle(e).display!='none'&&getComputedStyle(e).visibility!='hidden';
  for(let i=0;i<secs*60;i++){step(1/60);if(!race||!race.me)break;frames++;const s=F1L.snap;if(!s)continue;for(const b of GP.check(s))bad.push(b);
   if(race.st=='go'&&!race.done&&race.tt>1&&i%20==0){for(const k of['toast','banner','towb','flg','radm'])if(vis($(k))&&(k!='toast'||$('toast').classList.contains('on')))pop.add(k);F1L.hud.update(s);const me=[...$('tw').children].filter(r=>!r.hidden&&r.classList.contains('me'));if(me.length!=1||me[0].children[0].textContent!=s.pos||me[0].children[2].textContent!='YOU'||$('twh').textContent.indexOf('P'+s.pos)<0||race.pos!=s.pos)bad.push('screen '+s.pos)}
   if(race.me.lap!=L){if(L>0)laps.push([race.me.last,end]);L=race.me.lap}end=s.delta;if(s.delta!==null)dSeen++;if(race.me.fin)break}
