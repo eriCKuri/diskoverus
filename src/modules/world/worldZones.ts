@@ -13,7 +13,7 @@ export interface Zone {
 }
 const OSM = 'OpenStreetMap contributors (ODbL)';
 export const ZONES: Record<ZoneId, Zone> = {
-  kigali: { id: 'kigali', name: 'Kigali', key: 'kigali', page: 'index.html', file: 'city.json', origin: [30.0835, -1.9555], metres: [111130, 110600], half: [8560, 3152], needs: ['roads', 'heights', 'water', 'buildings'], source: OSM },
+  kigali: { id: 'kigali', name: 'Kigali', key: 'kigali', page: 'index.html', file: 'city.json', origin: [30.0835, -1.9555], metres: [111130, 110600], half: [8560, 5328], needs: ['roads', 'heights', 'water', 'buildings'], source: OSM },
   akagera: { id: 'akagera', name: 'Akagera', key: 'akagera', page: 'parks.html', file: 'a_akagera.json', origin: [30.745, -1.898], metres: [111259, 110574], half: [8000, 8000], needs: ['roads', 'heights', 'water'], source: OSM },
   volcanoes: { id: 'volcanoes', name: 'Volcanoes', key: 'volcanoes', page: 'parks.html', file: 'a_volcanoes.json', origin: [29.52, -1.464], metres: [111283, 110574], half: [10000, 10000], needs: ['roads', 'heights'], source: OSM },
   lake_kivu: { id: 'lake_kivu', name: 'Lake Kivu', key: 'kivu', page: 'parks.html', file: 'a_kivu.json', origin: [29.338, -2.048], metres: [111249, 110574], half: [6000, 6000], needs: ['roads', 'heights', 'water'], source: OSM },

@@ -5,6 +5,9 @@ const col=h=>new T.Color(h).convertSRGBToLinear();
 let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647,pick=a=>a[Math.floor(Math.random()*a.length)];
 const MOBILE=matchMedia('(pointer:coarse)').matches;
 let Q=MOBILE?1:2;try{const q=JSON.parse(localStorage.getItem('inzira')||'{}').q;if(q>=0&&q<=2)Q=q}catch(e){}   // 0 smooth, 1 balanced, 2 best
+// the map is a rectangle for the hills; streets and houses fill all of it down to C.H and, further south, the part between C.SX (Rebero, Nyanza)
+const inRect=(x,z,m=0)=>x>m-C.W&&x<C.E-m&&z>m-C.H&&z<C.S-m,inMap=(x,z,m=0)=>x>m-C.W&&x<C.E-m&&z>m-C.H&&(z<C.H-m||z<C.S-m&&x>C.SX[0]+m&&x<C.SX[1]-m);
+function clampMap(x,z,m){x=clamp(x,m-C.W,C.E-m);z=clamp(z,m-C.H,C.S-m);if(z>C.H-m&&!(x>=C.SX[0]+m&&x<=C.SX[1]-m)){if(Math.max(C.SX[0]+m-x,x-C.SX[1]+m)<z-C.H+m)x=clamp(x,C.SX[0]+m,C.SX[1]-m);else z=C.H-m}return[x,z]}
 const geo2=(lon,lat)=>[(lon-30.0835)*111130,-(lat+1.9555)*110600];
 let C;                       // city data
 const WORLD={chunks:[],night:{value:0},time:{value:0},cam:{value:new T.Vector3()},over:{value:0}};
@@ -31,7 +34,11 @@ function fineGround(){FD=C.D/FN;FX=(C.nx-1)*FN+1;FZ=(C.nz-1)*FN+1;FH=new Float32
     for(let k=1;k<e.p.length;k++){const A=e.p[k-1],B=e.p[k],dx=B[0]-A[0],dz=B[1]-A[1],L2=dx*dx+dz*dz||1,l=Math.sqrt(L2),s0=e.L[k-1];
       const i0=Math.max(0,Math.ceil((Math.min(A[0],B[0])-R+ox)/FD)),i1=Math.min(FX-1,Math.floor((Math.max(A[0],B[0])+R+ox)/FD)),j0=Math.max(0,Math.ceil((Math.min(A[1],B[1])-R+oz)/FD)),j1=Math.min(FZ-1,Math.floor((Math.max(A[1],B[1])+R+oz)/FD));
       for(let j=j0;j<=j1;j++){const z=j*FD-oz-A[1];for(let i=i0;i<=i1;i++){const x=i*FD-ox-A[0],t=clamp((x*dx+z*dz)/L2,0,1),d=Math.hypot(x-dx*t,z-dz*t);if(d>=R)continue;const c=j*FX+i,o=Math.max(0,d-flat+3),w0=l*0+1/Math.pow(o*.35+1,6)*(d<flat-3?6/(1+d*.25):1);W[c]+=w0;Y[c]+=w0*yAt(s0+t*l);const g=d<=flat?1:1-sst(flat,R,d);if(g>M[c])M[c]=g}}}});
-  for(let c=0;c<W.length;c++)if(M[c])FH[c]=lerp(FH[c],Y[c]/W[c],M[c]);C.pr=null}
+  for(let c=0;c<W.length;c++)if(M[c])FH[c]=lerp(FH[c],Y[c]/W[c],M[c]);
+  // ground that is level by design, at a height of its own (hotel courts, sunk pool gardens)
+  for(const[y,p,fall]of C.lev||[]){const X=p.map(q=>q[0]),Z=p.map(q=>q[1]),i0=Math.max(0,Math.floor((Math.min(...X)-fall+ox)/FD)),i1=Math.min(FX-1,Math.ceil((Math.max(...X)+fall+ox)/FD)),j0=Math.max(0,Math.floor((Math.min(...Z)-fall+oz)/FD)),j1=Math.min(FZ-1,Math.ceil((Math.max(...Z)+fall+oz)/FD));
+    for(let j=j0;j<=j1;j++)for(let i=i0;i<=i1;i++){const x=i*FD-ox,z=j*FD-oz;let m=0;if(!inPoly(p,x,z)){m=1e9;for(let k=0;k<p.length;k++){const A=p[k],B=p[(k+1)%p.length],dx=B[0]-A[0],dz=B[1]-A[1],t=clamp(((x-A[0])*dx+(z-A[1])*dz)/(dx*dx+dz*dz||1),0,1);m=Math.min(m,Math.hypot(x-A[0]-dx*t,z-A[1]-dz*t))}}if(m<fall){const c=j*FX+i;FH[c]=lerp(y,FH[c],sst(0,fall,m))}}}
+  C.pr=null}
 function bake(parts){         // merge coloured pieces into one geometry
   const p=[],n=[],c=[];
   for(let [g,color,m] of parts){g=g.index?g.toNonIndexed():g.clone();if(m)g.applyMatrix4(m);const a=g.attributes.position.array,b=g.attributes.normal.array,k=col(color);
@@ -67,16 +74,16 @@ float gd=length(vViewPosition0(vW)),gn=vn(vW.xz*${scale})*.5+vn(vW.xz*${scale}*3
 // ---------- terrain
 let MAPCV;
 function buildTerrain(scene){
-  const cv=document.createElement('canvas'),k=Q<2?.24:.38;cv.width=(C.W+C.E)*k;cv.height=2*C.H*k;const g=cv.getContext('2d');
+  const cv=document.createElement('canvas'),k=Q<2?.24:.38;cv.width=(C.W+C.E)*k;cv.height=(C.H+C.S)*k;const g=cv.getContext('2d');
   g.imageSmoothingEnabled=true;g.drawImage(landCanvas(),0,0,cv.width,cv.height);g.setTransform(k,0,0,k,C.W*k,C.H*k);
-  for(let i=0;i<2600;i++){g.fillStyle=pick(['#6f8544','#55713a','#7d8a4c','#4a6a36','#8a7a4e']);g.globalAlpha=.1;g.beginPath();g.ellipse(rnd()*(C.W+C.E)-C.W,(rnd()*2-1)*C.H,30+rnd()*120,20+rnd()*70,rnd()*3,0,7);g.fill()}
+  for(let i=0;i<2600;i++){g.fillStyle=pick(['#6f8544','#55713a','#7d8a4c','#4a6a36','#8a7a4e']);g.globalAlpha=.1;g.beginPath();g.ellipse(rnd()*(C.W+C.E)-C.W,rnd()*(C.H+C.S)-C.H,30+rnd()*120,20+rnd()*70,rnd()*3,0,7);g.fill()}
   g.globalAlpha=.16;g.fillStyle='#8a6f57';for(const b of C.b){if(landAt(b[0],b[1])==10)continue;g.beginPath();g.arc(b[0],b[1],Math.max(b[2],b[3])*.6+5,0,7);g.fill()}
   g.globalAlpha=.5;g.strokeStyle='#a5623a';g.lineCap='round';for(const e of EDGES){const md=e.p[e.p.length>>1];g.strokeStyle=landAt(md[0],md[1])==10?'#8f8f7c':'#5f7541';g.lineWidth=e.k==2?20:11;g.beginPath();e.p.forEach(q=>g.lineTo(q[0],q[1]));g.stroke()}
   g.globalAlpha=1;
   const tx=new T.CanvasTexture(cv);tx.encoding=T.sRGBEncoding;tx.anisotropy=4;
   const lowF=(i,j)=>{let m=1e9;for(let b=-2;b<=2;b++)for(let a=-2;a<=2;a++){const I=clamp(i*FN+a,0,FX-1),J=clamp(j*FN+b,0,FZ-1);m=Math.min(m,FH[J*FX+I])}return m};
   const n=C.nx*C.nz,p=new Float32Array(n*3),uv=new Float32Array(n*2),ix=[];
-  for(let j=0;j<C.nz;j++)for(let i=0;i<C.nx;i++){const q=j*C.nx+i,x=i*C.D-C.W-160,z=j*C.D-C.H-160;p.set([x,lowF(i,j),z],q*3);uv.set([(x+C.W)/(C.W+C.E),1-(z+C.H)/(2*C.H)],q*2);
+  for(let j=0;j<C.nz;j++)for(let i=0;i<C.nx;i++){const q=j*C.nx+i,x=i*C.D-C.W-160,z=j*C.D-C.H-160;p.set([x,lowF(i,j),z],q*3);uv.set([(x+C.W)/(C.W+C.E),1-(z+C.H)/(C.H+C.S)],q*2);
     if(i<C.nx-1&&j<C.nz-1)ix.push(q,q+C.nx,q+1,q+C.nx,q+C.nx+1,q+1)}
   const G=new T.BufferGeometry();G.setAttribute('position',new T.BufferAttribute(p,3));G.setAttribute('uv',new T.BufferAttribute(uv,2));G.setIndex(ix);G.computeVertexNormals();
   const gm=new T.MeshLambertMaterial({map:tx,polygonOffset:true,polygonOffsetFactor:2,polygonOffsetUnits:2});speckle(gm,.55,.55);{const o=gm.onBeforeCompile,dt=picTex('dry'),l1=picTex('lawn'),l2=picTex('lawn2');gm.onBeforeCompile=s=>{o(s);s.uniforms.uDry={value:dt};s.uniforms.uL1={value:l1};s.uniforms.uL2={value:l2};s.fragmentShader=s.fragmentShader.replace('varying vec3 vW;','varying vec3 vW;uniform sampler2D uDry,uL1,uL2;').replace('float gd=length(','vec3 c0=diffuseColor.rgb;float gd=length(').replace('#include <alphamap_fragment>',`{vec3 A=texture2D(uDry,vW.xz*.21).rgb,B=texture2D(uDry,vec2(vW.x*.6-vW.z*.8,vW.x*.8+vW.z*.6)*.067+.37).rgb;vec3 D=mix(A*A,B*B,.42+.3*sin(vW.x*.031+2.*sin(vW.z*.023)));D=mix(vec3(.30,.19,.095),D,1.-smoothstep(120.,420.,gd));float br=smoothstep(.93,1.12,c0.r/max(c0.g,.001))*(1.-pv_),ln=dot(c0,vec3(.3,.6,.1));diffuseColor.rgb=mix(diffuseColor.rgb,mix(vec3(dot(D,vec3(.3,.6,.1))),D,1.15)*vec3(.43,.54,.50)*clamp(mix(1.,ln/.205,.3),.75,1.2)*(1.+gn*.3),br*mix(.25,.85,smoothstep(.35,.75,.5+.5*sin(vW.x*.013+2.*sin(vW.z*.017)))));
@@ -89,7 +96,7 @@ if(gd<460.&&pv_<.95){vec3 a1=texture2D(uL1,vW.xz*.235).rgb,a2=texture2D(uL2,vec2
       const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(P,3));g.setAttribute('uv',new T.Float32BufferAttribute(U,2));g.setAttribute('normal',new T.Float32BufferAttribute(N,3));g.setIndex(X);const m=new T.Mesh(g,gm);m.receiveShadow=true;m.frustumCulled=true;return m};
   // the ground you stand on: 5 m squares, made when you come near and let go when you leave
   WORLD.fine=[];WORLD.mkFine=t=>{const a=t.i0*FN,b=t.i1*FN,c=t.j0*FN,d=t.j1*FN,nI=b-a+1,nJ=d-c+1,N=nI*nJ,rim=2*(nI+nJ)-4,P=new Float32Array((N+rim)*3),U=new Float32Array((N+rim)*2),V=new Float32Array((N+rim)*3),X=new Uint16Array((nI-1)*(nJ-1)*6+rim*6),f=(i,j)=>FH[clamp(j,0,FZ-1)*FX+clamp(i,0,FX-1)];let q=0,x=0;
-    for(let j=c;j<=d;j++)for(let i=a;i<=b;i++,q++){const X0=i*FD-C.W-160,Z0=j*FD-C.H-160,gx=(f(i-1,j)-f(i+1,j))/(2*FD),gz=(f(i,j-1)-f(i,j+1))/(2*FD),l=Math.hypot(gx,1,gz);P[q*3]=X0;P[q*3+1]=f(i,j);P[q*3+2]=Z0;U[q*2]=(X0+C.W)/(C.W+C.E);U[q*2+1]=1-(Z0+C.H)/(2*C.H);V[q*3]=gx/l;V[q*3+1]=1/l;V[q*3+2]=gz/l}
+    for(let j=c;j<=d;j++)for(let i=a;i<=b;i++,q++){const X0=i*FD-C.W-160,Z0=j*FD-C.H-160,gx=(f(i-1,j)-f(i+1,j))/(2*FD),gz=(f(i,j-1)-f(i,j+1))/(2*FD),l=Math.hypot(gx,1,gz);P[q*3]=X0;P[q*3+1]=f(i,j);P[q*3+2]=Z0;U[q*2]=(X0+C.W)/(C.W+C.E);U[q*2+1]=1-(Z0+C.H)/(C.H+C.S);V[q*3]=gx/l;V[q*3+1]=1/l;V[q*3+2]=gz/l}
     for(let j=0;j<nJ-1;j++)for(let i=0;i<nI-1;i++){const k=j*nI+i;X[x++]=k;X[x++]=k+nI;X[x++]=k+1;X[x++]=k+nI;X[x++]=k+nI+1;X[x++]=k+1}
     const r=[];for(let i=0;i<nI-1;i++)r.push(i);for(let j=0;j<nJ-1;j++)r.push(j*nI+nI-1);for(let i=nI-1;i>0;i--)r.push((nJ-1)*nI+i);for(let j=nJ-1;j>0;j--)r.push(j*nI);r.forEach((k,m)=>{const o=N+m,n=(m+1)%rim;for(let e=0;e<3;e++){P[o*3+e]=P[k*3+e]-(e==1?14:0);V[o*3+e]=V[k*3+e]}U[o*2]=U[k*2];U[o*2+1]=U[k*2+1];X[x++]=k;X[x++]=r[n];X[x++]=o;X[x++]=r[n];X[x++]=N+n;X[x++]=o});
     const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(P,3));g.setAttribute('uv',new T.BufferAttribute(U,2));g.setAttribute('normal',new T.BufferAttribute(V,3));g.setIndex(new T.BufferAttribute(X,1));const m=new T.Mesh(g,gm);m.receiveShadow=true;m.visible=false;scene.add(m);t.l[0]=m;WORLD.fine.push(t);
@@ -107,10 +114,10 @@ const CELL=40,HASH=new Map(),hk=(i,j)=>i*4096+j;
 function hashAdd(o,x0,z0,x1,z1){for(let i=Math.floor(x0/CELL);i<=Math.floor(x1/CELL);i++)for(let j=Math.floor(z0/CELL);j<=Math.floor(z1/CELL);j++){const k=hk(i+500,j+500);HASH.has(k)?HASH.get(k).push(o):HASH.set(k,[o])}}
 const near=(x,z)=>HASH.get(hk(Math.floor(x/CELL)+500,Math.floor(z/CELL)+500))||[];
 function inPoly(p,x,z){let c=false;for(let i=0,j=p.length-1;i<p.length;j=i++)if((p[i][1]>z)!=(p[j][1]>z)&&x<(p[j][0]-p[i][0])*(z-p[i][1])/(p[j][1]-p[i][1])+p[i][0])c=!c;return c}
-function solidTop(x,z){let t=-1e9;for(const o of near(x,z)){if(o.cr||o.top<=t||o.roof&&WORLD.inside)continue;if(o.poly){if(inPoly(o.poly,x,z))t=o.top}else{const dx=x-o.x,dz=z-o.z,u=dx*o.c+dz*o.s,v=-dx*o.s+dz*o.c;if(Math.abs(u)<o.w&&Math.abs(v)<o.d)t=o.top}}return t}
+function solidTop(x,z){let t=-1e9;for(const o of near(x,z)){if(o.cr||o.top<=t||o.roof&&WORLD.inside||o.lo!==undefined&&(WORLD.cy!==undefined&&(o.lo>WORLD.cy||o.cam&&WORLD.indoor)))continue;if(o.poly){if(inPoly(o.poly,x,z))t=o.top}else{const dx=x-o.x,dz=z-o.z,u=dx*o.c+dz*o.s,v=-dx*o.s+dz*o.c;if(Math.abs(u)<o.w&&Math.abs(v)<o.d)t=o.top}}return t}
 let DOME={};
 function pushOut(x,z,r){      // circle against every nearby wall: returns [x,z,hit]
-  let hit=0;const seen=new Set();for(const [a,b] of[[0,0],[r,0],[-r,0],[0,r],[0,-r]])for(const o of near(x+a,z+b)){if(o.cr||o.roof||seen.has(o))continue;seen.add(o);
+  let hit=0;const seen=new Set();for(const [a,b] of[[0,0],[r,0],[-r,0],[0,r],[0,-r]])for(const o of near(x+a,z+b)){if(o.cr||o.roof||seen.has(o))continue;seen.add(o);if(!wallAt(o,x,z))continue;
     if(o.poly){const p=o.poly,ins=inPoly(p,x,z);let bd=1e9,bx,bz;for(let i=0,j=p.length-1;i<p.length;j=i++){const ex=p[i][0]-p[j][0],ez=p[i][1]-p[j][1],t=clamp(((x-p[j][0])*ex+(z-p[j][1])*ez)/(ex*ex+ez*ez||1),0,1),qx=p[j][0]+ex*t,qz=p[j][1]+ez*t,d=Math.hypot(x-qx,z-qz);if(d<bd){bd=d;bx=qx;bz=qz}}
       if(ins||bd<r){const s=ins?-1:1,d=bd||.001;x=bx+(x-bx)/d*r*s;z=bz+(z-bz)/d*r*s;hit=1}}
     else{const dx=x-o.x,dz=z-o.z;let u=dx*o.c+dz*o.s,v=-dx*o.s+dz*o.c;const cu=clamp(u,-o.w,o.w),cv=clamp(v,-o.d,o.d);let pu=u-cu,pv=v-cv,d=Math.hypot(pu,pv);
@@ -173,7 +180,7 @@ vSt=(modelMatrix*vec4(position,1.)).xyz;vSn=normal;
 #endif`);s.fragmentShader=s.fragmentShader.replace('#include <common>','#include <common>\nvarying vec3 vSt,vSn;uniform sampler2D uSt;').replace('#include <color_fragment>','#include <color_fragment>\nvec2 su=abs(vSn.y)>.7?vSt.xz:vec2(vSt.x*vSn.z-vSt.z*vSn.x,vSt.y);diffuseColor.rgb*=mapTexelToLinear_(texture2D(uSt,su*.48)).rgb;').replace('void main() {','vec4 mapTexelToLinear_(vec4 c){return vec4(pow(c.rgb,vec3(2.2)),c.a);}\nvoid main() {')};return m}
 const hsh=(a,b)=>{const v=Math.sin(a*12.9898+b*78.233)*43758.5453;return v-Math.floor(v)};
 function buildBuildings(scene){
-  const N=[520,520,680][Q],cx=Math.ceil((C.W+C.E)/N),cz=Math.ceil(2*C.H/N),B=[...Array(cx*cz)].map(()=>[]);
+  const N=[520,520,680][Q],cx=Math.ceil((C.W+C.E)/N),cz=Math.ceil((C.H+C.S)/N),B=[...Array(cx*cz)].map(()=>[]);
   
   for(const b of C.b)B[clamp((b[1]+C.H)/N|0,0,cz-1)*cx+clamp((b[0]+C.W)/N|0,0,cx-1)].push(b);
   const wall=box(1,1,1);wall.translate(0,.5,0);
@@ -226,15 +233,19 @@ function setTime(h,cam,focus,ren){
   const day=sst(-.08,.26,e),gold=Math.exp(-Math.pow((e-.04)/.2,2)),n=1-sst(-.14,.1,e);WORLD.night.value=n;
   const ov=WORLD.over.value*day;const top=mixc(mixc('#070c24',ov?'#8a97a3':'#3f77b6',day),'#4a4a86',gold*.5),hor=mixc(mixc('#1a2447',ov?'#a9aeb2':'#b3bfcc',day),'#ff9a63',gold*.72*(1-ov*.7));
   SKY.material.uniforms.top.value.copy(top);SKY.material.uniforms.hor.value.copy(hor);WORLD.rT.value.copy(top);WORLD.rH.value.copy(hor);SKY.material.uniforms.g.value=gold;SKY.position.copy(cam.position);WORLD.cam.value.copy(cam.position);WET.sky.value.copy(hor);FOG.color.copy(hor);FOG.density=lerp(.00036,.00026,n)*(AIR?lerp(1,.42,sst(30,350,AIR.y-airH(AIR.x,AIR.z))):1);
-  HEMI.color.copy(mixc(mixc('#2b3658','#d6e2f0',day),'#ffcfae',gold*.3)).convertSRGBToLinear();HEMI.groundColor.copy(mixc('#1a1c30','#8d7b55',day)).convertSRGBToLinear();HEMI.intensity=lerp(1.25,1.0,day);
+  HEMI.color.copy(mixc(mixc('#2b3658','#d6e2f0',day),'#ffcfae',gold*.3)).convertSRGBToLinear();HEMI.groundColor.copy(mixc('#1a1c30','#8d7b55',day)).convertSRGBToLinear();HEMI.rl=typeof ROOML=='number'?ROOML:0;HEMI.intensity=lerp(1.25,1.0,day)+HEMI.rl;
   const moon=e<-.03;SUN.color.copy(moon?col('#8fa8e6'):mixc('#fff3dc','#ff8f4e',clamp(gold*1.1,0,1)).convertSRGBToLinear());SUN.intensity=moon?.35:2.7*sst(-.03,.22,e)*(1-ov*.75);
   const d=moon?new T.Vector3(-sunDir.x,-sunDir.y+.4,.4).normalize():sunDir;SUN.position.copy(focus).addScaledVector(d,260);SUN.target.position.copy(focus);
   WORLD.pools.opacity=n*.95;landmarkLight(n);for(const m of SHINY)m.envMapIntensity=lerp(.16,m.k||1,day)*(1-gold*.25);WORLD.streak.uniforms.px.value=WORLD.pts.uniforms.px.value=ren.getPixelRatio();ren.toneMappingExposure=lerp(1.2,.8,day);
 }
 // hand-built pieces: hide each one once it would only be a few pixels on screen
 function autoCull(){const inC=new Set([...WORLD.chunks.map(c=>c.g),...WORLD.tiles.flatMap(t=>t.l.filter(Boolean)),...Object.values(WORLD.blocks).map(b=>b.m)]);WORLD.auto=[];scene.updateMatrixWorld();for(const o of scene.children){if(!o.isMesh||o.isInstancedMesh||!o.frustumCulled||inC.has(o)||o.material.isShaderMaterial)continue;const G=o.geometry;if(!G.boundingSphere)G.computeBoundingSphere();const s=G.boundingSphere;if(!s||s.radius>900||!(s.radius>0))continue;const c=s.center.clone().applyMatrix4(o.matrixWorld),n=(G.index?G.index.count:G.attributes.position.count)/3;WORLD.auto.push([o,c.x,c.y,c.z,((s.radius<4?150:260)+s.radius*(n>12000?30:62))*[.6,1,2.4][Q],s.radius])}}
+// big shapes that never change (ground, houses, landmarks) live on the graphics chip once they have been drawn: let go of the second copy in memory
+const GONE=new Float32Array(0),dropCopy=function(){this.array=GONE};
+function leanScene(){const S=new Set(),go=o=>{if(!o.isMesh||o.isInstancedMesh||o.isSkinnedMesh||S.has(o.geometry)||o.material.isShaderMaterial)return;const G=o.geometry,p=G.attributes.position;if(!p||p.count<800||p.usage!==T.StaticDrawUsage)return;S.add(G);if(!G.boundingSphere)G.computeBoundingSphere();for(const k in G.attributes)if(!G.attributes[k].isInterleavedBufferAttribute)G.attributes[k].onUpload(dropCopy);if(G.index)G.index.onUpload(dropCopy)};
+  for(const o of scene.children)go(o);for(const c of WORLD.chunks)c.g.traverse(go)}
 let autoT=0;
-function tileTick(p){const a=[90,170,330][Q],b=[700,1100,2400][Q],up=AIR?Math.max(0,p.y-H(clamp(p.x,-C.W,C.E),clamp(p.z,-C.H,C.H))-60):0;for(const t of WORLD.tiles){const d=Math.hypot(Math.max(0,Math.abs(t.x-p.x)-160),Math.max(0,Math.abs(t.z-p.z)-160),up),k=d<a?0:d<b?1:2;t.d=d;if(t.k!==k){t.k=k;t.ch=1}if(k<2)WORLD.blocks[t.b].near=1}for(const t of WORLD.tiles){const n=WORLD.blocks[t.b].near;if(t.ch||t.n!==n){t.ch=0;t.n=n;if(n&&t.k==0&&!t.l[0])WORLD.mkFine(t);t.l.forEach((m,i)=>{if(m)m.visible=!!n&&i==t.k})}}for(const k in WORLD.blocks){const B=WORLD.blocks[k];B.m.visible=!B.near;B.near=0}}
+function tileTick(p){const a=[90,170,330][Q],b=[700,1100,2400][Q],up=AIR?Math.max(0,p.y-H(clamp(p.x,-C.W,C.E),clamp(p.z,-C.H,C.S))-60):0;for(const t of WORLD.tiles){const d=Math.hypot(Math.max(0,Math.abs(t.x-p.x)-160),Math.max(0,Math.abs(t.z-p.z)-160),up),k=d<a?0:d<b?1:2;t.d=d;if(t.k!==k){t.k=k;t.ch=1}if(k<2)WORLD.blocks[t.b].near=1}for(const t of WORLD.tiles){const n=WORLD.blocks[t.b].near;if(t.ch||t.n!==n){t.ch=0;t.n=n;if(n&&t.k==0&&!t.l[0])WORLD.mkFine(t);t.l.forEach((m,i)=>{if(m)m.visible=!!n&&i==t.k})}}for(const k in WORLD.blocks){const B=WORLD.blocks[k];B.m.visible=!B.near;B.near=0}}
 const _f=new T.Frustum(),_m=new T.Matrix4();
 function cull(cam){const vz=(typeof VIS!='undefined'&&VIS&&VIS.scope?3:1)*(1-.14*(WORLD.lite||0));cam.updateMatrixWorld();_f.setFromProjectionMatrix(_m.multiplyMatrices(cam.projectionMatrix,cam.matrixWorldInverse));const n=WORLD.night.value>.02;if((autoT=(autoT+1)%6)==1&&WORLD.tiles)tileTick(cam.position);if(WORLD.auto&&autoT==1){const p=cam.position,up=typeof VIS!='undefined'&&VIS&&VIS.r.roof?(VIS.scope?9:3):AIR&&AIR.y>300?1.5:1;for(const a of WORLD.auto){const d=Math.hypot(a[1]-p.x,a[2]-p.y,a[3]-p.z)-a[5];a[0].visible=d<a[4]*up}}
   for(const c of WORLD.chunks){const d=c.s.center.distanceTo(cam.position)-c.s.radius;c.g.visible=(d<60||_f.intersectsSphere(c.s))&&(!c.far||d<c.far*vz)&&(!c.near||d>=c.near)&&(!c.night||n);

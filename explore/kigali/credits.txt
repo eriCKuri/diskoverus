@@ -1,4 +1,4 @@
-Explore Kigali: credits
+Diskover Kigali: credits
 
 Map data: (c) OpenStreetMap contributors, Open Database License. https://www.openstreetmap.org/copyright
 Hills: Terrain Tiles on the AWS Open Data registry (Mapzen), built from NASA SRTM and other public height data. https://registry.opendata.aws/terrain-tiles/

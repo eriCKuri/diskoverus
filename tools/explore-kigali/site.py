@@ -26,7 +26,7 @@ rep('<script>window.claude?.hot?.snapshot?.(()=>({}))</script>\n','')
 i=re.sub(r'<meta name="claude:search"[^>]*>\n','',i)
 i=re.sub(r'<link rel="stylesheet" href="https://fonts.googleapis[^>]*>','<link rel="stylesheet" href="/assets/fonts.css">',i)
 i=i.replace('href="https://diskoverus.com/','href="/').replace('<link rel="canonical" href="/','<link rel="canonical" href="https://diskoverus.com/')
-rep('<title>Explore Kigali</title>','<title>Explore Kigali in 3D | Diskover Us</title>\n<link rel="canonical" href="https://diskoverus.com/explore/kigali/"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">\n<meta property="og:site_name" content="Diskover Us"><meta property="og:type" content="website"><meta property="og:url" content="https://diskoverus.com/explore/kigali/"><meta property="og:image" content="https://diskoverus.com/explore/kigali/cover.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://diskoverus.com/explore/kigali/cover.jpg">\n<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Explore Kigali">')
+rep('<title>Diskover Kigali</title>','<title>Diskover Kigali in 3D | Diskover Us</title>\n<link rel="canonical" href="https://diskoverus.com/explore/kigali/"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">\n<meta property="og:site_name" content="Diskover Us"><meta property="og:type" content="website"><meta property="og:url" content="https://diskoverus.com/explore/kigali/"><meta property="og:image" content="https://diskoverus.com/explore/kigali/cover.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://diskoverus.com/explore/kigali/cover.jpg">\n<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Diskover Kigali">')
 V=lambda f:hashlib.sha1(open(D+f,'rb').read()).hexdigest()[:8]
 g=open(D+'game.js').read()
 for f in('city.json','people.json','assets.json','fleet.json','f1.json'):
@@ -42,7 +42,7 @@ cv2.imwrite(S+'assets/explore-kigali.webp',cv2.resize(m,(1600,840),interpolation
 # homepage section is edited by hand in index.html (Kuri wants it last); only the count is refreshed here
 N=int(re.search(r'SPOTN=(\d+)',open('/home/claude/spotn.txt').read())[1]);h=open(S+'index.html',encoding='utf-8').read();h,k=re.subn(r'\d+ places to find',f'{N} places to find',h);assert k==1;open(S+'index.html','w',encoding='utf-8').write(h)
 b=open(S+'build_footer.py',encoding='utf-8').read()
-l='<a href="{root}explore/kigali/">Explore Kigali in 3D</a>'
+l='<a href="{root}explore/kigali/">Diskover Kigali in 3D</a>'
 if l not in b:b=b.replace('        <a href="{root}news.html">Travel updates</a>\n','        '+l+'\n        <a href="{root}news.html">Travel updates</a>\n');open(S+'build_footer.py','w',encoding='utf-8').write(b)
 x=open(S+'sitemap.xml').read()
 if 'explore/kigali' not in x:x=x.replace('</urlset>','  <url><loc>https://diskoverus.com/explore/kigali/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>\n</urlset>');open(S+'sitemap.xml','w').write(x)

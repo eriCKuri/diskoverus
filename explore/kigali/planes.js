@@ -2,11 +2,11 @@
 // Airports, aircraft and flying. Kanombe follows the map; the Bugesera airport follows published plans and is still being built.
 const RW={a:[4484,1152],b:[7936,1746],y:126.2,w:45},BUG={x:4600,z:12600,a:.62,y:52,L:3750},PLANES=[];let AIR=null;
 function farD(x,z){const F=C.far,f=clamp((x-F.x)/F.d,0,F.nx-1.001),g=clamp((z-F.z)/F.d,0,F.nz-1.001),i=f|0,j=g|0,u=f-i,v=g-j,k=j*F.nx+i;return lerp(lerp(F.h[k],F.h[k+1],u),lerp(F.h[k+F.nx],F.h[k+F.nx+1],u),v)}
-function farH(x,z){const d=Math.hypot(Math.max(0,x-C.E,-x-C.W),Math.max(0,Math.abs(z)-C.H));let y=d<120?-60:lerp(H(clamp(x,-C.W+2,C.E-2),clamp(z,-C.H+2,C.H-2))-8,farD(x,z),sst(60,500,d));
+function farH(x,z){const d=Math.hypot(Math.max(0,x-C.E,-x-C.W),Math.max(0,-C.H-z,z-C.S));let y=d<120?-60:lerp(H(clamp(x,-C.W+2,C.E-2),clamp(z,-C.H+2,C.S-2))-8,farD(x,z),sst(60,500,d));
   const dt=Math.hypot(Math.max(0,Math.abs(x-TC.x)-1500),Math.max(0,Math.abs(z-TC.z)-1500));if(dt<1900)y=dt<130?-60:lerp(HT(x,z)-12,y,sst(60,1800,dt));
   const c=Math.cos(BUG.a),s=Math.sin(BUG.a),u=Math.abs((x-BUG.x)*c-(z-BUG.z)*s),v=Math.abs((x-BUG.x)*s+(z-BUG.z)*c),db=Math.hypot(Math.max(0,u-2300),Math.max(0,v-900));return db<1500?lerp(BUG.y-(db<1?3:0),y,sst(0,1500,db)):y}
 const inBug=(x,z)=>{const c=Math.cos(BUG.a),s=Math.sin(BUG.a);return Math.abs((x-BUG.x)*c-(z-BUG.z)*s)<2200&&Math.abs((x-BUG.x)*s+(z-BUG.z)*c)<820};
-function airH(x,z){if(x>-C.W+2&&x<C.E-2&&Math.abs(z)<C.H-2)return H(x,z);if(Math.abs(x-TC.x)<1490&&Math.abs(z-TC.z)<1490)return HT(x,z);if(inBug(x,z))return BUG.y;return farH(x,z)}
+function airH(x,z){if(inRect(x,z,2))return H(x,z);if(Math.abs(x-TC.x)<1490&&Math.abs(z-TC.z)<1490)return HT(x,z);if(inBug(x,z))return BUG.y;return farH(x,z)}
 
 // ---------- aircraft
 function propPlane(){const W='#f6f6f2',B='#12508f',Y='#f2b632',D='#22282c',o=[];
@@ -134,7 +134,7 @@ function startFly(kind,where='kgl'){
   if(kind=='drone'){A.x=P.x+Math.sin(P.a)*1.5;A.z=P.z+Math.cos(P.a)*1.5;A.a=camYaw;A.y=airH(A.x,A.z)+2.2;A.hy=A.y+14}else if(K.heli){const p=where.pad?where:WORLD.pads.find(q=>q.kind==kind);A.pad=p;A.where=p;A.x=p.x;A.z=p.z;A.a=p.a;A.y=p.y||heliY(p.x,p.z)}else Object.assign(A,lineUp(kind,where));
   if(P.car){P.car.v=0;P.car.lat=0}P.body.hide=kind!='drone';if(kind=='drone'&&P.car&&!P.car.K.two)P.body.hide=true;P.car=null;$('hud').classList.add('air');$('hud').classList.toggle('dr',kind=='drone');camYaw=A.a;camPitch=.2;camFree=0;view=0;area='';
   if(kind=='drone')banner('Drone up','In real life you need a permit from the Rwanda Civil Aviation Authority.',5);else if(K.heli)banner('Rotor turning',MOBILE?'Pedals go up and down. Left thumb flies.':'W up, S down. Arrows to fly.',6);else banner('Cleared for take-off',MOBILE?'Hold the pedal for power. Slide your left thumb up to climb.':'W for power, arrow up to climb, arrows to turn.',6);toast(kind=='drone'?(MOBILE?'Left thumb flies. Pedals go up and down. Drag right side to look.':'Arrows fly, W up, S down.'):AK[kind].n+' ready')}
-function endFly(quiet){const A=AIR;if(!A)return;AIR=null;scene.remove(A.g);$('hud').classList.remove('air','dr');for(const e of LBL)e.style.display='none';P.body.hide=false;if(A.pad){const p=A.pad;if(A.y<heliY(A.x,A.z)+2.5&&!A.dead&&A.x<C.E&&A.z<C.H)padSet(p,A.x,A.z,A.a);if(p.g)p.g.visible=true}const near=A.kind!='drone'&&A.y<airH(A.x,A.z)+3&&A.x<C.E&&A.z<C.H;
+function endFly(quiet){const A=AIR;if(!A)return;AIR=null;scene.remove(A.g);$('hud').classList.remove('air','dr');for(const e of LBL)e.style.display='none';P.body.hide=false;if(A.pad){const p=A.pad;if(A.y<heliY(A.x,A.z)+2.5&&!A.dead&&inMap(A.x,A.z,8))padSet(p,A.x,A.z,A.a);if(p.g)p.g.visible=true}const near=A.kind!='drone'&&A.y<airH(A.x,A.z)+3&&inMap(A.x,A.z,6);
   if(near){const o=pushOut(A.x+Math.cos(A.a)*(A.kind=='jet'?22:7),A.z-Math.sin(A.a)*(A.kind=='jet'?22:7),.5);P.x=o[0];P.z=o[1];const q=nearestDrive(P.x,P.z)||P;Object.assign(moto,{x:P.x+3,z:P.z+2,a:A.a,v:0,lat:0,steer:0});place(moto,1);P.car=null}else{P.x=A.home.x;P.z=A.home.z;P.a=A.home.a;if(A.home.car&&A.home.car==moto){P.car=moto;P.x=moto.x;P.z=moto.z}else P.car=null}
   P.y=P.car?P.car.y:ground(P.x,P.z);camYaw=P.a;camPitch=.17;camY=undefined;cam.up.set(0,1,0);gear();for(const c of cars.splice(0))drop(c);for(const p of peds.splice(0))people.splice(people.indexOf(p),1);for(let i=0;i<NCAR*.6;i++)spawnCar(1);for(let i=0;i<NPED*.6;i++)spawnPed(1);if(!quiet)toast(near?'Nice landing. Your ride is waiting.':'Back on the street')}
 const lo0=A=>A.up0||(A.y>heliY(A.x,A.z)+14&&(A.up0=1));
@@ -142,7 +142,7 @@ const t3_=A=>{const s=Math.sin(A.a),c=Math.cos(A.a);return Math.max(...[[0,0],[.
 function airKeys(){const k=keys,kx=(k.KeyA||k.ArrowLeft?1:0)-(k.KeyD||k.ArrowRight?1:0),ky=(k.ArrowUp?1:0)-(k.ArrowDown?1:0),pw=(k.KeyW||touch.gas?1:0)-(k.KeyS||touch.brake?1:0);return{x:clamp(kx-stick.x+(MOBILE&&steerMode=='tilt'?steerIn:0),-1,1),y:clamp(ky-stick.y,-1,1),pw}}
 function airTick(dt){
   if(AIR.dead)return airDead(dt);const ox_=AIR.x,oz_=AIR.z;
-  const A=AIR,K=A.K,I=paused||dlg?{x:0,y:0,pw:0}:airKeys(),e=(x,r)=>x*(1-Math.exp(-dt*r));A.t+=dt;const g0=airH(A.x,A.z);if(!A.pz&&A.t>4&&A.y-g0>9){A.pz=1;passHit('@fly')}let bt=solidTop(A.x,A.z);if(A.x>C.E||A.x<-C.W||Math.abs(A.z)>C.H)bt=-1e9;
+  const A=AIR,K=A.K,I=paused||dlg?{x:0,y:0,pw:0}:airKeys(),e=(x,r)=>x*(1-Math.exp(-dt*r));A.t+=dt;const g0=airH(A.x,A.z);if(!A.pz&&A.t>4&&A.y-g0>9){A.pz=1;passHit('@fly')}let bt=solidTop(A.x,A.z);if(!inRect(A.x,A.z))bt=-1e9;
   if(A.auto){if(Math.abs(I.x)>.3||Math.abs(I.y)>.3||I.pw){A.auto=null;toast('You have the controls')}else autoFly(A,I)}
   if(K.hov){const hl=K.heli,sp=K.vm*(keys.ShiftLeft||touch.nos?1.8:1);A.yr+=e(I.x*(hl?1.05:1.5)-A.yr,hl?2.6:5);A.a+=A.yr*dt;const lo=hl&&A.y<heliY(A.x,A.z)+.6,f=lo?0:I.y*sp,tx=Math.sin(A.a)*f,tz=Math.cos(A.a)*f;A.vx+=e(tx-A.vx,lo?4:hl?.62:1.9);A.vz+=e(tz-A.vz,lo?4:hl?.62:1.9);A.vy+=e(I.pw*(hl?12:9)-A.vy,hl?1.6:3);if(hl){A.th=A.v/K.vm;if(A.t<2.4)A.vy=Math.min(A.vy,0);else if(A.t<4.6&&!lo0(A))A.vy=Math.max(A.vy,3.5)}else if(A.t<2.2)A.vy=Math.max(A.vy,6);
     A.x+=A.vx*dt;A.z+=A.vz*dt;A.y+=A.vy*dt;const t2=solidTop(A.x,A.z);const fl=Math.max(airH(A.x,A.z)+.25,t2>-1e8&&A.y>t2-1.2?t2+.3:-1e9);if(airHit(A)&&A.y<t3_(A)-.8){A.x=ox_;A.z=oz_;if(save.crash&&Math.hypot(A.vx,A.vz)>6)return airCrash('That wall won.');A.vx*=-.35;A.vz*=-.35;shake=.12}if(A.y<fl){A.y=fl;A.vy=Math.max(0,A.vy)}A.y=Math.min(A.y,g0+(hl?1100:520));const c=Math.cos(A.a),s=Math.sin(A.a),fw=A.vx*s+A.vz*c;if(hl){A.p+=e(-fw*.0042-A.p,3);A.r+=e(-A.yr*Math.min(.42,.1+Math.abs(fw)*.011)-A.r,2.6)}else{A.p+=e(fw*.013-A.p,5);A.r+=e(-A.yr*.16-A.r,5)};A.v=Math.hypot(A.vx,A.vz)}
@@ -155,7 +155,7 @@ function airTick(dt){
   // edges of the world: a gentle turn back
   if(A.x<-9500||A.x>12500||A.z<-7000||A.z>16000){const w=Math.atan2(1500-A.x,3000-A.z),d=Math.atan2(Math.sin(w-A.a),Math.cos(w-A.a));A.a+=clamp(d,-1,1)*dt*.9;if((A.warn=(A.warn||0)-dt)<0){A.warn=6;toast('Turning back to Kigali')}}
   const G=A.g;G.position.set(A.x,A.y,A.z);G.rotation.set(-A.p,A.a,A.kind=='drone'?A.r:A.r,'YXZ');if(G.prop){G.prop.rotation.z+=dt*(6+A.th*60+A.v*.4);const fast=A.th*1.2+A.v*.02;G.prop.visible=fast<1;G.disc.material.opacity=clamp(fast*.3,0,.26)}if(G.heli)heliSpin(G,dt,1);if(G.rots)for(const d of G.rots)d.rotation.y+=dt*40;
-  P.x=clamp(A.x,-C.W+5,C.E-5);P.z=A.z>4500?A.z:clamp(A.z,-C.H+5,C.H-5);P.y=A.y;P.a=A.a;if(A.kind=='drone'){const b=P.body,h=A.home;b.base=null;b.pose='walk';b.helmet=0;b.x=h.x;b.z=h.z;b.y=ground(h.x,h.z);b.a=h.a;b.v=0}
+  if(A.z>TZ0-200){P.x=clamp(A.x,-C.W+5,C.E-5);P.z=A.z}else[P.x,P.z]=clampMap(A.x,A.z,5);P.y=A.y;P.a=A.a;if(A.kind=='drone'){const b=P.body,h=A.home;b.base=null;b.pose='walk';b.helmet=0;b.x=h.x;b.z=h.z;b.y=ground(h.x,h.z);b.a=h.a;b.v=0}
 }
 // a calm sightseeing flight past the best-known places
 const TOURL=['BK Arena','Amahoro Stadium','Parliament and Campaign Against Genocide Museum','Kigali Convention Centre','Kigali Golf Course','Nyabugogo Bus Park','Kigali City Tower','Biryogo Car-Free Street','Mount Kigali','Kigali Convention Centre'];
