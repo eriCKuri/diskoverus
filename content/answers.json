@@ -2,7 +2,7 @@
   "note": "The questions every traveler asks, answered country by country with sources. Shown on the country page (build_answers.py), in Ask Diskover and in search. Topics keep the same ids everywhere: safe, visa, cost, arrive, around, phone, money, health, stay, book, manners. Only facts from a page that was opened; 'checked' is the date it was read. No answer yet? Leave the topic out, never guess. Tone: say what is going on and who says so, then let the traveler decide. Never order people around ('do not go'). Keep the official warning, its source and the insurance point.",
   "countries": {
     "France": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "rate": "€1 was about US$1.07 on 18 December 2026.",
       "topics": [
         {
@@ -88,7 +88,7 @@
           "short": "Citizens of 59 countries, the US and Canada among them, get 90 days without a visa. Most others need a Schengen visa for €90, but EU citizens don't.",
           "points": [
             "The 90 days count in any 180-day period, and for the whole Schengen area, not just France.",
-            "Your passport should be valid for 3 months after the day you plan to leave Schengen.",
+            "Your passport must be less than 10 years old on the day you arrive, and valid for 3 months after the day you plan to leave Schengen.",
             "Since 10 April 2026 the Entry/Exit System is fully in use. The border takes your photo and fingerprints instead of stamping your passport. There's nothing to do before you travel. Children under 12 give no fingerprints.",
             "ETIAS, an online permit for visa-free visitors, is not open yet. The EU plans it for the second quarter of 2027.",
             "Officers may ask for a return ticket, a place to stay, money and health insurance.",
@@ -113,6 +113,10 @@
             {
               "name": "French foreign ministry: EES and ETIAS",
               "url": "https://www.diplomatie.gouv.fr/en/services-to-foreigners/visiting-france/ees-the-new-european-border-entryexit-system-goes-live-on-10-april-2026"
+            },
+            {
+              "name": "UK government: entry rules",
+              "url": "https://www.gov.uk/foreign-travel-advice/france/entry-requirements"
             },
             {
               "name": "European Commission: Schengen visa",
@@ -25341,7 +25345,7 @@
       ]
     },
     "Cuba": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "rate": "The peso has no single price. The street rate reported on 13 December 2026 was about 970 pesos for US$1, but changing money on the street is illegal.",
       "topics": [
         {
@@ -25383,7 +25387,7 @@
         {
           "id": "safe",
           "q": "Is it safe to travel to Cuba right now?",
-          "short": "The situation is serious and changing fast. The US struck military sites in Havana on 28 December 2026, and the UK advises against all but essential travel.",
+          "short": "The situation is serious and changing fast. The US struck military sites in Havana on 28 December 2026, and the UK advises against all travel.",
           "points": [
             "The US says it hit a military site and naval shipyard in the port of Havana. Cuba reported one person wounded. The US president warned of a bigger attack if Cuba responds.",
             "If you're there now, the UK says to stay away from military sites and large gatherings, follow local authorities, and think about whether you need to stay.",
@@ -25468,6 +25472,7 @@
           "short": "Very few. Cuba's international airports have no jet fuel, and only Terminal 3 at Havana airport is working, says the UK.",
           "points": [
             "All Canadian airlines, Air France, Iberia, World2Fly and LATAM have stopped their Cuba flights.",
+            "American Airlines paused its Cuba flights through 1 January 2027, after the strikes. Air Europa and Aeromexico cancelled flights too.",
             "Other airlines are reviewing their routes, so the ways out could shrink further.",
             "The airport to Old Havana or Vedado takes about 30 to 45 minutes by taxi. Use registered yellow taxis. Fake drivers work at the airport."
           ],
@@ -25482,6 +25487,10 @@
             {
               "name": "UK government: Cuba, 28 December 2026",
               "url": "https://www.gov.uk/foreign-travel-advice/cuba"
+            },
+            {
+              "name": "AeroSpace Global News, 29 December 2026",
+              "url": "https://aerospaceglobalnews.com/news/cuba-airspace-restrictions-caribbean-flights/"
             },
             {
               "name": "UK government: safety and laws",
@@ -26869,7 +26878,7 @@
       ]
     },
     "Mongolia": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "rate": "US$1 was about 3,580 tögrög in May 2026.",
       "topics": [
         {
@@ -26950,7 +26959,7 @@
           "q": "Do I need a visa for Mongolia?",
           "short": "US citizens can stay 90 days and Canadians 30 days without a visa. For the UK, Australia and most of Europe, the 30-day visa-free deal ends on 31 December 2026.",
           "points": [
-            "That deal covers 34 countries: the UK, Australia, New Zealand and 31 European ones. We found no news of an extension as of 29 December 2026.",
+            "That deal covers 34 countries: the UK, Australia, New Zealand and 31 European ones. We found no news of an extension as of 30 December 2026.",
             "Germany isn't on the list of 34, so German travelers need to check their own rule.",
             "Mongolia has separate visa-free deals with about 30 more countries, for 14 to 90 days. African and other passports should check with a Mongolian embassy.",
             "Your passport needs 6 months left from the day you arrive.",
@@ -68450,7 +68459,7 @@
       ]
     },
     "Congo": {
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "rate": "The Central African CFA franc: US$1 was about 590 francs, going by the US State Department page from October 2026.",
       "topics": [
         {
@@ -68538,8 +68547,8 @@
           "q": "Do I need a visa for the Republic of Congo?",
           "short": "Yes. US, UK and Canadian visitors need a visa from a Congolese embassy before they travel.",
           "points": [
-            "From 1 January 2027 African nationals are due to enter without a visa. They will still need an online travel permit (ETA).",
-            "An e-visa form is online, with a 30-day tourist visa listed at 17,000 CFA. In December 2026 it was still not confirmed that applications can be sent and approved.",
+            "From 1 January 2027 African nationals are due to enter without a visa. They will still need an online travel permit (ETA), and its price is not announced yet.",
+            "An e-visa form is online, with a 30-day tourist visa listed at 17,000 CFA. The government approved the draft rules for it on 28 December 2026, but I couldn't confirm that applications are being processed yet.",
             "Canada says you can't get the visa at the border.",
             "The US and Canada ask for 6 months left on your passport. The UK says it must be valid for your stay.",
             "A yellow fever certificate is required. Because of Ebola in DR Congo, you may get extra health checks when you arrive."
@@ -68562,6 +68571,10 @@
             {
               "name": "ATTA: e-visa and ETA plans",
               "url": "https://atta.travel/resource/congo-speeds-up-e-visa-and-eta-rollout-ahead-of-visa-free-travel-for-africans.html"
+            },
+            {
+              "name": "VisasNews, 29 December 2026",
+              "url": "https://visasnews.com/en/republic-of-the-congo-confirms-visa-free-travel-for-africans-gives-green-light-to-e-visa-and-eta/"
             }
           ]
         },

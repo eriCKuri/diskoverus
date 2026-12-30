@@ -2,15 +2,15 @@
   "items": [
     {
       "id": "cuba-us-strikes-december-2026",
-      "title": "Cuba: US strikes hit Havana, and the UK advises only essential travel",
+      "title": "Cuba: after US strikes on Havana, the UK advises against all travel",
       "topic": "Safety",
       "area": "Cuba",
       "countries": [
         "Cuba"
       ],
       "body": [
-        "On 28 December 2026 the US said it had carried out military strikes on sites in Havana. The UK government says the situation is uncertain and could get worse quickly. It advises against all but essential travel to the whole country.",
-        "Cuba was already short of fuel, power and water. Foreign Visa and Mastercard cards don't work there either, so visitors rely on cash."
+        "On 28 December 2026 the US said it had carried out military strikes on sites in Havana. The UK government says the situation is uncertain and could change quickly. It now advises against all travel to the whole country, one step up from its earlier advice.",
+        "Several airlines have stopped flying there, and American Airlines paused its Cuba flights through 1 January. Cuba was already short of fuel, power and water. Foreign Visa and Mastercard cards don't work there either, so visitors rely on cash."
       ],
       "tip": "Have a Cuba trip booked? Talk to your airline and your insurer now. Some policies don't cover travel against official advice.",
       "sources": [
@@ -25,10 +25,52 @@
           "author": "",
           "published": "",
           "url": "https://travel.gc.ca/destinations/cuba"
+        },
+        {
+          "name": "AeroSpace Global News: flights to Cuba",
+          "author": "Marisa Garcia",
+          "published": "2026-12-29",
+          "url": "https://aerospaceglobalnews.com/news/cuba-airspace-restrictions-caribbean-flights/"
         }
       ],
       "added": "2026-12-29",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "note": "The UK raised its advice from 'all but essential travel' to 'all travel'. American Airlines paused its Cuba flights through 1 January."
+        }
+      ]
+    },
+    {
+      "id": "kenya-ebola-outbreak-over-december-2026",
+      "title": "Kenya's Ebola outbreak is over, but some health checks stay",
+      "topic": "Health",
+      "area": "Kenya",
+      "countries": [
+        "Kenya"
+      ],
+      "body": [
+        "Kenya declared its Ebola outbreak over on 23 December 2026, after 42 days without a new case. The health ministry counted nine confirmed cases, all from one chain of infection. Two people died and seven recovered.",
+        "The ministry says Kenya is open for travel. Extra monitoring goes on for 90 more days, at entry points too. If you arrive from Uganda, Ethiopia or the DRC, you may get extra health screening."
+      ],
+      "tip": "Flying on to another country after Kenya? Check its entry rules first, because some countries brought in their own checks for people coming from Kenya.",
+      "sources": [
+        {
+          "name": "Kenya Ministry of Health",
+          "author": "",
+          "published": "2026-12-23",
+          "url": "https://www.health.go.ke/kenya-officially-declares-end-ebola-bundibugyo-outbreak"
+        },
+        {
+          "name": "UK government: Kenya entry rules",
+          "author": "",
+          "published": "2026-12-24",
+          "url": "https://www.gov.uk/foreign-travel-advice/kenya/entry-requirements"
+        }
+      ],
+      "added": "2026-12-30",
+      "checked": "2026-12-30",
       "history": []
     },
     {
@@ -255,7 +297,8 @@
       ],
       "body": [
         "Kenya, Tanzania and Uganda will host the Africa Cup of Nations together from 19 June to 17 July 2027. The host cities are Nairobi, Kampala, Hoima, Dar es Salaam, Arusha and Zanzibar.",
-        "June and July are also popular safari months, and Arusha is where many Serengeti trips start. I'd expect rooms and flights around those cities to fill up earlier than usual."
+        "June and July are also popular safari months, and Arusha is where many Serengeti trips start. I'd expect rooms and flights around those cities to fill up earlier than usual.",
+        "Uganda says it will drop its visa fee for visitors from a month before the tournament until a month after it. That was announced in April 2026. I haven't seen the final rules, so you may still have to apply online."
       ],
       "tip": "Going on safari in those weeks? Book your rooms and flights early, even if you don't care about football. For tickets, only trust links from CAF, the organizer.",
       "sources": [
@@ -276,11 +319,28 @@
           "author": "Samson Nderi",
           "published": "2026-12-15",
           "url": "https://hapakenya.com/2026/12/15/kenya-tanzania-uganda-to-each-host-an-opening-ceremony-at-afcon-2027/"
+        },
+        {
+          "name": "The Independent (Uganda): visa waiver",
+          "author": "",
+          "published": "2026-04-07",
+          "url": "https://www.independent.co.ug/uganda-announces-visa-waiver-for-afcon-2027-visitors/"
+        },
+        {
+          "name": "VisasNews: visa waiver",
+          "author": "",
+          "published": "2026-04-07",
+          "url": "https://visasnews.com/en/afcon-2027-uganda-announces-three-months-of-visa-fee-waivers-and-revives-the-idea-of-a-common-visa-with-kenya-and-tanzania/"
         }
       ],
       "added": "2026-12-26",
-      "checked": "2026-12-26",
-      "history": []
+      "checked": "2026-12-30",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "note": "Added Uganda's plan to drop visa fees around the tournament."
+        }
+      ]
     },
     {
       "id": "egypt-visa-levy-january-2027",
@@ -406,7 +466,7 @@
         }
       ],
       "added": "2026-12-24",
-      "checked": "2026-12-24",
+      "checked": "2026-12-30",
       "history": []
     },
     {
@@ -514,11 +574,15 @@
         }
       ],
       "added": "2026-12-23",
-      "checked": "2026-12-25",
+      "checked": "2026-12-30",
       "history": [
         {
           "date": "2026-12-25",
           "note": "Checked the official booking site: the lower prices are still listed, but not for June to October 2026, and there is nothing about 2027 yet."
+        },
+        {
+          "date": "2026-12-30",
+          "note": "Checked the official booking site again: the lower prices are still listed, with nothing about 2027."
         }
       ]
     },
@@ -635,7 +699,7 @@
         }
       ],
       "added": "2026-12-23",
-      "checked": "2026-12-24",
+      "checked": "2026-12-30",
       "history": [
         {
           "date": "2026-12-24",
@@ -746,7 +810,7 @@
       ],
       "body": [
         "Citizens of 34 countries, most of them in Europe plus Australia and New Zealand, can visit Mongolia for up to 30 days without a visa. The current rule runs only until 1 January 2027.",
-        "It was extended at the last minute a year ago, on 31 December 2025. I found no new extension when I checked on 27 December 2026."
+        "It was extended at the last minute a year ago, on 31 December 2025. I found no new extension when I checked on 30 December 2026."
       ],
       "tip": "Going in 2027? Ask a Mongolian embassy before you book, or plan for an e-visa.",
       "sources": [
@@ -764,11 +828,15 @@
         }
       ],
       "added": "2026-12-23",
-      "checked": "2026-12-27",
+      "checked": "2026-12-30",
       "history": [
         {
           "date": "2026-12-27",
           "note": "Checked again: still no extension announced for 2027."
+        },
+        {
+          "date": "2026-12-30",
+          "note": "Checked again, two days before the end: still no extension found."
         }
       ]
     },
@@ -781,8 +849,8 @@
         "Congo"
       ],
       "body": [
-        "The Republic of the Congo says citizens of every African country will be able to enter without a visa from 1 January 2027. Parliament has now passed the law, but reports from 26 and 28 December say the president still has to sign it. This is Congo-Brazzaville, not the Democratic Republic of the Congo.",
-        "It isn't fully free of paperwork. You still have to declare your trip online before you travel, with an online travel authorization (ETA). I couldn't confirm what the ETA costs, or that applications are already being processed."
+        "The Republic of the Congo says citizens of every African country will be able to enter without a visa from 1 January 2027. Parliament has passed the law, and on 28 December the government approved the draft rules for the online permits. I haven't seen the signed law myself. This is Congo-Brazzaville, not the Democratic Republic of the Congo.",
+        "It isn't fully free of paperwork. You still have to declare your trip online before you travel, with an online travel authorization (ETA). It should be valid for 24 months, for stays of up to 90 days, and take about three days. The price isn't announced yet."
       ],
       "tip": "Don't book for early January on this news alone. Ask a Congolese embassy what they accept that week.",
       "sources": [
@@ -809,10 +877,22 @@
           "author": "",
           "published": "2026-12-09",
           "url": "https://visasnews.com/en/congo-ramps-up-preparations-for-its-e-visa-and-eta/"
+        },
+        {
+          "name": "VisasNews: e-visa and ETA approved",
+          "author": "",
+          "published": "2026-12-29",
+          "url": "https://visasnews.com/en/republic-of-the-congo-confirms-visa-free-travel-for-africans-gives-green-light-to-e-visa-and-eta/"
+        },
+        {
+          "name": "Les Dépêches de Brazzaville",
+          "author": "Parfait Wilfried Douniama",
+          "published": "2026-12-26",
+          "url": "https://www.adiac-congo.com/node/172948"
         }
       ],
       "added": "2026-12-23",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "history": [
         {
           "date": "2026-12-27",
@@ -821,6 +901,10 @@
         {
           "date": "2026-12-29",
           "note": "Parliament has passed the law. It still needs the president's signature before it takes effect."
+        },
+        {
+          "date": "2026-12-30",
+          "note": "The government approved the draft rules for the e-visa and the ETA on 28 December. The ETA price is still not announced."
         }
       ]
     },
