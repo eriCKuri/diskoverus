@@ -60,7 +60,7 @@ function glbTick(){
   for(const O of GLB.have.values())if(O.on&&(O.on!=v||O!=M))glbOff(O);
   if(M&&M.lods&&race)f1Rivals(M);if(!id)return;if(!M){if(!GLB.busy&&!GLB.bad[id])glbGet(id);return}
   // the helmet view uses the game's own model, because it has a cockpit
-  const show=!(v.kind=='race'&&view==2&&!v.rb&&race.st!='set'&&race.st!='podium');if(!show){if(M.on)glbOff(M);return}
+  const show=!(v.kind=='race'&&view>1&&view<5&&!v.rb&&race.st!='set'&&race.st!='podium');if(!show){if(M.on)glbOff(M);return}
   if(M.on!=v)glbOn(M,v);else if(v.glbN!=v.g.children.length)glbHide(v,true);
   M.use=++GLB.n;if(M.paint){const L=f1Look(save.team,1),k=JSON.stringify(L);if(M.tint!==k){M.tint=k;f1Wear(M.paint,L,[.4,.6,1][Q])}M.zones[0].visible=!(v.off&&v.off.fw);M.zones[1].visible=!(v.off&&v.off.rw)}
   else{const c=(save.gc||{})[id]||'';if(M.tint!==c){M.tint=c;for(const m of M.mats)if(m.isPaint){if(c)m.color.copy(col(c));else m.color.copy(m.c0)}}}

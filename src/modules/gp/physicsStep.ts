@@ -16,6 +16,7 @@ export class FixedStep {
 
 export interface CarState { x: number; z: number; a: number; u: number; w: number; r: number; steer: number; th: number; slipF: number; slipR: number; ax: number }
 export interface CarInput {
+  quick?: number;                          // steering speed chosen by the player
   steer: number; pedal: number;            // -1 to 1; pedal below zero is the brake
   grip: number; slope: number;             // 1 is dry tarmac; sine of the climb
   drs: boolean; ers: boolean; kerb: boolean; air: boolean; direct: boolean; rolling: number;
@@ -53,7 +54,7 @@ export function stepCar(s: CarState, i: CarInput): void {
   a -= B.drag * s.u * av * (i.drs ? TUNE.drs.drag : 1); a += extraPush(av, th, i); s.ax = a;
   // steering: full lock always asks for just under the most the front tyres can give at this speed
   const x = Math.sign(i.steer) * Math.pow(Math.abs(i.steer), i.direct ? 1 : 1.25), back = Math.abs(x) < Math.abs(s.steer) || x * s.steer < 0;
-  s.steer += clamp(x - s.steer, -1, 1) * (1 - Math.exp(-dt * (i.direct ? 13 : back ? 10 : 6.2 - Math.min(2, av * 0.035))));
+  s.steer += clamp(x - s.steer, -1, 1) * (1 - Math.exp(-dt * ((i.direct ? 13 : back ? 10 : 6.2 - Math.min(2, av * 0.035)) * (i.quick || 1))));
   const cap = grip * G.base * (1 + av * G.perSpeed), kin = Math.atan(cap * L / Math.max(av * av, 9)), delta = s.steer * Math.min(B.lock, kin + G.slipPeak * 0.92 * clamp((av - 5) / 10, 0, 1));
   const blend = i.air ? 0 : clamp((av - 5) / 6, 0, 1);
   if (blend > 0) {

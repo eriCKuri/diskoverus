@@ -43,6 +43,8 @@ export const TUNE = {
 export const CAMERA = {
   // 0.65 m behind the steering wheel, 0.68 m above the cockpit floor (which lies 0.15 m above the road), one eye beside the strut so it never hides the apex
   helmet: { p: [0.032, 0.83, -0.13], hfov: 90, hfovFast: 95, lean: [3, 8], gaze: 0.20, pitch: -4.5 },
+  over: { p: [0, 1.46, -0.50], pitch: -31, fov: 74, lean: 3 },
+  pod: { p: [0.40, 1.36, -0.98], pitch: -12, fov: 62, lean: 2 },
   chase: { back: 4.8, up: 1.45, tilt: -12, fov: 50, minArm: 1.9, wallGap: 0.55 },
   tv: { every: 230, fov: [7, 52] },
   top: { height: 24, fov: 44 },

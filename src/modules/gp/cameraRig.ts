@@ -2,9 +2,9 @@ import { CAMERA, SIZE } from './carDimensions';
 import type { WorldContract } from './worldContract';
 /** Four cameras. They only move the camera: no geometry is built or changed. */
 export type V3 = [number, number, number];
-export type Mode = 'helmet' | 'chase' | 'tv' | 'top';
+export type Mode = 'helmet' | 'over' | 'pod' | 'chase' | 'tv' | 'top';
 export const MODES: readonly { id: Mode; view: number; label: string }[] = [
-  { id: 'chase', view: 0, label: 'Chase' }, { id: 'helmet', view: 2, label: 'Helmet' }, { id: 'tv', view: 5, label: 'TV' }, { id: 'top', view: 6, label: 'From above' }];
+  { id: 'chase', view: 0, label: 'Behind the car' }, { id: 'over', view: 3, label: 'Cockpit' }, { id: 'pod', view: 4, label: 'On top of the car' }, { id: 'helmet', view: 2, label: 'Driver’s eyes' }, { id: 'tv', view: 5, label: 'TV' }, { id: 'top', view: 6, label: 'From above' }];
 export interface CarPose { x: number; y: number; z: number; a: number; pitch: number; speed: number; yawRate: number; braking: number; left: V3; up: V3; fwd: V3; s: number }
 export interface Screen { aspect: number; portrait: boolean }
 export interface Shot { p: V3; look: V3; up: V3; fov: number; near: number }
@@ -23,7 +23,7 @@ export class CameraRig {
   }
   update(mode: Mode, c: CarPose, w: WorldContract, scr: Screen, dt: number, look = 0, shake = 0): Shot & { cut: boolean } {
     const cut = this.mode !== mode; if (cut) { this.yaw = c.a; this.arm = CAMERA.chase.back; this.stand = -1; this.gaze = this.lean = this.nod = 0; } this.mode = mode;
-    const shot = mode === 'helmet' ? this.helmet(c, scr, dt, look, shake) : mode === 'chase' ? this.chase(c, w, scr, dt, shake) : mode === 'tv' ? this.tv(c, w, scr) : this.top(c, scr, dt);
+    const shot = mode === 'helmet' ? this.helmet(c, scr, dt, look, shake) : mode === 'over' || mode === 'pod' ? this.mounted(mode, c, scr, dt, look, shake) : mode === 'chase' ? this.chase(c, w, scr, dt, shake) : mode === 'tv' ? this.tv(c, w, scr) : this.top(c, scr, dt);
     return { ...shot, cut };
   }
   private helmet(c: CarPose, scr: Screen, dt: number, look: number, shake: number): Shot {
@@ -35,6 +35,14 @@ export class CameraRig {
     const dir = along([0, 0, 0], [c.fwd, Math.cos(y) * Math.cos(pit)], [c.left, Math.sin(y) * Math.cos(pit)], [c.up, Math.sin(pit)]), up = along([0, 0, 0], [c.up, Math.cos(this.lean)], [c.left, Math.sin(this.lean)]);
     const h = (wide ? H.hfovFast : H.hfov + (H.hfovFast - H.hfov) * clamp(c.speed / 90, 0, 1)) * RAD;
     return { p, look: along(p, [dir, 10]), up, near: 0.05, fov: Math.min(scr.portrait ? 82 : 74, 2 * Math.atan(Math.tan(h / 2) / scr.aspect) / RAD) };
+  }
+  /** Cameras bolted to the car: over the driver's helmet, or beside the air intake. */
+  private mounted(mode: 'over' | 'pod', c: CarPose, scr: Screen, dt: number, look: number, shake: number): Shot {
+    const M = CAMERA[mode], k = 1 - Math.exp(-dt * 6), lat = clamp(c.yawRate * c.speed / 30, -1, 1);
+    this.gaze += (clamp(c.yawRate * 0.14, -0.14, 0.14) - this.gaze) * k; this.lean += (lat * M.lean * RAD - this.lean) * k; this.nod += (-0.010 * c.braking - this.nod) * k;
+    const p = along([c.x, c.y, c.z], [c.left, M.p[0]], [c.up, M.p[1] + shake * 0.12], [c.fwd, M.p[2]]), pit = (M.pitch - (scr.portrait ? 3 : 0)) * RAD + this.nod, y = this.gaze + look;
+    const dir = along([0, 0, 0], [c.fwd, Math.cos(y) * Math.cos(pit)], [c.left, Math.sin(y) * Math.cos(pit)], [c.up, Math.sin(pit)]), up = along([0, 0, 0], [c.up, Math.cos(this.lean)], [c.left, Math.sin(this.lean)]);
+    return { p, look: along(p, [dir, 10]), up, near: 0.06, fov: (scr.portrait ? 82 : M.fov) + Math.min(6, c.speed * 0.07) };
   }
   private chase(c: CarPose, w: WorldContract, scr: Screen, dt: number, shake: number): Shot {
     const C = CAMERA.chase, half = SIZE.wheelbase / 2; this.yaw += wrap(c.a - this.yaw) * (1 - Math.exp(-dt * (3.4 + c.speed * 0.10)));

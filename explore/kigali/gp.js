@@ -52,6 +52,8 @@
   }, CAMERA = {
     // 0.65 m behind the steering wheel, 0.68 m above the cockpit floor (which lies 0.15 m above the road), one eye beside the strut so it never hides the apex
     helmet: { p: [0.032, 0.83, -0.13], hfov: 90, hfovFast: 95, lean: [3, 8], gaze: 0.2, pitch: -4.5 },
+    over: { p: [0, 1.46, -0.5], pitch: -31, fov: 74, lean: 3 },
+    pod: { p: [0.4, 1.36, -0.98], pitch: -12, fov: 62, lean: 2 },
     chase: { back: 4.8, up: 1.45, tilt: -12, fov: 50, minArm: 1.9, wallGap: 0.55 },
     tv: { every: 230, fov: [7, 52] },
     top: { height: 24, fov: 44 }
@@ -102,7 +104,7 @@
     let th = Math.abs(s.th) < 0.02 ? 0 : s.th, grip = i.grip * (i.kerb ? G.kerb : 1), a = 0;
     i.air || (th > 0 ? a = s.u < -0.3 ? 9 * grip : Math.min(B.accel * grip, B.powerPerKg * i.power / Math.max(av, 3)) * th : th < 0 ? a = s.u > 0.4 ? B.brake * grip * th : av < 6 ? 3.2 * th : 0 : a = -Math.sign(s.u) * Math.min(av / dt, 1.1), (i.pedal || av > 0.7) && (a -= 9.81 * i.slope * 0.85), av > 0.3 && (a -= Math.sign(s.u) * i.rolling)), a -= B.drag * s.u * av * (i.drs ? TUNE.drs.drag : 1), a += extraPush(av, th, i), s.ax = a;
     let x = Math.sign(i.steer) * Math.pow(Math.abs(i.steer), i.direct ? 1 : 1.25), back = Math.abs(x) < Math.abs(s.steer) || x * s.steer < 0;
-    s.steer += clamp(x - s.steer, -1, 1) * (1 - Math.exp(-dt * (i.direct ? 13 : back ? 10 : 6.2 - Math.min(2, av * 0.035))));
+    s.steer += clamp(x - s.steer, -1, 1) * (1 - Math.exp(-dt * ((i.direct ? 13 : back ? 10 : 6.2 - Math.min(2, av * 0.035)) * (i.quick || 1))));
     let cap = grip * G.base * (1 + av * G.perSpeed), kin = Math.atan(cap * L / Math.max(av * av, 9)), delta = s.steer * Math.min(B.lock, kin + G.slipPeak * 0.92 * clamp((av - 5) / 10, 0, 1)), blend = i.air ? 0 : clamp((av - 5) / 6, 0, 1);
     if (blend > 0) {
       let vx = Math.max(av, 4), use = clamp(Math.abs(th < 0 ? B.brake * th : a) / B.brake, 0, 1), ell = Math.sqrt(1 - 0.3 * use * use);
@@ -141,8 +143,10 @@
     MODES: () => MODES
   });
   var MODES = [
-    { id: "chase", view: 0, label: "Chase" },
-    { id: "helmet", view: 2, label: "Helmet" },
+    { id: "chase", view: 0, label: "Behind the car" },
+    { id: "over", view: 3, label: "Cockpit" },
+    { id: "pod", view: 4, label: "On top of the car" },
+    { id: "helmet", view: 2, label: "Driver\u2019s eyes" },
     { id: "tv", view: 5, label: "TV" },
     { id: "top", view: 6, label: "From above" }
   ], RAD = Math.PI / 180, clamp2 = (v, a, b) => v < a ? a : v > b ? b : v, wrap = (a) => Math.atan2(Math.sin(a), Math.cos(a)), along = (o, ...t) => {
@@ -175,13 +179,20 @@
     }
     update(mode, c, w, scr, dt, look = 0, shake = 0) {
       let cut = this.mode !== mode;
-      return cut && (this.yaw = c.a, this.arm = CAMERA.chase.back, this.stand = -1, this.gaze = this.lean = this.nod = 0), this.mode = mode, { ...mode === "helmet" ? this.helmet(c, scr, dt, look, shake) : mode === "chase" ? this.chase(c, w, scr, dt, shake) : mode === "tv" ? this.tv(c, w, scr) : this.top(c, scr, dt), cut };
+      return cut && (this.yaw = c.a, this.arm = CAMERA.chase.back, this.stand = -1, this.gaze = this.lean = this.nod = 0), this.mode = mode, { ...mode === "helmet" ? this.helmet(c, scr, dt, look, shake) : mode === "over" || mode === "pod" ? this.mounted(mode, c, scr, dt, look, shake) : mode === "chase" ? this.chase(c, w, scr, dt, shake) : mode === "tv" ? this.tv(c, w, scr) : this.top(c, scr, dt), cut };
     }
     helmet(c, scr, dt, look, shake) {
       let H = CAMERA.helmet, k = 1 - Math.exp(-dt * 7), lat = c.yawRate * c.speed, g = clamp2(Math.abs(lat) / 30, 0, 1), lean = g < 0.06 ? 0 : Math.sign(lat) * (H.lean[0] * Math.min(1, (g - 0.06) * 6) + (H.lean[1] - H.lean[0]) * g) * RAD;
       this.gaze += (clamp2(c.yawRate * H.gaze, -0.2, 0.2) - this.gaze) * k, this.lean += (lean - this.lean) * k, this.nod += (-0.012 * c.braking - this.nod) * k;
       let p = along([c.x, c.y, c.z], [c.left, H.p[0] + this.lean * 0.1], [c.up, H.p[1] + shake * 0.1], [c.fwd, H.p[2] + this.nod * 0.8]), wide = scr.aspect > 1.8, pit = (H.pitch - (wide ? 2.5 : 0) - (scr.portrait ? 7 : 0)) * RAD + this.nod, y = this.gaze + look, dir = along([0, 0, 0], [c.fwd, Math.cos(y) * Math.cos(pit)], [c.left, Math.sin(y) * Math.cos(pit)], [c.up, Math.sin(pit)]), up = along([0, 0, 0], [c.up, Math.cos(this.lean)], [c.left, Math.sin(this.lean)]), h2 = (wide ? H.hfovFast : H.hfov + (H.hfovFast - H.hfov) * clamp2(c.speed / 90, 0, 1)) * RAD;
       return { p, look: along(p, [dir, 10]), up, near: 0.05, fov: Math.min(scr.portrait ? 82 : 74, 2 * Math.atan(Math.tan(h2 / 2) / scr.aspect) / RAD) };
+    }
+    /** Cameras bolted to the car: over the driver's helmet, or beside the air intake. */
+    mounted(mode, c, scr, dt, look, shake) {
+      let M = CAMERA[mode], k = 1 - Math.exp(-dt * 6), lat = clamp2(c.yawRate * c.speed / 30, -1, 1);
+      this.gaze += (clamp2(c.yawRate * 0.14, -0.14, 0.14) - this.gaze) * k, this.lean += (lat * M.lean * RAD - this.lean) * k, this.nod += (-0.01 * c.braking - this.nod) * k;
+      let p = along([c.x, c.y, c.z], [c.left, M.p[0]], [c.up, M.p[1] + shake * 0.12], [c.fwd, M.p[2]]), pit = (M.pitch - (scr.portrait ? 3 : 0)) * RAD + this.nod, y = this.gaze + look, dir = along([0, 0, 0], [c.fwd, Math.cos(y) * Math.cos(pit)], [c.left, Math.sin(y) * Math.cos(pit)], [c.up, Math.sin(pit)]), up = along([0, 0, 0], [c.up, Math.cos(this.lean)], [c.left, Math.sin(this.lean)]);
+      return { p, look: along(p, [dir, 10]), up, near: 0.06, fov: (scr.portrait ? 82 : M.fov) + Math.min(6, c.speed * 0.07) };
     }
     chase(c, w, scr, dt, shake) {
       let C = CAMERA.chase, half = SIZE.wheelbase / 2;
