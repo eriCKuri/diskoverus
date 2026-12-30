@@ -37,7 +37,7 @@ function place(v,snap,dt=.0166){       // sit the body on its wheels, on its spr
   const c=Math.cos(v.a),s=Math.sin(v.a),L=v.K.wb*.5,f=ground(v.x+s*L,v.z+c*L),b=ground(v.x-s*L,v.z-c*L),gy=(f+b)/2,k=snap?1:1-Math.exp(-dt*13);
   v.pitch+=(-Math.atan2(f-b,2*L)-v.pitch)*k;let rr;if(v.K.two)rr=-Math.atan((v.yr||0)*v.v/9.81)*.95;else{const w=.75;rr=Math.atan2(ground(v.x+c*w,v.z-s*w)-ground(v.x-c*w,v.z+s*w),2*w)}v.roll+=(rr-v.roll)*(snap?1:1-Math.exp(-dt*(v.K.two?8:12)));
   if(snap||v.y<gy){if(!snap&&v.b!==undefined&&v.y>-1e8)v.b=clamp((v.b||0)-(gy-v.y)*.75,-.16,.16);v.y=gy;if(snap){v.vy=0;v.b=0;v.bv=0}}v.gy=gy;
-  _e.set(v.pitch+(v.ap||0),v.a,v.roll+(v.ar||0),'YXZ');v.g.matrix.compose(_v.set(v.x,v.y+(v.b||0),v.z),_q.setFromEuler(_e),_s.set(1,1,1));_e.order='XYZ';v.g.matrixWorldNeedsUpdate=true;
+  _e.set(v.pitch+(v.ap||0),v.a,v.roll+(v.ar||0),'YXZ');v.g.matrix.compose(_v.set(v.x,v.y+(v.b||0),v.z),_q.setFromEuler(_e),_s.set(v.kind=='race'?1.11:1,1,1));_e.order='XYZ';v.g.matrixWorldNeedsUpdate=true;
   if(v.wh.length)for(const w of v.wh){if(w.sw){w.rotation.set(-.42,0,-v.steer*1.7);continue}if(w.crank)w.rotation.x=v.ped||0;else{w.rotation.x=v.spin/w.position.y;if(w.sw){w.rotation.set(-.42,0,-v.steer*1.7);continue}w.rotation.y=w.front?v.steer*v.K.st/(1+Math.abs(v.v)*.07):0}}
 }
 function riders(v){if(v.riders)for(const p of v.riders){p.base=v.g.matrix;p.x=v.x;p.z=v.z}}
