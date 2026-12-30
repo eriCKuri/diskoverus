@@ -114,11 +114,11 @@ function trkNear(v){const p=TRK.p,n=p.length-1;let i=v.ti,b=1e9,k=0;if(i===undef
 const aid=()=>save.aid===undefined?race?2:1:save.aid,sens=()=>save.sens||1;
 function helpDrive(v,I){
   if(v!=P.car||I.hand)return I;const av=Math.abs(v.v),me=race&&race.auto;
-  if(v.kind=='race'&&v.z>TZ0){if(!aid()&&!me)return I;const q=trkNear(v),L=TRK.len,lk=7+av*.42,f=at(TRK,(q.s+lk)%L),ln=RC?RC.line(q.s+lk):0;let o=RC?clamp(lerp(q.o,ln,me?.7:aid()>1?.55:.4),-5.2,5.2):clamp(q.o,-3.6,3.6)*.8,vm=99;
+  if(v.kind=='race'&&v.z>TZ0){if(!aid()&&!me)return I;const q=trkNear(v),L=TRK.len,lk=7+av*.42,f=at(TRK,(q.s+lk)%L),ln=RC?RC.line(q.s+lk):0;let o=RC?clamp(lerp(q.o,ln,me?.7:aid()>1?.55:.4),-6.8,6.8):clamp(q.o,-3.6,3.6)*.8,vm=99;
     if(RC)vm=Math.min(RC.spd(q.s+av*.12),RC.spd(q.s+av*.3)+3)*(me?1:1.03)*(v.gk||1)*(1-WET.uW.value*.04)+(v.drs&&RC.spd(q.s+av*1.2)>RC.spd(q.s)-5?7:0);else for(let d=6;d<av*2.4+25;d+=9){const c=Math.abs(TRK.curv((q.s+d)%L)),u=Math.sqrt(27/Math.max(c,.0006));vm=Math.min(vm,Math.sqrt(u*u+2*17*Math.max(0,d-6)))}
-    if(me)for(const r of rivals){if(r.gone||r.pit)continue;let ds=r.s-q.s;ds=((ds+L/2)%L+L)%L-L/2;const dl=r.o-q.o;if(ds>0&&ds<9+av*.5&&Math.abs(dl)<2.5){o=clamp(r.o>0?r.o-2.7:r.o+2.7,-5.4,5.4);if(ds<9+Math.max(0,av-r.v)*1.1)vm=Math.min(vm,Math.max(0,r.v+(ds-7)*.8))}else if(Math.abs(ds)<6.5&&Math.abs(dl)<4)o=dl>0?Math.min(o,r.o-2.5):Math.max(o,r.o+2.5)}
+    if(me||aid()>1&&race)for(const r of rivals){if(r.gone||r.pit)continue;let ds=r.s-q.s;ds=((ds+L/2)%L+L)%L-L/2;const dl=r.o-q.o;if(ds>0&&ds<9+av*.5&&Math.abs(dl)<2.7){v.near=clock;o=clamp(r.o>0?r.o-2.7:r.o+2.7,-7,7);if(ds<9+Math.max(0,av-r.v)*1.1)vm=Math.min(vm,Math.max(0,r.v+(ds-7)*.8))}else if(Math.abs(ds)<6.5&&Math.abs(dl)<4)o=dl>0?Math.min(o,r.o-2.5):Math.max(o,r.o+2.5)}
     const tx=f[0]-f[3]*o,tz=f[1]+f[2]*o,w=Math.atan2(tx-v.x,tz-v.z),e=Math.atan2(Math.sin(w-v.a),Math.cos(w-v.a)),st=clamp(e*3.1,-1,1);P.brk=av>vm+1;let y=me?(av<vm-.5?1:0):I.y;if(av>vm)y=Math.min(y,-clamp((av-vm)*.2,.1,me?1:.8));
-    if(me)return{...I,x:st,y,soft:1};if(aid()<2)return{...I,y};return{...I,x:clamp(I.x+st*(Math.abs(I.x)<.08?.62:I.x*st>0?.4:.1),-1,1),y}}
+    if(me)return{...I,x:st,y,soft:1};if(aid()<2)return{...I,y};return{...I,x:clamp(I.x+st*(Math.abs(I.x)<.08?v.near>clock-.4?.95:.75:I.x*st>0?.4:.1),-1,1),y}}
   if(auto||aid()<2)return I;
   const r=P.nr;if(r&&r.e&&!r.e.ped&&Math.abs(I.x)<.1&&av>4&&r.d<9){const q=at(r.e,r.s);let w=Math.atan2(q[2],q[3]);if(Math.cos(w-v.a)<0)w+=Math.PI;const e=Math.atan2(Math.sin(w-v.a),Math.cos(w-v.a));if(Math.abs(e)<.5)return{...I,x:clamp(e*1.5,-.5,.5),soft:1}}
   return I}
