@@ -272,58 +272,66 @@
       ]
     },
     "Rwanda": {
-      "checked": "2026-12-24",
-      "what": "visa rules, visa fee and gorilla permit offer",
+      "checked": "2026-12-30",
+      "what": "entry rules, safety advice and gorilla permit prices",
       "links": [
         {
-          "name": "Rwanda immigration: visitor visas",
-          "url": "https://www.migration.gov.rw/visa/visitors-visa"
-        },
-        {
-          "name": "Visit Rwanda: park offers",
-          "url": "https://visitrwanda.com/special-national-park-offers/"
+          "name": "Rwanda Development Board: gorilla permits",
+          "url": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/mountain-gorilla-tracking"
         },
         {
           "name": "UK government: Rwanda entry rules",
           "url": "https://www.gov.uk/foreign-travel-advice/rwanda/entry-requirements"
+        },
+        {
+          "name": "UK government: Rwanda safety",
+          "url": "https://www.gov.uk/foreign-travel-advice/rwanda"
         }
       ]
     },
     "Kenya": {
-      "checked": "2026-12-24",
-      "what": "eTA and travel insurance rules",
+      "checked": "2026-12-30",
+      "what": "eTA and insurance rules, safety advice and the end of the Ebola outbreak",
       "links": [
         {
-          "name": "Kenya Embassy, Ankara: travel insurance",
-          "url": "https://mfa.go.ke/missions/ankara/news/mandatory-travel-health-insurance-for-inbound-travellers-to-kenya"
+          "name": "Kenya Ministry of Health",
+          "url": "https://www.health.go.ke/kenya-officially-declares-end-ebola-bundibugyo-outbreak"
         },
         {
           "name": "UK government: Kenya entry rules",
           "url": "https://www.gov.uk/foreign-travel-advice/kenya/entry-requirements"
+        },
+        {
+          "name": "UK government: Kenya safety",
+          "url": "https://www.gov.uk/foreign-travel-advice/kenya"
         }
       ]
     },
     "Uganda": {
-      "checked": "2026-12-24",
-      "what": "visa rules",
+      "checked": "2026-12-30",
+      "what": "visa rules and US safety advice",
       "links": [
         {
-          "name": "Uganda immigration: tourist visa",
-          "url": "https://www.immigration.go.ug/services/tourist-visa"
+          "name": "UK government: Uganda entry rules",
+          "url": "https://gov.uk/foreign-travel-advice/uganda/entry-requirements"
         },
         {
-          "name": "UK government: Uganda entry rules",
-          "url": "https://www.gov.uk/foreign-travel-advice/uganda/entry-requirements"
+          "name": "US State Department",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/uganda.html"
         }
       ]
     },
     "Tanzania": {
-      "checked": "2026-12-24",
-      "what": "visa and travel insurance rules",
+      "checked": "2026-12-30",
+      "what": "visa and insurance rules, safety advice",
       "links": [
         {
           "name": "UK government: Tanzania entry rules",
-          "url": "https://www.gov.uk/foreign-travel-advice/tanzania/entry-requirements"
+          "url": "https://gov.uk/foreign-travel-advice/tanzania/entry-requirements"
+        },
+        {
+          "name": "UK government: Tanzania safety",
+          "url": "https://www.gov.uk/foreign-travel-advice/tanzania"
         }
       ]
     },
@@ -382,8 +390,8 @@
       ]
     },
     "France": {
-      "checked": "2026-12-25",
-      "what": "visa rules for UK passports",
+      "checked": "2026-12-30",
+      "what": "visa-free stay, passport and border rules",
       "links": [
         {
           "name": "UK government: France entry rules",
@@ -392,8 +400,8 @@
       ]
     },
     "Japan": {
-      "checked": "2026-12-25",
-      "what": "visa rules",
+      "checked": "2026-12-30",
+      "what": "visa-free countries and lengths of stay",
       "links": [
         {
           "name": "Japan Ministry of Foreign Affairs: visa-free entry",
@@ -1140,11 +1148,11 @@
       ]
     },
     "Cuba": {
-      "checked": "2026-12-29",
-      "what": "safety advice, visa rules and practical answers",
+      "checked": "2026-12-30",
+      "what": "safety advice",
       "links": [
         {
-          "name": "UK government: Cuba, 28 December 2026",
+          "name": "UK government: Cuba",
           "url": "https://www.gov.uk/foreign-travel-advice/cuba"
         },
         {
@@ -1878,20 +1886,16 @@
       ]
     },
     "Saudi Arabia": {
-      "checked": "2026-12-29",
-      "what": "safety advice, visa rules and practical answers",
+      "checked": "2026-12-30",
+      "what": "visa options and safety advice",
       "links": [
         {
-          "name": "UK government",
+          "name": "UK government: Saudi Arabia entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia/entry-requirements"
+        },
+        {
+          "name": "UK government: Saudi Arabia safety",
           "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
-        },
-        {
-          "name": "UK government: safety and laws",
-          "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia/safety-and-security"
-        },
-        {
-          "name": "US State Department",
-          "url": "https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html"
         }
       ]
     },
