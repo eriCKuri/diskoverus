@@ -182,38 +182,26 @@
       ]
     },
     "Mongolia": {
-      "checked": "2026-12-29",
-      "what": "safety advice, visa rules and practical answers",
+      "checked": "2026-12-31",
+      "what": "visa rules",
       "links": [
         {
-          "name": "UK government: Mongolia",
-          "url": "https://www.gov.uk/foreign-travel-advice/mongolia"
-        },
-        {
-          "name": "UK government: safety",
-          "url": "https://www.gov.uk/foreign-travel-advice/mongolia/safety-and-security"
-        },
-        {
-          "name": "US State Department",
-          "url": "https://travel.state.gov/en/international-travel/travel-advisories/mongolia.html"
+          "name": "UK government: Mongolia entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/mongolia/entry-requirements"
         }
       ]
     },
     "Thailand": {
-      "checked": "2026-12-29",
-      "what": "safety advice, visa rules and practical answers",
+      "checked": "2026-12-31",
+      "what": "visa rules and areas with a warning",
       "links": [
         {
-          "name": "UK government: Thailand",
-          "url": "https://www.gov.uk/foreign-travel-advice/thailand"
+          "name": "UK government: Thailand entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements"
         },
         {
-          "name": "UK government: safety and laws",
-          "url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security"
-        },
-        {
-          "name": "US State Department",
-          "url": "https://travel.state.gov/en/international-travel/travel-advisories/thailand.html"
+          "name": "UK government: Thailand, areas with a warning",
+          "url": "https://www.gov.uk/foreign-travel-advice/thailand/regional-risks"
         }
       ]
     },
@@ -254,20 +242,16 @@
       ]
     },
     "Egypt": {
-      "checked": "2026-12-29",
-      "what": "safety advice, visa rules and practical answers",
+      "checked": "2026-12-31",
+      "what": "visa rules and safety advice",
       "links": [
         {
-          "name": "UK government: warnings",
+          "name": "UK government: Egypt entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/egypt/entry-requirements"
+        },
+        {
+          "name": "UK government: Egypt safety",
           "url": "https://www.gov.uk/foreign-travel-advice/egypt"
-        },
-        {
-          "name": "UK government: safety and laws",
-          "url": "https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security"
-        },
-        {
-          "name": "US State Department",
-          "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.egy.html"
         }
       ]
     },
@@ -698,20 +682,16 @@
       ]
     },
     "Congo": {
-      "checked": "2026-12-29",
-      "what": "safety advice, visa rules and practical answers",
+      "checked": "2026-12-31",
+      "what": "visa rules and safety advice",
       "links": [
         {
-          "name": "UK government: travel advice",
+          "name": "UK government: Congo entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/congo/entry-requirements"
+        },
+        {
+          "name": "UK government: Congo safety",
           "url": "https://www.gov.uk/foreign-travel-advice/congo"
-        },
-        {
-          "name": "UK government: safety and laws",
-          "url": "https://www.gov.uk/foreign-travel-advice/congo/safety-and-security"
-        },
-        {
-          "name": "UK government: health",
-          "url": "https://www.gov.uk/foreign-travel-advice/congo/health"
         }
       ]
     },
@@ -1148,20 +1128,12 @@
       ]
     },
     "Cuba": {
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "what": "safety advice",
       "links": [
         {
           "name": "UK government: Cuba",
           "url": "https://www.gov.uk/foreign-travel-advice/cuba"
-        },
-        {
-          "name": "US State Department",
-          "url": "https://travel.state.gov/en/international-travel/travel-advisories/cuba.html"
-        },
-        {
-          "name": "Government of Canada",
-          "url": "https://travel.gc.ca/destinations/cuba"
         }
       ]
     },

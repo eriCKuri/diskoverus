@@ -1,6 +1,37 @@
 {
   "items": [
     {
+      "id": "malaysia-arrival-card-health-declaration-2027",
+      "title": "Malaysia adds health questions to its arrival card from 1 January 2027",
+      "topic": "Entry rules",
+      "area": "Malaysia",
+      "countries": [
+        "Malaysia"
+      ],
+      "body": [
+        "Malaysia's digital arrival card gets a second part on 1 January 2027: a health declaration. Most visitors who fill in the card today will have to do both parts. The Home Ministry announced it on 16 December 2026.",
+        "The card is also moving to the MyNIISe app and the NIISe website, in stages. The ministry hasn't said yet what the health questions will be, or when each stage starts."
+      ],
+      "tip": "Fill in the card in the 3 days before you land, and start from the immigration department's own website, imi.gov.my. Leave some extra time at the border in the first weeks.",
+      "sources": [
+        {
+          "name": "VisasNews, on the Home Ministry announcement",
+          "author": "",
+          "published": "2026-12-16",
+          "url": "https://visasnews.com/en/malaysia-to-add-health-declaration-to-digital-arrival-card-mdac-starting-january-1-2027/"
+        },
+        {
+          "name": "The Malaysian Guide",
+          "author": "",
+          "published": "2026-12-24",
+          "url": "https://www.themalaysianguide.com/news/2026-12-24-malaysia-arrival-card-health-declaration-2027/"
+        }
+      ],
+      "added": "2026-12-31",
+      "checked": "2026-12-31",
+      "history": []
+    },
+    {
       "id": "cuba-us-strikes-december-2026",
       "title": "Cuba: after US strikes on Havana, the UK advises against all travel",
       "topic": "Safety",
@@ -10,14 +41,14 @@
       ],
       "body": [
         "On 28 December 2026 the US said it had carried out military strikes on sites in Havana. The UK government says the situation is uncertain and could change quickly. It now advises against all travel to the whole country, one step up from its earlier advice.",
-        "Several airlines have stopped flying there, and American Airlines paused its Cuba flights through 1 January. Cuba was already short of fuel, power and water. Foreign Visa and Mastercard cards don't work there either, so visitors rely on cash."
+        "Many airlines have stopped flying there, and the UK says none of Cuba's international airports has aviation fuel. Copa started flying from Havana to Panama again on 30 December. Cuba is also short of power and water. Foreign Visa and Mastercard cards don't work there either, so visitors rely on cash."
       ],
       "tip": "Have a Cuba trip booked? Talk to your airline and your insurer now. Some policies don't cover travel against official advice.",
       "sources": [
         {
           "name": "UK government: Cuba",
           "author": "",
-          "published": "2026-12-28",
+          "published": "2026-12-30",
           "url": "https://www.gov.uk/foreign-travel-advice/cuba"
         },
         {
@@ -34,11 +65,15 @@
         }
       ],
       "added": "2026-12-29",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "date": "2026-12-30",
           "note": "The UK raised its advice from 'all but essential travel' to 'all travel'. American Airlines paused its Cuba flights through 1 January."
+        },
+        {
+          "date": "2026-12-31",
+          "note": "Copa's flights from Havana to Panama started again on 30 December. The UK still advises against all travel."
         }
       ]
     },
@@ -344,34 +379,45 @@
     },
     {
       "id": "egypt-visa-levy-january-2027",
-      "title": "Egypt's visa could cost about $3 more from 1 January 2027",
+      "title": "Egypt's single-entry visa goes from $30 to $33 on 1 January 2027",
       "topic": "Fees",
       "area": "Egypt",
       "countries": [
         "Egypt"
       ],
       "body": [
-        "A levy that is part of the price of Egypt's visas goes from $12 to $15 on 1 January 2027. The government decree was published in August 2026. You may see headlines about a new $15 charge, but it replaces the old $12 one.",
-        "A single-entry e-visa or visa on arrival costs $30 today, so about $33 is expected. When I checked, I couldn't find a confirmed new total for each type of visa."
+        "A single-entry visa for Egypt costs $33 from 1 January 2027, up from $30. A notice sent to Egypt's travel companies gives the new price. You may see headlines about a new $15 charge, but that levy is already inside the visa price. It was $12 before.",
+        "At Cairo airport, the new digital visa you pay by card comes to $39 with its $6 service fee. The price for the e-visa you buy online before the trip hadn't been updated when the sources I read were published."
       ],
-      "tip": "Look at the price on Egypt's official e-visa site just before you apply, and bring a little extra in dollars if you plan to buy your visa on arrival.",
+      "tip": "Look at the price on Egypt's official e-visa site just before you apply. Buying your visa when you land? Bring the exact amount in dollars, plus a little extra.",
       "sources": [
+        {
+          "name": "African Travel and Tourism Association (ATTA)",
+          "author": "",
+          "published": "2026-09-24",
+          "url": "https://atta.travel/resource/egypt-to-raise-single-entry-visa-fee-to-33-from-january-2027.html"
+        },
+        {
+          "name": "UK government: Egypt entry rules, for the 2026 prices (official)",
+          "author": "",
+          "published": "2026-12-15",
+          "url": "https://www.gov.uk/foreign-travel-advice/egypt/entry-requirements"
+        },
         {
           "name": "VisasNews, with the decree",
           "author": "VisasNews editorial team",
           "published": "2026-08-31",
           "url": "https://visasnews.com/en/egypt-could-visa-fees-rise-by-15-starting-in-2027/"
-        },
-        {
-          "name": "Wego Travel Blog, for the expected price",
-          "author": "",
-          "published": "2026-09-28",
-          "url": "https://blog.wego.com/egypt-visa-fee/"
         }
       ],
       "added": "2026-12-25",
-      "checked": "2026-12-25",
-      "history": []
+      "checked": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "note": "The new price is confirmed: $33 for one entry, and $39 for the digital visa at Cairo airport."
+        }
+      ]
     },
     {
       "id": "madagascar-health-checks-ebola",
@@ -542,29 +588,23 @@
     },
     {
       "id": "rwanda-gorilla-offer-ends-december-2026",
-      "title": "Rwanda's gorilla permit offer for Africans is only announced until 31 December",
+      "title": "Rwanda gorilla permits drop to $1,050 for international visitors in the low season",
       "topic": "Prices",
       "countries": [
         "Rwanda"
       ],
       "area": "Rwanda",
       "body": [
-        "Rwanda's lower gorilla permit prices were extended to the end of 2026. Rwandans and East African citizens pay $200, and other Africans and eligible foreign residents pay $500. Most international visitors pay $1,500.",
-        "I couldn't find an official announcement for 2027 yet, so don't assume the lower price will carry on into January. The official booking site shows the lower prices with no 2027 dates, and says they didn't apply from June to October 2026."
+        "Good news for 2027. Rwanda's lower gorilla prices carry on through 2027 and 2028, and for the first time they include international visitors: $1,050 instead of $1,500. That's for treks outside the busy months. From 1 June to 31 October the lower prices don't apply.",
+        "In the low season, East African citizens pay $200, and other Africans and eligible residents of Africa or Rwanda pay $500. Rwandans pay 250,000 francs. KT Press reported this from the Rwanda Development Board on 28 December. I couldn't open the board's own booking site today to see the new prices there myself."
       ],
-      "tip": "Planning a trek in 2027 at the lower price? Confirm it with the Rwanda Development Board before you pay for anything.",
+      "tip": "Pick a date from January to May, or in November or December, and check that the official booking site shows the lower price before you pay.",
       "sources": [
         {
           "name": "KT Press",
-          "author": "Daniel Sabiiti",
-          "published": "2026-01",
-          "url": "https://www.ktpress.rw/2026/01/rwanda-floats-promotional-gorilla-trekking-rates-into-2026/"
-        },
-        {
-          "name": "Visit Rwanda (official)",
-          "author": "",
-          "published": "",
-          "url": "https://visitrwanda.com/special-national-park-offers/"
+          "author": "KT Press Staff Writer",
+          "published": "2026-12-28",
+          "url": "https://www.ktpress.rw/2026/12/rwanda-extends-discounted-gorilla-permits-to-2028-includes-international-tourists/"
         },
         {
           "name": "Rwanda Development Board booking site (official)",
@@ -574,7 +614,7 @@
         }
       ],
       "added": "2026-12-23",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "date": "2026-12-25",
@@ -583,6 +623,10 @@
         {
           "date": "2026-12-30",
           "note": "Checked the official booking site again: the lower prices are still listed, with nothing about 2027."
+        },
+        {
+          "date": "2026-12-31",
+          "note": "The lower prices were extended to 2027 and 2028, and international visitors now get one too: $1,050 in the low season."
         }
       ]
     },
@@ -732,10 +776,16 @@
           "author": "",
           "published": "",
           "url": "https://washingtondc.thaiembassy.org/en/page/visa-information"
+        },
+        {
+          "name": "UK government: Thailand entry rules (official)",
+          "author": "",
+          "published": "2026-12-22",
+          "url": "https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements"
         }
       ],
       "added": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2026-12-31",
       "history": []
     },
     {
@@ -802,33 +852,33 @@
     },
     {
       "id": "mongolia-visa-free-ends-2026",
-      "title": "Mongolia's visa-free entry for 34 countries is due to end with 2026",
+      "title": "Mongolia keeps visa-free entry for 34 countries in 2027",
       "topic": "Visas",
       "area": "Mongolia",
       "countries": [
         "Mongolia"
       ],
       "body": [
-        "Citizens of 34 countries, most of them in Europe plus Australia and New Zealand, can visit Mongolia for up to 30 days without a visa. The current rule runs only until 1 January 2027.",
-        "It was extended at the last minute a year ago, on 31 December 2025. I found no new extension when I checked on 30 December 2026."
+        "It didn't end with 2026 after all. Citizens of 34 countries, most of them in Europe plus Australia and New Zealand, can still visit Mongolia for up to 30 days without a visa. The government decision is dated 16 December 2026.",
+        "The sources don't agree on the new end date. The UK government says 31 December 2027 for UK passports. VisasNews, which read the decision itself, says 31 December 2028. Either way, all of 2027 is covered."
       ],
-      "tip": "Going in 2027? Ask a Mongolian embassy before you book, or plan for an e-visa.",
+      "tip": "Check that your passport has at least 6 months left on the day you arrive. Germany isn't one of the 34, so German travelers should check their own rule.",
       "sources": [
         {
-          "name": "VisasNews",
-          "author": "VisasNews",
-          "published": "2025-12-31",
-          "url": "https://visasnews.com/en/mongolia-extends-visa-exemption-policy-for-34-countries-by-one-year/"
+          "name": "UK government: Mongolia entry rules (official)",
+          "author": "",
+          "published": "2026-12-30",
+          "url": "https://www.gov.uk/foreign-travel-advice/mongolia/entry-requirements"
         },
         {
-          "name": "VisasNews, on rules ending with 2026",
+          "name": "VisasNews, with the government decision",
           "author": "",
-          "published": "2026-11-20",
-          "url": "https://visasnews.com/en/china-mongolia-south-korea-visa-exemptions-set-to-expire-at-the-end-of-2026/"
+          "published": "2026-12-29",
+          "url": "https://visasnews.com/en/mongolia-extends-visa-free-entry-for-34-countries-through-2028/"
         }
       ],
       "added": "2026-12-23",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "date": "2026-12-27",
@@ -837,6 +887,10 @@
         {
           "date": "2026-12-30",
           "note": "Checked again, two days before the end: still no extension found."
+        },
+        {
+          "date": "2026-12-31",
+          "note": "Extended. Visa-free entry continues in 2027."
         }
       ]
     },
@@ -892,7 +946,7 @@
         }
       ],
       "added": "2026-12-23",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "date": "2026-12-27",

@@ -143,15 +143,15 @@
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/congo",
       "updated": "2026-10-27",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     "Cuba": {
       "whole": true,
       "text": "The UK government advises against all travel to Cuba. On 28 December 2026 the US said it had carried out military strikes in Havana, and the UK says the situation could change quickly. There are also severe shortages of fuel, power and water, few flights, and foreign bank cards don't work.",
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/cuba",
-      "updated": "2026-12-28",
-      "checked": "2026-12-30"
+      "updated": "2026-12-30",
+      "checked": "2026-12-31"
     },
     "Democratic Republic of the Congo": {
       "whole": false,
@@ -183,7 +183,7 @@
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/egypt",
       "updated": "2026-12-04",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     "Eritrea": {
       "whole": true,
@@ -503,7 +503,7 @@
       "source": "UK government",
       "url": "https://www.gov.uk/foreign-travel-advice/thailand",
       "updated": "2026-12-22",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     "Togo": {
       "whole": false,

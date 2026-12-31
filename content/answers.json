@@ -9322,7 +9322,7 @@
             "Less known: Nyungwe rainforest holds about one fifth of Africa's primate species, including chimpanzees and golden monkeys."
           ],
           "table": [],
-          "tip": "A gorilla permit costs US$1,500 for foreign visitors, so plan for it early in your budget.",
+          "tip": "A gorilla permit costs US$1,500 for foreign visitors, or US$1,050 outside June to October, so plan for it early in your budget.",
           "sources": [
             {
               "name": "Wikipedia: Rwanda",
@@ -9335,6 +9335,10 @@
             {
               "name": "UNESCO: Intore",
               "url": "https://ich.unesco.org/en/RL/02129"
+            },
+            {
+              "name": "KT Press: gorilla permits 2027 and 2028",
+              "url": "https://www.ktpress.rw/2026/12/rwanda-extends-discounted-gorilla-permits-to-2028-includes-international-tourists/"
             }
           ]
         },
@@ -9463,7 +9467,7 @@
             ],
             [
               "Gorilla permit",
-              "$1,500"
+              "$1,500, or $1,050 from November to May"
             ],
             [
               "Golden monkeys",
@@ -9495,6 +9499,10 @@
             {
               "name": "Nyungwe prices",
               "url": "https://visitnyungwe.org/wp-content/uploads/sites/5/2025/07/Nyungwe-Pricing-Scheme-Rates-2025_2026.pdf"
+            },
+            {
+              "name": "KT Press: gorilla permits 2027 and 2028",
+              "url": "https://www.ktpress.rw/2026/12/rwanda-extends-discounted-gorilla-permits-to-2028-includes-international-tourists/"
             }
           ]
         },
@@ -9810,26 +9818,34 @@
         {
           "id": "book",
           "q": "How do I book the gorillas?",
-          "short": "On the Rwanda Development Board's own site, as early as you can. It's $1,500 for most visitors.",
+          "short": "On the Rwanda Development Board's own site, as early as you can. It's $1,500 for most visitors, or $1,050 from November to May.",
           "points": [
             "Pick a free day, fill in the passport details and pay. The permit comes by itself, first come, first served.",
             "You must be 15 or older.",
             "Be at the park office in Kinigi at 7:00. If you're late, there's no refund.",
             "If you trek all day and never meet the family, you get 75% back.",
-            "Lower prices for Africans and residents are only announced until 31 December 2026."
+            "The lower prices run in the low seasons of 2027 and 2028. They stop from 1 June to 31 October each year."
           ],
           "table": [
             [
-              "Most visitors",
+              "Most visitors, June to October",
               "$1,500"
             ],
             [
-              "African citizens and residents of Africa",
+              "Most visitors, November to May",
+              "$1,050"
+            ],
+            [
+              "Other Africans and eligible residents, November to May",
               "$500"
             ],
             [
-              "Rwandans and East Africans",
+              "East African citizens, November to May",
               "$200"
+            ],
+            [
+              "Rwandans, November to May",
+              "250,000 RWF"
             ]
           ],
           "tip": "Use the official site or a tour company you trust, and ask to see the permit in your name.",
@@ -9837,6 +9853,10 @@
             {
               "name": "Rwanda Development Board: gorilla permits",
               "url": "https://visitrwandabookings.rdb.rw/rdbportal/mountain-gorilla-tracking"
+            },
+            {
+              "name": "KT Press: gorilla permits 2027 and 2028",
+              "url": "https://www.ktpress.rw/2026/12/rwanda-extends-discounted-gorilla-permits-to-2028-includes-international-tourists/"
             }
           ]
         },
@@ -20870,7 +20890,7 @@
           "q": "Do I need a visa for Malaysia?",
           "short": "UK and US passports get up to 90 days without a visa. Almost everyone fills in the free digital arrival card first.",
           "points": [
-            "The Malaysia Digital Arrival Card (MDAC) is free. Send it in the 3 days before you land.",
+            "The Malaysia Digital Arrival Card (MDAC) is free. Send it in the 3 days before you land. From 1 January 2027 it also has a health declaration.",
             "Malaysia's immigration site lists Canada, Australia, South Africa, Kenya, Tanzania, Uganda, Zambia and Zimbabwe, among others, as not needing a visa. It doesn't show the number of days.",
             "It lists Nigeria, Ghana, Rwanda, Ethiopia, Cameroon and Ivory Coast, among others, as needing one.",
             "Indians can visit without a visa until 31 December 2026. Traveling in 2027? Check the official visa site before you book.",
@@ -20899,6 +20919,10 @@
             {
               "name": "AirAsia: visa guide, August 2026",
               "url": "https://www.airasia.com/blog/malaysia/visa-guide/"
+            },
+            {
+              "name": "VisasNews: arrival card, December 2026",
+              "url": "https://visasnews.com/en/malaysia-to-add-health-declaration-to-digital-arrival-card-mdac-starting-january-1-2027/"
             }
           ]
         },
@@ -25391,6 +25415,7 @@
           "points": [
             "The US says it hit a military site and naval shipyard in the port of Havana. Cuba reported one person wounded. The US president warned of a bigger attack if Cuba responds.",
             "If you're there now, the UK says to stay away from military sites and large gatherings, follow local authorities, and think about whether you need to stay.",
+            "Leaving now? Many airlines have stopped flying, and the UK says none of the international airports has aviation fuel. Copa flies from Havana to Panama again since 30 December. Check with your airline.",
             "The country is also short of fuel, power, water, food and medicine. The whole power grid has failed several times, and outages can pass 24 hours.",
             "Canada says to avoid non-essential travel. The US is at level 3 of 4, 'reconsider travel', issued on 28 December. Muggings and break-ins have gone up too.",
             "Travel against official advice may not be covered by your insurance. Ask your insurer in writing."
@@ -25412,7 +25437,7 @@
           "tip": "Read your own government's page on the day you decide, and again the day you fly. This page can be out of date within hours.",
           "sources": [
             {
-              "name": "UK government: Cuba, 28 December 2026",
+              "name": "UK government: Cuba, 30 December 2026",
               "url": "https://www.gov.uk/foreign-travel-advice/cuba"
             },
             {
@@ -26957,16 +26982,16 @@
         {
           "id": "visa",
           "q": "Do I need a visa for Mongolia?",
-          "short": "US citizens can stay 90 days and Canadians 30 days without a visa. For the UK, Australia and most of Europe, the 30-day visa-free deal ends on 31 December 2026.",
+          "short": "US citizens can stay 90 days and Canadians 30 days without a visa. The UK, Australia and most of Europe get 30 days too, and that deal has been extended to cover 2027.",
           "points": [
-            "That deal covers 34 countries: the UK, Australia, New Zealand and 31 European ones. We found no news of an extension as of 30 December 2026.",
+            "That deal covers 34 countries: the UK, Australia, New Zealand and 31 European ones. The UK government says it runs until 31 December 2027. VisasNews reads the decision as the end of 2028.",
             "Germany isn't on the list of 34, so German travelers need to check their own rule.",
             "Mongolia has separate visa-free deals with about 30 more countries, for 14 to 90 days. African and other passports should check with a Mongolian embassy.",
             "Your passport needs 6 months left from the day you arrive.",
             "Hotels register their guests. If you travel on your own or stay with friends, the UK says to register yourself online with the Immigration Agency."
           ],
           "table": [],
-          "tip": "Going in 2027? Ask a Mongolian embassy which rule applies to your passport before you pay for flights.",
+          "tip": "Want to stay longer than 30 days? VisasNews says you can ask the Immigration Agency for up to 30 more, for a fee.",
           "sources": [
             {
               "name": "UK government: entry rules",
@@ -26987,6 +27012,10 @@
             {
               "name": "Buch dein Visum: full list",
               "url": "https://www.buch-dein-visum.de/en/news/mongolei/mongolei-verlaengert-visumfreies-reisen-fuer-buerger-aus-34-laendern-bis-2027"
+            },
+            {
+              "name": "VisasNews: extension, 29 December 2026",
+              "url": "https://visasnews.com/en/mongolia-extends-visa-free-entry-for-34-countries-through-2028/"
             }
           ]
         },
