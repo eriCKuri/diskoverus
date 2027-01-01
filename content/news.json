@@ -1,6 +1,88 @@
 {
   "items": [
     {
+      "id": "malaysia-visa-indians-2027",
+      "title": "Indian passports need a visa for Malaysia again",
+      "topic": "Visas",
+      "area": "Malaysia",
+      "countries": [
+        "Malaysia",
+        "India"
+      ],
+      "body": [
+        "Since 1 January 2027, Indian citizens need a visa before they travel to Malaysia. Until the end of 2026 they could visit for 30 days without one.",
+        "Malaysia's deputy home minister confirmed it in parliament on 7 December. He said too many visitors had stayed longer than allowed or had no recorded exit."
+      ],
+      "tip": "Get the visa before you pay for flights, and apply through the immigration department's own website, imi.gov.my. You still fill in the free digital arrival card in the 3 days before you land.",
+      "sources": [
+        {
+          "name": "The Star, with the national news agency Bernama",
+          "author": "",
+          "published": "2026-12-07",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/07/indian-nationals-to-require-visas-from-jan-1"
+        }
+      ],
+      "added": "2027-01-01",
+      "checked": "2027-01-01",
+      "history": []
+    },
+    {
+      "id": "us-esta-address-change-january-2027",
+      "title": "Staying 30 days or more in the US on an ESTA? Report a change of address",
+      "topic": "Entry rules",
+      "area": "United States",
+      "countries": [
+        "United States of America"
+      ],
+      "body": [
+        "From 8 January 2027, visitors on an ESTA who stay in the US for 30 days or longer have to tell the immigration service, USCIS, when their address changes. You get 10 days to do it. Shorter trips aren't affected.",
+        "You can do it online or by post. USCIS hasn't explained yet if every new hotel counts as a change of address, so a long road trip is still a gray area."
+      ],
+      "tip": "Staying a month or more? Save the page uscis.gov/addresschange, and keep the confirmation each time you report a move.",
+      "sources": [
+        {
+          "name": "VisasNews, with the USCIS announcement",
+          "author": "",
+          "published": "2026-12-10",
+          "url": "https://visasnews.com/en/us-to-require-esta-travelers-to-report-address-changes-starting-january-2027/"
+        }
+      ],
+      "added": "2027-01-01",
+      "checked": "2027-01-01",
+      "history": []
+    },
+    {
+      "id": "japan-arrival-card-law-question-2027",
+      "title": "Japan plans a new arrival card question: will you follow our laws?",
+      "topic": "Entry rules",
+      "area": "Japan",
+      "countries": [
+        "Japan"
+      ],
+      "body": [
+        "Japan plans to add a fourth question to its arrival card in January 2027: do you intend to comply with Japanese laws and regulations? It's for foreign visitors, and for most foreign residents coming back.",
+        "If you answer no, an officer will ask you why, and you could be refused entry. The online version, Visit Japan Web, is expected to get the question too."
+      ],
+      "tip": "Read each question slowly before you tick, on paper or online. The yes and no boxes don't mean the same thing for every question.",
+      "sources": [
+        {
+          "name": "VisasNews, with the proposed rule",
+          "author": "",
+          "published": "2026-12-08",
+          "url": "https://visasnews.com/en/will-you-follow-our-laws-japan-plans-new-immigration-question-for-foreign-travelers/"
+        },
+        {
+          "name": "Travel Market Report",
+          "author": "Dan McCarthy",
+          "published": "2026-12-09",
+          "url": "https://www.travelmarketreport.com/destinations/articles/japan-to-add-rule-following-question-to-entry-form-in-2027"
+        }
+      ],
+      "added": "2027-01-01",
+      "checked": "2027-01-01",
+      "history": []
+    },
+    {
       "id": "malaysia-arrival-card-health-declaration-2027",
       "title": "Malaysia adds health questions to its arrival card from 1 January 2027",
       "topic": "Entry rules",
@@ -65,7 +147,7 @@
         }
       ],
       "added": "2026-12-29",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "history": [
         {
           "date": "2026-12-30",
@@ -195,10 +277,16 @@
           "author": "",
           "published": "2026-12-18",
           "url": "https://visasnews.com/en/china-extends-reduced-visa-fees-and-fingerprint-waiver-through-2027/"
+        },
+        {
+          "name": "VisasNews: what's changing in 2027",
+          "author": "",
+          "published": "2026-12-31",
+          "url": "https://visasnews.com/en/visas-etas-and-travel-requirements-whats-changing-in-2027/"
         }
       ],
       "added": "2026-12-27",
-      "checked": "2026-12-27",
+      "checked": "2027-01-01",
       "history": []
     },
     {
@@ -288,10 +376,16 @@
           "author": "",
           "published": "",
           "url": "https://www.sars.gov.za/travellerdeclaration/faqs-for-the-required-online-traveller-declarations-from-1-july-2026/"
+        },
+        {
+          "name": "UK government: South Africa entry rules",
+          "author": "",
+          "published": "2026-12-16",
+          "url": "https://www.gov.uk/foreign-travel-advice/south-africa/entry-requirements"
         }
       ],
       "added": "2026-12-26",
-      "checked": "2026-12-26",
+      "checked": "2027-01-01",
       "history": []
     },
     {
@@ -432,7 +526,7 @@
       ],
       "body": [
         "Madagascar has brought in Ebola measures at the border. If you've been in Kenya or Nigeria in the last 21 days, even just to change planes, you have to sign a health form and health staff will follow up with you by phone.",
-        "If you've been in or passed through the Democratic Republic of the Congo in the last 21 days, you may be refused entry."
+        "If you've been in or passed through the Democratic Republic of the Congo in the last 21 days, you may be refused entry. Some people, like residents and people with a work or student visa, can still come in, but they must spend 21 days in quarantine and pay for it themselves."
       ],
       "tip": "Changing planes in Nairobi counts too, so look at your route and ask your airline what you need before you fly.",
       "sources": [
@@ -444,8 +538,13 @@
         }
       ],
       "added": "2026-12-25",
-      "checked": "2026-12-25",
-      "history": []
+      "checked": "2027-01-01",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "note": "Added the quarantine rule for residents and visa holders coming from the DRC."
+        }
+      ]
     },
     {
       "id": "madagascar-embassy-visa-fees-2027",
@@ -472,10 +571,16 @@
           "author": "",
           "published": "2026-11-13",
           "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-entree-sejour"
+        },
+        {
+          "name": "VisasNews: what's changing in 2027",
+          "author": "",
+          "published": "2026-12-31",
+          "url": "https://visasnews.com/en/visas-etas-and-travel-requirements-whats-changing-in-2027/"
         }
       ],
       "added": "2026-12-25",
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "history": []
     },
     {
@@ -528,7 +633,8 @@
       ],
       "body": [
         "Because of Ebola in the Democratic Republic of the Congo, the US is refusing entry to most people who aren't US citizens or nationals if they were in Uganda, the DRC or South Sudan in the last 21 days. Green card holders are included. The current order runs until 9 January 2027, and it has been extended several times.",
-        "US citizens coming from Uganda or South Sudan can fly home, but only through certain airports with health checks. Anyone who was in the DRC in the last 21 days, US citizens included, can't board a flight to the US. Uganda's own outbreak was declared over on 27 August 2026."
+        "US citizens coming from Uganda or South Sudan can fly home, but only through certain airports with health checks. Anyone who was in the DRC in the last 21 days, US citizens included, can't board a flight to the US. Uganda's own outbreak was declared over on 27 August 2026.",
+        "There's also a form. Since 3 November 2026, everyone flying to the US, or changing planes there, has to sign whether they were in the DRC in the last 21 days. You may not be allowed to board without it."
       ],
       "tip": "Planning Uganda and the US in one trip? Do the US first, or leave more than 21 days between them, and check the CDC website before you book.",
       "sources": [
@@ -549,22 +655,33 @@
           "author": "",
           "published": "2026-12-10",
           "url": "https://www.fragomen.com/insights/united-states-cdc-extends-entry-ban-for-foreign-nationals-recently-in-dr-congo-uganda-or-south-sudan-for-additional-30-days-us-citizen-travel-restrictions-remain.html"
+        },
+        {
+          "name": "UK government: USA entry rules, for the form",
+          "author": "",
+          "published": "2026-11-20",
+          "url": "https://www.gov.uk/foreign-travel-advice/usa/entry-requirements"
         }
       ],
       "added": "2026-12-24",
-      "checked": "2026-12-24",
-      "history": []
+      "checked": "2027-01-01",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "note": "Added the form that everyone flying to the US has to sign. No new extension found yet: the order still ends around 9 January."
+        }
+      ]
     },
     {
       "id": "mexico-entry-tax-january-2027",
-      "title": "Mexico's entry tax goes up on 1 January 2027",
+      "title": "Mexico's entry tax went up on 1 January 2027",
       "topic": "Fees",
       "area": "Mexico",
       "countries": [
         "Mexico"
       ],
       "body": [
-        "Mexico's federal entry tax for visitors rises from 983 to 1,158 pesos (about $58) on 1 January 2027. It also applies to people who don't need a visa.",
+        "Mexico's federal entry tax for visitors went from 983 to 1,158 pesos (about $58) on 1 January 2027. It also applies to people who don't need a visa.",
         "If you fly in, it's normally already in your ticket price. If you arrive by land, you pay it yourself, though some short stays are exempt. The state of Quintana Roo, home to Cancún and Tulum, has its own separate tax called Visitax."
       ],
       "tip": "Flying in? Look for the tax in your ticket breakdown before you pay anyone for it again.",
@@ -580,10 +697,16 @@
           "author": "VisasNews editorial team",
           "published": "2026-12-21",
           "url": "https://visasnews.com/en/mexico-to-raise-visa-fees-and-tourist-entry-tax-on-january-1-2027/"
+        },
+        {
+          "name": "VisasNews: what's changing in 2027",
+          "author": "",
+          "published": "2026-12-31",
+          "url": "https://visasnews.com/en/visas-etas-and-travel-requirements-whats-changing-in-2027/"
         }
       ],
       "added": "2026-12-24",
-      "checked": "2026-12-24",
+      "checked": "2027-01-01",
       "history": []
     },
     {
@@ -678,10 +801,16 @@
           "author": "",
           "published": "2026-12-01",
           "url": "https://data.consilium.europa.eu/doc/document/ST-16713-2026-INIT/en/pdf"
+        },
+        {
+          "name": "VisasNews: what's changing in 2027",
+          "author": "",
+          "published": "2026-12-31",
+          "url": "https://visasnews.com/en/visas-etas-and-travel-requirements-whats-changing-in-2027/"
         }
       ],
       "added": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2027-01-01",
       "history": []
     },
     {
@@ -813,10 +942,16 @@
           "author": "",
           "published": "2026-12-15",
           "url": "https://www.nationthailand.com/business/economy/40074674"
+        },
+        {
+          "name": "VisasNews: what's changing in 2027",
+          "author": "",
+          "published": "2026-12-31",
+          "url": "https://visasnews.com/en/visas-etas-and-travel-requirements-whats-changing-in-2027/"
         }
       ],
       "added": "2026-12-23",
-      "checked": "2026-12-23",
+      "checked": "2027-01-01",
       "history": []
     },
     {
@@ -896,17 +1031,17 @@
     },
     {
       "id": "congo-visa-free-africans-2027",
-      "title": "Congo-Brazzaville plans to drop visas for all Africans on 1 January 2027",
+      "title": "Congo-Brazzaville drops visas for all Africans from 1 January 2027",
       "topic": "Visas",
       "area": "Congo",
       "countries": [
         "Congo"
       ],
       "body": [
-        "The Republic of the Congo says citizens of every African country will be able to enter without a visa from 1 January 2027. Parliament has passed the law, and on 28 December the government approved the draft rules for the online permits. I haven't seen the signed law myself. This is Congo-Brazzaville, not the Democratic Republic of the Congo.",
-        "It isn't fully free of paperwork. You still have to declare your trip online before you travel, with an online travel authorization (ETA). It should be valid for 24 months, for stays of up to 90 days, and take about three days. The price isn't announced yet."
+        "Citizens of every African country can enter the Republic of the Congo without a visa from 1 January 2027. It's in a law dated 26 December 2026 (no. 23-2026), according to VisasNews. I haven't seen the published text, or a report from the border that it has started. This is Congo-Brazzaville, not the Democratic Republic of the Congo.",
+        "It isn't fully free of paperwork. An online travel authorization (ETA) is coming too. The government approved the draft rules on 28 December, but hasn't said when you'll need it or what it costs. It should be valid for 24 months, for stays of up to 90 days, and take about three days."
       ],
-      "tip": "Don't book for early January on this news alone. Ask a Congolese embassy what they accept that week.",
+      "tip": "Flying in the first weeks of January? Ask a Congolese embassy and your airline what they accept right now.",
       "sources": [
         {
           "name": "Les Dépêches de Brazzaville, on allAfrica (in French)",
@@ -943,10 +1078,16 @@
           "author": "Parfait Wilfried Douniama",
           "published": "2026-12-26",
           "url": "https://www.adiac-congo.com/node/172948"
+        },
+        {
+          "name": "Bénin Web TV (in French)",
+          "author": "Samuel Chinedu Okafor",
+          "published": "2026-12-29",
+          "url": "https://beninwebtv.com/congo-les-ressortissants-africains-dispenses-de-visa-des-le-1er-janvier/"
         }
       ],
       "added": "2026-12-23",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "history": [
         {
           "date": "2026-12-27",
@@ -959,6 +1100,10 @@
         {
           "date": "2026-12-30",
           "note": "The government approved the draft rules for the e-visa and the ETA on 28 December. The ETA price is still not announced."
+        },
+        {
+          "date": "2027-01-01",
+          "note": "The start date has arrived and the law is dated 26 December. Still no start date or price for the ETA."
         }
       ]
     },

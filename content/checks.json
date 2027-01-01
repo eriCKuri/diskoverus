@@ -338,38 +338,22 @@
       ]
     },
     "South Africa": {
-      "checked": "2026-12-29",
-      "what": "safety advice, visa rules and practical answers",
+      "checked": "2027-01-01",
+      "what": "visa rules and traveler declaration",
       "links": [
         {
-          "name": "UK government: safety",
-          "url": "https://www.gov.uk/foreign-travel-advice/south-africa/safety-and-security"
-        },
-        {
-          "name": "US State Department",
-          "url": "https://travel.state.gov/en/international-travel/travel-advisories/south-africa.html"
-        },
-        {
-          "name": "Smartraveller (Australia)",
-          "url": "https://www.smartraveller.gov.au/destinations/africa/south-africa"
+          "name": "UK government: South Africa entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/south-africa/entry-requirements"
         }
       ]
     },
     "Mexico": {
-      "checked": "2026-12-29",
-      "what": "safety advice, visa rules and practical answers",
+      "checked": "2027-01-01",
+      "what": "safety advice and entry tax",
       "links": [
         {
-          "name": "UK government: warnings",
-          "url": "https://www.gov.uk/foreign-travel-advice/mexico"
-        },
-        {
-          "name": "UK government: safety and laws",
+          "name": "UK government: Mexico safety and laws",
           "url": "https://www.gov.uk/foreign-travel-advice/mexico/safety-and-security"
-        },
-        {
-          "name": "US State Department",
-          "url": "https://travel.state.gov/en/international-travel/travel-advisories/mexico.html?lv=true"
         }
       ]
     },
@@ -394,38 +378,22 @@
       ]
     },
     "United States of America": {
-      "checked": "2026-12-29",
-      "what": "safety advice, visa rules and practical answers",
+      "checked": "2027-01-01",
+      "what": "entry rules and Ebola form",
       "links": [
         {
-          "name": "UK government: USA",
-          "url": "https://www.gov.uk/foreign-travel-advice/usa"
-        },
-        {
-          "name": "UK government: safety and laws",
-          "url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security"
-        },
-        {
-          "name": "Smartraveller (Australia)",
-          "url": "https://www.smartraveller.gov.au/destinations/americas/united-states-america"
+          "name": "UK government: USA entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/usa/entry-requirements"
         }
       ]
     },
     "Malaysia": {
-      "checked": "2026-12-29",
-      "what": "safety advice, visa rules and practical answers",
+      "checked": "2027-01-01",
+      "what": "visa rules",
       "links": [
         {
-          "name": "UK government: Malaysia",
-          "url": "https://www.gov.uk/foreign-travel-advice/malaysia"
-        },
-        {
-          "name": "UK government: safety and laws",
-          "url": "https://www.gov.uk/foreign-travel-advice/malaysia/safety-and-security"
-        },
-        {
-          "name": "US State Department",
-          "url": "https://travel.state.gov/en/international-travel/travel-advisories/malaysia.html"
+          "name": "UK government: Malaysia entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/malaysia/entry-requirements"
         }
       ]
     },
@@ -448,20 +416,12 @@
       ]
     },
     "Madagascar": {
-      "checked": "2026-12-29",
-      "what": "safety advice, visa rules and practical answers",
+      "checked": "2027-01-01",
+      "what": "visa rules and health checks",
       "links": [
         {
-          "name": "UK government: Madagascar",
-          "url": "https://www.gov.uk/foreign-travel-advice/madagascar"
-        },
-        {
-          "name": "UK government: safety and laws",
-          "url": "https://www.gov.uk/foreign-travel-advice/madagascar/safety-and-security"
-        },
-        {
-          "name": "UK government: regional risks",
-          "url": "https://www.gov.uk/foreign-travel-advice/madagascar/regional-risks"
+          "name": "UK government: Madagascar entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/madagascar/entry-requirements"
         }
       ]
     },
@@ -768,20 +728,16 @@
       ]
     },
     "United Arab Emirates": {
-      "checked": "2026-12-29",
-      "what": "safety advice, visa rules and practical answers",
+      "checked": "2027-01-01",
+      "what": "safety advice and visa rules",
       "links": [
         {
           "name": "UK government: UAE",
           "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates"
         },
         {
-          "name": "US State Department",
-          "url": "https://travel.state.gov/en/international-travel/travel-advisories/united-arab-emirates.html"
-        },
-        {
-          "name": "Smartraveller (Australia)",
-          "url": "https://www.smartraveller.gov.au/destinations/middle-east/united-arab-emirates"
+          "name": "UK government: UAE entry rules",
+          "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/entry-requirements"
         }
       ]
     },
@@ -1128,8 +1084,8 @@
       ]
     },
     "Cuba": {
-      "checked": "2026-12-31",
-      "what": "safety advice",
+      "checked": "2027-01-01",
+      "what": "safety advice and flights",
       "links": [
         {
           "name": "UK government: Cuba",

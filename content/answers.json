@@ -702,7 +702,8 @@
             "Indonesians and Qataris must register their passport with a Japanese mission before they go.",
             "Your passport must be valid for the whole stay. Some airlines may refuse you with less than 6 months left.",
             "Have a return or onward ticket. Fingerprints and a photo are taken when you arrive.",
-            "Everyone pays a departure tax when leaving, usually inside the ticket price. It went from 1,000 to 3,000 yen on July 1, 2026."
+            "Everyone pays a departure tax when leaving, usually inside the ticket price. It went from 1,000 to 3,000 yen on July 1, 2026.",
+            "Japan plans a new question on the arrival card in January 2027: do you intend to follow Japanese laws? If you answer no, an officer will ask why, and you could be refused entry."
           ],
           "table": [
             [
@@ -739,6 +740,10 @@
             {
               "name": "Japan National Tourism Organization: departure tax",
               "url": "https://www.japan.travel/en/ca/news/japans-international-tourist-tax-is-increasing/"
+            },
+            {
+              "name": "VisasNews: new arrival card question, December 2026",
+              "url": "https://visasnews.com/en/will-you-follow-our-laws-japan-plans-new-immigration-question-for-foreign-travelers/"
             }
           ]
         },
@@ -3880,7 +3885,8 @@
             "You can't normally use an ESTA if you were in Cuba on or after 12 January 2021, or in Iran, Iraq, Libya, North Korea, Somalia, Sudan, Syria or Yemen since March 2011. You need a visa instead.",
             "The US has suspended tourist visas for some nationalities, and asks some others for a bond of $5,000 to $15,000. Check your country with the US embassy before you pay for anything.",
             "People who were in DR Congo, Uganda or South Sudan in the last 21 days face entry limits because of Ebola. The order is renewed every 30 days.",
-            "From 8 January 2027, ESTA visitors staying 30 days or longer must report a change of address within 10 days."
+            "From 8 January 2027, ESTA visitors staying 30 days or longer must report a change of address within 10 days.",
+            "Since 3 November 2026, everyone flying to the US or changing planes there signs a form saying whether they were in DR Congo in the last 21 days. Without it, the airline may not let you board."
           ],
           "table": [
             [
@@ -5275,8 +5281,8 @@
           "short": "Most visitors do. US, UK, EU, Canadian and Australian passports can get one when they land, or some of them online before the trip.",
           "points": [
             "The e-visa is on visa2egypt.gov.eg. Apply at least 7 days before you fly.",
-            "At Cairo airport there's a new digital visa, paid by card, at visaonarrival.gov.eg. It costs $36 in 2026 and $39 from 1 January 2027.",
-            "The classic visa on arrival is $30 in cash. It goes up to $33 on 1 January 2027.",
+            "At Cairo airport there's a new digital visa, paid by card, at visaonarrival.gov.eg. It costs $39 since 1 January 2027.",
+            "The classic visa on arrival is $33 in cash since 1 January 2027. It was $30.",
             "UK, US and EU passports get a free 15-day stamp if they only visit Sharm El Sheikh, Dahab, Nuweiba or Taba.",
             "Nigerian passports need a normal visa before the trip. Ethiopian, Malian and Nigerien passports also need a security check that can take months.",
             "Your passport needs 6 months left and one blank page."
@@ -11146,7 +11152,7 @@
               "about 164 euros"
             ]
           ],
-          "tip": "Those are 2nd class adult prices until 31 December 2026. Check the new price if you travel in 2027.",
+          "tip": "Those are 2nd class adult prices from 2026. Check the 2027 price on the SBB site before you buy.",
           "sources": [
             {
               "name": "SBB: Swiss Travel Pass prices",
@@ -20893,7 +20899,7 @@
             "The Malaysia Digital Arrival Card (MDAC) is free. Send it in the 3 days before you land. From 1 January 2027 it also has a health declaration.",
             "Malaysia's immigration site lists Canada, Australia, South Africa, Kenya, Tanzania, Uganda, Zambia and Zimbabwe, among others, as not needing a visa. It doesn't show the number of days.",
             "It lists Nigeria, Ghana, Rwanda, Ethiopia, Cameroon and Ivory Coast, among others, as needing one.",
-            "Indians can visit without a visa until 31 December 2026. Traveling in 2027? Check the official visa site before you book.",
+            "Indian passports need a visa since 1 January 2027. The 30-day visa-free entry ended.",
             "Your passport needs 6 months left when you arrive."
           ],
           "table": [
@@ -20923,6 +20929,10 @@
             {
               "name": "VisasNews: arrival card, December 2026",
               "url": "https://visasnews.com/en/malaysia-to-add-health-declaration-to-digital-arrival-card-mdac-starting-january-1-2027/"
+            },
+            {
+              "name": "The Star (Bernama): visa for Indians, December 2026",
+              "url": "https://www.thestar.com.my/news/nation/2026/12/07/indian-nationals-to-require-visas-from-jan-1"
             }
           ]
         },
@@ -28373,7 +28383,8 @@
             "The online e-visa costs more for a short trip: 30 euros for up to 15 days since February 2026.",
             "You can pay on arrival in euros, dollars or ariary. Visas can be extended to 90 days in total.",
             "Your passport needs 6 months left. The UK says 2 blank pages, the US says 3.",
-            "In 2027: visas from the embassy in France go up on 1 January. No rise was announced for the e-visa or the visa on arrival as of 17 December 2026."
+            "In 2027: visas from the embassy in France go up on 1 January. No rise was announced for the e-visa or the visa on arrival as of 17 December 2026.",
+            "Ebola rules: if you were in Kenya or Nigeria in the last 21 days, you sign a health form and get check-up calls. If you were in DR Congo, you may be refused entry."
           ],
           "table": [
             [
@@ -36746,7 +36757,7 @@
         {
           "id": "book",
           "q": "How much is Butrint, and do I need to book?",
-          "short": "No booking needed. Adults pay 1,000 lek at the gate, going up to 1,200 lek on 1 January 2027.",
+          "short": "No booking needed. Adults pay 1,200 lek at the gate since 1 January 2027. It was 1,000.",
           "points": [
             "Winter hours, November to March: 9:00 to 17:30, last entry at 15:00.",
             "Summer hours, April to October: 8:30 to 20:00, last entry at 18:00.",
@@ -68576,7 +68587,7 @@
           "q": "Do I need a visa for the Republic of Congo?",
           "short": "Yes. US, UK and Canadian visitors need a visa from a Congolese embassy before they travel.",
           "points": [
-            "From 1 January 2027 African nationals are due to enter without a visa. They will still need an online travel permit (ETA), and its price is not announced yet.",
+            "A law dated 26 December 2026 lets African nationals in without a visa from 1 January 2027. They will also need an online travel permit (ETA). Its price and start date are not announced yet.",
             "An e-visa form is online, with a 30-day tourist visa listed at 17,000 CFA. The government approved the draft rules for it on 28 December 2026, but I couldn't confirm that applications are being processed yet.",
             "Canada says you can't get the visa at the border.",
             "The US and Canada ask for 6 months left on your passport. The UK says it must be valid for your stay.",
@@ -72849,7 +72860,8 @@
             "US citizens: the US government says Chad isn't routinely issuing visas to Americans right now. Check before you pay for anything.",
             "Your passport needs 6 months left. The US also says 2 blank pages, and Canada says a return or onward ticket.",
             "Staying more than 72 hours? Register with the police at the Commissariat Central in N'Djamena. Bring a passport photo.",
-            "Leaving N'Djamena? The UK says you need permission from the Ministry of the Interior."
+            "Leaving N'Djamena? The UK says you need permission from the Ministry of the Interior.",
+            "African passport? Chad's president said in July 2026 that visas for all Africans would end on 1 January 2027. I found no published law or confirmation that it has started, so ask a Chadian embassy first."
           ],
           "table": [],
           "tip": "Only use the official site, evisa.td. Visas issued outside the platform stopped working after 21 May 2026, unless they were issued before the change.",
@@ -72873,6 +72885,10 @@
             {
               "name": "VisasNews: e-visa rule, May 2026",
               "url": "https://visasnews.com/en/chad-electronic-visa-becomes-mandatory-for-foreign-travelers/"
+            },
+            {
+              "name": "Anadolu Agency: visas for Africans, July 2026",
+              "url": "https://www.aa.com.tr/en/africa/chad-to-abolish-entry-visas-for-all-africans-from-january-2027/3999327"
             }
           ]
         },
